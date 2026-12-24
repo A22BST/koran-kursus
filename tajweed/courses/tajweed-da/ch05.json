@@ -1,0 +1,3919 @@
+{
+  "chapter": 5,
+  "title": "Madd 2: hamzah og sukuun",
+  "rewritten": [],
+  "dropped": [],
+  "added": [],
+  "lesson": {
+    "intro": "I kapitel 4 lærte du den naturlige madd på 2 slag. Nogle gange skal en madd være længere. I dette kapitel lærer du, hvornår det sker, og hvor mange slag du giver. Til sidst læser du hele vers.",
+    "sections": [
+      {
+        "id": "hvornaar-laengere",
+        "heading": "Hvornår bliver en madd længere?",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "En **madd** er en forlænget vokallyd. Der er tre madd-bogstaver: ا (alif) efter fatḥah, و uden vokal efter ḍammah og ي uden vokal efter kasrah. En lille alif (ـٰ) tæller som alif. Alene får de **2 slag**: den naturlige madd. Et **slag** er cirka den tid, det tager at bøje en finger."
+          },
+          {
+            "type": "text",
+            "text": "Madden bliver kun længere, hvis der kommer noget bestemt lige **efter** madd-bogstavet:"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "HAMZAH",
+                "ar": "ء",
+                "caption": "et lille hak i halsen; skrives ء أ إ ؤ ئ"
+              },
+              {
+                "title": "SUKUUN",
+                "ar": "ـْ",
+                "caption": "tegnet for ingen vokal; en shaddah (ـّ) gemmer også en sukuun: bogstavet siges først uden og så med vokal"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Sådan en madd hedder **sekundær madd** (al-madd al-farʿii), en \"gren\" af den naturlige. Bølgetegnet ـٓ (**maddah**) over madd-bogstavet fortæller, at du skal give mere end 2 slag."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Slags",
+              "Efter madd-bogstavet",
+              "Slag"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "forbundet madd",
+                "hamzah i samme ord",
+                "5"
+              ],
+              [
+                "adskilt madd",
+                "hamzah først i næste ord",
+                "4 eller 2"
+              ],
+              [
+                "madd laazim",
+                "sukuun eller shaddah i samme ord",
+                "6"
+              ],
+              [
+                "stop-madd",
+                "ét sidste bogstav, som du stopper på",
+                "2, 4 eller 6"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hamzah-samme-ord",
+        "heading": "Hamzah i samme ord: altid 5",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Forbundet madd** (madd muttaṣil): madd-bogstavet og hamzah står i **ét og samme ord**. Giv **altid 5 slag**, også når du siger ordet alene."
+          },
+          {
+            "type": "text",
+            "text": "Fagnavnet er også مَدٌّ وَاجِبٌ (madd waajib). Waajib betyder her: fast i tajweed, ikke en religiøs pligt."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ALIF FØR HAMZAH",
+                "ar": "عِشَآءً",
+                "quran": "12:16",
+                "translit": "ʿishaaʔan",
+                "caption": "begge i samme ord"
+              },
+              {
+                "title": "HAMZAH PÅ STOL",
+                "ar": "أُو۟لَٰٓئِكَ",
+                "quran": "2:5",
+                "translit": "ʔulaaʔika",
+                "caption": "hamzah sidder på en yaaʔ uden prikker (ئ)"
+              },
+              {
+                "title": "DEN KOM",
+                "ar": "جَآءَ",
+                "quran": "110:1",
+                "translit": "jaaʔa",
+                "caption": "5 slag, så én ren hamzah"
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find tegnet",
+                "text": "ـٓ over madd-bogstavet og en hamzah lige efter i samme ord."
+              },
+              {
+                "title": "Tæl til 5",
+                "text": "Jævnt, med samme mundform og styrke hele vejen."
+              },
+              {
+                "title": "Sig hamzah",
+                "text": "Luk halsen rent: én let hamzah, ikke to."
+              },
+              {
+                "title": "Ved stop",
+                "text": "Slutter ordet på hamzah, som ٱلسَّمَآءُ, skal den stadig kunne høres."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At skære madden ned til 2 eller 3, når du læser hurtigt: dit tempo må skifte, antallet af slag må ikke. Husk også, at en hamzah **før** madd-bogstavet ikke forlænger: i هَلْ ءَامَنُكُمْ får alif'en efter hamzah kun 2 slag."
+          }
+        ]
+      },
+      {
+        "id": "hamzah-naeste-ord",
+        "heading": "Hamzah i næste ord: 4 eller 2",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Adskilt madd** (madd munfaṣil): madd-bogstavet **slutter** ét ord, og hamzah **begynder** det næste. Du kan give **4 slag** eller **2 slag**. 2 er den naturlige madd, så kortere må den aldrig blive."
+          },
+          {
+            "type": "text",
+            "text": "Fagnavnet مَدٌّ جَائِزٌ (madd jaaʔiz) betyder, at forlængelsen kan vælges til eller fra. **Vælg én gang**, og hold valget, til du er færdig med at læse. Som begynder er det godt altid at tage 4."
+          },
+          {
+            "type": "text",
+            "text": "Gå fra madden direkte til hamzah uden at trække vejret. Stopper du på det første ord, kommer der ingen hamzah efter, og så er det kun 2 slag."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ALIF, SÅ HAMZAH",
+                "ar": "بِمَآ أُنزِلَ",
+                "quran": "2:4",
+                "translit": "bimaa ʔunzila",
+                "caption": "bimaa slutter, ʔunzila begynder"
+              },
+              {
+                "title": "LILLE ALIF",
+                "ar": "حَتَّىٰٓ إِذَا",
+                "quran": "18:71",
+                "translit": "ḥattaa ʔidhaa",
+                "caption": "det sidste ى bærer en lille alif"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Det ligner ét ord.** يَٰٓ (yaa, \"o!\") og هَٰٓ (haa, \"se!\") skrives sammen med det næste ord, men de er to ord. Derfor er madden her adskilt:"
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "O, I",
+                "ar": "يَٰٓأَيُّهَا",
+                "quran": "28:38",
+                "translit": "yaa ʔayyuhaa",
+                "caption": "yaa og ʔayyuhaa"
+              },
+              {
+                "title": "O, FOLK",
+                "ar": "يَٰٓأَهْلَ",
+                "quran": "3:64",
+                "translit": "yaa ʔahla",
+                "caption": "yaa og ʔahla"
+              },
+              {
+                "title": "SE, I",
+                "ar": "هَٰٓأَنتُمْ",
+                "quran": "3:66",
+                "translit": "haaʔantum",
+                "caption": "haa og ʔantum"
+              },
+              {
+                "title": "DISSE",
+                "ar": "هَٰٓؤُلَآءِ",
+                "quran": "2:31",
+                "translit": "haaʔulaaʔi",
+                "caption": "først adskilt (4), så forbundet (5)"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At tage 4 ét sted og 2 det næste. Og at give yaa 5 slag, fordi det ligner ét ord."
+          }
+        ]
+      },
+      {
+        "id": "sukuun-efter",
+        "heading": "Sukuun efter madd: altid 6",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Madd laazim** (den bindende madd): lige efter madd-bogstavet, i **samme ord**, står et bogstav med **sukuun** eller **shaddah**. Giv **altid 6 slag**. Det er den længste madd i Koranen, så længere er en fejl. Den bliver hverken sprunget over eller gjort kortere."
+          },
+          {
+            "type": "text",
+            "text": "Den går aldrig over to ord, for intet arabisk ord begynder i sig selv med sukuun eller shaddah."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "SHADDAH PÅ LAAM",
+                "ar": "ٱلضَّآلِّينَ",
+                "quran": "1:7",
+                "translit": "aḍ-ḍaalliin",
+                "caption": "alif, så et dobbelt l"
+              },
+              {
+                "title": "SHADDAH PÅ JIIM",
+                "ar": "أَتُحَآجُّونَنَا",
+                "quran": "2:139",
+                "translit": "ʔatuḥaajjuunanaa",
+                "caption": "alif, så et dobbelt j"
+              },
+              {
+                "title": "SUKUUN PÅ LAAM",
+                "ar": "ءَآلْـَٰٔنَ",
+                "quran": "10:91",
+                "translit": "ʔaalʔaana",
+                "caption": "det første alif får 6 slag"
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Få luft",
+                "text": "Åbn munden til madden."
+              },
+              {
+                "title": "Tæl til 6",
+                "text": "Som tre naturlige madd'er i forlængelse af hinanden."
+              },
+              {
+                "title": "Luk fast",
+                "text": "Lille løft i stemmen, og luk på den første halvdel af det dobbelte bogstav."
+              },
+              {
+                "title": "Slip",
+                "text": "Lad bogstavet få sin vokal."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At korte madden af, når shaddah kommer. At sige det dobbelte bogstav enkelt."
+          },
+          {
+            "type": "ruling",
+            "level": "regel",
+            "ref": "R14",
+            "text": "Om bønnen er gyldig, afhænger tilsyneladende ikke af madd før hamzah eller sukuun. Undtagelse: وَلَا ٱلضَّآلِّينَ, hvor alif skal forlænges så meget, at alif og shaddah bliver rigtige.",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "989",
+              "url": "https://www.sistani.org/english/book/48/2233/"
+            }
+          },
+          {
+            "type": "text",
+            "text": "Reglen handler kun om bønnens gyldighed. Når du øver tajweed, giver du stadig hver madd sine slag."
+          }
+        ]
+      },
+      {
+        "id": "naar-du-stopper",
+        "heading": "Når du stopper",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Når du stopper på et ord, falder den sidste vokal væk. Det sidste bogstav får en sukuun, som kun er der, fordi du stopper."
+          },
+          {
+            "type": "text",
+            "text": "**Stop-madd** (madd ʿaariḍ): står madd-bogstavet **næstsidst**, giver du **2, 4 eller 6 slag**. Læser du videre, er det bare 2. Der står intet tegn over den."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "VERDENERNE",
+                "ar": "ٱلْعَٰلَمِينَ",
+                "quran": "1:2",
+                "translit": "al-ʿaalamiin",
+                "caption": "stop: lang ii, så n"
+              },
+              {
+                "title": "DE SUCCESRIGE",
+                "ar": "ٱلْمُفْلِحُونَ",
+                "quran": "2:5",
+                "translit": "al-mufliḥuun",
+                "caption": "stop: lang uu, så n"
+              },
+              {
+                "title": "VI BEDER OM HJÆLP",
+                "ar": "نَسْتَعِينُ",
+                "quran": "1:5",
+                "translit": "nastaʿiin",
+                "caption": "stop: lang ii, så n"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Liin-bogstaver** (bløde bogstaver) er و og ي uden vokal efter **fatḥah** (ـَوْ ـَيْ). De får kun madd, når du **stopper**, og de står næstsidst: 2, 4 eller 6 slag. Stræk selve و eller ي, ikke fatḥah. En alif efter fatḥah er altid et madd-bogstav, aldrig liin."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "STOP: MADD",
+                "ar": "قُرَيْشٍ",
+                "quran": "106:1",
+                "translit": "quraysh",
+                "caption": "stræk y-lyden, før du siger sh"
+              },
+              {
+                "title": "LÆS VIDERE: INGEN",
+                "ar": "مِنْ خَيْرٍ",
+                "quran": "2:272",
+                "translit": "min khayrin",
+                "caption": "et kort, blødt ay"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "I يَوْمًا (2:259) står der mere end ét bogstav efter و, så der kommer ingen madd. **Vælg ét antal** til dine stop, og hold det, til du er færdig."
+          },
+          {
+            "type": "text",
+            "text": "Et stop kan også skabe en madd. I إِلَّا هُوَ har و fatḥah: læser du videre, siger du huwa; stopper du, bliver fatḥah til sukuun, og du siger huu med 2 slag. Og i مَآ أَنَا۠ har den sidste alif et ovalt nul: den siges kun, når du stopper på ordet (kapitel 2)."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At strække fatḥah til et langt aa. At give 4 eller 6 slag, selv om du læser videre."
+          }
+        ]
+      },
+      {
+        "id": "lille-waaw-og-yaa",
+        "heading": "Den lille waaw og yaaʔ",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "En lille waaw (ـۥ) eller lille yaaʔ (ـۦ) er et madd-bogstav skrevet som et lille tegn. Den står **efter** det bogstav, den hører til."
+          },
+          {
+            "type": "text",
+            "text": "**Inde i et ord** hører den med til ordet: 2 slag, aldrig sprunget over. **Sidst i et ord** siger du den kun, når du læser videre. Stopper du, lader du den være, og ordet slutter på et haaʔ uden vokal."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Du ser",
+              "Læser videre",
+              "Stopper"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "ـۥ ـۦ sidst i ordet",
+                "2 slag",
+                "ingen madd"
+              ],
+              [
+                "ـۥٓ ـۦٓ med maddah",
+                "2 eller 4 slag",
+                "ingen madd"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Maddah på det lille tegn viser, at næste ord begynder med hamzah. Brug samme tal som ved adskilt madd. Giv den aldrig 5 slag."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "UDEN MADDAH",
+                "ar": "بِهِۦ وَذِكْرَىٰ",
+                "quran": "7:2",
+                "translit": "bihii wa dhikraa",
+                "caption": "2 slag, når du læser videre"
+              },
+              {
+                "title": "BEGGE SLAGS",
+                "ar": "لَهُۥ رَبُّهُۥٓ",
+                "quran": "2:131",
+                "translit": "lahuu rabbuhuu",
+                "caption": "først 2, så 2 eller 4"
+              },
+              {
+                "title": "MED MADDAH",
+                "ar": "رَبِّهِۦٓ أَنْ",
+                "quran": "2:258",
+                "translit": "rabbihii ʔan",
+                "caption": "hamzah følger: 2 eller 4"
+              },
+              {
+                "title": "INDE I ORDET",
+                "ar": "إِبْرَٰهِـۧمَ",
+                "quran": "2:258",
+                "translit": "ʔibraahiima",
+                "caption": "altid 2 slag"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "saadan-afgoer-du",
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find madd-bogstavet",
+                "text": "ا و ى uden egen vokal efter den passende vokal, eller et lille tegn."
+              },
+              {
+                "title": "Se lige efter",
+                "text": "Hamzah i samme ord: 5. Hamzah i næste ord: 4 eller 2. Sukuun eller shaddah: 6."
+              },
+              {
+                "title": "Stopper du?",
+                "text": "Står madd- eller liin-bogstavet næstsidst: 2, 4 eller 6."
+              },
+              {
+                "title": "Ellers",
+                "text": "Madd-bogstavet får 2 slag. Liin får ingen madd."
+              },
+              {
+                "title": "Hold dine valg",
+                "text": "Samme tal hele vejen ved adskilt madd og ved stop-madd."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Tegn",
+              "Det betyder"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "ـٓ over madd-bogstavet",
+                "mere end 2 slag"
+              ],
+              [
+                "ـۥ ـۦ sidst i ordet",
+                "kun når du læser videre"
+              ],
+              [
+                "shaddah lige efter madd i samme ord",
+                "6 slag"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt, og stop ved versets slutning. Find først alle madd'er, og giv hver sine slag. Tryk så på Lyt for at sammenligne. Facit står i tabellen."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "79:34",
+                "ar": "فَإِذَا جَآءَتِ ٱلطَّآمَّةُ ٱلْكُبْرَىٰ",
+                "quran": "79:34",
+                "caption": "Find to lange madd'er."
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "2:4",
+                "ar": "وَٱلَّذِينَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ وَبِٱلْـَٔاخِرَةِ هُمْ يُوقِنُونَ",
+                "quran": "2:4",
+                "caption": "Find to adskilte og én stop-madd."
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "104:3",
+                "ar": "يَحْسَبُ أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ",
+                "quran": "104:3",
+                "caption": "Se på de små tegn."
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "106:4",
+                "ar": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+                "quran": "106:4",
+                "caption": "Find en adskilt madd og en liin-madd."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "79:34",
+                "جَآءَتِ: 5 slag. ٱلطَّآمَّةُ: 6 slag."
+              ],
+              [
+                "2:4",
+                "بِمَآ أُنزِلَ og وَمَآ أُنزِلَ: 4 eller 2 slag, ens begge steder. يُوقِنُونَ: stop-madd på و."
+              ],
+              [
+                "104:3",
+                "مَالَهُۥٓ: lille waaw med maddah, 2 eller 4 slag. أَخْلَدَهُۥ: du stopper, så den lille waaw siges ikke."
+              ],
+              [
+                "106:4",
+                "ٱلَّذِىٓ أَطْعَمَهُم: adskilt madd. خَوْفٍۭ: liin-madd på و ved stoppet, 2, 4 eller 6 slag."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Naturlig madd er 2 slag. Hamzah eller sukuun lige efter kan gøre den længere.",
+      "Hamzah i samme ord: altid 5 slag.",
+      "Hamzah i næste ord: 4 eller 2 slag; hold dit valg.",
+      "Sukuun eller shaddah i samme ord: altid 6 slag.",
+      "Ved stop: næstsidste madd- eller liin-bogstav får 2, 4 eller 6 slag.",
+      "Lille waaw eller yaaʔ sidst i et ord siges kun, når du læser videre."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 5",
+    "title": "Madd længere end 2 slag",
+    "subtitle": "Hamzah, sukuun, stop, de små tegn og liin-bogstaver",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "En madd er **2 slag**, medmindre **hamzah** eller **sukuun** kommer lige efter.",
+    "coreIdeaNote": "Bølgetegnet (maddah) over et madd-bogstav betyder: mere end 2 slag.",
+    "sections": [
+      {
+        "heading": "De fire lange madd'er",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "FORBUNDET",
+                "kicker": "altid 5",
+                "ar": "عِشَآءً",
+                "quran": "12:16",
+                "translit": "ʿishaaʔan",
+                "caption": "hamzah i samme ord"
+              },
+              {
+                "title": "ADSKILT",
+                "kicker": "4 eller 2",
+                "ar": "بِمَآ أُنزِلَ",
+                "quran": "2:4",
+                "translit": "bimaa ʔunzila",
+                "caption": "hamzah i næste ord"
+              },
+              {
+                "title": "LAAZIM",
+                "kicker": "altid 6",
+                "ar": "ٱلضَّآلِّينَ",
+                "quran": "1:7",
+                "translit": "aḍ-ḍaalliin",
+                "caption": "sukuun eller shaddah"
+              },
+              {
+                "title": "STOP-MADD",
+                "kicker": "2, 4 eller 6",
+                "ar": "ٱلْعَٰلَمِينَ",
+                "quran": "1:2",
+                "translit": "al-ʿaalamiin",
+                "caption": "kun ved stop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Små tegn og liin",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "UDEN MADDAH",
+                "kicker": "lille tegn",
+                "ar": "بِهِۦ وَذِكْرَىٰ",
+                "quran": "7:2",
+                "translit": "bihii wa dhikraa",
+                "caption": "læser videre: **2**; stop: ingen"
+              },
+              {
+                "title": "MED MADDAH",
+                "kicker": "før hamzah",
+                "ar": "رَبِّهِۦٓ أَنْ",
+                "quran": "2:258",
+                "translit": "rabbihii ʔan",
+                "caption": "læser videre: **2 eller 4**; stop: ingen"
+              },
+              {
+                "title": "LIIN",
+                "kicker": "وْ يْ efter fatḥah",
+                "ar": "قُرَيْشٍ",
+                "quran": "106:1",
+                "translit": "quraysh",
+                "caption": "stop: **2, 4 eller 6**"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find madd-bogstavet",
+                "text": "ا و ى eller et lille tegn."
+              },
+              {
+                "title": "Se lige efter",
+                "text": "Hamzah: 5, eller 4/2 over to ord. Sukuun: 6."
+              },
+              {
+                "title": "Ved stop",
+                "text": "Næstsidste madd- eller liin-bogstav: 2, 4 eller 6."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Pas på",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Vælg én gang",
+            "text": "Hold dit tal ved adskilt madd og stop-madd. yaa (يَٰٓ) og haa (هَٰٓ) skrevet sammen med et ord giver **adskilt** madd."
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: de lange madd'er",
+    "instructions": "Find madd'erne og liin-bogstaverne i verset. Sæt streg under, og skriv slags og antal slag på linjen. Appen viser facit for ét sted i hvert vers; gennemgå de andre sammen.",
+    "find": [
+      {
+        "spot": "ch05-s002"
+      },
+      {
+        "spot": "ch05-s001"
+      },
+      {
+        "spot": "ch05-s004"
+      },
+      {
+        "spot": "ch05-s007"
+      },
+      {
+        "spot": "ch05-s008"
+      },
+      {
+        "spot": "ch05-s010"
+      },
+      {
+        "spot": "ch05-s019"
+      }
+    ],
+    "read": [
+      {
+        "quran": "79:34",
+        "ar": "فَإِذَا جَآءَتِ ٱلطَّآمَّةُ ٱلْكُبْرَىٰ",
+        "look": "Først 5 slag, så 6. Kan man høre forskellen?"
+      },
+      {
+        "quran": "104:3",
+        "ar": "يَحْسَبُ أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ",
+        "look": "Den første lille waaw siges, den sidste ikke, når du stopper."
+      },
+      {
+        "quran": "106:4",
+        "ar": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+        "look": "Adskilt madd først og liin-madd ved stoppet."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch05-c001",
+      "step": 1,
+      "front": {
+        "ar": "الْمَدُّ الْفَرْعِيُّ",
+        "en": "Hvad er **sekundær madd** (al-madd al-farʿii)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "At forlænge et madd-bogstav **ud over de 2 naturlige slag** på grund af det, der kommer lige efter."
+      },
+      "tags": [
+        "secondary-madd",
+        "term"
+      ],
+      "source": "lesson:hvornaar-laengere"
+    },
+    {
+      "id": "ch05-c003",
+      "step": 1,
+      "front": {
+        "ar": "ـٓ",
+        "en": "Hvad fortæller dette tegn på et madd-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Forlæng **mere end 2 slag**. Tegnet er vokset ud af ordet مَدّ."
+      },
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:hvornaar-laengere"
+    },
+    {
+      "id": "ch05-c004",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke lange madd'er har tegnet ـٓ, og hvilken har det ikke?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Forbundet, adskilt og laazim har det. **Stop-madd har intet tegn**: den opstår først, når du stopper."
+      },
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:hvornaar-laengere"
+    },
+    {
+      "id": "ch05-c013",
+      "rules": [
+        "madd-connected"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvordan kan den hamzah, der giver madd, se ud?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ikke kun ء: den kan også sidde på en stol, som أ eller إ. Tip: foran hamzah har madd-bogstavet altid tegnet ـٓ."
+      },
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hvornaar-laengere"
+    },
+    {
+      "id": "ch05-c022",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke to tegn viser en sukuun, der kan give madd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. **Sukuun-tegnet** ـْ. 2. **Shaddah** ـّ, som har en sukuun gemt i sig."
+      },
+      "tags": [
+        "sukun",
+        "lazim"
+      ],
+      "source": "lesson:hvornaar-laengere"
+    },
+    {
+      "id": "ch05-c055",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "ـّ",
+        "en": "Shaddah på bogstavet lige efter et madd-bogstav"
+      },
+      "back": {
+        "ar": "",
+        "en": "Shaddah **rummer en sukuun** (den første halvdel af det dobbelte bogstav), så madd-bogstavet står før sukuun: **madd laazim**, 6 slag."
+      },
+      "tags": [
+        "symbol",
+        "lazim",
+        "sukun"
+      ],
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-c053",
+      "rules": [
+        "madd-symbol-between"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "ـۥ ـۦ",
+        "en": "Lille waaw eller lille yaaʔ sidst i et ord uden maddah"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lille tegn uden hamzah efter**: sig det kun, når du binder videre, **2 slag**. Stopper du på ordet: ingen madd."
+      },
+      "tags": [
+        "symbol",
+        "symbols"
+      ],
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-c054",
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "ـۥٓ ـۦٓ",
+        "en": "Lille waaw eller lille yaaʔ sidst i et ord med maddah"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lille tegn før hamzah**: når du binder videre, giv **2 eller 4 slag**. Stopper du på ordet: ingen madd."
+      },
+      "tags": [
+        "symbol",
+        "symbols",
+        "disconnected"
+      ],
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-c041",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad er liin-bogstaver?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Waaw uden vokal og yaaʔ uden vokal efter fatḥah** (ـَوْ ـَيْ). Liin betyder blødt: de siges let."
+      },
+      "tags": [
+        "lin",
+        "term"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c002",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvilke to ting gør, at et madd-bogstav får sekundær madd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "En **hamzah** eller en **sukuun** lige efter det."
+      },
+      "tags": [
+        "secondary-madd"
+      ],
+      "source": "lesson:hvornaar-laengere"
+    },
+    {
+      "id": "ch05-c005",
+      "rules": [
+        "madd-connected"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "الْمَدُّ الْمُتَّصِلُ",
+        "en": "Forbundet madd: hvornår, og hvor lang?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd-bogstav og hamzah i **samme ord**. **Altid 5 slag**. Fagnavnet er også مَدٌّ وَاجِبٌ (madd waajib); waajib betyder her: fast i tajweed, ikke en religiøs pligt."
+      },
+      "tags": [
+        "connected",
+        "count"
+      ],
+      "source": "lesson:hamzah-samme-ord"
+    },
+    {
+      "id": "ch05-c006",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "الْمَدُّ الْمُنْفَصِلُ",
+        "en": "Adskilt madd: hvornår, og hvor lang?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd-bogstavet **slutter ét ord**, hamzah **begynder det næste**. **4 slag**, som kan vælges fra (så 2). Fagnavnet er også مَدٌّ جَائِزٌ (madd jaaʔiz)."
+      },
+      "tags": [
+        "disconnected",
+        "count"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c016",
+      "rules": [
+        "madd-connected",
+        "madd-disconnected"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Et godt råd til begyndere: hvad gør du med en madd før hamzah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Forlæng altid** både forbundet og adskilt madd: så træner du den lange madd og får et godt tempo."
+      },
+      "tags": [
+        "disconnected",
+        "tip"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c024",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "مَدٌّ لَازِمٌ",
+        "en": "Madd laazim: hvornår, og hvor lang?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd-bogstav + sukuun (eller shaddah) i samme ord. **Altid 6 slag**: aldrig sprunget over, kortet af eller læst som naturlig madd."
+      },
+      "tags": [
+        "lazim",
+        "count"
+      ],
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-c023",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "ٱلْحَآقَّةُ",
+        "en": "Hvorfor tæller shaddah her som en sukuun efter madden?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Shaddah = det samme bogstav to gange, det første med sukuun: قّ = قْ + قَ. Alif følges altså af en sukuun: **madd laazim, 6**."
+      },
+      "quran": "69:1",
+      "translit": "al-ḥaaqqah",
+      "tags": [
+        "lazim",
+        "sukun"
+      ],
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-c029",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad er det længste, du nogensinde forlænger et bogstav i Koranen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**6 slag.** Længere er en fejl."
+      },
+      "tags": [
+        "lazim",
+        "count"
+      ],
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-c031",
+      "rules": [
+        "madd-temporary"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Stop-madd: hvad giver den, og hvor lang er den?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Stoppets **midlertidige sukuun**, når madd-bogstavet er **næstsidst**. **2, 4 eller 6 slag.**"
+      },
+      "tags": [
+        "temporary",
+        "count"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c042",
+      "rules": [
+        "madd-lin"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvornår får et liin-bogstav madd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun når det er **næstsidst**, og du **stopper** på ordet: **2, 4 eller 6 slag**. Ellers ingen madd."
+      },
+      "tags": [
+        "lin",
+        "count"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c061",
+      "rules": [
+        "madd-temporary"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Du stopper her. Hvad ændrer du, og i hvilken rækkefølge?",
+        "ar": "ٱلْمُفْلِحُونَ"
+      },
+      "back": {
+        "en": "Lad den sidste fatḥah falde, stræk waaw dine valgte **2, 4 eller 6**, og sig så et nuun uden vokal.",
+        "ar": ""
+      },
+      "translit": "al-mufliḥuun",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:naar-du-stopper",
+      "quran": "2:5"
+    },
+    {
+      "id": "ch05-c063",
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Hvor lang giver du denne lille waaw, når du binder videre?",
+        "ar": "مَالَهُۥٓ أَخْلَدَهُۥ"
+      },
+      "back": {
+        "en": "Samme længde som din adskilte madd: **2 eller 4** slag, og så direkte ind i hamzah.",
+        "ar": ""
+      },
+      "translit": "maalahuu ʔakhladahu",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:lille-waaw-og-yaa",
+      "quran": "104:3"
+    },
+    {
+      "id": "ch05-c008",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "بِمَآ أُنزِلَ",
+        "en": "Hvilken madd, og hvor mange slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Adskilt madd, 4 slag** (kan vælges fra, så 2): alif slutter bimaa, hamzah begynder ʔunzila."
+      },
+      "quran": "2:4",
+      "translit": "bimaa ʔunzila",
+      "tags": [
+        "disconnected"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c009",
+      "rules": [
+        "madd-connected"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "أُو۟لَٰٓئِكَ",
+        "en": "Hvilken madd, og hvor mange slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Forbundet madd, 5 slag**: madd-bogstavet og hamzah (ئ) er i samme ord."
+      },
+      "quran": "2:5",
+      "translit": "ʔulaaʔika",
+      "tags": [
+        "connected"
+      ],
+      "source": "lesson:hamzah-samme-ord"
+    },
+    {
+      "id": "ch05-c010",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "حَتَّىٰٓ إِذَا",
+        "en": "Hvilken madd er der på ى?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Adskilt madd, 4 slag** (kan vælges): ordet slutter på et madd-bogstav, og det næste begynder med hamzah."
+      },
+      "quran": "18:71",
+      "translit": "ḥattaa ʔidhaa",
+      "tags": [
+        "disconnected"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c007",
+      "rules": [
+        "madd-connected"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "عِشَآءً",
+        "en": "Hvilken madd, og hvor mange slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Forbundet madd, 5 slag**: alif og hamzah i samme ord."
+      },
+      "quran": "12:16",
+      "translit": "ʿishaaʔan",
+      "tags": [
+        "connected"
+      ],
+      "source": "lesson:hamzah-samme-ord"
+    },
+    {
+      "id": "ch05-c011",
+      "rules": [
+        "madd-connected",
+        "madd-disconnected"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَجَآءُوٓ أَبَاهُمْ",
+        "en": "To madd'er i jaaʔuu: nævn begge."
+      },
+      "back": {
+        "ar": "",
+        "en": "Alif før hamzah = **forbundet, 5 slag** (altid). Den sidste waaw før ʔabaahum = **adskilt, 4 slag** (kan vælges)."
+      },
+      "quran": "12:16",
+      "translit": "wa jaaʔuu ʔabaahum",
+      "tags": [
+        "connected",
+        "disconnected"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c012",
+      "rules": [
+        "madd-disconnected",
+        "madd-connected"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ",
+        "en": "Nævn madden på yaaʔ i banii og på alif i ʔisraaʔiila."
+      },
+      "back": {
+        "ar": "",
+        "en": "Yaaʔ i banii: **adskilt, 4** (kan vælges). Alif i ʔisraaʔiila: **forbundet, 5** (altid)."
+      },
+      "quran": "2:40",
+      "translit": "yaa banii ʔisraaʔiila",
+      "tags": [
+        "connected",
+        "disconnected"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c025",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلضَّآلِّينَ",
+        "en": "Hvilken madd, og hvor mange slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd laazim, 6 slag**: alif følges af en shaddah (لّ)."
+      },
+      "quran": "1:7",
+      "translit": "aḍ-ḍaalliin",
+      "tags": [
+        "lazim"
+      ],
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-c026",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "أَتُحَآجُّونَنَا",
+        "en": "Hvilken madd er der på alif, og hvor mange slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd laazim, 6 slag**: alif følges af et dobbelt jiim (جُّ = جْ + جُ), så en sukuun kommer lige efter."
+      },
+      "quran": "2:139",
+      "translit": "ʔatuḥaajjuunanaa",
+      "tags": [
+        "lazim"
+      ],
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-c027",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ءَآلْـَٰٔنَ",
+        "en": "Hvilken madd er der på det første alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd laazim, 6 slag**: alif følges af laam med sukuun-tegnet."
+      },
+      "quran": "10:91",
+      "translit": "ʔaalʔaana",
+      "tags": [
+        "lazim"
+      ],
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-c028",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ءَآللَّهُ",
+        "en": "Hvilken madd, og hvor mange slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd laazim, 6 slag**: alif følges af det dobbelte laam, hvis shaddah rummer en sukuun."
+      },
+      "quran": "10:59",
+      "translit": "ʔaallaahu",
+      "tags": [
+        "lazim"
+      ],
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-c032",
+      "rules": [
+        "madd-temporary"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْعَٰلَمِينَ",
+        "en": "Du stopper på dette ord. Hvilken madd, og hvor mange slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Stop-madd, 2, 4 eller 6**: yaaʔ er næstsidst, og stoppet giver nuun en sukuun."
+      },
+      "quran": "1:2",
+      "translit": "al-ʿaalamiin",
+      "tags": [
+        "temporary"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c033",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَٱلْفُرْقَانَ",
+        "en": "Du stopper IKKE på dette ord. Hvor lang er alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**2 slag, naturlig madd.** Stop-madd (2, 4 eller 6) gælder kun, hvis du stopper her."
+      },
+      "quran": "2:53",
+      "translit": "wal-furqaana",
+      "tags": [
+        "temporary",
+        "natural"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c035",
+      "rules": [
+        "madd-symbol-between"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "بِهِۦ وَذِكْرَىٰ",
+        "en": "Hvordan læser du den lille yaaʔ efter بِهِ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Læser du videre: **2 slag** (ingen hamzah efter). Stopper du på bihii: slet ingen madd."
+      },
+      "quran": "7:2",
+      "translit": "bihii wa dhikraa",
+      "tags": [
+        "symbols"
+      ],
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-c037",
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "أَضْطَرُّهُۥٓ إِلَىٰ",
+        "en": "Hvorfor har den lille waaw en maddah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Næste ord (ʔilaa) begynder med hamzah: **2 eller 4 slag**, når du læser videre; ingen madd, hvis du stopper."
+      },
+      "quran": "2:126",
+      "translit": "ʔaḍṭarruhuu ʔilaa",
+      "tags": [
+        "symbols"
+      ],
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-c036",
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "رَبِّهِۦٓ أَنْ",
+        "en": "Hvordan læser du den lille yaaʔ (med maddah)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Læser du videre: **2 eller 4 slag** (hamzah følger i næste ord). Stopper du på rabbihii: ingen madd."
+      },
+      "quran": "2:258",
+      "translit": "rabbihii ʔan",
+      "tags": [
+        "symbols",
+        "disconnected"
+      ],
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-c038",
+      "rules": [
+        "madd-symbol-between",
+        "madd-symbol-hamzah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "لَهُۥ رَبُّهُۥٓ",
+        "en": "Du læser videre. Hvor mange slag får hver lille waaw?"
+      },
+      "back": {
+        "ar": "",
+        "en": "lahuu: **2** (ingen hamzah efter). rabbuhuu: **2 eller 4** (ʔaslim følger). Stopper du på en af dem: ingen madd."
+      },
+      "quran": "2:131",
+      "translit": "lahuu rabbuhuu",
+      "tags": [
+        "symbols"
+      ],
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-c043",
+      "rules": [
+        "madd-lin"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قُرَيْشٍ",
+        "en": "Du stopper her. Hvad sker der med yaaʔ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Liin-bogstav før det sidste bogstav: forlæng **2, 4 eller 6**. Læser du videre: ingen madd."
+      },
+      "quran": "106:1",
+      "translit": "quraysh",
+      "tags": [
+        "lin"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c045",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مِنْ خَيْرٍ",
+        "en": "Du læser videre. Er der madd på yaaʔ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ingen madd.** Et liin-bogstav forlænges (2, 4 eller 6) kun, når du stopper på ordet."
+      },
+      "quran": "2:272",
+      "translit": "min khayrin",
+      "tags": [
+        "lin"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c050",
+      "rules": [
+        "madd-temporary"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "نَسْتَعِينُ",
+        "en": "Du stopper her. Hvilken madd, og hvor mange slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Stop-madd, 2, 4 eller 6**: yaaʔ er næstsidst, og stoppet giver nuun en sukuun."
+      },
+      "quran": "1:5",
+      "translit": "nastaʿiin",
+      "tags": [
+        "temporary"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c056",
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
+      "front": {
+        "ar": "ـۥٓ  ـۦٓ",
+        "en": "Lille waaw eller yaaʔ med madd-tegnet, sidst i et ord"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lille tegn før en hamzah**: binder du til næste ord, giv **2 eller 4 slag**. Stopper du på ordet: ingen madd. (Uden madd-tegn: 2 slag, når du binder.)"
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "madd"
+      ],
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-c059",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du giver denne madd 4 slag. Hvornår må du trække vejret?",
+        "ar": "قَالُوٓا۟ أَتَجْعَلُ"
+      },
+      "back": {
+        "en": "Ikke mellem madden og hamzah: bind dem sammen. Stopper du på det første ord, får det kun **2 slag**.",
+        "ar": ""
+      },
+      "translit": "qaaluu ʔatajʿalu",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:hamzah-naeste-ord",
+      "quran": "2:30"
+    },
+    {
+      "id": "ch05-c064",
+      "rules": [
+        "madd-lin"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du stopper her. Hvilken lyd strækker du?",
+        "ar": "ٱلْبَيْتِ"
+      },
+      "back": {
+        "en": "Selve **yaaʔ**, ikke fatḥah foran: et kort ba, et langt blødt j, og så taaʔ.",
+        "ar": ""
+      },
+      "translit": "al-bayt",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:naar-du-stopper",
+      "quran": "106:3"
+    },
+    {
+      "id": "ch05-c014",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Adskilt madd kan vælges fra. Hvis du ikke forlænger den, hvor lang er den så?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Stadig **2 slag** som naturlig madd. Valget står mellem 4 og 2, aldrig kortere end 2."
+      },
+      "tags": [
+        "disconnected",
+        "caution"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c015",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Må du forlænge adskilt madd i ét vers og lade være i det næste?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Vælg 4 eller 2, og hold valget, til du er færdig med at læse."
+      },
+      "tags": [
+        "disconnected",
+        "caution",
+        "consistency"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c017",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "يَٰٓأَيُّهَا",
+        "en": "Forbundet eller adskilt madd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Adskilt, 4 slag.** Det er to ord (yaa + ʔayyuhaa), skrevet som ét i den uthmaniske stil."
+      },
+      "quran": "28:38",
+      "translit": "yaa ʔayyuhaa",
+      "tags": [
+        "disconnected",
+        "caution"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c020",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "يَٰٓأَهْلَ",
+        "en": "Hvilken madd, og hvorfor?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Adskilt, 4 slag**: tiltaleordet yaa er skrevet sammen med et ord, der begynder med hamzah. Alle den slags udtryk med yaa er adskilte."
+      },
+      "quran": "3:64",
+      "translit": "yaa ʔahla",
+      "tags": [
+        "disconnected"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c018",
+      "rules": [
+        "madd-disconnected",
+        "madd-connected"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "هَٰٓؤُلَآءِ",
+        "en": "Her er to madd'er: nævn begge."
+      },
+      "back": {
+        "ar": "",
+        "en": "Første (haa + ʔulaaʔi) = **adskilt, 4**: over to ord. Anden (-laaʔi) = **forbundet, 5**."
+      },
+      "quran": "2:31",
+      "translit": "haaʔulaaʔi",
+      "tags": [
+        "connected",
+        "disconnected",
+        "caution"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c019",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "هَٰٓأَنتُمْ",
+        "en": "Hvilken madd, og hvor mange slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Adskilt, 4 slag**: haa + ʔantum skrevet som ét ord."
+      },
+      "quran": "3:66",
+      "translit": "haaʔantum",
+      "tags": [
+        "disconnected",
+        "caution"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c021",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "I vers 28:38 er der tre adskilte madd'er. Forlænger du den første (yaa ʔayyuhaa) til 4, hvad så med resten?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Giv **alle** de andre adskilte madd'er 4. Forlængede du ikke den første, så hold dem alle på 2 (naturlig)."
+      },
+      "tags": [
+        "disconnected",
+        "consistency"
+      ],
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-c030",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Kan madd laazim gå over to ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Intet arabisk ord begynder i sig selv med sukuun eller shaddah, så årsagen står altid inde i ordet (aldrig forrest)."
+      },
+      "tags": [
+        "lazim"
+      ],
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-c034",
+      "rules": [
+        "madd-temporary"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Stop-madd tillader 2, 4 eller 6. Må du skifte mellem dem, mens du læser?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Begynder du med 6, så hold 6 ved hver stop-madd, til du er færdig."
+      },
+      "tags": [
+        "temporary",
+        "consistency",
+        "caution"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c039",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "إِبْرَٰهِـۧمَ",
+        "en": "Den lille yaaʔ står inde i ordet. Hvor lang?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Altid 2 slag**: et tegn inde i et ord hører til ordet og springes aldrig over eller kortes af."
+      },
+      "quran": "2:258",
+      "translit": "ʔibraahiima",
+      "tags": [
+        "symbols",
+        "natural"
+      ],
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-c040",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "يَسْتَوُۥنَ",
+        "en": "Hvor lang er den lille waaw?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Altid 2 slag**: den står inde i ordet og virker som ethvert madd-bogstav."
+      },
+      "quran": "9:19",
+      "translit": "yastawuuna",
+      "tags": [
+        "symbols",
+        "natural"
+      ],
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-c044",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "يَوْمًا",
+        "en": "Du stopper her. Får waaw madd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ingen madd på waaw.** Den er et liin-bogstav, men ikke næstsidst. Ved stop siger du yawmaa (tanween med fatḥah bliver til alif, kapitel 3): den sidste alif får 2 slag."
+      },
+      "quran": "2:259",
+      "translit": "yawmaa",
+      "tags": [
+        "lin",
+        "caution"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c046",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor kan alif aldrig være et liin-bogstav, og hvorfor kan intet ord begynde med et?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Alif efter fatḥah er allerede et madd-bogstav. Et liin-bogstav skal have et bogstav med fatḥah foran, så det kan ikke stå først i et ord."
+      },
+      "tags": [
+        "lin"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c047",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "هَلْ ءَامَنُكُمْ",
+        "en": "Alif efter hamzah i ʔaamanukum: hvilken madd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Naturlig madd, 2 slag.** Her står hamzah **før** madd-bogstavet; en længere madd kræver hamzah **efter**."
+      },
+      "quran": "12:64",
+      "translit": "hal ʔaamanukum",
+      "tags": [
+        "natural",
+        "caution"
+      ],
+      "source": "lesson:hamzah-samme-ord"
+    },
+    {
+      "id": "ch05-c048",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "مَآ أَنَا۠",
+        "en": "Hvordan læser du alif i maa og den sidste alif i ʔanaa?"
+      },
+      "back": {
+        "ar": "",
+        "en": "maa: **adskilt, 2 eller 4**. Den sidste alif i ʔanaa: udelades helt, når du læser videre; 2 slag, hvis du stopper på ordet."
+      },
+      "quran": "5:28",
+      "translit": "maa ʔana",
+      "tags": [
+        "disconnected",
+        "caution"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c049",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "إِلَّا هُوَ",
+        "en": "To måder at læse huwa: hvilke, og hvorfor?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Læser du videre: **huwa**, ingen madd (waaw har fatḥah). Stopper du: fatḥah bliver til sukuun, så **huu** med naturlig madd, 2 slag."
+      },
+      "quran": "20:98",
+      "translit": "ʔillaa huwa",
+      "tags": [
+        "natural",
+        "stopping"
+      ],
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-c057",
+      "rules": [
+        "madd-connected"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Efter de 5 slag: hvordan siger du hamzah her?",
+        "ar": "جَآءَ"
+      },
+      "back": {
+        "en": "Én ren, enkelt hamzah med sin fatḥah. Fordobl den ikke, og slå den ikke hårdt an.",
+        "ar": ""
+      },
+      "translit": "jaaʔa",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:hamzah-samme-ord",
+      "quran": "110:1"
+    },
+    {
+      "id": "ch05-c060",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Du er færdig med de 6 slag. Hvordan går du ind i det dobbelte bogstav?",
+        "ar": "ٱلصَّآخَّةُ"
+      },
+      "back": {
+        "en": "Et lille løft i stemmen, luk fast på det første khaaʔ, og slip så det andet. Begge halvdele skal høres.",
+        "ar": ""
+      },
+      "translit": "aṣ-ṣaakhkhah",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:sukuun-efter",
+      "quran": "80:33"
+    },
+    {
+      "id": "ch05-c062",
+      "rules": [
+        "madd-symbol-between"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Du stopper på dette ord. Hvad hører man til sidst?",
+        "ar": "لَّهُۥ"
+      },
+      "back": {
+        "en": "Et bart **h**: den lille waaw udelades.",
+        "ar": ""
+      },
+      "translit": "lah",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:lille-waaw-og-yaa",
+      "quran": "112:4"
+    },
+    {
+      "id": "ch05-c058",
+      "rules": [
+        "madd-connected"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Du stopper på dette ord. Hvad skal stadig høres efter den lange alif?",
+        "ar": "ٱلسَّمَآءُ"
+      },
+      "back": {
+        "en": "**Hamzah**: luk halsen tydeligt efter madden, så den ikke forsvinder.",
+        "ar": ""
+      },
+      "translit": "as-samaaʔ",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:hamzah-samme-ord",
+      "quran": "79:27"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch05-q026",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilke bogstaver er liin-bogstaver?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Waaw og yaaʔ uden vokal efter fatḥah"
+        },
+        {
+          "en": "Alif, waaw og yaaʔ efter fatḥah"
+        },
+        {
+          "en": "Waaw og yaaʔ med fatḥah på"
+        },
+        {
+          "en": "Waaw uden vokal efter ḍammah og yaaʔ uden vokal efter kasrah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Liin-bogstaver er waaw og yaaʔ uden vokal efter fatḥah; efter den passende vokal ville de være madd-bogstaver.",
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-q036",
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـٓ"
+      },
+      "options": [
+        {
+          "en": "Forlænger mere end 2 slag"
+        },
+        {
+          "en": "Giver præcis 2 slag"
+        },
+        {
+          "en": "Lader bogstavet være stumt"
+        },
+        {
+          "en": "Holder pause uden at trække vejret"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Madd-tegnet markerer en længere madd.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:hvornaar-laengere"
+    },
+    {
+      "id": "ch05-q040",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Før du begyndte at læse, valgte du 4. Du kommer til dette udtryk. Hvad gør du?",
+        "ar": "يَٰٓأَيُّهَا"
+      },
+      "options": [
+        {
+          "en": "Giver yaa 2 slag, fordi det er skrevet som ét ord"
+        },
+        {
+          "en": "Giver yaa 5 slag som en forbundet madd"
+        },
+        {
+          "en": "Giver yaa 4 slag"
+        },
+        {
+          "en": "Vælger på ny ved dette udtryk"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tiltaleordet yaa og ʔayyuhaa er to ord skrevet som ét, så dit valg for adskilt madd gælder.",
+      "source": "lesson:hamzah-naeste-ord",
+      "quran": "109:1"
+    },
+    {
+      "id": "ch05-q043",
+      "rules": [
+        "madd-temporary"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Du stoppede på det sidste ord i 1:2 med 4 slag. Hvad giver du dette stop senere i samme læsning?",
+        "ar": "ٱلْمُفْلِحُونَ"
+      },
+      "options": [
+        {
+          "en": "4"
+        },
+        {
+          "en": "2, fordi det er en anden surah"
+        },
+        {
+          "en": "6, fordi det slutter et vers"
+        },
+        {
+          "en": "Hvilket som helst af 2, 4 og 6"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Du vælger én gang og holder valget, til du er færdig med at læse.",
+      "source": "lesson:naar-du-stopper",
+      "quran": "2:5"
+    },
+    {
+      "id": "ch05-q005",
+      "step": 2,
+      "prompt": {
+        "en": "Hvilke to ting gør, at et madd-bogstav får sekundær madd?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Hamzah eller sukuun efter det"
+        },
+        {
+          "en": "Fatḥah eller kasrah før det"
+        },
+        {
+          "en": "Hamzah eller shaddah før det"
+        },
+        {
+          "en": "Tanween eller sukuun før det"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den længere madd udløses af en hamzah eller en sukuun efter madd-bogstavet.",
+      "source": "lesson:hvornaar-laengere"
+    },
+    {
+      "id": "ch05-q021",
+      "rules": [
+        "madd-temporary"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvilken længere madd har IKKE tegnet ـٓ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Forbundet madd"
+        },
+        {
+          "en": "Adskilt madd"
+        },
+        {
+          "en": "Madd laazim"
+        },
+        {
+          "en": "Stop-madd"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Stop-madd opstår kun, når du stopper, så den er ikke markeret i Koranen med tegnet.",
+      "source": "lesson:hvornaar-laengere"
+    },
+    {
+      "id": "ch05-q001",
+      "rules": [
+        "madd-connected"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvor mange slag får forbundet madd (الْمَدُّ الْمُتَّصِلُ)?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "2"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "5"
+        },
+        {
+          "en": "6"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Forbundet madd (madd-bogstav + hamzah i ét ord) får altid 5 slag.",
+      "source": "lesson:hamzah-samme-ord"
+    },
+    {
+      "id": "ch05-q002",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvor mange slag får adskilt madd (الْمَدُّ الْمُنْفَصِلُ), når du forlænger den?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "2"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "5"
+        },
+        {
+          "en": "6"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Adskilt madd kan vælges fra, og når du forlænger den, er det 4 slag.",
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-q003",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvor mange slag får madd laazim?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "4"
+        },
+        {
+          "en": "5"
+        },
+        {
+          "en": "6"
+        },
+        {
+          "en": "2, 4 eller 6"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Madd laazim (den bindende madd) får altid 6 slag.",
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-q034",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvad er det længste, et bogstav forlænges i Koranen?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "5 slag"
+        },
+        {
+          "en": "6 slag"
+        },
+        {
+          "en": "8 slag"
+        }
+      ],
+      "correct": 2,
+      "explanation": "6 slag (madd laazim) er det meste; længere er en fejl.",
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-q004",
+      "rules": [
+        "madd-temporary"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvor mange slag får stop-madd?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Kun 2"
+        },
+        {
+          "en": "4 eller 5"
+        },
+        {
+          "en": "Kun 6"
+        },
+        {
+          "en": "2, 4 eller 6"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Stop-madd (fordi du stopper) kan være 2, 4 eller 6 slag, men det samme hele læsningen.",
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-q044",
+      "rules": [
+        "madd-symbol-between"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Du læser videre. Hvordan siger du slutningen af det første ord?",
+        "ar": "لَّهُۥ كُفُوًا"
+      },
+      "options": [
+        {
+          "en": "Et kort u"
+        },
+        {
+          "en": "Et langt uu på 2 slag"
+        },
+        {
+          "en": "Et langt uu på 4 slag"
+        },
+        {
+          "en": "Et haaʔ uden vokal"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ingen hamzah følger, så den lille waaw er en madd på 2 slag. Haaʔ uden vokal er kun ved stop.",
+      "source": "lesson:lille-waaw-og-yaa",
+      "quran": "112:4"
+    },
+    {
+      "id": "ch05-q016",
+      "rules": [
+        "madd-connected"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor lang er alif i ʔisraaʔiila?",
+        "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ"
+      },
+      "quran": "2:40",
+      "options": [
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "4 slag, kan vælges"
+        },
+        {
+          "en": "5 slag, altid"
+        },
+        {
+          "en": "6 slag"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Alif og hamzah (ءِ) i samme ord: forbundet madd, altid 5 slag.",
+      "source": "lesson:hamzah-samme-ord"
+    },
+    {
+      "id": "ch05-q017",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor lang er den sidste waaw i jaaʔuu?",
+        "ar": "وَجَآءُوٓ أَبَاهُمْ"
+      },
+      "quran": "12:16",
+      "options": [
+        {
+          "en": "5 slag, altid"
+        },
+        {
+          "en": "4 slag, kan vælges"
+        },
+        {
+          "en": "6 slag"
+        },
+        {
+          "en": "Ingen madd"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Waaw slutter ordet, og hamzah begynder ʔabaahum: adskilt madd, 4 slag, som kan vælges fra.",
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-q008",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor mange slag får alif lige før det dobbelte laam i aḍ-ḍaalliin?",
+        "ar": "وَلَا ٱلضَّآلِّينَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "2"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "5"
+        },
+        {
+          "en": "6"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Alif følges af en shaddah (med sukuun gemt) i samme ord: madd laazim, 6 slag.",
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-q009",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad udløser madden på alif i dette ord?",
+        "ar": "أَتُحَآجُّونَنَا"
+      },
+      "quran": "2:139",
+      "options": [
+        {
+          "en": "En hamzah i samme ord"
+        },
+        {
+          "en": "En sukuun, der gemmer sig i shaddah"
+        },
+        {
+          "en": "At du stopper på ordet"
+        },
+        {
+          "en": "En hamzah i næste ord"
+        }
+      ],
+      "correct": 1,
+      "explanation": "جُّ er جْ + جُ: alif følges af en sukuun, så det er madd laazim (6).",
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-q010",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken madd er der på det første alif?",
+        "ar": "ءَآلْـَٰٔنَ"
+      },
+      "quran": "10:91",
+      "options": [
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        },
+        {
+          "en": "Naturlig madd, 2 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif følges af laam uden vokal inde i ordet: madd laazim, 6 slag.",
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-q011",
+      "rules": [
+        "madd-temporary"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på dette ord. Hvor lang må yaaʔ være?",
+        "ar": "رَبِّ ٱلْعَٰلَمِينَ"
+      },
+      "quran": "1:2",
+      "options": [
+        {
+          "en": "Kun 2 slag"
+        },
+        {
+          "en": "4 eller 5 slag"
+        },
+        {
+          "en": "Kun 6 slag"
+        },
+        {
+          "en": "2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Stoppet giver det sidste bogstav en midlertidig sukuun, og yaaʔ er næstsidst: stop-madd, 2, 4 eller 6.",
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-q012",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper IKKE på wal-furqaana. Hvor lang er dets alif?",
+        "ar": "وَٱلْفُرْقَانَ لَعَلَّكُمْ"
+      },
+      "quran": "2:53",
+      "options": [
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag"
+        },
+        {
+          "en": "2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Uden stop er der ingen midlertidig sukuun, så det er naturlig madd, 2 slag.",
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-q023",
+      "rules": [
+        "madd-symbol-between"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre. Hvor lang er den lille waaw i lahuu?",
+        "ar": "قَالَ لَهُۥ رَبُّهُۥٓ"
+      },
+      "quran": "2:131",
+      "options": [
+        {
+          "en": "Ingen madd"
+        },
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "2 eller 4 slag"
+        },
+        {
+          "en": "5 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ingen hamzah følger tegnet, så det forlænges 2 slag (kun når du læser videre).",
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-q022",
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre. Hvor lang er den lille waaw i rabbuhuu?",
+        "ar": "رَبُّهُۥٓ أَسْلِمْ"
+      },
+      "quran": "2:131",
+      "options": [
+        {
+          "en": "Ingen madd"
+        },
+        {
+          "en": "2 eller 4 slag"
+        },
+        {
+          "en": "5 slag"
+        },
+        {
+          "en": "6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Et lille tegn mellem to ord med hamzah efter har madd-tegnet: 2 eller 4 slag, når du læser videre.",
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-q024",
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på rabbuhuu. Hvad sker der med den lille waaw?",
+        "ar": "رَبُّهُۥٓ"
+      },
+      "quran": "2:131",
+      "options": [
+        {
+          "en": "Den udelades: ingen madd"
+        },
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tegn mellem to ord siges kun, når du binder ordene; ved stop er der ingen madd.",
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-q027",
+      "rules": [
+        "madd-lin"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper her. Hvor lang er yaaʔ?",
+        "ar": "قُرَيْشٍ"
+      },
+      "quran": "106:1",
+      "options": [
+        {
+          "en": "Ingen madd"
+        },
+        {
+          "en": "Kun 2 slag"
+        },
+        {
+          "en": "2, 4 eller 6 slag"
+        },
+        {
+          "en": "5 slag"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Et liin-bogstav, der er næstsidst, får 2, 4 eller 6 slag, når du stopper på ordet.",
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-q029",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre. Er der madd på yaaʔ i khayrin?",
+        "ar": "مِنْ خَيْرٍ فَلِأَنفُسِكُمْ"
+      },
+      "quran": "2:272",
+      "options": [
+        {
+          "en": "Ingen madd"
+        },
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Liin-bogstaver får kun madd, når du stopper på ordet; læser du videre, er der ingen.",
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-q006",
+      "rules": [
+        "madd-connected"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken madd har alif i sawaaʔun?",
+        "ar": "قَالُوا۟ سَوَآءٌ"
+      },
+      "quran": "26:136",
+      "options": [
+        {
+          "en": "Naturlig madd, 2 slag"
+        },
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif og hamzah er i samme ord: forbundet madd, 5 slag.",
+      "source": "lesson:hamzah-samme-ord"
+    },
+    {
+      "id": "ch05-q007",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken madd har alif sidst i ʿalaynaa?",
+        "ar": "عَلَيْنَآ أَوَعَظْتَ"
+      },
+      "quran": "26:136",
+      "options": [
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag (kan vælges)"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif slutter ét ord, og hamzah begynder det næste: adskilt madd, 4 slag, som kan vælges fra.",
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-q032",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken madd har waaw i liyazdaaduu?",
+        "ar": "لِيَزْدَادُوٓا۟ إِيمَٰنًا"
+      },
+      "quran": "48:4",
+      "options": [
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 (eller naturlig 2)"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Waaw slutter ordet, og ʔiimaanan begynder med hamzah: adskilt madd, 4 eller 2.",
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-q037",
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
+      "prompt": {
+        "en": "Lille waaw eller yaaʔ med madd-tegnet sidst i et ord: hvor mange slag, når du binder til næste ord?",
+        "ar": "ـۥٓ  ـۦٓ"
+      },
+      "options": [
+        {
+          "en": "2 eller 4 slag"
+        },
+        {
+          "en": "6 slag"
+        },
+        {
+          "en": "Ingen madd overhovedet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Madd-tegnet viser, at en hamzah følger: 2 eller 4 slag, når du binder. Stopper du på ordet: ingen madd.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-q038",
+      "rules": [
+        "madd-connected"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser hele stykket hurtigt. Hvordan skal alif her være?",
+        "ar": "جَآءَ"
+      },
+      "options": [
+        {
+          "en": "Stadig tydeligt lang: 5 slag i dit hurtigere tempo"
+        },
+        {
+          "en": "Kun 2 slag, fordi hurtig læsning korter alle lange madd'er"
+        },
+        {
+          "en": "5 sekunder"
+        },
+        {
+          "en": "4 slag, når det går hurtigt, 6, når det går langsomt"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Slagene følger dit tempo, men antallet er det samme.",
+      "source": "lesson:hamzah-samme-ord",
+      "quran": "110:1"
+    },
+    {
+      "id": "ch05-q042",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Dette udtryk har to madd'er. Hvor mange slag giver du, i rækkefølge?",
+        "ar": "جَآءَتِ ٱلطَّآمَّةُ"
+      },
+      "options": [
+        {
+          "en": "6, så 6"
+        },
+        {
+          "en": "5, så 6"
+        },
+        {
+          "en": "4, så 5"
+        },
+        {
+          "en": "5, så 5"
+        }
+      ],
+      "correct": 1,
+      "explanation": "jaaʔati har hamzah i samme ord (5); aṭ-ṭaammah har en shaddah efter alif (6).",
+      "source": "lesson:sukuun-efter",
+      "quran": "79:34"
+    },
+    {
+      "id": "ch05-q046",
+      "rules": [
+        "madd-lin"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "En ven stopper og siger \"khaaaf\" med et langt a. Hvad gik galt?",
+        "ar": "خَوْفٍۭ"
+      },
+      "options": [
+        {
+          "en": "Fatḥah blev strakt i stedet for waaw"
+        },
+        {
+          "en": "Et liin-bogstav må aldrig strækkes ved et stop"
+        },
+        {
+          "en": "Lyden skulle have haft præcis 6 slag"
+        },
+        {
+          "en": "Det sidste bogstav, faaʔ, skulle have været stumt"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hold fatḥah kort, og forlæng waaw.",
+      "source": "lesson:naar-du-stopper",
+      "quran": "106:4"
+    },
+    {
+      "id": "ch05-q018",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du vælger ikke at forlænge adskilt madd. Hvor lang er madd-bogstavet så?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Slet ingen længde"
+        },
+        {
+          "en": "1 slag"
+        },
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "4 slag alligevel"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Ikke at forlænge betyder at behandle den som naturlig madd: stadig 2 slag.",
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-q019",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du forlængede den første adskilte madd til 4. Hvad med den næste i samme læsning?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Du kan vælge frit hver gang"
+        },
+        {
+          "en": "Den skal også være 4"
+        },
+        {
+          "en": "Du må skifte til 2, hvis den næste står i et nyt vers"
+        },
+        {
+          "en": "Den skal være 5"
+        }
+      ],
+      "correct": 1,
+      "explanation": "At den kan vælges betyder ikke at blande: hold dit valg, til du er færdig.",
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-q013",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilken madd gælder her?",
+        "ar": "يَٰٓأَيُّهَا"
+      },
+      "quran": "28:38",
+      "options": [
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Kun naturlig madd, 2 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Det ligner ét ord, men det er yaa + ʔayyuhaa: adskilt madd, 4 slag.",
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-q014",
+      "rules": [
+        "madd-disconnected",
+        "madd-connected"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Dette ord har to madd'er. Hvilket par er rigtigt (første, anden)?",
+        "ar": "هَٰٓؤُلَآءِ"
+      },
+      "quran": "2:31",
+      "options": [
+        {
+          "en": "Forbundet, forbundet"
+        },
+        {
+          "en": "Adskilt, forbundet"
+        },
+        {
+          "en": "Forbundet, adskilt"
+        },
+        {
+          "en": "Adskilt, adskilt"
+        }
+      ],
+      "correct": 1,
+      "explanation": "haa + ʔulaaʔi: den første madd går over to ord (adskilt, 4); den anden er inde i ʔulaaʔi (forbundet, 5).",
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-q015",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilken madd gælder her?",
+        "ar": "هَٰٓأَنتُمْ"
+      },
+      "quran": "3:66",
+      "options": [
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Det er haa + ʔantum skrevet som ét ord: adskilt madd, 4 slag.",
+      "source": "lesson:hamzah-naeste-ord"
+    },
+    {
+      "id": "ch05-q020",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilken madd kan aldrig gå over to ord?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Adskilt madd"
+        },
+        {
+          "en": "Madd laazim"
+        },
+        {
+          "en": "Lille madd-tegn før hamzah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Intet arabisk ord begynder i sig selv med sukuun eller shaddah, så årsagen til madd laazim står altid inde i ordet.",
+      "source": "lesson:sukuun-efter"
+    },
+    {
+      "id": "ch05-q025",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvor lang er den lille yaaʔ inde i dette ord?",
+        "ar": "إِبْرَٰهِـۧمَ"
+      },
+      "quran": "2:258",
+      "options": [
+        {
+          "en": "Kun hvis du læser videre, 2 slag"
+        },
+        {
+          "en": "Altid 2 slag"
+        },
+        {
+          "en": "2 eller 4 slag"
+        },
+        {
+          "en": "Ingen madd"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Et lille tegn inde i et ord hører til ordet: altid 2 slag, aldrig sprunget over.",
+      "source": "lesson:lille-waaw-og-yaa"
+    },
+    {
+      "id": "ch05-q028",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du stopper på yawman (læst yawmaa). Er der madd på waaw?",
+        "ar": "لَبِثْتُ يَوْمًا"
+      },
+      "quran": "2:259",
+      "options": [
+        {
+          "en": "Ingen madd"
+        },
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "2, 4 eller 6 slag"
+        },
+        {
+          "en": "6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Waaw er et liin-bogstav, men ikke næstsidst, så den får ingen madd, selv ved stop.",
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-q035",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvorfor kan alif aldrig være et liin-bogstav?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Alif efter fatḥah er allerede et madd-bogstav"
+        },
+        {
+          "en": "Alif kan ikke have sukuun"
+        },
+        {
+          "en": "Alif står kun sidst i ord"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Fatḥah og alif hører sammen, så en alif efter fatḥah er et madd-bogstav, ikke et liin-bogstav.",
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-q030",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Alif efter hamzah i ʔaamanukum: hvilken madd?",
+        "ar": "هَلْ ءَامَنُكُمْ"
+      },
+      "quran": "12:64",
+      "options": [
+        {
+          "en": "Naturlig madd, 2 slag"
+        },
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzah står før alif, ikke efter, så der er ingen længere madd: naturlig, 2.",
+      "source": "lesson:hamzah-samme-ord"
+    },
+    {
+      "id": "ch05-q031",
+      "rules": [
+        "oval-zero"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvad sker der med den sidste alif i ʔanaa, når du læser videre?",
+        "ar": "مَآ أَنَا۠ بِبَاسِطٍ"
+      },
+      "quran": "5:28",
+      "options": [
+        {
+          "en": "Den udelades helt"
+        },
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den sidste alif i ʔanaa udelades, når du læser videre; kun ved stop siges den, 2 slag.",
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-q033",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du stopper på huwa. Hvordan læses det?",
+        "ar": "إِلَّا هُوَ"
+      },
+      "quran": "20:98",
+      "options": [
+        {
+          "en": "huwa, ingen madd"
+        },
+        {
+          "en": "huu, naturlig madd på 2 slag"
+        },
+        {
+          "en": "huu, 4 slag"
+        },
+        {
+          "en": "huu, 6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Stoppet gør fatḥah til sukuun, så waaw bliver et madd-bogstav: naturlig madd, 2 slag.",
+      "source": "lesson:naar-du-stopper"
+    },
+    {
+      "id": "ch05-q041",
+      "rules": [
+        "madd-lazim"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven siger \"aṭ-ṭaamah\" med lang alif og kun ét meem. Hvad mangler?",
+        "ar": "ٱلطَّآمَّةُ"
+      },
+      "options": [
+        {
+          "en": "To slag mere på den lange alif"
+        },
+        {
+          "en": "Et kort åndedrag før meem"
+        },
+        {
+          "en": "Et lille hop på meem"
+        },
+        {
+          "en": "Den ene halvdel af det dobbelte meem"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Shaddah betyder to meem. Hold de 6, luk så på det første, før du slipper.",
+      "source": "lesson:sukuun-efter",
+      "quran": "79:34"
+    },
+    {
+      "id": "ch05-q045",
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du stopper efter det første af disse to ord. Hvordan slutter det?",
+        "ar": "مَالَهُۥٓ أَخْلَدَهُۥ"
+      },
+      "options": [
+        {
+          "en": "maalahuu, med 4 slag"
+        },
+        {
+          "en": "maalahuu, med 2 slag"
+        },
+        {
+          "en": "maalahuu, med 5 slag"
+        },
+        {
+          "en": "maalah, på et haaʔ uden vokal"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Den lille waaw findes kun, når du binder videre. Et stop fjerner den.",
+      "source": "lesson:lille-waaw-og-yaa",
+      "quran": "104:3"
+    },
+    {
+      "id": "ch05-q039",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du løber tør for luft og stopper på det første ord her. Hvor lang er dets uu?",
+        "ar": "قَالُوٓا۟ أَتَجْعَلُ"
+      },
+      "options": [
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "5 slag"
+        },
+        {
+          "en": "Ingen madd"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Uden hamzah bundet til er det kun en naturlig madd. 4 gælder, når du binder videre.",
+      "source": "lesson:hamzah-naeste-ord",
+      "quran": "2:30"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch05-s001",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "quran": "2:4",
+      "ar": "وَٱلَّذِينَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ وَبِٱلْـَٔاخِرَةِ هُمْ يُوقِنُونَ",
+      "word": "بِمَآ",
+      "prompt": "Hvilken madd har alif i det markerede ord (du læser videre uden at stoppe)?",
+      "options": [
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag (kan vælges)"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif slutter بِمَآ, og det næste ord begynder med hamzah: adskilt madd, 4 slag (kan vælges).",
+      "source": "lesson:hamzah-naeste-ord",
+      "step": 3
+    },
+    {
+      "id": "ch05-s002",
+      "rules": [
+        "madd-connected"
+      ],
+      "quran": "12:16",
+      "ar": "وَجَآءُوٓ أَبَاهُمْ عِشَآءً يَبْكُونَ",
+      "word": "عِشَآءً",
+      "prompt": "Hvilken madd har alif før hamzah i det markerede ord?",
+      "options": [
+        {
+          "en": "Naturlig madd, 2 slag"
+        },
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag (kan vælges)"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif og hamzah i samme ord: forbundet madd, altid 5 slag.",
+      "source": "lesson:hamzah-samme-ord",
+      "step": 3
+    },
+    {
+      "id": "ch05-s003",
+      "rules": [
+        "madd-connected"
+      ],
+      "quran": "2:40",
+      "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟ نِعْمَتِىَ ٱلَّتِىٓ أَنْعَمْتُ عَلَيْكُمْ وَأَوْفُوا۟ بِعَهْدِىٓ أُوفِ بِعَهْدِكُمْ وَإِيَّٰىَ فَٱرْهَبُونِ",
+      "word": "إِسْرَٰٓءِيلَ",
+      "prompt": "Hvilken madd har alif før hamzah (ءِ) i det markerede ord?",
+      "options": [
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag (kan vælges)"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif og hamzah står inde i samme ord (ʔisraaʔiila): forbundet madd, altid 5 slag.",
+      "source": "lesson:hamzah-samme-ord",
+      "step": 3
+    },
+    {
+      "id": "ch05-s004",
+      "rules": [
+        "madd-lazim"
+      ],
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "ٱلضَّآلِّينَ",
+      "prompt": "Hvilken madd har alif (før det dobbelte laam) i det markerede ord?",
+      "options": [
+        {
+          "en": "Naturlig madd, 2 slag"
+        },
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Alif følges af لّ, og shaddah rummer en sukuun: madd laazim, 6 slag.",
+      "source": "lesson:sukuun-efter",
+      "step": 3
+    },
+    {
+      "id": "ch05-s005",
+      "rules": [
+        "madd-lazim"
+      ],
+      "quran": "2:139",
+      "ar": "قُلْ أَتُحَآجُّونَنَا فِى ٱللَّهِ وَهُوَ رَبُّنَا وَرَبُّكُمْ وَلَنَآ أَعْمَٰلُنَا وَلَكُمْ أَعْمَٰلُكُمْ وَنَحْنُ لَهُۥ مُخْلِصُونَ",
+      "word": "أَتُحَآجُّونَنَا",
+      "prompt": "Hvilken madd har alif i det markerede ord?",
+      "options": [
+        {
+          "en": "Naturlig madd, 2 slag"
+        },
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag (kan vælges)"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Alif følges af جّ (جْ + جُ), en sukuun gemt i shaddah: madd laazim, 6 slag.",
+      "source": "lesson:sukuun-efter",
+      "step": 3
+    },
+    {
+      "id": "ch05-s006",
+      "rules": [
+        "madd-lazim"
+      ],
+      "quran": "10:91",
+      "ar": "ءَآلْـَٰٔنَ وَقَدْ عَصَيْتَ قَبْلُ وَكُنتَ مِنَ ٱلْمُفْسِدِينَ",
+      "word": "ءَآلْـَٰٔنَ",
+      "prompt": "Hvilken madd har alif lige efter den første hamzah (før laam med sukuun)?",
+      "options": [
+        {
+          "en": "Naturlig madd, 2 slag"
+        },
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Alif følges af laam uden vokal (لْ) i samme ord: madd laazim, 6 slag.",
+      "source": "lesson:sukuun-efter",
+      "step": 3
+    },
+    {
+      "id": "ch05-s007",
+      "rules": [
+        "madd-temporary"
+      ],
+      "quran": "1:2",
+      "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "word": "ٱلْعَٰلَمِينَ",
+      "prompt": "Hvilken madd har yaaʔ i det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "Naturlig madd, 2 slag"
+        },
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Stoppet giver nuun en midlertidig sukuun; yaaʔ er næstsidst: stop-madd, 2, 4 eller 6.",
+      "source": "lesson:naar-du-stopper",
+      "step": 3
+    },
+    {
+      "id": "ch05-s008",
+      "rules": [
+        "madd-symbol-between"
+      ],
+      "quran": "2:131",
+      "ar": "إِذْ قَالَ لَهُۥ رَبُّهُۥٓ أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ ٱلْعَٰلَمِينَ",
+      "word": "لَهُۥ",
+      "prompt": "Hvor lang er den lille waaw efter لَهُ, når du læser videre uden at stoppe?",
+      "options": [
+        {
+          "en": "Ingen madd"
+        },
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "2 eller 4 slag"
+        },
+        {
+          "en": "5 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Lille tegn mellem to ord uden hamzah efter (næste ord رَبُّهُۥٓ): 2 slag, når du læser videre.",
+      "source": "lesson:lille-waaw-og-yaa",
+      "step": 3
+    },
+    {
+      "id": "ch05-s009",
+      "rules": [
+        "madd-symbol-hamzah"
+      ],
+      "quran": "2:131",
+      "ar": "إِذْ قَالَ لَهُۥ رَبُّهُۥٓ أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ ٱلْعَٰلَمِينَ",
+      "word": "رَبُّهُۥٓ",
+      "prompt": "Hvor lang er den lille waaw efter رَبُّهُ, når du læser videre uden at stoppe?",
+      "options": [
+        {
+          "en": "Ingen madd"
+        },
+        {
+          "en": "2 eller 4 slag"
+        },
+        {
+          "en": "5 slag"
+        },
+        {
+          "en": "6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Den lille waaw har madd-tegnet, fordi أَسْلِمْ begynder med hamzah: 2 eller 4 slag, når du læser videre.",
+      "source": "lesson:lille-waaw-og-yaa",
+      "step": 3
+    },
+    {
+      "id": "ch05-s010",
+      "rules": [
+        "madd-lin"
+      ],
+      "quran": "106:1",
+      "ar": "لِإِيلَٰفِ قُرَيْشٍ",
+      "word": "قُرَيْشٍ",
+      "prompt": "Hvor lang er yaaʔ uden vokal (liin-bogstavet), hvis du stopper på det markerede ord?",
+      "options": [
+        {
+          "en": "Ingen madd"
+        },
+        {
+          "en": "Kun 2 slag"
+        },
+        {
+          "en": "2, 4 eller 6 slag"
+        },
+        {
+          "en": "5 slag"
+        }
+      ],
+      "correct": 2,
+      "explanation": "يْ efter fatḥah er et liin-bogstav og næstsidst: ved stop 2, 4 eller 6 slag.",
+      "source": "lesson:naar-du-stopper",
+      "step": 3
+    },
+    {
+      "id": "ch05-s011",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "quran": "12:16",
+      "ar": "وَجَآءُوٓ أَبَاهُمْ عِشَآءً يَبْكُونَ",
+      "word": "وَجَآءُوٓ",
+      "prompt": "Hvilken madd har den sidste waaw i det markerede ord (før أَبَاهُمْ)?",
+      "options": [
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag (kan vælges)"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Waaw slutter ordet, og أَبَاهُمْ begynder med hamzah: adskilt, 4 slag (alif før ء er forbundet).",
+      "source": "lesson:hamzah-naeste-ord",
+      "step": 4
+    },
+    {
+      "id": "ch05-s012",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "quran": "2:40",
+      "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟ نِعْمَتِىَ ٱلَّتِىٓ أَنْعَمْتُ عَلَيْكُمْ وَأَوْفُوا۟ بِعَهْدِىٓ أُوفِ بِعَهْدِكُمْ وَإِيَّٰىَ فَٱرْهَبُونِ",
+      "word": "يَٰبَنِىٓ",
+      "prompt": "Hvilken madd har den sidste yaaʔ i det markerede ord (før إِسْرَٰٓءِيلَ)?",
+      "options": [
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag (kan vælges)"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Yaaʔ slutter بَنِى, og hamzah begynder det næste ord: adskilt, 4 slag (kan vælges), i modsætning til den forbundne alif bagefter.",
+      "source": "lesson:hamzah-naeste-ord",
+      "step": 4
+    },
+    {
+      "id": "ch05-s013",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "quran": "28:38",
+      "ar": "وَقَالَ فِرْعَوْنُ يَٰٓأَيُّهَا ٱلْمَلَأُ مَا عَلِمْتُ لَكُم مِّنْ إِلَٰهٍ غَيْرِى فَأَوْقِدْ لِى يَٰهَٰمَٰنُ عَلَى ٱلطِّينِ فَٱجْعَل لِّى صَرْحًا لَّعَلِّىٓ أَطَّلِعُ إِلَىٰٓ إِلَٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ مِنَ ٱلْكَٰذِبِينَ",
+      "word": "يَٰٓأَيُّهَا",
+      "prompt": "Hvilken madd har det markerede ord (alif før hamzah)?",
+      "options": [
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag (kan vælges)"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Skrevet som ét ord, men det er yaa + ʔayyuhaa: hamzah begynder et nyt ord, så adskilt, 4 slag.",
+      "source": "lesson:hamzah-naeste-ord",
+      "step": 4
+    },
+    {
+      "id": "ch05-s014",
+      "rules": [
+        "madd-disconnected"
+      ],
+      "quran": "2:31",
+      "ar": "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "هَٰٓؤُلَآءِ",
+      "prompt": "Hvilken madd er den FØRSTE madd i det markerede ord (alif i haa, før ؤ)?",
+      "options": [
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag (kan vælges)"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "haa + ʔulaaʔi er to ord skrevet som ét: den første madd er adskilt, 4 slag; den anden er forbundet, 5.",
+      "source": "lesson:hamzah-naeste-ord",
+      "step": 4
+    },
+    {
+      "id": "ch05-s015",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "12:64",
+      "ar": "قَالَ هَلْ ءَامَنُكُمْ عَلَيْهِ إِلَّا كَمَآ أَمِنتُكُمْ عَلَىٰٓ أَخِيهِ مِن قَبْلُ ۖ فَٱللَّهُ خَيْرٌ حَٰفِظًا ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+      "word": "ءَامَنُكُمْ",
+      "prompt": "Hvilken madd har alif lige efter hamzah i det markerede ord?",
+      "options": [
+        {
+          "en": "Naturlig madd, 2 slag"
+        },
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag (kan vælges)"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzah står før alif, ikke efter, så intet forlænger: naturlig madd, 2 slag.",
+      "source": "lesson:hamzah-samme-ord",
+      "step": 4
+    },
+    {
+      "id": "ch05-s016",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "2:53",
+      "ar": "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَٰبَ وَٱلْفُرْقَانَ لَعَلَّكُمْ تَهْتَدُونَ",
+      "word": "وَٱلْفُرْقَانَ",
+      "prompt": "Hvordan læses alif i det markerede ord, når du læser videre uden at stoppe?",
+      "options": [
+        {
+          "en": "Naturlig madd, 2 slag"
+        },
+        {
+          "en": "Forbundet madd, 5 slag"
+        },
+        {
+          "en": "Madd laazim, 6 slag"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Uden stop er der ingen midlertidig sukuun, så alif er naturlig madd, 2 slag.",
+      "source": "lesson:naar-du-stopper",
+      "step": 4
+    },
+    {
+      "id": "ch05-s017",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "quran": "2:272",
+      "ar": "۞ لَّيْسَ عَلَيْكَ هُدَىٰهُمْ وَلَٰكِنَّ ٱللَّهَ يَهْدِى مَن يَشَآءُ ۗ وَمَا تُنفِقُوا۟ مِنْ خَيْرٍ فَلِأَنفُسِكُمْ ۚ وَمَا تُنفِقُونَ إِلَّا ٱبْتِغَآءَ وَجْهِ ٱللَّهِ ۚ وَمَا تُنفِقُوا۟ مِنْ خَيْرٍ يُوَفَّ إِلَيْكُمْ وَأَنتُمْ لَا تُظْلَمُونَ",
+      "word": "خَيْرٍ",
+      "occurrence": 1,
+      "prompt": "Er der madd på yaaʔ uden vokal i det markerede ord, når du læser videre uden at stoppe?",
+      "options": [
+        {
+          "en": "Ingen madd"
+        },
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "2, 4 eller 6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et liin-bogstav får kun madd, når du stopper på ordet; læser du videre, er der ingen.",
+      "source": "lesson:naar-du-stopper",
+      "step": 4
+    },
+    {
+      "id": "ch05-s018",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "quran": "2:259",
+      "ar": "قَالَ كَمْ لَبِثْتَ ۖ قَالَ لَبِثْتُ يَوْمًا أَوْ بَعْضَ يَوْمٍ ۖ قَالَ بَل لَّبِثْتَ مِا۟ئَةَ عَامٍ",
+      "word": "يَوْمًا",
+      "prompt": "Hvis du stopper på det markerede ord, hvor meget madd får dets waaw uden vokal?",
+      "options": [
+        {
+          "en": "Ingen madd"
+        },
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "2, 4 eller 6 slag"
+        },
+        {
+          "en": "6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Waaw er et liin-bogstav, men ikke næstsidst (yawmaa ved stop), så den får ingen madd.",
+      "source": "lesson:naar-du-stopper",
+      "step": 4
+    },
+    {
+      "id": "ch05-s019",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "2:258",
+      "ar": "أَلَمْ تَرَ إِلَى ٱلَّذِى حَآجَّ إِبْرَٰهِـۧمَ فِى رَبِّهِۦٓ أَنْ ءَاتَىٰهُ ٱللَّهُ ٱلْمُلْكَ",
+      "word": "إِبْرَٰهِـۧمَ",
+      "prompt": "Hvor lang er den lille yaaʔ inde i det markerede ord?",
+      "options": [
+        {
+          "en": "Ingen madd"
+        },
+        {
+          "en": "2 slag kun, hvis du læser videre"
+        },
+        {
+          "en": "Altid 2 slag"
+        },
+        {
+          "en": "2 eller 4 slag"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Et lille madd-tegn inde i et ord hører til ordet: altid 2 slag, aldrig sprunget over.",
+      "source": "lesson:lille-waaw-og-yaa",
+      "step": 4
+    },
+    {
+      "id": "ch05-s020",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "20:98",
+      "ar": "إِنَّمَآ إِلَٰهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ ۚ وَسِعَ كُلَّ شَىْءٍ عِلْمًا",
+      "word": "هُوَ",
+      "prompt": "Hvordan læses waaw i det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "Ingen madd (huwa)"
+        },
+        {
+          "en": "Naturlig madd, 2 slag (huu)"
+        },
+        {
+          "en": "Stop-madd, 2, 4 eller 6 slag"
+        },
+        {
+          "en": "Adskilt madd, 4 slag (kan vælges)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Stoppet gør waaws fatḥah til sukuun efter en ḍammah, så den bliver et madd-bogstav: naturlig madd, 2 slag.",
+      "source": "lesson:naar-du-stopper",
+      "step": 4
+    }
+  ]
+}

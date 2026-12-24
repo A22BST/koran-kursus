@@ -1,0 +1,1812 @@
+{
+  "terms": [
+    {
+      "id": "tajweed",
+      "term": "Tajweed",
+      "ar": "تَجْوِيد",
+      "translit": "tajwiid",
+      "meaning": "At udtale hvert bogstav rigtigt og smukt, og faget om de regler, man gør det efter.",
+      "source": "lesson:ch01/hvad-er-tajweed",
+      "example": {
+        "ar": "تَجْوِيد",
+        "translit": "tajwiid"
+      },
+      "match": [
+        "tajwiid"
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "lahn",
+      "term": "Laḥn",
+      "ar": "لَحْن",
+      "translit": "laḥn",
+      "meaning": "En fejl i koranlæsningen. Der er tydelige fejl (laḥn jalii) og skjulte fejl (laḥn khafii).",
+      "source": "lesson:ch01/to-slags-fejl",
+      "example": {
+        "ar": "لَحْن",
+        "translit": "laḥn"
+      },
+      "chapter": 1
+    },
+    {
+      "id": "lahn-jali",
+      "term": "Tydelig fejl (laḥn jalii)",
+      "ar": "لَحْنٌ جَلِيٌّ",
+      "translit": "laḥn jalii",
+      "meaning": "En fejl, der ændrer ordet og dermed betydningen, fx en forkert vokal.",
+      "source": "lesson:ch01/to-slags-fejl",
+      "example": {
+        "ar": "أَنْعَمْتَ",
+        "quran": "1:7",
+        "translit": "ʔanʿamta",
+        "note": "Med ḍammah til sidst bliver \"du har vist nåde\" til \"jeg har vist nåde\"."
+      },
+      "match": [
+        "tydelig fejl",
+        "tydelige fejl",
+        "laḥn jalii"
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "lahn-khafi",
+      "term": "Skjult fejl (laḥn khafii)",
+      "ar": "لَحْنٌ خَفِيٌّ",
+      "translit": "laḥn khafii",
+      "meaning": "En fejl, der ikke ændrer ordet, men gør læsningen mindre smuk, fx en for kort madd.",
+      "source": "lesson:ch01/to-slags-fejl",
+      "example": {
+        "ar": "ٱلسَّمَآءَ",
+        "quran": "67:5",
+        "translit": "as-samaaʔa",
+        "note": "En madd på 5 slag, der kun får 2, er en skjult fejl."
+      },
+      "match": [
+        "skjult fejl",
+        "skjulte fejl",
+        "laḥn khafii"
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "tashkil",
+      "term": "Tashkiil",
+      "ar": "تَشْكِيل",
+      "translit": "tashkiil",
+      "meaning": "De små tegn over og under bogstaverne: korte vokaler, sukuun, shaddah og tanween.",
+      "source": "lesson:ch01/hvad-er-tajweed",
+      "example": {
+        "ar": "بَ بُ بِ بْ",
+        "translit": "ba bu bi b"
+      },
+      "match": [
+        "vokaltegn"
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "quran",
+      "term": "Koranen",
+      "ar": "قُرْآن",
+      "translit": "qurʔaan",
+      "meaning": "Allahs ord, lidt eller meget, skrevet eller sagt. Ét vers er koran, men ikke en muṣḥaf.",
+      "source": "lesson:ch01/koranen-og-skriften",
+      "example": {
+        "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "quran": "1:2",
+        "translit": "al-ḥamdu lillaahi rabbil-ʿaalamiin",
+        "note": "Også dette ene vers kaldes koran."
+      },
+      "match": [
+        "koran",
+        "Koranen"
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "mushaf",
+      "term": "Muṣḥaf",
+      "ar": "مُصْحَف",
+      "translit": "muṣḥaf",
+      "meaning": "Selve udgaven med hele koranen, fra al-Faatiḥah til an-Naas.",
+      "source": "lesson:ch01/koranen-og-skriften",
+      "example": {
+        "ar": "مُصْحَف",
+        "translit": "muṣḥaf"
+      },
+      "match": [
+        "muṣḥaffen",
+        "muṣḥaf"
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "uthmani-codex",
+      "term": "Uthmanisk stil",
+      "ar": "ٱلرَّسْمُ ٱلْعُثْمَانِيُّ",
+      "translit": "ar-rasm al-ʿuthmaanii",
+      "meaning": "Den stavemåde, koranen skrives med. Det er stavemåden, ikke en skrifttype.",
+      "source": "lesson:ch01/koranen-og-skriften",
+      "example": {
+        "ar": "ٱلصَّلَوٰةَ",
+        "quran": "2:43",
+        "translit": "aṣ-ṣalaata",
+        "note": "Staves med waaw og dolk-alif i alle udgaver, uanset skrifttype."
+      },
+      "match": [
+        "uthmanisk stil"
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "tartil",
+      "term": "Tartiil",
+      "ar": "تَرْتِيل",
+      "translit": "tartiil",
+      "meaning": "At læse roligt og tydeligt, så man kan følge med. Bruges også om det mellemste læsetempo.",
+      "source": "lesson:ch01/naar-du-laeser",
+      "example": {
+        "ar": "وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+        "quran": "73:4",
+        "translit": "wa rattilil-qurʔaana tartiilaa"
+      },
+      "chapter": 1
+    },
+    {
+      "id": "surah",
+      "term": "Surah",
+      "ar": "سُورَة",
+      "translit": "suurah",
+      "meaning": "Et kapitel i koranen. Der er 114 surah'er.",
+      "source": "lesson:ch01/koranen-og-skriften",
+      "example": {
+        "ar": "سُورَة",
+        "translit": "suurah"
+      },
+      "match": [
+        "surah'er"
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "ayah",
+      "term": "Vers (aayah)",
+      "ar": "آيَة",
+      "translit": "aayah",
+      "meaning": "Et enkelt vers i en surah; på arabisk i flertal aayaat. Koranen har 6236 vers.",
+      "source": "lesson:ch01/koranen-og-skriften",
+      "example": {
+        "ar": "آيَة",
+        "translit": "aayah"
+      },
+      "match": [
+        "vers",
+        "verset",
+        "versene"
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "ijtihadat",
+      "term": "Ijtihaadaat (fagfolks skøn)",
+      "ar": "اجْتِهَادَات",
+      "translit": "ijtihaadaat",
+      "meaning": "Fagfolks skøn. Tegnene er sat af fagfolk for at hjælpe læseren, derfor er udgaver forskellige.",
+      "source": "lesson:ch02/tre-slags-tegn",
+      "example": {
+        "ar": "اجْتِهَادَات",
+        "translit": "ijtihaadaat"
+      },
+      "chapter": 2,
+      "match": [
+        "ijtihaad"
+      ]
+    },
+    {
+      "id": "riwayah",
+      "term": "Riwaayah",
+      "ar": "رِوَايَة",
+      "translit": "riwaayah",
+      "meaning": "En overleveret måde at læse Koranen på. Kurset følger Ḥafṣ ʿan ʿAaṣim; en anden er Warsh ʿan Naafiʿ.",
+      "source": "lesson:ch02/tre-slags-tegn",
+      "example": {
+        "ar": "رِوَايَة",
+        "translit": "riwaayah"
+      },
+      "chapter": 2
+    },
+    {
+      "id": "stopping-symbols",
+      "term": "Stoptegn",
+      "ar": "عَلَامَاتُ الْوَقْفِ",
+      "translit": "ʿalaamaat al-waqf",
+      "meaning": "Tegn, der viser, hvor du kan eller bør stoppe, og hvor du ikke må slutte din læsning.",
+      "source": "lesson:ch02/stoptegn",
+      "example": {
+        "ar": "يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ",
+        "quran": "6:36",
+        "translit": "yasmaʿuun, wal-mawtaa",
+        "note": "Den lille meem er et stoptegn: stop her."
+      },
+      "chapter": 2,
+      "match": [
+        "stoptegn"
+      ]
+    },
+    {
+      "id": "ayah-end",
+      "term": "Verstegn",
+      "ar": "۝",
+      "meaning": "Cirklen med nummer ved versets slutning: det tryggeste sted at stoppe; man må gerne læse videre.",
+      "source": "lesson:ch02/vers-slut",
+      "example": {
+        "ar": "۝"
+      },
+      "chapter": 2,
+      "match": [
+        "verstegn",
+        "versets slutning"
+      ],
+      "rule": "ayah-end-stop"
+    },
+    {
+      "id": "waqf-lazim",
+      "term": "Al-waqf al-laazim",
+      "ar": "الْوَقْفُ اللَّازِمُ",
+      "translit": "al-waqf al-laazim",
+      "meaning": "Den lille meem ـۘ: stop her, fordi ordene læst i ét ville ændre betydningen.",
+      "source": "lesson:ch02/stoptegn",
+      "example": {
+        "ar": "يَسْمَعُونَ ۘ",
+        "quran": "6:36",
+        "translit": "yasmaʿuun",
+        "note": "Lille meem: stop her."
+      },
+      "chapter": 2,
+      "match": [
+        "stop her"
+      ],
+      "rule": "waqf-lazim"
+    },
+    {
+      "id": "waqf-muanaqah",
+      "term": "Al-waqf al-mutaʿaaniq",
+      "ar": "الْوَقْفُ الْمُتَعَانِقُ",
+      "translit": "al-waqf al-mutaʿaaniq",
+      "meaning": "To tre-prik-tegn ـۛ ـۛ: stop ved ét af dem, aldrig ved begge.",
+      "source": "lesson:ch02/tre-prikker-og-saktah",
+      "example": {
+        "ar": "رَيْبَ ۛ فِيهِ ۛ",
+        "quran": "2:2",
+        "translit": "rayba fiihi",
+        "note": "Stop ved رَيْبَ eller فِيهِ, ikke begge."
+      },
+      "chapter": 2,
+      "match": [
+        "mutaʿaaniq"
+      ],
+      "rule": "waqf-muanaqah"
+    },
+    {
+      "id": "la-sign",
+      "term": "Laa-tegnet",
+      "ar": "لَا",
+      "translit": "laa",
+      "meaning": "Det lille لا ـۙ: slut ikke din læsning (eller gå i rukuuʿ) her; en pause er i orden.",
+      "source": "lesson:ch02/vers-slut",
+      "example": {
+        "ar": "ٱلصَّٰلِحَٰتِ ۙ",
+        "quran": "5:9",
+        "translit": "aṣ-ṣaaliḥaati",
+        "note": "Meningen fortsætter efter tegnet."
+      },
+      "chapter": 2,
+      "match": [
+        "laa-tegnet"
+      ],
+      "rule": "la-no-end"
+    },
+    {
+      "id": "sila",
+      "term": "Ṣila",
+      "ar": "الْوَصْلُ أَوْلَى",
+      "translit": "al-waṣlu ʔawlaa",
+      "meaning": "Tegnet ـۖ (al-waṣlu ʔawlaa, \"bedre at forbinde\"): du må stoppe, men det er bedre at læse videre.",
+      "source": "lesson:ch02/stoptegn",
+      "example": {
+        "ar": "كَلَّا ۖ",
+        "quran": "104:4",
+        "translit": "kallaa"
+      },
+      "chapter": 2,
+      "rule": "sila"
+    },
+    {
+      "id": "qila",
+      "term": "Qila",
+      "ar": "الْوَقْفُ أَوْلَى",
+      "translit": "al-waqfu ʔawlaa",
+      "meaning": "Tegnet ـۗ (al-waqfu ʔawlaa, \"bedre at stoppe\"): du må læse videre, men det er bedre at stoppe.",
+      "source": "lesson:ch02/stoptegn",
+      "example": {
+        "ar": "ٱلْقُدُسِ ۗ",
+        "quran": "2:87",
+        "translit": "al-qudus"
+      },
+      "chapter": 2,
+      "rule": "qila"
+    },
+    {
+      "id": "waqf-jaiz",
+      "term": "Waqf jaaʔiz",
+      "ar": "وَقْفٌ جَائِزٌ",
+      "translit": "waqf jaaʔiz",
+      "meaning": "Jiim-tegnet ـۚ: et tilladt stop. At stoppe og at læse videre er lige godt.",
+      "source": "lesson:ch02/stoptegn",
+      "example": {
+        "ar": "وَٱسْتَغْفِرْهُ ۚ",
+        "quran": "110:3",
+        "translit": "wastaghfirh"
+      },
+      "chapter": 2,
+      "match": [
+        "jiim-tegnet"
+      ],
+      "rule": "waqf-jaiz"
+    },
+    {
+      "id": "saktah",
+      "term": "Saktah",
+      "ar": "سَكْتَة",
+      "translit": "saktah",
+      "meaning": "Det lille siin ـۜ: en kort pause uden vejrtrækning, så ordene før og efter ikke bindes sammen.",
+      "source": "lesson:ch02/tre-prikker-og-saktah",
+      "example": {
+        "ar": "عِوَجَا ۜ",
+        "quran": "18:1",
+        "translit": "ʿiwajaa"
+      },
+      "chapter": 2,
+      "match": [
+        "lille siin"
+      ],
+      "rule": "saktah"
+    },
+    {
+      "id": "waqf-ibtida",
+      "term": "Al-waqf wal-ibtidaaʔ",
+      "ar": "الْوَقْفُ وَالِابْتِدَاءُ",
+      "translit": "al-waqf wal-ibtidaaʔ",
+      "meaning": "Stop og begyndelse: en egen gren af koranvidenskaben om, hvor man kan stoppe og begynde igen.",
+      "source": "lesson:ch02/tre-slags-tegn",
+      "example": {
+        "ar": "الْوَقْفُ وَالِابْتِدَاءُ",
+        "translit": "al-waqf wal-ibtidaaʔ"
+      },
+      "chapter": 2,
+      "match": [
+        "stop og begyndelse"
+      ]
+    },
+    {
+      "id": "dagger-alif",
+      "term": "Dolk-alif",
+      "ar": "الْأَلِفُ الْخَنْجَرِيَّةُ",
+      "translit": "al-alif al-khinjariyyah",
+      "meaning": "En lille lodret alif ـٰ: udtal et langt aa. Springes den over, er det en tydelig fejl.",
+      "source": "lesson:ch02/smaa-tegn",
+      "example": {
+        "ar": "ٱلْكِتَٰبُ",
+        "quran": "2:2",
+        "translit": "al-kitaabu"
+      },
+      "chapter": 2,
+      "match": [
+        "dolk-alif"
+      ],
+      "rule": "dagger-alif"
+    },
+    {
+      "id": "small-waw",
+      "term": "Lille waaw",
+      "ar": "ـۥ",
+      "meaning": "En lille waaw ـۥ: udtal et langt uu. Mellem to ord kun, når du læser videre.",
+      "source": "lesson:ch02/smaa-tegn",
+      "example": {
+        "ar": "يَلْوُۥنَ",
+        "quran": "3:78",
+        "translit": "yalwuuna"
+      },
+      "chapter": 2,
+      "rule": "small-waw"
+    },
+    {
+      "id": "small-ya",
+      "term": "Lille yaaʔ",
+      "ar": "ـۦ",
+      "meaning": "En lille yaaʔ ـۦ: udtal et langt ii. Mellem to ord kun, når du læser videre.",
+      "source": "lesson:ch02/smaa-tegn",
+      "example": {
+        "ar": "إِۦلَٰفِهِمْ",
+        "quran": "106:2",
+        "translit": "ʔiilaafihim"
+      },
+      "chapter": 2,
+      "rule": "small-ya"
+    },
+    {
+      "id": "madd-sign",
+      "term": "Madd-tegnet (maddah)",
+      "ar": "مَدّ",
+      "translit": "madd",
+      "meaning": "Bølgen ـٓ over et bogstav: forlæng lyden 4 til 6 slag (mere i kapitel 5).",
+      "source": "lesson:ch02/smaa-tegn",
+      "example": {
+        "ar": "ٱلضَّآلِّينَ",
+        "quran": "1:7",
+        "translit": "aḍ-ḍaalliin",
+        "note": "Her 6 slag, den længste forlængelse i Koranen."
+      },
+      "chapter": 2
+    },
+    {
+      "id": "sukun",
+      "term": "Sukuun",
+      "ar": "سُكُون",
+      "translit": "sukuun",
+      "meaning": "Ingen vokal på et bogstav. I Koranen: tegnet ـۡ (ikke det runde nul), eller slet intet tegn.",
+      "source": "lesson:ch02/uden-lyd",
+      "example": {
+        "ar": "تُصِبْكُمْ",
+        "quran": "3:120",
+        "translit": "tuṣibkum",
+        "note": "Sukuun på baaʔ og på det sidste meem."
+      },
+      "chapter": 2
+    },
+    {
+      "id": "sakin",
+      "term": "Saakin",
+      "ar": "سَاكِن",
+      "translit": "saakin",
+      "meaning": "Et bogstav med sukuun, altså uden vokal. Et bogstav helt uden tegn er også saakin.",
+      "source": "lesson:ch02/uden-lyd",
+      "example": {
+        "ar": "يُدْرِككُّمُ",
+        "quran": "4:78",
+        "translit": "yudrikkumu",
+        "note": "Det første kaaf har intet tegn: det er saakin."
+      },
+      "chapter": 2
+    },
+    {
+      "id": "silent-letter",
+      "term": "Stumt bogstav",
+      "ar": "ـ۟",
+      "meaning": "Et bogstav med det runde nul ـ۟: udtales aldrig, hverken ved stop eller videre.",
+      "source": "lesson:ch02/uden-lyd",
+      "example": {
+        "ar": "يَفْرَحُوا۟",
+        "quran": "3:120",
+        "translit": "yafraḥuu"
+      },
+      "chapter": 2,
+      "match": [
+        "rundt nul"
+      ],
+      "rule": "silent-letter"
+    },
+    {
+      "id": "oval-zero",
+      "term": "Betinget stum alif",
+      "ar": "ا۠",
+      "meaning": "En sidste alif med ovalt nul ـ۠: stum, når du læser videre; udtales, når du stopper.",
+      "source": "lesson:ch02/uden-lyd",
+      "example": {
+        "ar": "أَنَا۠",
+        "quran": "38:76",
+        "translit": "ʔanaa"
+      },
+      "chapter": 2,
+      "match": [
+        "ovalt nul"
+      ],
+      "rule": "oval-zero"
+    },
+    {
+      "id": "alifat-sab",
+      "term": "Al-alifaat as-sabʿ",
+      "ar": "الْأَلِفَاتُ السَّبْعُ",
+      "translit": "al-alifaat as-sabʿ",
+      "meaning": "\"De syv alif-er\": syv tilfælde af en sidste alif med ovalt nul, stum videre og udtalt ved stop.",
+      "source": "lesson:ch02/uden-lyd",
+      "example": {
+        "ar": "ٱلظُّنُونَا۠",
+        "quran": "33:10",
+        "translit": "aẓ-ẓunuunaa"
+      },
+      "chapter": 2,
+      "match": [
+        "syv alif-er"
+      ],
+      "rule": "oval-zero"
+    },
+    {
+      "id": "small-mim",
+      "term": "Iqlaabs lille meem",
+      "ar": "ـۢ",
+      "meaning": "En lille meem ـۢ ved nuun eller tanween før ب: udtal meem. Tegnet for iqlaab (kapitel 8).",
+      "source": "lesson:ch02/smaa-tegn",
+      "example": {
+        "ar": "ٱلْأَنۢبِيَآءَ",
+        "quran": "3:112",
+        "translit": "al-ʔambiyaaʔa"
+      },
+      "chapter": 2,
+      "match": [
+        "lille meem"
+      ],
+      "rule": "iqlab"
+    },
+    {
+      "id": "tanwin",
+      "term": "Tanween",
+      "ar": "تَنْوِين",
+      "translit": "tanwiin",
+      "meaning": "Det dobbelte vokaltegn sidst i et ord; man hører et n. Siges kun, når du læser videre.",
+      "source": "lesson:ch02/vers-slut",
+      "example": {
+        "ar": "عَلِيمٌ",
+        "quran": "2:29",
+        "translit": "ʿaliimun",
+        "note": "Videre: ʿaliimun; ved stop: ʿaliim."
+      },
+      "chapter": 2
+    },
+    {
+      "id": "sujud",
+      "term": "Sajdah (sujuud)",
+      "ar": "سُجُود",
+      "translit": "sujuud",
+      "meaning": "At lægge sig med panden mod jorden. Tegnet ۩ viser et vers med sajdah; pligt kun ved fire vers.",
+      "source": "lesson:ch02/andre-tegn",
+      "example": {
+        "ar": "يَسْجُدُونَ ۩",
+        "quran": "7:206",
+        "translit": "yasjuduun"
+      },
+      "chapter": 2,
+      "match": [
+        "sajdah"
+      ],
+      "rule": "sajdah"
+    },
+    {
+      "id": "hizb",
+      "term": "Ḥizb",
+      "ar": "حِزْب",
+      "translit": "ḥizb",
+      "meaning": "Halvdelen af en juzʔ; hver ḥizb har 4 kvarter. Tegnet ۞ viser en ny kvart og kræver intet.",
+      "source": "lesson:ch02/andre-tegn",
+      "example": {
+        "ar": "۞ أَتَأْمُرُونَ",
+        "quran": "2:44",
+        "translit": "ʔataʔmuruuna",
+        "note": "Kvarten kaldes efter ordet أَتَأْمُرُونَ."
+      },
+      "chapter": 2
+    },
+    {
+      "id": "juz",
+      "term": "Juzʔ",
+      "ar": "جُزْء",
+      "translit": "juzʔ",
+      "meaning": "En af de 30 dele af Koranen; hver juzʔ har 2 ḥizb, altså 8 kvarter.",
+      "source": "lesson:ch02/andre-tegn",
+      "example": {
+        "ar": "جُزْء",
+        "translit": "juzʔ"
+      },
+      "chapter": 2
+    },
+    {
+      "id": "ruku",
+      "term": "Rukuuʿ",
+      "ar": "رُكُوع",
+      "translit": "rukuuʿ",
+      "meaning": "Bøjningen i bønnen. Gå ikke i rukuuʿ ved et laa-tegn ـۙ.",
+      "source": "lesson:ch02/vers-slut",
+      "example": {
+        "ar": "رُكُوع"
+      },
+      "chapter": 2
+    },
+    {
+      "id": "qiraat",
+      "term": "Qiraaʔaat",
+      "ar": "قِرَاءَات",
+      "translit": "qiraaʔaat",
+      "meaning": "De ti bekræftede måder at læse Koranen på. De kan være forskellige i, hvor et vers slutter.",
+      "source": "lesson:ch02/tre-slags-tegn",
+      "example": {
+        "ar": "قِرَاءَات",
+        "translit": "qiraaʔaat"
+      },
+      "chapter": 2,
+      "match": [
+        "qiraaʔah"
+      ]
+    },
+    {
+      "id": "case-ending",
+      "term": "Endelsesvokal",
+      "ar": "حَرَكَةُ الْإِعْرَابِ",
+      "translit": "ḥarakat al-iʿraab",
+      "meaning": "Vokalen eller tanween på et ords sidste bogstav, bestemt af ordets rolle i sætningen. Ved stop bliver den til sukuun.",
+      "source": "lesson:ch03/hvor-du-begynder",
+      "example": {
+        "ar": "ٱللَّهِ",
+        "quran": "14:2",
+        "translit": "allaahi",
+        "note": "Kasrah til sidst: hænger grammatisk sammen med vers 1."
+      },
+      "chapter": 3,
+      "match": [
+        "endelsesvokal",
+        "endelsesvokalen"
+      ],
+      "rule": "stop-sukun"
+    },
+    {
+      "id": "unsound-beginning",
+      "term": "Forkert begyndelse",
+      "ar": "الِابْتِدَاءُ الْقَبِيحُ",
+      "translit": "al-ibtidaaʔ al-qabiiḥ",
+      "meaning": "At begynde eller læse videre midt i en sætning, så det læste ikke giver en hel mening.",
+      "source": "lesson:ch03/genoptag",
+      "example": {
+        "ar": "ءَأَنذَرْتَهُمْ",
+        "quran": "2:6",
+        "translit": "ʔaʔandhartahum",
+        "note": "At begynde her efter stop ved عَلَيْهِمْ deler en sætning."
+      },
+      "chapter": 3,
+      "match": [
+        "ibtidaaʔ qabiiḥ"
+      ],
+      "rule": "stop-and-continue"
+    },
+    {
+      "id": "fathah",
+      "term": "Fatḥah",
+      "ar": "فَتْحَة",
+      "translit": "fatḥah",
+      "meaning": "Den korte vokal a, skrevet som en lille streg over bogstavet (بَ).",
+      "source": "lesson:ch03/stoplyden",
+      "example": {
+        "ar": "بَ",
+        "translit": "ba"
+      },
+      "chapter": 3
+    },
+    {
+      "id": "dammah",
+      "term": "Ḍammah",
+      "ar": "ضَمَّة",
+      "translit": "ḍammah",
+      "meaning": "Den korte vokal u, skrevet som en lille waaw over bogstavet (بُ).",
+      "source": "lesson:ch03/stoplyden",
+      "example": {
+        "ar": "بُ",
+        "translit": "bu"
+      },
+      "chapter": 3
+    },
+    {
+      "id": "kasrah",
+      "term": "Kasrah",
+      "ar": "كَسْرَة",
+      "translit": "kasrah",
+      "meaning": "Den korte vokal i, skrevet som en lille streg under bogstavet (بِ).",
+      "source": "lesson:ch03/hvor-du-begynder",
+      "example": {
+        "ar": "بِ",
+        "translit": "bi"
+      },
+      "chapter": 3
+    },
+    {
+      "id": "temporary-sukun",
+      "term": "Midlertidig sukuun",
+      "ar": "سُكُونٌ عَارِضٌ",
+      "translit": "sukuun ʿaariḍ",
+      "meaning": "Den sukuun, der sættes på sidste bogstav, når du stopper; den hører ikke til ordet.",
+      "source": "lesson:ch03/stoplyden",
+      "example": {
+        "ar": "ٱلرَّسُولِ",
+        "quran": "29:18",
+        "translit": "ar-rasuul",
+        "note": "Ved stop: ar-rasuul."
+      },
+      "chapter": 3,
+      "match": [
+        "sukuun ʿaariḍ"
+      ],
+      "rule": "stop-sukun"
+    },
+    {
+      "id": "harakah-count",
+      "term": "Slag (ḥarakah)",
+      "ar": "حَرَكَة",
+      "translit": "ḥarakah",
+      "meaning": "Enheden for længden af madd: tiden til ét bogstav med kort vokal (بَ), cirka et halvt sekund.",
+      "source": "lesson:ch04/naturlig-madd",
+      "example": {
+        "ar": "بَ + بَ",
+        "translit": "ba ba",
+        "note": "2 slag, cirka ét sekund."
+      },
+      "chapter": 4,
+      "match": [
+        "ḥarakah",
+        "ḥarakaat"
+      ]
+    },
+    {
+      "id": "madd",
+      "term": "Madd",
+      "ar": "مَدٌّ",
+      "translit": "madd",
+      "meaning": "Forlængelse. I tajweed: at forlænge alif, waaw eller yaaʔ, kun under bestemte betingelser.",
+      "source": "lesson:ch04/hvad-er-madd",
+      "example": {
+        "ar": "عَذَابٌ",
+        "quran": "2:7",
+        "translit": "ʿadhaabun",
+        "note": "alif strækkes"
+      },
+      "chapter": 4
+    },
+    {
+      "id": "madd-letter",
+      "term": "Madd-bogstav",
+      "ar": "حَرْفُ مَدٍّ",
+      "translit": "ḥarfu madd",
+      "meaning": "Alif, waaw eller yaaʔ uden egen vokal efter den rigtige korte vokal (fatḥah-alif, ḍammah-waaw, kasrah-yaaʔ).",
+      "source": "lesson:ch04/madd-bogstaver",
+      "example": {
+        "ar": "نُوحِيهَآ",
+        "quran": "11:49",
+        "translit": "nuuḥiihaa",
+        "note": "alle tre madd-bogstaver i ét ord"
+      },
+      "match": [
+        "madd-bogstaver",
+        "madd-bogstavet"
+      ],
+      "rule": "madd-natural",
+      "chapter": 4
+    },
+    {
+      "id": "lin-letter",
+      "term": "Liin-bogstav",
+      "ar": "حَرْفُ لِينٍ",
+      "translit": "ḥarfu liin",
+      "meaning": "Waaw eller yaaʔ uden vokal efter fatḥah. Ingen madd, undtagen i ét tilfælde ved stop (kapitel 5).",
+      "source": "lesson:ch04/liin",
+      "example": {
+        "ar": "قُرَيْشٍ",
+        "quran": "106:1",
+        "translit": "qurayshin",
+        "note": "yaaʔ uden vokal efter fatḥah"
+      },
+      "match": [
+        "liin-bogstaver",
+        "liin-bogstavet"
+      ],
+      "rule": "lin-no-madd",
+      "chapter": 4
+    },
+    {
+      "id": "nuhiha",
+      "term": "Nuuḥiihaa",
+      "ar": "نُوحِيهَآ",
+      "translit": "nuuḥiihaa",
+      "meaning": "Huskeord for de tre madd-bogstaver: nuu (ḍammah-waaw), ḥii (kasrah-yaaʔ), haa (fatḥah-alif).",
+      "source": "lesson:ch04/madd-bogstaver",
+      "example": {
+        "ar": "نُوحِيهَآ",
+        "quran": "11:49",
+        "translit": "nuuḥiihaa"
+      },
+      "chapter": 4
+    },
+    {
+      "id": "natural-madd",
+      "term": "Naturlig madd",
+      "ar": "الْمَدُّ الطَّبِيعِيُّ",
+      "translit": "al-madd aṭ-ṭabiiʿii",
+      "meaning": "Den grundlæggende madd på alle madd-bogstaver: 2 slag. Kaldes også grundmadd (al-madd al-aṣlii).",
+      "source": "lesson:ch04/naturlig-madd",
+      "example": {
+        "ar": "يَقُولُ",
+        "quran": "2:8",
+        "translit": "yaquulu",
+        "note": "waaw efter ḍammah: 2 slag"
+      },
+      "match": [
+        "grundmadd"
+      ],
+      "rule": "madd-natural",
+      "chapter": 4
+    },
+    {
+      "id": "shaddah",
+      "term": "Shaddah",
+      "ar": "شَدَّة",
+      "translit": "shaddah",
+      "meaning": "Tegnet ـّ: bogstavet er dobbelt, og det første af de to har sukuun.",
+      "source": "lesson:ch05/hvornaar-laengere",
+      "example": {
+        "ar": "ٱلضَّآلِّينَ",
+        "quran": "1:7",
+        "translit": "aḍ-ḍaalliin",
+        "note": "Shaddah på ḍaad og på laam: begge er dobbelte."
+      },
+      "chapter": 5
+    },
+    {
+      "id": "secondary-madd",
+      "term": "Sekundær madd",
+      "ar": "الْمَدُّ الْفَرْعِيُّ",
+      "translit": "al-madd al-farʿii",
+      "meaning": "At forlænge et madd-bogstav ud over 2 slag, fordi hamzah eller sukuun kommer lige efter.",
+      "source": "lesson:ch05/hvornaar-laengere",
+      "example": {
+        "ar": "ٱلضَّآلِّينَ",
+        "quran": "1:7",
+        "translit": "aḍ-ḍaalliin",
+        "note": "Madd-bogstav før en shaddah: 6 slag"
+      },
+      "chapter": 5,
+      "match": [
+        "al-madd al-farʿii"
+      ]
+    },
+    {
+      "id": "connected-madd",
+      "term": "Forbundet madd",
+      "ar": "الْمَدُّ الْمُتَّصِلُ",
+      "translit": "al-madd al-muttaṣil",
+      "meaning": "Madd-bogstav og hamzah i samme ord: altid 5 slag. Også kaldet madd waajib; waajib betyder her: fast i tajweed, ikke en religiøs pligt.",
+      "source": "lesson:ch05/hamzah-samme-ord",
+      "example": {
+        "ar": "عِشَآءً",
+        "quran": "12:16",
+        "translit": "ʿishaaʔan"
+      },
+      "rule": "madd-connected",
+      "chapter": 5,
+      "match": [
+        "madd muttaṣil",
+        "madd waajib"
+      ]
+    },
+    {
+      "id": "disconnected-madd",
+      "term": "Adskilt madd",
+      "ar": "الْمَدُّ الْمُنْفَصِلُ",
+      "translit": "al-madd al-munfaṣil",
+      "meaning": "Madd-bogstavet slutter ét ord, hamzah begynder det næste: 4 slag, eller 2. Også kaldet madd jaaʔiz.",
+      "source": "lesson:ch05/hamzah-naeste-ord",
+      "example": {
+        "ar": "بِمَآ أُنزِلَ",
+        "quran": "2:4",
+        "translit": "bimaa ʔunzila"
+      },
+      "rule": "madd-disconnected",
+      "chapter": 5,
+      "match": [
+        "madd munfaṣil",
+        "madd jaaʔiz"
+      ]
+    },
+    {
+      "id": "madd-lazim",
+      "term": "Madd laazim",
+      "ar": "مَدٌّ لَازِمٌ",
+      "translit": "madd laazim",
+      "meaning": "Den bindende madd: et madd-bogstav fulgt af sukuun eller shaddah i samme ord. Altid 6 slag.",
+      "source": "lesson:ch05/sukuun-efter",
+      "example": {
+        "ar": "ٱلْحَآقَّةُ",
+        "quran": "69:1",
+        "translit": "al-ḥaaqqah",
+        "note": "alif før قّ: 6 slag"
+      },
+      "rule": "madd-lazim",
+      "chapter": 5
+    },
+    {
+      "id": "temporary-madd",
+      "term": "Stop-madd",
+      "ar": "الْمَدُّ الْعَارِضُ لِلسُّكُونِ",
+      "translit": "al-madd al-ʿaariḍ lis-sukuun",
+      "meaning": "Madd, der opstår, fordi du stopper, når et madd-bogstav står næstsidst: 2, 4 eller 6 slag.",
+      "source": "lesson:ch05/naar-du-stopper",
+      "example": {
+        "ar": "نَسْتَعِينُ",
+        "quran": "1:5",
+        "translit": "nastaʿiin",
+        "note": "ved stop"
+      },
+      "rule": "madd-temporary",
+      "chapter": 5,
+      "match": [
+        "madd ʿaariḍ"
+      ]
+    },
+    {
+      "id": "hamzah",
+      "term": "Hamzah",
+      "ar": "هَمْزَة",
+      "translit": "hamzah",
+      "meaning": "Tegnet ء: en konsonant, som ikke må forveksles med alif, en lang vokal. Den er enten qaṭʿ eller waṣl.",
+      "source": "lesson:ch06/hamzah",
+      "example": {
+        "ar": "يُؤْمِنُونَ",
+        "quran": "2:3",
+        "translit": "yuʔminuuna",
+        "note": "hamzah skrevet på en waaw (ؤ)"
+      },
+      "chapter": 6
+    },
+    {
+      "id": "hamzat-al-qat",
+      "term": "Hamzat al-qaṭʿ",
+      "ar": "هَمْزَةُ الْقَطْعِ",
+      "translit": "hamzat al-qaṭʿ",
+      "meaning": "Den skærende hamzah (ء أ إ ؤ ئ): siges altid, både når du starter på ordet, og når du læser videre.",
+      "source": "lesson:ch06/hamzat-al-qat",
+      "example": {
+        "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ",
+        "quran": "2:156",
+        "translit": "qaaluu innaa lillaahi",
+        "note": "hamzah i إِنَّا siges, mens man læser videre"
+      },
+      "rule": "hamzat-qat",
+      "chapter": 6
+    },
+    {
+      "id": "hamzat-al-wasl",
+      "term": "Hamzat al-waṣl",
+      "ar": "هَمْزَةُ الْوَصْلِ",
+      "translit": "hamzat al-waṣl",
+      "meaning": "Den forbindende hamzah ٱ (lille ص, ingen vokal) først i et ord: siges kun, når du starter dér uden forstavelse foran; ellers falder den væk.",
+      "source": "lesson:ch06/hamzat-al-wasl",
+      "example": {
+        "ar": "حَجَّ ٱلْبَيْتَ",
+        "quran": "2:158",
+        "translit": "ḥajja l-bayta",
+        "note": "ٱ falder væk efter حَجَّ"
+      },
+      "rule": "hamzat-wasl",
+      "chapter": 6
+    },
+    {
+      "id": "lam-sakinah",
+      "term": "Laam saakinah",
+      "ar": "اللَّامُ السَّاكِنَةُ",
+      "translit": "al-laam as-saakinah",
+      "meaning": "Et laam uden vokal (med sukuun). Som regel en let l; pas på i artiklen og i Allahs navn.",
+      "source": "lesson:ch07/laam-uden-vokal",
+      "example": {
+        "ar": "قُلْ هُوَ",
+        "quran": "112:1",
+        "translit": "qul huwa",
+        "note": "Udsagnsordets laam saakinah: en normal l."
+      },
+      "chapter": 7
+    },
+    {
+      "id": "definite-article",
+      "term": "Artiklen",
+      "ar": "ٱلْ",
+      "translit": "al",
+      "meaning": "Forstavelsen ٱلْ (hamzat al-waṣl + laam), der gør et navneord bestemt. Dens laam er måne- eller sol-laam.",
+      "source": "lesson:ch07/artiklen",
+      "example": {
+        "ar": "ٱلْقَمَرُ",
+        "quran": "54:1",
+        "translit": "al-qamaru",
+        "note": "qamar, \"en måne\", bliver til al-qamar, \"månen\"."
+      },
+      "chapter": 7
+    },
+    {
+      "id": "lam-qamaryyah",
+      "term": "Laam qamariyyah",
+      "ar": "اللَّامُ الْقَمَرِيَّةُ",
+      "translit": "al-laam al-qamariyyah",
+      "meaning": "Måne-laam: artiklens laam udtales tydeligt før et månebogstav; skrives med sukuun, uden shaddah på næste bogstav.",
+      "source": "lesson:ch07/maanelaam",
+      "example": {
+        "ar": "ٱلْقَمَرُ",
+        "quran": "54:1",
+        "translit": "al-qamaru",
+        "note": "Standardeksemplet: laam siges før ق."
+      },
+      "rule": "lam-qamariyyah",
+      "chapter": 7,
+      "match": [
+        "måne-laam"
+      ]
+    },
+    {
+      "id": "moon-letters",
+      "term": "Månebogstaver",
+      "ar": "الْحُرُوفُ الْقَمَرِيَّةُ",
+      "translit": "al-ḥuruuf al-qamariyyah",
+      "meaning": "De 14 bogstaver i huskesætningen إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ. Før dem udtales artiklens laam.",
+      "source": "lesson:ch07/maanelaam",
+      "example": {
+        "ar": "إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ",
+        "note": "Huskesætning: hvert bogstav i den er et månebogstav."
+      },
+      "rule": "lam-qamariyyah",
+      "chapter": 7,
+      "match": [
+        "månebogstav"
+      ]
+    },
+    {
+      "id": "lam-shamsyyah",
+      "term": "Laam shamsiyyah",
+      "ar": "اللَّامُ الشَّمْسِيَّةُ",
+      "translit": "al-laam ash-shamsiyyah",
+      "meaning": "Sol-laam: artiklens laam siges ikke, men smelter ind i solbogstavet efter; laam uden tegn, shaddah på næste bogstav.",
+      "source": "lesson:ch07/sollaam",
+      "example": {
+        "ar": "وَٱلشَّمْسِ وَضُحَىٰهَا",
+        "quran": "91:1",
+        "translit": "wa-sh-shamsi wa ḍuḥaahaa",
+        "note": "ٱ og laam er tavse; ش er dobbelt."
+      },
+      "rule": "lam-shamsiyyah",
+      "chapter": 7,
+      "match": [
+        "sol-laam"
+      ]
+    },
+    {
+      "id": "sun-letters",
+      "term": "Solbogstaver",
+      "ar": "الْحُرُوفُ الشَّمْسِيَّةُ",
+      "translit": "al-ḥuruuf ash-shamsiyyah",
+      "meaning": "De andre 14 bogstaver (ikke i månesætningen). Før dem forsvinder artiklens laam ind i det dobbelte bogstav.",
+      "source": "lesson:ch07/sollaam",
+      "example": {
+        "ar": "ٱلشَّمْسُ",
+        "quran": "75:9",
+        "translit": "ash-shamsu",
+        "note": "Standardeksemplet: ش er et solbogstav."
+      },
+      "rule": "lam-shamsiyyah",
+      "chapter": 7,
+      "match": [
+        "solbogstav"
+      ]
+    },
+    {
+      "id": "honored-word",
+      "term": "Allahs navn",
+      "ar": "ٱللَّه",
+      "translit": "allaah",
+      "meaning": "Ordet Allah. Første laam: en tavs sol-laam. Andet laam: tungt eller let efter vokalen før.",
+      "source": "lesson:ch07/allahs-navn",
+      "example": {
+        "ar": "ٱللَّهُ ٱلصَّمَدُ",
+        "quran": "112:2",
+        "translit": "allaahu-ṣ-ṣamad",
+        "note": "Begynder du her: tungt laam."
+      },
+      "chapter": 7
+    },
+    {
+      "id": "tafkhim",
+      "term": "Tafkhiim",
+      "ar": "تَفْخِيم",
+      "translit": "tafkhiim",
+      "meaning": "\"Fyldig mund\": at udtale et bogstav tungt og mørkt. Et bogstav sagt sådan er mufakhkham.",
+      "source": "lesson:ch07/allahs-navn",
+      "example": {
+        "ar": "خَلَقَ ٱللَّهُ",
+        "quran": "71:15",
+        "translit": "khalaqa-llaahu",
+        "note": "Laam i Allahs navn er tungt efter fatḥah."
+      },
+      "chapter": 7,
+      "match": [
+        "mufakhkham"
+      ]
+    },
+    {
+      "id": "tarqiq",
+      "term": "Tarqiiq",
+      "ar": "تَرْقِيق",
+      "translit": "tarqiiq",
+      "meaning": "\"Tom mund\": at udtale et bogstav let og tyndt. Et bogstav sagt sådan er muraqqaq.",
+      "source": "lesson:ch07/allahs-navn",
+      "example": {
+        "ar": "مَن يَهْدِ ٱللَّهُ",
+        "quran": "7:178",
+        "translit": "man yahdi-llaahu",
+        "note": "Laam i Allahs navn er let efter kasrah."
+      },
+      "chapter": 7,
+      "match": [
+        "muraqqaq"
+      ]
+    },
+    {
+      "id": "makhraj",
+      "term": "Makhraj",
+      "ar": "مَخْرَج",
+      "translit": "makhraj",
+      "meaning": "Det sted i mund eller hals, hvor lyden af et bogstav dannes.",
+      "source": "lesson:ch08/ikhfaa",
+      "example": {
+        "ar": "مَخْرَج",
+        "translit": "makhraj"
+      },
+      "chapter": 8
+    },
+    {
+      "id": "ghunnah",
+      "term": "Ghunnah",
+      "ar": "غُنَّة",
+      "translit": "ghunnah",
+      "meaning": "Lyd gennem næsen. I tajweed: den lyd forlænget til 2 slag (cirka ét sekund).",
+      "source": "lesson:ch08/ghunnah",
+      "example": {
+        "ar": "ءَامَنَّا",
+        "quran": "2:8",
+        "translit": "ʔaamannaa",
+        "note": "ghunnah på nuun med shaddah"
+      },
+      "chapter": 8
+    },
+    {
+      "id": "nun-sakinah",
+      "term": "Nuun saakinah",
+      "ar": "النُّونُ السَّاكِنَةُ",
+      "translit": "an-nuun as-saakinah",
+      "meaning": "Et nuun uden vokal: med sukuun (نْ), uden tegn (ن) eller hørt i tanween. Fire regler gælder.",
+      "source": "lesson:ch08/nuun-og-tanween",
+      "example": {
+        "ar": "وَمِنْ أَهْلِ",
+        "quran": "9:101",
+        "translit": "wa min ʔahli",
+        "note": "nuun med sukuun"
+      },
+      "chapter": 8
+    },
+    {
+      "id": "izhar",
+      "term": "Iẓhaar",
+      "ar": "إِظْهَار",
+      "translit": "iẓhaar",
+      "meaning": "At gøre tydelig: nuun eller meem saakinah siges klart, uden ghunnah. For nuun: før halsbogstaverne.",
+      "source": "lesson:ch08/izhaar",
+      "example": {
+        "ar": "مِّنْ غِلٍّ",
+        "quran": "7:43",
+        "translit": "min ghillin",
+        "note": "klart nuun før غ"
+      },
+      "rule": "izhar",
+      "chapter": 8
+    },
+    {
+      "id": "idgham",
+      "term": "Idghaam",
+      "ar": "إِدْغَام",
+      "translit": "idghaam",
+      "meaning": "Sammensmeltning: et bogstav uden vokal siges som ét dobbelt bogstav sammen med det næste.",
+      "source": "lesson:ch08/idghaam",
+      "example": {
+        "ar": "مِن رَّبِّكَ",
+        "quran": "22:54",
+        "translit": "mir rabbika",
+        "note": "nuun smeltet ind i رّ"
+      },
+      "chapter": 8
+    },
+    {
+      "id": "yarmalun",
+      "term": "Yarmaluun",
+      "ar": "يَرْمَلُونَ",
+      "translit": "yarmaluun",
+      "meaning": "Huskeord for de seks bogstaver til idghaam: ي ر م ل و ن.",
+      "source": "lesson:ch08/idghaam",
+      "example": {
+        "ar": "يَرْمَلُونَ",
+        "note": "ي ر م ل و ن"
+      },
+      "chapter": 8
+    },
+    {
+      "id": "idgham-with-ghunnah",
+      "term": "Idghaam med ghunnah",
+      "ar": "إِدْغَامٌ بِغُنَّةٍ",
+      "translit": "idghaam bighunnah",
+      "meaning": "Idghaam før ي ن م و: nuun forsvinder, undtagen lyden i næsen, holdt i 2 slag.",
+      "source": "lesson:ch08/idghaam",
+      "example": {
+        "ar": "مَن يَعْمَلْ",
+        "quran": "4:123",
+        "translit": "may yaʿmal",
+        "note": "nuun smeltet ind i ي med ghunnah"
+      },
+      "rule": "idgham-ghunnah",
+      "chapter": 8
+    },
+    {
+      "id": "yanmu",
+      "term": "Yanmuu",
+      "ar": "يَنْمُو",
+      "translit": "yanmuu",
+      "meaning": "Huskeord for de fire bogstaver til idghaam med ghunnah: ي ن م و.",
+      "source": "lesson:ch08/idghaam",
+      "example": {
+        "ar": "يَنْمُو",
+        "note": "ي ن م و"
+      },
+      "rule": "idgham-ghunnah",
+      "chapter": 8
+    },
+    {
+      "id": "idgham-without-ghunnah",
+      "term": "Idghaam uden ghunnah",
+      "ar": "إِدْغَامٌ بِغَيْرِ غُنَّةٍ",
+      "translit": "idghaam bighayri ghunnah",
+      "meaning": "Idghaam før ل eller ر: nuun smelter helt ind, uden lyd i næsen.",
+      "source": "lesson:ch08/idghaam",
+      "example": {
+        "ar": "مِن لَّدُنكَ",
+        "quran": "3:38",
+        "translit": "mil ladunka",
+        "note": "nuun smeltet ind i لّ, uden ghunnah"
+      },
+      "rule": "idgham-no-ghunnah",
+      "chapter": 8
+    },
+    {
+      "id": "iqlab",
+      "term": "Iqlaab",
+      "ar": "إِقْلَاب",
+      "translit": "iqlaab",
+      "meaning": "Omdannelse: nuun saakinah eller tanween før ب bliver til meem med ghunnah; vises med en lille meem.",
+      "source": "lesson:ch08/iqlaab",
+      "example": {
+        "ar": "مِنۢ بَعْدِ",
+        "quran": "10:3",
+        "translit": "mim baʿdi",
+        "note": "lille meem på nuun"
+      },
+      "rule": "iqlab",
+      "chapter": 8
+    },
+    {
+      "id": "ikhfa",
+      "term": "Ikhfaaʔ",
+      "ar": "إِخْفَاء",
+      "translit": "ikhfaaʔ",
+      "meaning": "At skjule: før de 15 øvrige bogstaver bliver kun ghunnah tilbage, mens munden formes til næste bogstav.",
+      "source": "lesson:ch08/ikhfaa",
+      "example": {
+        "ar": "أَن تَذْبَحُوا۟",
+        "quran": "2:67",
+        "translit": "an tadhbaḥuu",
+        "note": "nuun skjult før ت"
+      },
+      "rule": "ikhfa",
+      "chapter": 8
+    },
+    {
+      "id": "mim-sakinah",
+      "term": "Meem saakinah",
+      "ar": "الْمِيمُ السَّاكِنَةُ",
+      "translit": "al-miim as-saakinah",
+      "meaning": "Et meem uden vokal: skrevet med sukuun (مْ) eller uden tegn (م). Tre regler: ikhfaaʔ, idghaam og iẓhaar.",
+      "source": "lesson:ch09/meem-uden-vokal",
+      "example": {
+        "ar": "ٱلْحَمْدُ",
+        "quran": "1:2",
+        "translit": "al-ḥamdu",
+        "note": "meem med sukuun"
+      },
+      "chapter": 9
+    },
+    {
+      "id": "ikhfa-shafawi",
+      "term": "Ikhfaaʔ shafawii",
+      "ar": "إِخْفَاءٌ شَفَوِيٌّ",
+      "translit": "ikhfaaʔ shafawii",
+      "meaning": "\"Skjul med læberne\": meem saakinah før ب skjules ved læberne med ghunnah i 2 slag. Kun mellem to ord.",
+      "source": "lesson:ch09/ikhfaa",
+      "example": {
+        "ar": "تَرْمِيهِم بِحِجَارَةٍ",
+        "quran": "105:4",
+        "translit": "tarmiihim biḥijaaratin",
+        "note": "meem uden tegn før ب"
+      },
+      "match": [
+        "læbe-ikhfaaʔ"
+      ],
+      "rule": "ikhfa-shafawi",
+      "chapter": 9
+    },
+    {
+      "id": "qalqalah",
+      "term": "Qalqalah",
+      "ar": "قَلْقَلَة",
+      "translit": "qalqalah",
+      "meaning": "Rystelse: et kort smæld, når ق ط ب ج د står uden vokal. En lyd mellem sukuun og vokal.",
+      "source": "lesson:ch10/hvad-er-qalqalah",
+      "chapter": 10,
+      "example": {
+        "ar": "لَقَدْ خَلَقْنَا",
+        "quran": "95:4",
+        "translit": "laqad khalaqnaa",
+        "note": "Både daal og qaaf slippes med smæld."
+      }
+    },
+    {
+      "id": "qalqalah-letters",
+      "term": "Qalqalah-bogstaver",
+      "ar": "قُطْبُ جَدّ",
+      "translit": "quṭbu jadd",
+      "meaning": "De fem bogstaver, der får qalqalah: ق ط ب ج د. De huskes med udtrykket قُطْبُ جَدٍّ.",
+      "source": "lesson:ch10/de-fem-bogstaver",
+      "chapter": 10,
+      "match": [
+        "qalqalah-bogstav",
+        "qalqalah-bogstaver",
+        "qalqalah-bogstaverne"
+      ],
+      "example": {
+        "ar": "قُطْبُ جَدّ",
+        "translit": "quṭbu jadd",
+        "note": "ق ط ب ج د"
+      }
+    },
+    {
+      "id": "original-sukun",
+      "term": "Oprindelig sukuun",
+      "ar": "السُّكُونُ الأَصْلِيُّ",
+      "translit": "as-sukuun al-ʔaṣlii",
+      "meaning": "Sukuun, der står skrevet på bogstavet. Den ændres ikke ved stop, så et qalqalah-bogstav med den får altid qalqalah.",
+      "source": "lesson:ch10/to-slags-sukuun",
+      "chapter": 10,
+      "example": {
+        "ar": "فَٱهْبِطْ",
+        "quran": "7:13",
+        "translit": "fahbiṭ",
+        "note": "Sukuun på ṭaaʔ står skrevet."
+      }
+    },
+    {
+      "id": "major-qalqalah",
+      "term": "Stor qalqalah",
+      "ar": "قَلْقَلَةٌ كُبْرَى",
+      "translit": "qalqalah kubraa",
+      "meaning": "Den kraftige grad: et qalqalah-bogstav sidst i et ord, hvor du stopper, med eller uden shaddah.",
+      "source": "lesson:ch10/stor-og-lille",
+      "chapter": 10,
+      "rule": "qalqalah-major",
+      "example": {
+        "ar": "بِٱلْحَقِّ",
+        "quran": "50:19",
+        "translit": "bil-ḥaqq",
+        "note": "Når du stopper på ordet."
+      }
+    },
+    {
+      "id": "minor-qalqalah",
+      "term": "Lille qalqalah",
+      "ar": "قَلْقَلَةٌ صُغْرَى",
+      "translit": "qalqalah ṣughraa",
+      "meaning": "Den lette grad: et qalqalah-bogstav med sukuun inde i et ord, eller sidst, når du læser videre.",
+      "source": "lesson:ch10/stor-og-lille",
+      "chapter": 10,
+      "rule": "qalqalah-minor",
+      "example": {
+        "ar": "عَبْدِهِۦ",
+        "quran": "53:10",
+        "translit": "ʿabdihii",
+        "note": "Baaʔ midt i ordet."
+      }
+    },
+    {
+      "id": "identical-letters",
+      "term": "Ens bogstaver",
+      "ar": "ك كَ",
+      "meaning": "Præcis det samme bogstav to gange, også med forskellige vokaltegn (ك og كَ). Er det første saakin, smelter det helt ind.",
+      "source": "lesson:ch11/ens-bogstaver",
+      "example": {
+        "ar": "يُسْرِف فِّى",
+        "quran": "17:33",
+        "translit": "yusrif fii",
+        "note": "ف smelter ind i فِّ"
+      },
+      "match": [
+        "ens bogstav"
+      ],
+      "rule": "assimilation-identical",
+      "chapter": 11
+    },
+    {
+      "id": "similar-letters",
+      "term": "Beslægtede bogstaver",
+      "ar": "ت طّ",
+      "meaning": "Forskellige bogstaver, der deler makhraj (dannelsessted) eller en egenskab, fx ت og ط.",
+      "source": "lesson:ch11/beslaegtede-bogstaver",
+      "example": {
+        "ar": "وَقَالَت طَّآئِفَةٌ",
+        "quran": "3:72",
+        "translit": "wa qaalaṭ ṭaaʔifatun",
+        "note": "ت smelter ind i طَّ"
+      },
+      "match": [
+        "beslægtede bogstav"
+      ],
+      "rule": "assimilation-similar-full",
+      "chapter": 11
+    },
+    {
+      "id": "full-assimilation",
+      "term": "Fuld idghaam",
+      "ar": "إِدْغَامٌ كَامِلٌ",
+      "translit": "idghaam kaamil",
+      "meaning": "Det første bogstav forsvinder helt ind i det næste, som siges med shaddah.",
+      "source": "lesson:ch11/beslaegtede-bogstaver",
+      "example": {
+        "ar": "قَد تَّبَيَّنَ",
+        "quran": "2:256",
+        "translit": "qat tabayyana",
+        "note": "د forsvinder ind i تَّ"
+      },
+      "match": [
+        "smelter helt"
+      ],
+      "chapter": 11
+    },
+    {
+      "id": "partial-assimilation",
+      "term": "Delvis idghaam",
+      "ar": "إِدْغَامٌ نَاقِصٌ",
+      "translit": "idghaam naaqiṣ",
+      "meaning": "Begge bogstaver høres, men kun delvist: ét par, ط før ت. Begynd på ط uden qalqalah, og slip som ت.",
+      "source": "lesson:ch11/delvis-idghaam",
+      "example": {
+        "ar": "أَحَطتُ",
+        "quran": "27:22",
+        "translit": "ʔaḥaṭtu",
+        "note": "ط før ت inde i ét ord"
+      },
+      "match": [
+        "delvis idghaam"
+      ],
+      "rule": "assimilation-similar-partial",
+      "chapter": 11
+    },
+    {
+      "id": "heavy-letters",
+      "term": "Tunge bogstaver",
+      "ar": "خُصَّ ضَغْطٍ قِظْ",
+      "translit": "khuṣṣa ḍaghṭin qiẓ",
+      "meaning": "De syv bogstaver, der altid er tunge: خ ص ض غ ط ق ظ, husket som خُصَّ ضَغْطٍ قِظْ.",
+      "source": "lesson:ch12/de-syv-tunge",
+      "chapter": 12,
+      "rule": "heavy-letters",
+      "example": {
+        "ar": "غَيْرِ ٱلْمَغْضُوبِ",
+        "quran": "1:7",
+        "translit": "ghayril-maghḍuubi",
+        "note": "tunge غ, غ og ض"
+      },
+      "match": [
+        "tunge bogstaver",
+        "tungt bogstav"
+      ]
+    },
+    {
+      "id": "hybrid-letters",
+      "term": "Skiftende bogstaver",
+      "ar": "ا لَ رَ",
+      "meaning": "ا ل ر: de tre bogstaver, der kan være tunge eller lette efter sammenhængen.",
+      "source": "lesson:ch12/tung-og-let",
+      "chapter": 12,
+      "example": {
+        "ar": "ٱلْأَبْرَارَ",
+        "quran": "76:5",
+        "translit": "al-ʔabraara",
+        "note": "tungt raaʔ, og alif efter det er tung"
+      },
+      "match": [
+        "skiftende bogstaver",
+        "skiftende"
+      ]
+    },
+    {
+      "id": "least-heavy",
+      "term": "Mindst tungt",
+      "ar": "خِصِ ضِغِطِ قِظِ",
+      "meaning": "Laveste grad af tyngde: et tungt bogstav med kasrah, stadig tungt, men tæt på et let.",
+      "source": "lesson:ch12/de-syv-tunge",
+      "chapter": 12,
+      "rule": "heavy-letters",
+      "example": {
+        "ar": "طِينًا",
+        "quran": "17:61",
+        "translit": "ṭiinan",
+        "note": "ط med kasrah"
+      }
+    },
+    {
+      "id": "heaviest",
+      "term": "Tungest",
+      "ar": "خَا صَا ضَا غَا طَا قَا ظَا",
+      "meaning": "Højeste grad af tyngde: et tungt bogstav efterfulgt af alif.",
+      "source": "lesson:ch12/de-syv-tunge",
+      "chapter": 12,
+      "rule": "heavy-letters",
+      "example": {
+        "ar": "ٱلطَّآمَّةُ",
+        "quran": "79:34",
+        "translit": "aṭ-ṭaammatu",
+        "note": "ط efterfulgt af alif"
+      }
+    },
+    {
+      "id": "original-kasrah",
+      "term": "Oprindelig kasrah",
+      "ar": "كَسْرَةٌ أَصْلِيَّةٌ",
+      "translit": "kasrah ʔaṣliyyah",
+      "meaning": "En kasrah, der hører til ordet selv. Kasrah på hamzat al-waṣl er ikke oprindelig og gør ikke raaʔ let.",
+      "source": "lesson:ch12/raa",
+      "chapter": 12,
+      "rule": "ra-light",
+      "example": {
+        "ar": "فِرْعَوْنَ",
+        "quran": "2:49",
+        "translit": "firʿawna",
+        "note": "oprindelig kasrah på ف før raaʔ uden vokal"
+      }
+    },
+    {
+      "id": "disassociating-letters",
+      "term": "Adskillelse af bogstaver",
+      "ar": "خَلَقَ",
+      "translit": "khalaqa",
+      "meaning": "At sige tunge og lette nabobogstaver hver med sin egen vægt, uden at det ene farver det næste.",
+      "source": "lesson:ch12/lette-bogstaver",
+      "chapter": 12,
+      "example": {
+        "ar": "خَلَقَ",
+        "quran": "96:2",
+        "translit": "khalaqa",
+        "note": "tungt kha, let la, tungt qa"
+      },
+      "match": [
+        "holde bogstaverne adskilt"
+      ]
+    },
+    {
+      "id": "istitalah",
+      "term": "Istiṭaalah",
+      "ar": "اِسْتِطَالَة",
+      "translit": "istiṭaalah",
+      "meaning": "Strækning: lyden i ض strækker sig langs tungens kant. Sammen med makhraj skiller det ض fra ظ.",
+      "source": "lesson:ch12/daad",
+      "chapter": 12,
+      "rule": "dad",
+      "example": {
+        "ar": "وَالضَّادَ بِاسْتِطَالَةٍ",
+        "note": "ordet istiṭaalah med ض"
+      }
+    },
+    {
+      "id": "jahr",
+      "term": "Jahr",
+      "ar": "جَهْر",
+      "translit": "jahr",
+      "meaning": "Stemthed: åndedrættet holdes tilbage, så bogstavet lyder med stemme. ض er tungt og har jahr.",
+      "source": "lesson:ch12/daad",
+      "chapter": 12,
+      "rule": "dad",
+      "example": {
+        "ar": "ضَلَّ",
+        "quran": "4:116",
+        "translit": "ḍalla",
+        "note": "stemt, tungt ض"
+      }
+    },
+    {
+      "id": "iltiqa-as-sakinain",
+      "term": "Iltiqaaʔ as-saakinayn",
+      "ar": "اِلْتِقَاءُ السَّاكِنَيْنِ",
+      "translit": "iltiqaaʔ as-saakinayn",
+      "meaning": "\"De to stilles møde\": to stille bogstaver lige efter hinanden, og reglerne for, hvad man så gør.",
+      "source": "lesson:ch13/to-stille-bogstaver",
+      "example": {
+        "ar": "وَقَالَا ٱلْحَمْدُ",
+        "quran": "27:15",
+        "translit": "wa qaalal-ḥamdu",
+        "note": "Alif i qaalaa falder væk, når man læser videre."
+      },
+      "chapter": 13
+    },
+    {
+      "id": "disjointed-letters",
+      "term": "Adskilte bogstaver",
+      "ar": "الْحُرُوفُ الْمُقَطَّعَةُ",
+      "translit": "al-ḥuruuf al-muqaṭṭaʿah",
+      "meaning": "Bogstaver, der læses ved navn i begyndelsen af 29 surah'er; kaldes også fawaatiḥ (\"åbnere\"). Efter længde: 2 slag, 6 slag eller ingen madd (alif).",
+      "source": "lesson:ch14/bogstaver-ved-starten",
+      "example": {
+        "ar": "كٓهيعٓصٓ",
+        "quran": "19:1",
+        "translit": "kaaf haa yaa ʿayn ṣaad",
+        "note": "6 · 2 · 2 · 6 · 6"
+      },
+      "match": [
+        "adskilte bogstaver",
+        "fawaatiḥ"
+      ],
+      "chapter": 14
+    },
+    {
+      "id": "hayyun-tahura",
+      "term": "Ḥayyun ṭahura",
+      "ar": "حَيٌّ طَهُرَ",
+      "translit": "ḥayyun ṭahura",
+      "meaning": "Huskeord for de fem adskilte bogstaver med naturlig madd: ح ى ط ه ر, sagt ḥaa yaa ṭaa haa raa, 2 slag hver.",
+      "source": "lesson:ch14/to-slag",
+      "example": {
+        "ar": "حمٓ",
+        "quran": "41:1",
+        "translit": "ḥaa miim",
+        "note": "ḥaa: 2 slag"
+      },
+      "rule": "disjointed-two",
+      "chapter": 14
+    },
+    {
+      "id": "naqasa-asalukum",
+      "term": "Naqaṣa ʿasalukum",
+      "ar": "نَقَصَ عَسَلُكُمْ",
+      "translit": "naqaṣa ʿasalukum",
+      "meaning": "Huskeord for de otte adskilte bogstaver med madd laazim: ن ق ص ع س ل ك م, 6 slag hver, med madd-tegnet.",
+      "source": "lesson:ch14/seks-slag",
+      "example": {
+        "ar": "عٓسٓقٓ",
+        "quran": "42:2",
+        "translit": "ʿayn siin qaaf",
+        "note": "6 slag hver"
+      },
+      "rule": "disjointed-six",
+      "chapter": 14
+    },
+    {
+      "id": "tariq",
+      "term": "Ṭariiq",
+      "ar": "طَرِيقٌ",
+      "translit": "ṭariiq",
+      "meaning": "En overleveringsvej inden for en læsemåde (riwaayah); flertal ṭuruq. Den afgør, om man læser iẓhaar eller idghaam efter Yaa Siin og Nuun.",
+      "source": "lesson:ch14/naar-du-laeser-videre",
+      "example": {
+        "ar": "يسٓ وَٱلْقُرْءَانِ",
+        "quran": "36:1-2",
+        "translit": "yaa siin wal-qurʔaan",
+        "note": "iẓhaar (det almindelige) eller idghaam"
+      },
+      "match": [
+        "ṭuruq"
+      ],
+      "chapter": 14
+    },
+    {
+      "id": "ta-marbutah",
+      "term": "Taaʔ marbuuṭah",
+      "ar": "تَاءٌ مَرْبُوطَةٌ",
+      "translit": "taaʔ marbuuṭah",
+      "meaning": "Den runde ة / ـة med to prikker, kun sidst i et ord: h, når du stopper på den, t, når du læser videre.",
+      "source": "lesson:ch15/tre-slutbogstaver",
+      "example": {
+        "ar": "ٱلصَّلَوٰةَ",
+        "quran": "2:3",
+        "translit": "aṣ-ṣalaah",
+        "note": "Ved stop: aṣ-ṣalaah; videre: aṣ-ṣalaata."
+      },
+      "chapter": 15,
+      "rule": "ta-marbutah"
+    },
+    {
+      "id": "alif-maqsurah",
+      "term": "Alif maqṣuurah",
+      "ar": "أَلِفٌ مَقْصُورَةٌ",
+      "translit": "alif maqṣuurah",
+      "meaning": "En sidste ى, der læses som alif (aa): altid, når den har en dolk-alif; uden tegn kun ved stop efter fatḥah.",
+      "source": "lesson:ch15/yaa-med-tegn",
+      "example": {
+        "ar": "إِلَىٰ",
+        "quran": "22:67",
+        "translit": "ʔilaa",
+        "note": "Dolk-alif på ى: altid aa."
+      },
+      "chapter": 15,
+      "rule": "alif-maqsurah-dagger"
+    },
+    {
+      "id": "imalah",
+      "term": "Imaalah",
+      "ar": "إِمَالَة",
+      "translit": "imaalah",
+      "meaning": "At lade en lyd hælde: i مَجْر۪ىٰهَا (11:41) lyder den første alif mellem alif og yaaʔ, og raaʔ er let.",
+      "source": "lesson:ch16/imaalah",
+      "chapter": 16,
+      "rule": "imalah",
+      "example": {
+        "ar": "مَجْر۪ىٰهَا",
+        "quran": "11:41"
+      }
+    },
+    {
+      "id": "tashil",
+      "term": "Tas-hiil",
+      "ar": "تَسْهِيل",
+      "translit": "tas-hiil",
+      "meaning": "At gøre let: en hamzah mister sit hak og lyder mellem alif og hamzah. Markeret med en udfyldt prik, som i ءَا۬عْجَمِىٌّ.",
+      "source": "lesson:ch16/tas-hiil",
+      "chapter": 16,
+      "rule": "tashil",
+      "example": {
+        "ar": "ءَا۬عْجَمِىٌّ",
+        "quran": "41:44",
+        "note": "Den anden hamzah gøres let."
+      }
+    },
+    {
+      "id": "ishmam",
+      "term": "Ishmaam",
+      "ar": "إِشْمَام",
+      "translit": "ishmaam",
+      "meaning": "At runde læberne til et O; bruges på det dobbelte nuun i تَأْمَ۫نَّا (12:11), lige før ghunnah slutter.",
+      "source": "lesson:ch16/ishmaam",
+      "chapter": 16,
+      "rule": "ishmam",
+      "example": {
+        "ar": "تَأْمَ۫نَّا",
+        "quran": "12:11",
+        "translit": "taʔmannaa"
+      }
+    },
+    {
+      "id": "ikhtilas",
+      "term": "Ikhtilaas",
+      "ar": "اِخْتِلَاس",
+      "translit": "ikhtilaas",
+      "meaning": "En anden måde at læse تَأْمَ۫نَّا på; den hører til et højere niveau, og her lærer du ishmaam.",
+      "source": "lesson:ch16/ishmaam",
+      "chapter": 16,
+      "example": {
+        "ar": "تَأْمَ۫نَّا",
+        "quran": "12:11",
+        "translit": "taʔmannaa"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2123 @@
+{
+  "trees": [
+    {
+      "id": "stopping-signs",
+      "title": "Stop her? Læs tegnet",
+      "family": "stop-signs",
+      "intro": "Du vil holde pause eller slutte din læsning ved et ord. Se, hvad der står efter ordet.",
+      "source": "lesson:ch02/stoptegn",
+      "start": "sign",
+      "nodes": {
+        "sign": {
+          "question": "Hvilket tegn står efter det ord, du vil stoppe ved?",
+          "answers": [
+            {
+              "label": "۝١ en verscirkel (står der også et lille siin, så vælg ـۜ)",
+              "next": "ayah-la"
+            },
+            {
+              "label": "ـۘ en lille meem",
+              "rule": "waqf-lazim",
+              "note": "Stop her, og læs så videre fra næste ord."
+            },
+            {
+              "label": "ـۛ tre prikker, ét af et par",
+              "next": "muanaqah"
+            },
+            {
+              "label": "ـۙ et lille لا inde i verset",
+              "rule": "la-no-end",
+              "note": "Du må holde pause og læse videre, men slut aldrig her."
+            },
+            {
+              "label": "ـۖ ـۗ ـۚ (صلى, قلى eller ج)",
+              "next": "preference"
+            },
+            {
+              "label": "ـۜ et lille siin, også ved et verstegn (Al-Kahf 1)",
+              "rule": "saktah",
+              "note": "Kort pause uden vejrtrækning (eller et helt stop med vejrtrækning), og læs så videre."
+            },
+            {
+              "label": "Intet tegn",
+              "next": "no-sign"
+            }
+          ],
+          "source": "lesson:ch02/stoptegn"
+        },
+        "ayah-la": {
+          "question": "Står der et lille لا over verscirklen?",
+          "answers": [
+            {
+              "label": "Ja: لا over ۝١",
+              "rule": "la-no-end",
+              "note": "En pause er i orden (versets slutning er det tryggeste sted at stoppe), men slut ikke her: læs videre fra næste vers."
+            },
+            {
+              "label": "Nej",
+              "next": "ayah-goal"
+            }
+          ],
+          "source": "lesson:ch02/vers-slut"
+        },
+        "ayah-goal": {
+          "question": "Vil du holde pause og læse videre, eller slutte din læsning her?",
+          "answers": [
+            {
+              "label": "Pause, så videre",
+              "rule": "ayah-end-stop",
+              "note": "Stop her; det er det tryggeste sted at stoppe. Fortsæt fra begyndelsen af næste vers."
+            },
+            {
+              "label": "Jeg vil slutte her",
+              "rule": "discontinue",
+              "note": "Intet لا: du må slutte ved dette vers, hvis meningen er færdig."
+            }
+          ],
+          "source": "lesson:ch02/vers-slut"
+        },
+        "muanaqah": {
+          "question": "Er du allerede stoppet ved det andet tre-prik-tegn i parret?",
+          "answers": [
+            {
+              "label": "Nej, og det her er det første af parret",
+              "rule": "waqf-muanaqah",
+              "note": "Stop her, eller læs videre og stop ved det andet."
+            },
+            {
+              "label": "Nej, og det her er det andet",
+              "rule": "waqf-muanaqah",
+              "note": "Her kan du stoppe; det er det sidste af de to steder."
+            },
+            {
+              "label": "Ja, jeg stoppede allerede ved det første",
+              "rule": "waqf-muanaqah",
+              "note": "Læs forbi dette: stop ved ét af tegnene, ikke begge."
+            }
+          ],
+          "source": "lesson:ch02/tre-prikker-og-saktah"
+        },
+        "preference": {
+          "question": "Hvilket af de tre tegn er det?",
+          "answers": [
+            {
+              "label": "ـۖ صلى (ṣila)",
+              "rule": "sila",
+              "note": "Bedre at læse videre; må du trække vejret, så fortsæt fra ordet efter tegnet uden at gentage."
+            },
+            {
+              "label": "ـۗ قلى (qila)",
+              "rule": "qila",
+              "note": "Bedre at stoppe og så læse videre."
+            },
+            {
+              "label": "ـۚ ج (jiim)",
+              "rule": "waqf-jaiz",
+              "note": "Stop eller læs videre: lige godt."
+            }
+          ],
+          "source": "lesson:ch02/stoptegn"
+        },
+        "no-sign": {
+          "question": "Intet tegn og intet verstegn. Vil du holde pause og læse videre, eller slutte her?",
+          "answers": [
+            {
+              "label": "Pause, så videre",
+              "next": "understand"
+            },
+            {
+              "label": "Jeg vil slutte her",
+              "rule": "discontinue",
+              "note": "Slut aldrig midt i en sætning. Er du ikke sikker på, hvor den slutter, så læs videre til et verstegn."
+            }
+          ],
+          "source": "lesson:ch02/vers-slut"
+        },
+        "understand": {
+          "question": "Forstår du arabisk, og er sætningen færdig ved dette ord?",
+          "answers": [
+            {
+              "label": "Ja: sætningen slutter her",
+              "rule": "stop-and-continue",
+              "note": "Fortsæt fra det næste ord uden at gentage."
+            },
+            {
+              "label": "Nej, eller jeg er ikke sikker",
+              "rule": "stop-and-repeat",
+              "note": "Når du fortsætter, så gå 2-3 ord tilbage. Begynd aldrig lige efter qaaluu (de sagde)."
+            }
+          ],
+          "source": "lesson:ch02/stoptegn"
+        }
+      },
+      "practice": [
+        {
+          "item": "ch02-s001",
+          "rule": "waqf-lazim"
+        },
+        {
+          "item": "ch02-s002",
+          "rule": "waqf-lazim"
+        },
+        {
+          "item": "ch02-s003",
+          "rule": "waqf-muanaqah"
+        },
+        {
+          "item": "ch02-s004",
+          "rule": "waqf-muanaqah"
+        },
+        {
+          "item": "ch02-s018",
+          "rule": "waqf-muanaqah"
+        },
+        {
+          "item": "ch02-s005",
+          "rule": "la-no-end"
+        },
+        {
+          "item": "ch03-s005",
+          "rule": "la-no-end"
+        },
+        {
+          "item": "ch02-s006",
+          "rule": "sila"
+        },
+        {
+          "item": "ch02-s007",
+          "rule": "sila"
+        },
+        {
+          "item": "ch02-s008",
+          "rule": "qila"
+        },
+        {
+          "item": "ch02-s009",
+          "rule": "waqf-jaiz"
+        },
+        {
+          "item": "ch02-s011",
+          "rule": "saktah"
+        },
+        {
+          "item": "ch02-s012",
+          "rule": "saktah"
+        },
+        {
+          "item": "ch03-s014",
+          "rule": "stop-and-continue"
+        },
+        {
+          "item": "ch03-s004",
+          "rule": "stop-and-repeat"
+        }
+      ]
+    },
+    {
+      "id": "start-resume",
+      "title": "Kan jeg begynde eller genoptage her?",
+      "family": "stopping-resuming",
+      "intro": "Se på det ord, du vil læse fra: starten af din læsning eller ordet efter en pause.",
+      "source": "lesson:ch03/hvor-du-begynder",
+      "start": "mode",
+      "nodes": {
+        "mode": {
+          "question": "Begynder du din læsning, eller genoptager du efter en pause?",
+          "answers": [
+            {
+              "label": "Jeg begynder",
+              "next": "start-ayah"
+            },
+            {
+              "label": "Jeg genoptager efter en pause",
+              "next": "resume-where"
+            }
+          ],
+          "source": "lesson:ch03/fire-handlinger"
+        },
+        "start-ayah": {
+          "question": "Er ordet det første ord i et vers?",
+          "answers": [
+            {
+              "label": "Nej",
+              "rule": "start",
+              "note": "Forstår du ikke arabisk endnu, så begynd altid ved begyndelsen af et vers."
+            },
+            {
+              "label": "Ja",
+              "next": "start-la"
+            }
+          ],
+          "source": "lesson:ch03/hvor-du-begynder"
+        },
+        "start-la": {
+          "question": "Slutter verset før med et lille لا?",
+          "answers": [
+            {
+              "label": "Ja: لا på verset før",
+              "rule": "start",
+              "note": "Begynd ikke her: meningen fortsætter fra verset før."
+            },
+            {
+              "label": "Nej",
+              "next": "start-kasrah"
+            }
+          ],
+          "source": "lesson:ch03/hvor-du-begynder"
+        },
+        "start-kasrah": {
+          "question": "Ender ordet på kasrah eller kasrah-tanween som endelsesvokal?",
+          "answers": [
+            {
+              "label": "Ja: ـِ eller ـٍ",
+              "rule": "start",
+              "note": "Begynd ikke her: ordet hænger sammen med det, der kom før."
+            },
+            {
+              "label": "Nej",
+              "rule": "start",
+              "note": "Et godt sted at begynde."
+            }
+          ],
+          "source": "lesson:ch03/hvor-du-begynder"
+        },
+        "resume-where": {
+          "question": "Hvor holdt du pause?",
+          "answers": [
+            {
+              "label": "Ved slutningen af et vers ۝",
+              "rule": "resume",
+              "note": "Begynd ved næste vers: det går altid, også efter لا."
+            },
+            {
+              "label": "Ved et stoptegn (ـۘ ـۗ ـۚ ـۖ ...)",
+              "rule": "resume",
+              "note": "Læs videre lige efter tegnet."
+            },
+            {
+              "label": "Et andet sted: intet tegn, intet versslut",
+              "next": "resume-kasrah"
+            }
+          ],
+          "source": "lesson:ch03/genoptag"
+        },
+        "resume-kasrah": {
+          "question": "Ender det ord, du vil begynde ved, på kasrah (ـِ eller ـٍ)?",
+          "answers": [
+            {
+              "label": "Ja",
+              "rule": "start",
+              "note": "Begynd ikke der: det hænger sammen med det foregående. Gå 2-3 ord tilbage, eller læs uden pause."
+            },
+            {
+              "label": "Nej",
+              "next": "after-qala"
+            }
+          ],
+          "source": "lesson:ch03/genoptag"
+        },
+        "resume-method": {
+          "question": "Forstår du arabisk, og sluttede en sætning, hvor du holdt pause?",
+          "answers": [
+            {
+              "label": "Ja: sætningen sluttede der",
+              "rule": "stop-and-continue",
+              "note": "Fortsæt med det allernæste ord uden at gentage."
+            },
+            {
+              "label": "Nej, eller jeg er ikke sikker",
+              "rule": "stop-and-repeat",
+              "note": "Gå 2-3 ord tilbage. Begynd aldrig lige efter qaaluu (de sagde)."
+            }
+          ],
+          "source": "lesson:ch03/genoptag"
+        },
+        "after-qala": {
+          "question": "Kommer det ord lige efter قَالَ / قَالُوا (han sagde / de sagde)?",
+          "answers": [
+            {
+              "label": "Ja",
+              "rule": "stop-and-repeat",
+              "note": "Begynd ikke der: gå tilbage til قَالَ / قَالُوا, så citatet ikke skilles fra."
+            },
+            {
+              "label": "Nej",
+              "next": "resume-method"
+            }
+          ],
+          "source": "lesson:ch03/genoptag"
+        }
+      },
+      "practice": [
+        {
+          "item": "ch03-s001",
+          "rule": "start"
+        },
+        {
+          "item": "ch03-s002",
+          "rule": "start"
+        },
+        {
+          "item": "ch03-s012",
+          "rule": "start"
+        },
+        {
+          "item": "ch03-s013",
+          "rule": "resume"
+        },
+        {
+          "item": "ch03-s014",
+          "rule": "stop-and-continue"
+        },
+        {
+          "item": "ch03-s004",
+          "rule": "stop-and-repeat"
+        }
+      ]
+    },
+    {
+      "id": "stop-form",
+      "title": "Stop på et ord: hvordan ender det?",
+      "family": "stop-forms",
+      "intro": "Du stopper på et ord. Se på det sidste bogstav for at vide, hvordan det lyder.",
+      "source": "lesson:ch03/stoplyden",
+      "start": "last",
+      "nodes": {
+        "last": {
+          "question": "Hvad er sidste bogstav i det ord, du stopper på?",
+          "answers": [
+            {
+              "label": "ة / ـة (rund taaʔ marbuuṭah, to prikker)",
+              "rule": "ta-marbutah",
+              "note": "Sig h, også med tanween fatḥah (ingen alif)."
+            },
+            {
+              "label": "ى (yaaʔ uden prikker til sidst)",
+              "next": "ya-sign"
+            },
+            {
+              "label": "En alif med et ovalt nul ـا۠",
+              "rule": "oval-zero",
+              "note": "Sig alif, når du stopper (ʔanaa)."
+            },
+            {
+              "label": "En haaʔ med en lille waaw eller yaaʔ efter (ـهُۥ / ـهِۦ)",
+              "next": "small-letter"
+            },
+            {
+              "label": "Et andet bogstav",
+              "next": "vowel"
+            }
+          ],
+          "source": "lesson:ch03/stoplyden"
+        },
+        "small-letter": {
+          "question": "Hvilket lille bogstav står efter haaʔ?",
+          "answers": [
+            {
+              "label": "ـۥ en lille waaw",
+              "rule": "small-waw",
+              "note": "Siges ikke ved stop; haaʔ får sukuun."
+            },
+            {
+              "label": "ـۦ en lille yaaʔ",
+              "rule": "small-ya",
+              "note": "Siges ikke ved stop; haaʔ får sukuun."
+            }
+          ],
+          "source": "lesson:ch03/stoplyden"
+        },
+        "vowel": {
+          "question": "Hvad står der på sidste bogstav? (Ved ـًا: se på tanween før alif.)",
+          "answers": [
+            {
+              "label": "Tanween fatḥah: ـًا, eller ءً uden skrevet alif",
+              "rule": "stop-tanwin-fath",
+              "note": "Drop n-lyden, og sig en lang aa (qaraaraa, binaaʔaa)."
+            },
+            {
+              "label": "Fatḥah, ḍammah, kasrah eller tanween ḍammah / kasrah",
+              "rule": "stop-sukun",
+              "note": "Drop den: sidste bogstav får sukuun. ت forbliver t og ـه forbliver h."
+            },
+            {
+              "label": "Allerede en sukuun",
+              "rule": "stop-sukun",
+              "note": "Intet ændres."
+            },
+            {
+              "label": "Et forlængelsesbogstav uden egen vokal (alif, waaw eller yaaʔ som i قَالُوا۟)",
+              "rule": "madd-natural",
+              "note": "Intet at droppe: sig den lange vokal på 2 slag."
+            }
+          ],
+          "source": "lesson:ch03/stoplyden"
+        },
+        "ya-sign": {
+          "question": "Hvad står der ved den sidste ى?",
+          "answers": [
+            {
+              "label": "Tanween fatḥah på bogstavet før (fx هُدًى)",
+              "rule": "stop-tanwin-fath",
+              "note": "Læser du videre, udtales tanween sammen med næste bogstav, og ى er stum. Ved stop: lang aa (hudaa)."
+            },
+            {
+              "label": "En lille stående alif (dolk-alif) over (ىٰ)",
+              "rule": "alif-maqsurah-dagger",
+              "note": "Sig aa."
+            },
+            {
+              "label": "En vokal, shaddah eller tanween på ى",
+              "rule": "ya-with-haraka",
+              "note": "En almindelig yaaʔ: den udtales."
+            },
+            {
+              "label": "Et madd-tegn ـٓ på ى",
+              "rule": "madd-disconnected",
+              "note": "Læser du videre, forlænges den som tegnet siger; ved stop kun 2 slag."
+            },
+            {
+              "label": "Intet tegn",
+              "rule": "bare-final-ya",
+              "note": "Se på bogstavet før: fatḥah giver aa (alif maqṣuurah), kasrah giver ii (yaaʔ)."
+            }
+          ],
+          "source": "lesson:ch03/stoplyden"
+        }
+      },
+      "practice": [
+        {
+          "item": "ch03-s006",
+          "rule": "stop-sukun"
+        },
+        {
+          "item": "ch03-s007",
+          "rule": "stop-sukun"
+        },
+        {
+          "item": "ch03-s008",
+          "rule": "stop-sukun"
+        },
+        {
+          "item": "ch03-s009",
+          "rule": "stop-sukun"
+        },
+        {
+          "item": "ch03-s016",
+          "rule": "stop-sukun"
+        },
+        {
+          "item": "ch03-s010",
+          "rule": "stop-tanwin-fath"
+        },
+        {
+          "item": "ch03-s017",
+          "rule": "stop-tanwin-fath"
+        },
+        {
+          "item": "ch03-s018",
+          "rule": "ta-marbutah"
+        },
+        {
+          "item": "ch15-s003",
+          "rule": "ta-marbutah"
+        },
+        {
+          "item": "ch15-s006",
+          "rule": "ta-marbutah"
+        },
+        {
+          "item": "ch15-s008",
+          "rule": "bare-final-ya"
+        },
+        {
+          "item": "ch15-s009",
+          "rule": "bare-final-ya"
+        },
+        {
+          "item": "ch02-s019",
+          "rule": "small-waw"
+        }
+      ]
+    },
+    {
+      "id": "madd-types",
+      "title": "Madd: hvilken slags, og hvor mange slag?",
+      "family": "madd",
+      "intro": "Find en alif, waaw eller yaaʔ (eller et lille ـٰ ـۥ ـۦ), og svar på spørgsmålene i rækkefølge.",
+      "source": "lesson:ch05/saadan-afgoer-du",
+      "start": "small-at-end",
+      "nodes": {
+        "small-at-end": {
+          "question": "Er det en lille waaw ـۥ eller lille yaaʔ ـۦ skrevet helt sidst i et ord?",
+          "source": "lesson:ch05/lille-waaw-og-yaa",
+          "answers": [
+            {
+              "label": "Ja, den slutter ordet (لَهُۥ، رَبُّهُۥٓ)",
+              "next": "small-sign"
+            },
+            {
+              "label": "Nej: en stor ا و ى, en lille alif ـٰ eller et lille tegn inde i ordet (إِبْرَٰهِـۧمَ)",
+              "next": "own-vowel"
+            }
+          ]
+        },
+        "small-sign": {
+          "question": "Har det lille tegn også madd-tegnet ـٓ (ـۥٓ ـۦٓ)?",
+          "source": "lesson:ch05/lille-waaw-og-yaa",
+          "answers": [
+            {
+              "label": "Ja, ـٓ på: næste ord begynder med hamzah (رَبُّهُۥٓ أَسْلِمْ)",
+              "next": "small-hamzah-stop"
+            },
+            {
+              "label": "Intet madd-tegn (لَهُۥ رَبُّهُۥٓ)",
+              "next": "small-plain-stop"
+            }
+          ]
+        },
+        "small-hamzah-stop": {
+          "question": "Stopper du på dette ord?",
+          "source": "lesson:ch05/lille-waaw-og-yaa",
+          "answers": [
+            {
+              "label": "Nej, jeg læser videre til næste ord",
+              "rule": "madd-symbol-hamzah",
+              "note": "2 eller 4 slag."
+            },
+            {
+              "label": "Ja, jeg stopper på det",
+              "rule": "madd-symbol-hamzah",
+              "note": "Ved stop siges det lille tegn ikke, ingen madd."
+            }
+          ]
+        },
+        "small-plain-stop": {
+          "question": "Stopper du på dette ord?",
+          "source": "lesson:ch05/lille-waaw-og-yaa",
+          "answers": [
+            {
+              "label": "Nej, jeg læser videre til næste ord",
+              "rule": "madd-symbol-between",
+              "note": "2 slag."
+            },
+            {
+              "label": "Ja, jeg stopper på det",
+              "rule": "madd-symbol-between",
+              "note": "Ved stop siges det lille tegn ikke, ingen madd."
+            }
+          ]
+        },
+        "own-vowel": {
+          "question": "Har bogstavet selv en vokal (ـَ ـُ ـِ) eller en shaddah (ـّ)?",
+          "source": "lesson:ch05/saadan-afgoer-du",
+          "answers": [
+            {
+              "label": "Ingen vokal og ingen shaddah på det",
+              "next": "vowel-before"
+            },
+            {
+              "label": "En fatḥah på en sidste waaw efter ḍammah eller en sidste yaaʔ efter kasrah (هُوَ، مَعِىَ، لِيَجْزِىَ)",
+              "next": "final-stop"
+            },
+            {
+              "label": "En anden vokal eller shaddah på det: en vokal på et bogstav inde i ordet, en ḍammah eller kasrah, eller en shaddah (فَعَمِيَتْ، قُوَّةٍ)",
+              "rule": "not-madd-letter",
+              "note": "En medlyd med sin egen vokal: ingen madd."
+            },
+            {
+              "label": "Det har den lille ring ۟ (قَالُوا۟، أُو۟لَٰٓئِكَ): et stumt bogstav, som ikke siges",
+              "rule": "silent-letter",
+              "note": "Stumt bogstav: ingen madd; se i stedet på waaw før det."
+            }
+          ]
+        },
+        "final-stop": {
+          "question": "Stopper du på dette ord?",
+          "source": "lesson:ch05/naar-du-stopper",
+          "answers": [
+            {
+              "label": "Ja: fatḥah bliver til sukuun (huu, maʿii)",
+              "rule": "madd-natural",
+              "note": "2 slag, kun fordi du stopper."
+            },
+            {
+              "label": "Nej, jeg læser videre (huwa, maʿiya)",
+              "rule": "not-madd-letter"
+            }
+          ]
+        },
+        "vowel-before": {
+          "question": "Hvilken vokal står på bogstavet før det?",
+          "source": "lesson:ch05/saadan-afgoer-du",
+          "answers": [
+            {
+              "label": "Den passende vokal: ـَا ـُو ـِى (altid ved alif og de små tegn)",
+              "next": "after"
+            },
+            {
+              "label": "En fatḥah før وْ eller يْ (ـَوْ ـَيْ)",
+              "next": "lin-stop"
+            }
+          ]
+        },
+        "lin-stop": {
+          "question": "Det er et liin-bogstav. Stopper du på dette ord?",
+          "source": "lesson:ch05/naar-du-stopper",
+          "answers": [
+            {
+              "label": "Nej, jeg læser videre",
+              "rule": "lin-no-madd"
+            },
+            {
+              "label": "Ja, jeg stopper på det",
+              "next": "lin-position"
+            }
+          ]
+        },
+        "lin-position": {
+          "question": "Står liin-bogstavet næstsidst (kun ét bogstav efter det)?",
+          "source": "lesson:ch05/naar-du-stopper",
+          "answers": [
+            {
+              "label": "Ja (قُرَيْشٍ، خَيْرٍ)",
+              "rule": "madd-lin",
+              "note": "2, 4 eller 6 slag."
+            },
+            {
+              "label": "Nej, der følger flere bogstaver (يَوْمًا, læst yawmaa ved stop)",
+              "rule": "lin-no-madd"
+            }
+          ]
+        },
+        "after": {
+          "question": "Det er et madd-bogstav. Hvad kommer lige efter det?",
+          "source": "lesson:ch05/saadan-afgoer-du",
+          "answers": [
+            {
+              "label": "En hamzah (ء أ إ ؤ ئ) i samme skrevne ord",
+              "next": "one-or-two"
+            },
+            {
+              "label": "En hamzah (أ إ ء) først i næste ord, og du læser videre (بِمَآ أُنزِلَ)",
+              "rule": "madd-disconnected",
+              "note": "4 slag, eller 2, hvis du ikke forlænger; hold dit valg."
+            },
+            {
+              "label": "En sukuun ـْ eller en shaddah ـّ i samme ord (ٱلضَّآلِّينَ)",
+              "rule": "madd-lazim",
+              "note": "6 slag."
+            },
+            {
+              "label": "Kun det sidste bogstav i ordet, og du stopper på det (ٱلْعَٰلَمِينَ)",
+              "rule": "madd-temporary",
+              "note": "2, 4 eller 6 slag; hold dit valg."
+            },
+            {
+              "label": "Næste ord begynder med hamzat al-waṣl ٱ, og du læser videre (ذُو ٱلْفَضْلِ)",
+              "rule": "sakinain-drop-madd",
+              "note": "Madd-bogstavet falder væk (kapitel 13)."
+            },
+            {
+              "label": "Noget andet: et bogstav med vokal; eller madd-bogstavet er det sidste, og du stopper på det (بِمَآ)",
+              "rule": "madd-natural",
+              "note": "2 slag. En hamzah før madd-bogstavet (ءَامَنُكُمْ) tæller ikke."
+            }
+          ]
+        },
+        "one-or-two": {
+          "question": "Er ordet يَٰٓ eller هَٰٓ skrevet sammen med et ord, der begynder med hamzah (يَٰٓأَيُّهَا، يَٰٓأَهْلَ، يَٰٓـَٔادَمُ، يَٰٓأَبَتِ، هَٰٓأَنتُمْ, den første madd i هَٰٓؤُلَآءِ)?",
+          "source": "lesson:ch05/hamzah-naeste-ord",
+          "answers": [
+            {
+              "label": "Ja: yaa eller haa sat sammen med et ord, der begynder med hamzah",
+              "rule": "madd-disconnected",
+              "note": "To ord skrevet som ét: 4 slag (kan vælges)."
+            },
+            {
+              "label": "Nej, det er ét rigtigt ord (عِشَآءً، إِسْرَٰٓءِيلَ)",
+              "rule": "madd-connected",
+              "note": "5 slag, altid."
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch04-s008",
+          "rule": "madd-natural"
+        },
+        {
+          "item": "ch04-s017",
+          "rule": "madd-natural"
+        },
+        {
+          "item": "ch04-s016",
+          "rule": "not-madd-letter"
+        },
+        {
+          "item": "ch04-s012",
+          "rule": "not-madd-letter"
+        },
+        {
+          "item": "ch04-s009",
+          "rule": "lin-no-madd"
+        },
+        {
+          "item": "ch05-s018",
+          "rule": "lin-no-madd"
+        },
+        {
+          "item": "ch05-s010",
+          "rule": "madd-lin"
+        },
+        {
+          "item": "ch05-s002",
+          "rule": "madd-connected"
+        },
+        {
+          "item": "ch05-s001",
+          "rule": "madd-disconnected"
+        },
+        {
+          "item": "ch05-s013",
+          "rule": "madd-disconnected"
+        },
+        {
+          "item": "ch05-s004",
+          "rule": "madd-lazim"
+        },
+        {
+          "item": "ch05-s007",
+          "rule": "madd-temporary"
+        },
+        {
+          "item": "ch05-s008",
+          "rule": "madd-symbol-between"
+        },
+        {
+          "item": "ch05-s009",
+          "rule": "madd-symbol-hamzah"
+        },
+        {
+          "item": "ch05-s019",
+          "rule": "madd-natural"
+        }
+      ]
+    },
+    {
+      "id": "hamzah-start",
+      "title": "Hamzah: sig den, spring den over, eller hvilken startvokal?",
+      "family": "hamzah",
+      "intro": "Se på hamzah først i ordet (eller hvor som helst i ordet, hvis det er hamzat al-qaṭʿ), og afgør så, om du starter på ordet eller læser videre.",
+      "source": "lesson:ch06/saadan-afgoer-du",
+      "start": "which-hamzah",
+      "nodes": {
+        "which-hamzah": {
+          "question": "Hvordan er hamzah skrevet?",
+          "source": "lesson:ch06/saadan-afgoer-du",
+          "answers": [
+            {
+              "label": "Et hamzah-tegn med egen vokal eller sukuun: ء أ إ ؤ ئ",
+              "rule": "hamzat-qat",
+              "note": "Siges altid, både ved start og videre læsning."
+            },
+            {
+              "label": "ٱ: en alif med et lille ص og ingen vokal",
+              "next": "start-or-on"
+            }
+          ]
+        },
+        "start-or-on": {
+          "question": "Er ٱ den første lyd, du siger: starter du læsningen på ordet, uden en forstavelse (وَ، فَ، بِ، لِ، كَ) foran ٱ?",
+          "source": "lesson:ch06/hamzat-al-wasl",
+          "answers": [
+            {
+              "label": "Nej: jeg læser videre fra ordet før, eller en forstavelse sidder på ordet (وَٱذْكُرُوا۟، بِٱلْمَعْرُوفِ)",
+              "rule": "hamzat-wasl",
+              "note": "Falder væk: bind det foran direkte til næste bogstav (وَٱلشَّمْسِ læses wa-sh-shamsi)."
+            },
+            {
+              "label": "Ja: jeg starter her, og der er intet foran ٱ",
+              "next": "word-kind"
+            }
+          ]
+        },
+        "word-kind": {
+          "question": "Hvilken slags ord er det?",
+          "source": "lesson:ch06/start-paa-navneord",
+          "answers": [
+            {
+              "label": "Det begynder med kendeordet ٱلْ (ٱلْ med sukuun, eller ل før en shaddah: ٱلْبَيْتَ، ٱلَّذِى، ٱللَّه)",
+              "rule": "wasl-start-fathah"
+            },
+            {
+              "label": "Et af de fire navneord ism, ibn, imraʔah, ithnaan (ٱسْم، ٱبْن، ٱمْرَأَة، ٱثْنَان)",
+              "rule": "wasl-start-kasrah"
+            },
+            {
+              "label": "Et verbalnavneord, som ٱسْتِغْفَار، ٱسْتِكْبَار",
+              "rule": "wasl-start-kasrah"
+            },
+            {
+              "label": "Et udsagnsord",
+              "next": "third-letter"
+            }
+          ]
+        },
+        "third-letter": {
+          "question": "Tæl ٱ som bogstav 1. Hvilken vokal står på bogstav 3?",
+          "source": "lesson:ch06/start-paa-udsagnsord",
+          "answers": [
+            {
+              "label": "Fatḥah ـَ eller kasrah ـِ",
+              "rule": "wasl-start-kasrah"
+            },
+            {
+              "label": "Ḍammah ـُ",
+              "next": "exception"
+            }
+          ]
+        },
+        "exception": {
+          "question": "Er udsagnsordet en af de fem undtagelser ٱبْنُوا۟، ٱقْضُوٓا۟، ٱمْشُوا۟، ٱئْتُونِى، ٱئْتُوا۟?",
+          "source": "lesson:ch06/undtagelser",
+          "answers": [
+            {
+              "label": "Ja, en af de fem",
+              "rule": "wasl-start-kasrah",
+              "note": "Undtagelse: kasrah, selv om bogstav 3 har ḍammah."
+            },
+            {
+              "label": "Nej",
+              "rule": "wasl-start-dammah"
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch06-s001",
+          "rule": "hamzat-qat"
+        },
+        {
+          "item": "ch06-s002",
+          "rule": "hamzat-qat"
+        },
+        {
+          "item": "ch06-s003",
+          "rule": "hamzat-qat"
+        },
+        {
+          "item": "ch06-s018",
+          "rule": "hamzat-qat"
+        },
+        {
+          "item": "ch06-s017",
+          "rule": "hamzat-wasl"
+        },
+        {
+          "item": "ch06-s007",
+          "rule": "wasl-start-fathah"
+        },
+        {
+          "item": "ch06-s008",
+          "rule": "wasl-start-kasrah"
+        },
+        {
+          "item": "ch06-s009",
+          "rule": "wasl-start-kasrah"
+        },
+        {
+          "item": "ch06-s013",
+          "rule": "wasl-start-kasrah"
+        },
+        {
+          "item": "ch06-s006",
+          "rule": "wasl-start-kasrah"
+        },
+        {
+          "item": "ch06-s012",
+          "rule": "wasl-start-kasrah"
+        },
+        {
+          "item": "ch06-s010",
+          "rule": "wasl-start-dammah"
+        },
+        {
+          "item": "ch06-s011",
+          "rule": "wasl-start-dammah"
+        },
+        {
+          "item": "ch06-s014",
+          "rule": "wasl-start-kasrah"
+        },
+        {
+          "item": "ch06-s016",
+          "rule": "wasl-start-kasrah"
+        }
+      ]
+    },
+    {
+      "id": "lam-sakinah",
+      "title": "Laam i ٱلْ: måne eller sol? Og laam i ٱللَّه",
+      "family": "lam-sakinah",
+      "intro": "Find artiklens laam (ٱلْ, også efter fx وَ eller بِ) eller Allahs navn ٱللَّه. Andre laam uden vokal (قُلْ، جَعَلْنَا) er normalt en let l uden særlig regel.",
+      "source": "lesson:ch07/saadan-afgoer-du",
+      "start": "honored-word",
+      "nodes": {
+        "honored-word": {
+          "question": "Er ordet Allahs navn ٱللَّه (også لِلَّهِ)?",
+          "source": "lesson:ch07/allahs-navn",
+          "answers": [
+            {
+              "label": "Nej: et andet ord med ٱلْ",
+              "next": "letter-after"
+            },
+            {
+              "label": "Ja: ٱللَّه",
+              "next": "start-at-allah"
+            }
+          ]
+        },
+        "letter-after": {
+          "question": "Hvilket bogstav kommer lige efter laam?",
+          "source": "lesson:ch07/maanelaam",
+          "answers": [
+            {
+              "label": "Et månebogstav, fra إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ: أ ب غ ح ج ك و خ ف ع ق ي م ه",
+              "rule": "lam-qamariyyah",
+              "note": "Tjek: sukuun på laam, ingen shaddah på næste bogstav."
+            },
+            {
+              "label": "Et andet bogstav (et solbogstav): ت ث د ذ ر ز س ش ص ض ط ظ ل ن",
+              "rule": "lam-shamsiyyah",
+              "note": "Tjek: laam uden tegn, shaddah på næste bogstav. Også ٱلَّذِى, ٱلَّتِى, ٱلَّذِينَ, ٱلَّٰٓـِٔى."
+            }
+          ]
+        },
+        "start-at-allah": {
+          "question": "Begynder du din læsning ved selve ٱللَّه, så ٱ siges?",
+          "source": "lesson:ch07/allahs-navn",
+          "answers": [
+            {
+              "label": "Ja: jeg begynder ved ٱللَّه",
+              "rule": "lam-allah-heavy",
+              "note": "Hamzat al-waṣl får fatḥah, så laam er tungt."
+            },
+            {
+              "label": "Nej: jeg læser videre, eller der står fx لِ foran",
+              "next": "vowel-before"
+            }
+          ]
+        },
+        "vowel-before": {
+          "question": "Hvilken vokal siger du lige før laam?",
+          "source": "lesson:ch07/allahs-navn",
+          "answers": [
+            {
+              "label": "Fatḥah ـَ eller ḍammah ـُ",
+              "rule": "lam-allah-heavy"
+            },
+            {
+              "label": "Kasrah ـِ (også لِ i لِّلَّهِ)",
+              "rule": "lam-allah-light"
+            },
+            {
+              "label": "Tanween ـً ـٌ ـٍ, som du beholder, fordi du læser videre",
+              "rule": "lam-allah-light"
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch07-s001",
+          "rule": "lam-qamariyyah"
+        },
+        {
+          "item": "ch07-s002",
+          "rule": "lam-qamariyyah"
+        },
+        {
+          "item": "ch07-s016",
+          "rule": "lam-qamariyyah"
+        },
+        {
+          "item": "ch07-s004",
+          "rule": "lam-shamsiyyah"
+        },
+        {
+          "item": "ch07-s005",
+          "rule": "lam-shamsiyyah"
+        },
+        {
+          "item": "ch07-s007",
+          "rule": "lam-shamsiyyah"
+        },
+        {
+          "item": "ch07-s017",
+          "rule": "lam-shamsiyyah"
+        },
+        {
+          "item": "ch07-s018",
+          "rule": "lam-shamsiyyah"
+        },
+        {
+          "item": "ch07-s008",
+          "rule": "lam-allah-heavy"
+        },
+        {
+          "item": "ch07-s009",
+          "rule": "lam-allah-heavy"
+        },
+        {
+          "item": "ch07-s013",
+          "rule": "lam-allah-heavy"
+        },
+        {
+          "item": "ch07-s011",
+          "rule": "lam-allah-light"
+        },
+        {
+          "item": "ch07-s012",
+          "rule": "lam-allah-light"
+        },
+        {
+          "item": "ch07-s014",
+          "rule": "lam-allah-light"
+        },
+        {
+          "item": "ch07-s015",
+          "rule": "lam-allah-light"
+        }
+      ]
+    },
+    {
+      "id": "nun-sakinah",
+      "title": "Nuun saakinah eller tanween: hvilken regel?",
+      "family": "nun-sakinah",
+      "intro": "Find et nuun uden vokal (نْ, et ن uden tegn, et nuun med en lille meem) eller en tanween, og læs videre til næste bogstav uden at stoppe.",
+      "source": "lesson:ch08/saadan-afgoer-du",
+      "start": "nun-sign",
+      "nodes": {
+        "nun-sign": {
+          "question": "Hvad står der på nuun?",
+          "source": "lesson:ch08/nuun-og-tanween",
+          "answers": [
+            {
+              "label": "Sukuun (نْ), intet tegn (ن), en lille meem (نۢ), eller det er en tanween",
+              "next": "next-letter"
+            },
+            {
+              "label": "Shaddah (نّ)",
+              "rule": "idgham-ghunnah",
+              "note": "نّ = nuun saakinah + nuun: ghunnah 2 slag, også når du stopper."
+            }
+          ]
+        },
+        "next-letter": {
+          "question": "Hvilket bogstav kommer lige efter (i samme ord eller det næste)?",
+          "source": "lesson:ch08/saadan-afgoer-du",
+          "answers": [
+            {
+              "label": "Et halsbogstav: ء ه ع ح غ خ",
+              "rule": "izhar"
+            },
+            {
+              "label": "ن eller م",
+              "rule": "idgham-ghunnah"
+            },
+            {
+              "label": "ي eller و",
+              "next": "same-word"
+            },
+            {
+              "label": "ل eller ر",
+              "rule": "idgham-no-ghunnah",
+              "note": "Undtagelse: i مَنْ ۜ رَاقٍ (75:27) står tegnet ۜ: et ganske kort ophold uden at trække vejret, så de to ord ikke smelter sammen."
+            },
+            {
+              "label": "ب",
+              "rule": "iqlab",
+              "note": "Se efter den lille meem. Det sker både inde i ét ord og mellem to ord."
+            },
+            {
+              "label": "Et af de 15 andre: ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك",
+              "rule": "ikhfa",
+              "note": "Tungt bogstav giver tung ghunnah. Før ك og ق: tættere på iẓhaar, uden mellemrum."
+            }
+          ]
+        },
+        "same-word": {
+          "question": "Står ي eller و i samme ord som nuun?",
+          "source": "lesson:ch08/idghaam",
+          "answers": [
+            {
+              "label": "Ja: دُنْيَا، صِنْوَان، قِنْوَان، بُنْيَان",
+              "rule": "izhar",
+              "note": "De fire undtagelsesord. Nuun har sukuun (نْ)."
+            },
+            {
+              "label": "Nej: det begynder det næste ord",
+              "rule": "idgham-ghunnah"
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch08-s001",
+          "rule": "izhar"
+        },
+        {
+          "item": "ch08-s002",
+          "rule": "izhar"
+        },
+        {
+          "item": "ch08-s004",
+          "rule": "idgham-ghunnah"
+        },
+        {
+          "item": "ch08-s005",
+          "rule": "idgham-ghunnah"
+        },
+        {
+          "item": "ch08-s006",
+          "rule": "idgham-ghunnah"
+        },
+        {
+          "item": "ch08-s007",
+          "rule": "idgham-no-ghunnah"
+        },
+        {
+          "item": "ch08-s008",
+          "rule": "idgham-no-ghunnah"
+        },
+        {
+          "item": "ch08-s009",
+          "rule": "iqlab"
+        },
+        {
+          "item": "ch08-s011",
+          "rule": "ikhfa"
+        },
+        {
+          "item": "ch08-s013",
+          "rule": "idgham-ghunnah"
+        },
+        {
+          "item": "ch08-s014",
+          "rule": "izhar"
+        },
+        {
+          "item": "ch08-s016",
+          "rule": "idgham-ghunnah"
+        },
+        {
+          "item": "ch08-s017",
+          "rule": "izhar"
+        },
+        {
+          "item": "ch08-s018",
+          "rule": "iqlab"
+        },
+        {
+          "item": "ch08-s019",
+          "rule": "ikhfa"
+        }
+      ]
+    },
+    {
+      "id": "mim-sakinah",
+      "title": "Meem saakinah: hvilken regel?",
+      "family": "mim-sakinah",
+      "intro": "Find et meem uden vokal (مْ eller et م uden tegn) eller et meem med shaddah (مّ), og læs videre til næste bogstav uden at stoppe.",
+      "source": "lesson:ch09/saadan-afgoer-du",
+      "start": "mim-sign",
+      "nodes": {
+        "mim-sign": {
+          "question": "Hvad står der på meem?",
+          "source": "lesson:ch09/meem-uden-vokal",
+          "answers": [
+            {
+              "label": "Sukuun (مْ) eller intet tegn (م)",
+              "next": "next-letter"
+            },
+            {
+              "label": "Shaddah (مّ)",
+              "rule": "idgham-shafawi",
+              "note": "مّ = meem saakinah + meem: dobbelt meem, ghunnah 2 slag, også når du stopper."
+            }
+          ]
+        },
+        "next-letter": {
+          "question": "Hvilket bogstav kommer lige efter meem saakinah?",
+          "source": "lesson:ch09/saadan-afgoer-du",
+          "answers": [
+            {
+              "label": "ب",
+              "rule": "ikhfa-shafawi",
+              "note": "Altid over to ord; meem står uden tegn."
+            },
+            {
+              "label": "م",
+              "rule": "idgham-shafawi",
+              "note": "Det næste meem har shaddah."
+            },
+            {
+              "label": "Et hvilket som helst andet bogstav",
+              "rule": "izhar-shafawi",
+              "note": "Teksten viser sukuun (مْ). Det gælder også før و og ف."
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch09-s001",
+          "rule": "ikhfa-shafawi"
+        },
+        {
+          "item": "ch09-s002",
+          "rule": "ikhfa-shafawi"
+        },
+        {
+          "item": "ch09-s009",
+          "rule": "ikhfa-shafawi"
+        },
+        {
+          "item": "ch09-s011",
+          "rule": "ikhfa-shafawi"
+        },
+        {
+          "item": "ch09-s004",
+          "rule": "idgham-shafawi"
+        },
+        {
+          "item": "ch09-s005",
+          "rule": "idgham-shafawi"
+        },
+        {
+          "item": "ch09-s012",
+          "rule": "idgham-shafawi"
+        },
+        {
+          "item": "ch09-s013",
+          "rule": "idgham-shafawi"
+        },
+        {
+          "item": "ch09-s007",
+          "rule": "izhar-shafawi"
+        },
+        {
+          "item": "ch09-s008",
+          "rule": "izhar-shafawi"
+        },
+        {
+          "item": "ch09-s010",
+          "rule": "izhar-shafawi"
+        },
+        {
+          "item": "ch09-s015",
+          "rule": "izhar-shafawi"
+        },
+        {
+          "item": "ch09-s016",
+          "rule": "izhar-shafawi"
+        },
+        {
+          "item": "ch09-s017",
+          "rule": "izhar-shafawi"
+        },
+        {
+          "item": "ch09-s018",
+          "rule": "izhar-shafawi"
+        }
+      ]
+    },
+    {
+      "id": "qalqalah",
+      "title": "Qalqalah: stor, lille eller ingen?",
+      "family": "qalqalah",
+      "intro": "Se på ét bogstav i ordet. Tjek først bogstavet, så tegnet på det, og så hvor det står, og om du stopper.",
+      "source": "lesson:ch10/saadan-afgoer-du",
+      "start": "letter",
+      "nodes": {
+        "letter": {
+          "question": "Hvilket bogstav er det?",
+          "source": "lesson:ch10/de-fem-bogstaver",
+          "answers": [
+            {
+              "label": "ق ط ب ج د (et qalqalah-bogstav, قُطْبُ جَدّ)",
+              "next": "sign"
+            },
+            {
+              "label": "Et andet bogstav (fx عْ كْ تْ)",
+              "rule": "qalqalah-none",
+              "note": "Et smæld på et bogstav uden for ق ط ب ج د er en fejl, også med sukuun."
+            }
+          ]
+        },
+        "sign": {
+          "question": "Hvad står der på bogstavet?",
+          "source": "lesson:ch10/to-slags-sukuun",
+          "answers": [
+            {
+              "label": "Tegnet sukuun ـْ (oprindelig sukuun)",
+              "next": "position"
+            },
+            {
+              "label": "En vokal (ـَ ـُ ـِ, tanween eller shaddah med vokal), og det er ordets sidste bogstav",
+              "next": "stop-vowelled"
+            },
+            {
+              "label": "En vokal, og det er ikke ordets sidste bogstav",
+              "rule": "qalqalah-none",
+              "note": "Et qalqalah-bogstav med vokal får ingen qalqalah (لَخَٰطِـِٔينَ, أَبُوهُمْ)."
+            },
+            {
+              "label": "Intet tegn: bogstavet smelter ind i det næste (قَد تَّبَيَّنَ, ٱرْكَب مَّعَنَا, بَسَطتَ)",
+              "rule": "qalqalah-none",
+              "note": "Læser du videre, går bogstavet ind i det næste, så der er ingen qalqalah. I بَسَطتَ danner du ط uden smæld og går direkte til ت. Stopper du på ٱرْكَب, udtaler du det sidste bogstav helt."
+            }
+          ]
+        },
+        "position": {
+          "question": "Hvor i ordet står bogstavet?",
+          "source": "lesson:ch10/stor-og-lille",
+          "answers": [
+            {
+              "label": "Inde i ordet",
+              "rule": "qalqalah-minor",
+              "note": "Oprindelig sukuun inde i ordet: altid lille, også hvis du stopper senere i ordet (تَقْوِيمٍ)."
+            },
+            {
+              "label": "Det er ordets sidste bogstav",
+              "next": "stop-original"
+            }
+          ]
+        },
+        "stop-original": {
+          "question": "Stopper du på dette ord?",
+          "source": "lesson:ch10/stor-og-lille",
+          "answers": [
+            {
+              "label": "Ja, jeg stopper her",
+              "rule": "qalqalah-major"
+            },
+            {
+              "label": "Nej, jeg læser videre til næste ord",
+              "rule": "qalqalah-minor",
+              "note": "Sidst i ordet, men bundet sammen med næste ord: lille (لَقَدْ خَلَقْنَا)."
+            }
+          ]
+        },
+        "stop-vowelled": {
+          "question": "Stopper du på dette ord?",
+          "source": "lesson:ch10/to-slags-sukuun",
+          "answers": [
+            {
+              "label": "Ja, og vokalen er ikke det dobbelte a-tegn (ـَ ـُ ـِ ـٌ ـٍ, med eller uden shaddah): stoppet giver en midlertidig sukuun",
+              "rule": "qalqalah-major",
+              "note": "Med eller uden shaddah: بِٱلْحَقِّ, ٱلْوَدُودُ."
+            },
+            {
+              "label": "Ja, men ordet ender på det dobbelte a-tegn ـًا (læses aa ved stop)",
+              "rule": "qalqalah-none",
+              "note": "Bogstavet beholder sin fatḥah: حِسَابًا har ingen qalqalah."
+            },
+            {
+              "label": "Nej, jeg læser videre",
+              "rule": "qalqalah-none",
+              "note": "Intet stop, ingen midlertidig sukuun og ingen qalqalah af nogen grad."
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch10-s005",
+          "rule": "qalqalah-major"
+        },
+        {
+          "item": "ch10-s006",
+          "rule": "qalqalah-major"
+        },
+        {
+          "item": "ch10-s007",
+          "rule": "qalqalah-major"
+        },
+        {
+          "item": "ch10-s008",
+          "rule": "qalqalah-minor"
+        },
+        {
+          "item": "ch10-s009",
+          "rule": "qalqalah-minor"
+        },
+        {
+          "item": "ch10-s010",
+          "rule": "qalqalah-minor"
+        },
+        {
+          "item": "ch10-s012",
+          "rule": "qalqalah-minor"
+        },
+        {
+          "item": "ch10-s013",
+          "rule": "qalqalah-none"
+        },
+        {
+          "item": "ch10-s014",
+          "rule": "qalqalah-none"
+        },
+        {
+          "item": "ch10-s015",
+          "rule": "qalqalah-none"
+        },
+        {
+          "item": "ch10-s016",
+          "rule": "qalqalah-none"
+        },
+        {
+          "item": "ch10-s017",
+          "rule": "qalqalah-none"
+        },
+        {
+          "item": "ch10-s018",
+          "rule": "qalqalah-none"
+        }
+      ]
+    },
+    {
+      "id": "assimilation",
+      "title": "Idghaam: hvilken slags, eller ingen?",
+      "family": "assimilation",
+      "intro": "Se på det første af to bogstaver, der mødes (spørgsmålet siger hvilket). Ved nuun, tanween og meem uden vokal før et andet bogstav bruger du træerne for nuun og meem (kapitel 8 og 9).",
+      "source": "lesson:ch11/saadan-afgoer-du",
+      "start": "first-sign",
+      "nodes": {
+        "first-sign": {
+          "question": "Hvad står der på det første bogstav?",
+          "source": "lesson:ch11/med-eller-uden-tegn",
+          "answers": [
+            {
+              "label": "En vokal (eller shaddah med vokal)",
+              "rule": "assimilation-none",
+              "note": "Kun et saakin bogstav kan smelte sammen (بِبَعْضٍ)."
+            },
+            {
+              "label": "Et sukuun-tegn ْ",
+              "rule": "assimilation-none",
+              "note": "Sukuun-tegnet viser iẓhaar: sig bogstavet helt ud."
+            },
+            {
+              "label": "Intet tegn, men det er en lang vokal (ا, و efter ḍammah, ى efter kasrah)",
+              "rule": "assimilation-none",
+              "note": "De lange vokaler siges helt ud (فِى يُوسُفَ)."
+            },
+            {
+              "label": "Intet tegn overhovedet",
+              "next": "stop"
+            }
+          ]
+        },
+        "stop": {
+          "question": "Står det næste bogstav i det næste ord, og stopper du her?",
+          "source": "lesson:ch11/ingen-idghaam",
+          "answers": [
+            {
+              "label": "Ja, jeg stopper på dette ord",
+              "rule": "assimilation-none",
+              "note": "Sig dets sidste bogstav helt ud (ٱرْكَب, يَلْهَث)."
+            },
+            {
+              "label": "Nej: samme ord, eller jeg læser videre",
+              "next": "which"
+            }
+          ]
+        },
+        "which": {
+          "question": "Hvilket bogstav er det, og hvilket kommer efter?",
+          "source": "lesson:ch11/saadan-afgoer-du",
+          "answers": [
+            {
+              "label": "ل i artiklen ٱلْ før et solbogstav med shaddah",
+              "rule": "lam-shamsiyyah"
+            },
+            {
+              "label": "Det samme bogstav igen, med shaddah (فِّ efter ف, دَّ efter د)",
+              "rule": "assimilation-identical",
+              "note": "Nuun og meem uden tegn før نّ eller مّ er også idghaam efter kapitel 8 og 9."
+            },
+            {
+              "label": "ط og derefter ت",
+              "rule": "assimilation-similar-partial",
+              "note": "ت har ingen shaddah."
+            },
+            {
+              "label": "Et af de otte beslægtede par: ت før ط, ذ før ظ, ب før م, ق før ك, د før ت, ت før د, ل før ر, ث før ذ",
+              "rule": "assimilation-similar-full",
+              "note": "Laam i بَل og قُل er ikke artiklen."
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch11-s001",
+          "rule": "lam-shamsiyyah"
+        },
+        {
+          "item": "ch11-s003",
+          "rule": "assimilation-identical"
+        },
+        {
+          "item": "ch11-s005",
+          "rule": "assimilation-identical"
+        },
+        {
+          "item": "ch11-s013",
+          "rule": "assimilation-identical"
+        },
+        {
+          "item": "ch11-s006",
+          "rule": "assimilation-similar-full"
+        },
+        {
+          "item": "ch11-s007",
+          "rule": "assimilation-similar-full"
+        },
+        {
+          "item": "ch11-s008",
+          "rule": "assimilation-similar-full"
+        },
+        {
+          "item": "ch11-s009",
+          "rule": "assimilation-similar-full"
+        },
+        {
+          "item": "ch11-s018",
+          "rule": "assimilation-similar-full"
+        },
+        {
+          "item": "ch11-s012",
+          "rule": "assimilation-similar-partial"
+        },
+        {
+          "item": "ch11-s019",
+          "rule": "assimilation-similar-partial"
+        },
+        {
+          "item": "ch11-s014",
+          "rule": "assimilation-none"
+        },
+        {
+          "item": "ch11-s015",
+          "rule": "assimilation-none"
+        },
+        {
+          "item": "ch11-s016",
+          "rule": "assimilation-none"
+        },
+        {
+          "item": "ch11-s020",
+          "rule": "assimilation-none"
+        }
+      ]
+    },
+    {
+      "id": "heavy-light",
+      "title": "Tung eller let?",
+      "family": "heavy-light",
+      "intro": "Vælg det bogstav, du vil bedømme (spørgsmålet nævner det), og følg spørgsmålene.",
+      "source": "lesson:ch12/saadan-afgoer-du",
+      "start": "letter",
+      "nodes": {
+        "letter": {
+          "question": "Hvilket bogstav er det?",
+          "source": "lesson:ch12/tung-og-let",
+          "answers": [
+            {
+              "label": "خ ص ض غ ط ق ظ (et af de 7 tunge)",
+              "next": "degree"
+            },
+            {
+              "label": "ر (raaʔ)",
+              "next": "ra-stop"
+            },
+            {
+              "label": "ل i Allahs navn ٱللَّه",
+              "next": "allah-before"
+            },
+            {
+              "label": "ل alle andre steder",
+              "rule": "lam-light"
+            },
+            {
+              "label": "ا (alif, ikke hamzah)",
+              "next": "alif-before"
+            },
+            {
+              "label": "Alle andre bogstaver, også hamzah ء og ح ع ه",
+              "rule": "light-letters"
+            }
+          ]
+        },
+        "degree": {
+          "question": "Hvad følger med det tunge bogstav?",
+          "source": "lesson:ch12/de-syv-tunge",
+          "answers": [
+            {
+              "label": "En kasrah ـِ",
+              "rule": "heavy-letters",
+              "note": "Laveste grad: stadig tungt, tæt på et let bogstav."
+            },
+            {
+              "label": "En alif lige efter (ـَا eller lille alif ـٰ)",
+              "rule": "heavy-letters",
+              "note": "Højeste grad."
+            },
+            {
+              "label": "Noget andet (fatḥah uden alif, ḍammah, sukuun)",
+              "rule": "heavy-letters",
+              "note": "Tungt, mellem de to grader."
+            }
+          ]
+        },
+        "ra-stop": {
+          "question": "Er raaʔ sidste bogstav i ordet, og stopper du på ordet?",
+          "source": "lesson:ch12/raa",
+          "answers": [
+            {
+              "label": "Ja: jeg stopper, så raaʔ får sukuun",
+              "next": "ra-stop-before"
+            },
+            {
+              "label": "Nej: raaʔ står inde i ordet, eller jeg læser videre",
+              "next": "ra-sign"
+            }
+          ]
+        },
+        "ra-sign": {
+          "question": "Hvad står der på raaʔ?",
+          "source": "lesson:ch12/raa",
+          "answers": [
+            {
+              "label": "Kasrah ـِ (eller tanween kasrah), med eller uden shaddah",
+              "rule": "ra-light",
+              "note": "Let tilfælde 1, uanset hvad der står omkring (رِزْقًا)."
+            },
+            {
+              "label": "Fatḥah eller ḍammah ـَ ـُ (eller deres tanween), med eller uden shaddah",
+              "rule": "ra-heavy",
+              "note": "Tungt tilfælde 1 (تَرَكَ; og خَبِيرٌ, når du læser videre)."
+            },
+            {
+              "label": "Sukuun ـْ",
+              "next": "ra-before"
+            }
+          ]
+        },
+        "ra-stop-before": {
+          "question": "Hvad står lige før raaʔ?",
+          "source": "lesson:ch12/raa",
+          "answers": [
+            {
+              "label": "Et yaaʔ uden vokal (ـِي eller ـَيْ)",
+              "rule": "ra-light",
+              "note": "Let tilfælde 4 (خَبِيرٌ, بِخَيْرٍ)."
+            },
+            {
+              "label": "Et andet bogstav med sukuun (også det lange ا eller و, fx ٱلنَّارِ, غَفُورٌ)",
+              "next": "ra-two-before"
+            },
+            {
+              "label": "Et bogstav med vokal",
+              "next": "ra-before"
+            }
+          ]
+        },
+        "ra-two-before": {
+          "question": "Hvilken vokal har bogstavet før dette sukuun-bogstav?",
+          "source": "lesson:ch12/raa",
+          "answers": [
+            {
+              "label": "Kasrah ـِ",
+              "rule": "ra-light",
+              "note": "Let tilfælde 3 (حِجْرٍ, ٱلسِّحْرَ)."
+            },
+            {
+              "label": "Fatḥah eller ḍammah ـَ ـُ",
+              "rule": "ra-heavy",
+              "note": "Tungt tilfælde 5 (وَٱلْفَجْرِ, عَشْرٍ)."
+            }
+          ]
+        },
+        "ra-before": {
+          "question": "Raaʔ har sukuun. Hvad står lige før det?",
+          "source": "lesson:ch12/raa",
+          "answers": [
+            {
+              "label": "Fatḥah eller ḍammah ـَ ـُ",
+              "rule": "ra-heavy",
+              "note": "Tungt tilfælde 2 (مَرْيَمَ, ٱلْقُرْبَىٰ)."
+            },
+            {
+              "label": "Hamzat al-waṣl ٱ (du begynder med dets kasrah), eller en kasrah fra et andet ord",
+              "rule": "ra-heavy",
+              "note": "Tungt tilfælde 4: ikke en oprindelig kasrah i ordet (ٱرْجِعُوٓا۟)."
+            },
+            {
+              "label": "En oprindelig kasrah på et bogstav i samme ord",
+              "next": "ra-after"
+            }
+          ]
+        },
+        "ra-after": {
+          "question": "Står der et tungt bogstav (خ ص ض غ ط ق ظ) lige efter raaʔ i samme ord?",
+          "source": "lesson:ch12/raa",
+          "answers": [
+            {
+              "label": "Ja, et tungt bogstav følger",
+              "rule": "ra-heavy",
+              "note": "Tungt tilfælde 3 (مِرْصَادًا, قِرْطَاسٍ). I فِرْقٍ regnes begge udtaler for rigtige."
+            },
+            {
+              "label": "Nej, intet tungt bogstav lige efter i ordet",
+              "rule": "ra-light",
+              "note": "Let tilfælde 2 (فِرْعَوْنَ, شِرْعَةً)."
+            }
+          ]
+        },
+        "allah-before": {
+          "question": "Hvad står lige før laam i Allahs navn?",
+          "source": "lesson:ch12/alif-og-laam",
+          "answers": [
+            {
+              "label": "En fatḥah eller ḍammah ـَ ـُ",
+              "rule": "lam-allah-heavy"
+            },
+            {
+              "label": "Intet: jeg begynder min læsning ved ٱللَّه",
+              "rule": "lam-allah-heavy",
+              "note": "Du begynder med hamzat al-waṣl med fatḥah."
+            },
+            {
+              "label": "En kasrah ـِ (også en, der sættes til for at binde sammen, قُلِ ٱللَّهُ)",
+              "rule": "lam-allah-light"
+            },
+            {
+              "label": "En tanween, og jeg læser videre (قَوْمًا ٱللَّهُ)",
+              "rule": "lam-allah-light"
+            }
+          ]
+        },
+        "alif-before": {
+          "question": "Hvilket bogstav står lige før alif?",
+          "source": "lesson:ch12/alif-og-laam",
+          "answers": [
+            {
+              "label": "Et af de 7 tunge bogstaver خ ص ض غ ط ق ظ",
+              "rule": "alif-heavy",
+              "note": "Madd på alif eller shaddah før ændrer intet (ٱلضَّآلِّينَ)."
+            },
+            {
+              "label": "Et tungt raaʔ eller det tunge laam i Allahs navn",
+              "rule": "alif-heavy",
+              "note": "Alif kopierer det tunge bogstav før (ٱلْأَبْرَارَ)."
+            },
+            {
+              "label": "Et let bogstav, også hamzah ء",
+              "rule": "alif-light",
+              "note": "ٱلْقُرْءَانُ: hamzah er altid let."
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch12-s001",
+          "rule": "heavy-letters"
+        },
+        {
+          "item": "ch12-s002",
+          "rule": "alif-heavy"
+        },
+        {
+          "item": "ch12-s003",
+          "rule": "alif-light"
+        },
+        {
+          "item": "ch12-s015",
+          "rule": "alif-light"
+        },
+        {
+          "item": "ch12-s004",
+          "rule": "ra-light"
+        },
+        {
+          "item": "ch12-s005",
+          "rule": "ra-light"
+        },
+        {
+          "item": "ch12-s006",
+          "rule": "ra-light"
+        },
+        {
+          "item": "ch12-s007",
+          "rule": "ra-light"
+        },
+        {
+          "item": "ch12-s008",
+          "rule": "ra-heavy"
+        },
+        {
+          "item": "ch12-s010",
+          "rule": "ra-heavy"
+        },
+        {
+          "item": "ch12-s011",
+          "rule": "ra-heavy"
+        },
+        {
+          "item": "ch12-s018",
+          "rule": "ra-heavy"
+        },
+        {
+          "item": "ch12-s012",
+          "rule": "lam-light"
+        },
+        {
+          "item": "ch12-s013",
+          "rule": "lam-allah-heavy"
+        },
+        {
+          "item": "ch12-s020",
+          "rule": "lam-allah-light"
+        }
+      ]
+    },
+    {
+      "id": "two-sakins",
+      "title": "To stille bogstaver mødes: hvad gør du?",
+      "family": "two-sakins",
+      "intro": "Brug den, hvor to stille bogstaver mødes: inde i ét ord, eller hvor det næste ord begynder med hamzat al-waṣl ٱ (der følger et stille bogstav, når hamzah falder væk). Madd-bogstaver er altid stille.",
+      "source": "lesson:ch13/saadan-afgoer-du",
+      "start": "where",
+      "nodes": {
+        "where": {
+          "question": "Mødes de to stille bogstaver inde i ét ord, eller hvor to ord mødes?",
+          "source": "lesson:ch13/to-stille-bogstaver",
+          "answers": [
+            {
+              "label": "Inde i ét ord: et madd-bogstav før shaddah (ٱلضَّآلِّينَ), eller de to sidste bogstaver, når du stopper (وَٱلْعَصْرِ)",
+              "rule": "sakinain-same-word",
+              "note": "Læs, som det står."
+            },
+            {
+              "label": "Hvor to ord mødes: det næste ord begynder med hamzat al-waṣl ٱ",
+              "next": "first-end"
+            }
+          ]
+        },
+        "first-end": {
+          "question": "Se på det sidste bogstav i det første ord. Hvad står der?",
+          "source": "lesson:ch13/hamzat-al-wasl",
+          "answers": [
+            {
+              "label": "En trykt vokal ـَ ـُ ـِ (مَّنِ ٱهْتَدَىٰ, لَكُمُ ٱلْيَوْمَ)",
+              "rule": "sakinain-prevented",
+              "note": "Allerede løst: læs, som det står."
+            },
+            {
+              "label": "Tanween ـٌ ـٍ ـً (نُوحٌ ٱبْنَهُۥ)",
+              "rule": "sakinain-tanwin-kasrah",
+              "note": "Når du læser videre: giv n en kasrah. Stopper du på det første ord, mødes intet."
+            },
+            {
+              "label": "Et madd-bogstav ا و ى uden vokal (وَقَالَا ٱلْحَمْدُ, ذُو ٱلْفَضْلِ). Et stumt alif med en lille ring efter waaw tæller ikke: قَالُوا۟ ٱللَّهُمَّ er qaalul-laahumma.",
+              "next": "madd-stop"
+            }
+          ]
+        },
+        "madd-stop": {
+          "question": "Læser du videre til næste ord, eller stopper du på det første?",
+          "source": "lesson:ch13/madd-falder-vaek",
+          "answers": [
+            {
+              "label": "Jeg læser videre",
+              "rule": "sakinain-drop-madd",
+              "note": "Madd-bogstavet falder væk: ingen madd."
+            },
+            {
+              "label": "Jeg stopper på det første ord",
+              "rule": "madd-natural",
+              "note": "Intet mødes: madd-bogstavet beholder sine 2 slag (wa qaalaa)."
+            }
+          ]
+        }
+      },
+      "practice": [
+        {
+          "item": "ch13-s001",
+          "rule": "sakinain-same-word"
+        },
+        {
+          "item": "ch13-s003",
+          "rule": "sakinain-same-word"
+        },
+        {
+          "item": "ch13-s015",
+          "rule": "sakinain-same-word"
+        },
+        {
+          "item": "ch13-s005",
+          "rule": "sakinain-prevented"
+        },
+        {
+          "item": "ch13-s007",
+          "rule": "sakinain-prevented"
+        },
+        {
+          "item": "ch13-s018",
+          "rule": "sakinain-prevented"
+        },
+        {
+          "item": "ch13-s008",
+          "rule": "sakinain-tanwin-kasrah"
+        },
+        {
+          "item": "ch13-s011",
+          "rule": "sakinain-tanwin-kasrah"
+        },
+        {
+          "item": "ch13-s020",
+          "rule": "sakinain-tanwin-kasrah"
+        },
+        {
+          "item": "ch13-s012",
+          "rule": "sakinain-drop-madd"
+        },
+        {
+          "item": "ch13-s013",
+          "rule": "sakinain-drop-madd"
+        },
+        {
+          "item": "ch13-s016",
+          "rule": "sakinain-drop-madd"
+        },
+        {
+          "item": "ch13-s017",
+          "rule": "madd-natural"
+        }
+      ]
+    },
+    {
+      "id": "final-ya",
+      "title": "Et ord ender på ى: hvordan læser jeg det?",
+      "family": "comparisons",
+      "intro": "Et ord ender på ى. Se først på selve ى, og derefter på, hvad du gør bagefter.",
+      "source": "lesson:ch15/saadan-afgoer-du",
+      "start": "sign",
+      "nodes": {
+        "sign": {
+          "question": "Er der et tegn på eller under den sidste ى, eller tanween fatḥah på bogstavet før?",
+          "answers": [
+            {
+              "label": "Tanween fatḥah ـً på bogstavet før (هُدًى og مُسَمًّى)",
+              "rule": "stop-tanwin-fath",
+              "note": "Læser du videre: tanween udtales, som det næste bogstav kræver, og ى er stum (هُدًى لِّلْمُتَّقِينَ er hudal-lil-muttaqiin). Ved stop: lang aa (hudaa)."
+            },
+            {
+              "label": "En dolk-alif over (ىٰ)",
+              "rule": "alif-maqsurah-dagger",
+              "note": "Altid aa, både ved stop og videre."
+            },
+            {
+              "label": "En vokal, shaddah eller tanween",
+              "rule": "ya-with-haraka",
+              "note": "En almindelig yaaʔ: siges altid, ved stop og videre."
+            },
+            {
+              "label": "Et madd-tegn ـٓ på ى (ٱلَّذِىٓ og فِىٓ أَنفُسِكُمْ)",
+              "rule": "madd-disconnected",
+              "note": "Madd-bogstav fulgt af hamzah i næste ord: forlæng, som tegnet siger (adskilt madd, kapitel 5). Stopper du her, kun 2 slag."
+            },
+            {
+              "label": "Slet intet tegn",
+              "next": "stopping"
+            }
+          ],
+          "source": "lesson:ch15/yaa-med-tegn"
+        },
+        "stopping": {
+          "question": "Stopper du på dette ord?",
+          "answers": [
+            {
+              "label": "Ja",
+              "rule": "bare-final-ya",
+              "note": "Se på bogstavet før: fatḥah giver aa (alif maqṣuurah); kasrah giver ii (yaaʔ)."
+            },
+            {
+              "label": "Nej, jeg læser videre",
+              "next": "next-word"
+            }
+          ],
+          "source": "lesson:ch15/yaa-uden-tegn"
+        },
+        "next-word": {
+          "question": "Begynder det næste ord med ٱ (hamzat al-waṣl), så der følger et stille bogstav?",
+          "answers": [
+            {
+              "label": "Ja: ٱ",
+              "rule": "bare-final-ya",
+              "note": "Siges ikke: iltiqaaʔ as-saakinayn (kapitel 13)."
+            },
+            {
+              "label": "Nej: det næste ord begynder med et bogstav med vokal",
+              "rule": "madd-natural",
+              "note": "Intet får den til at falde væk: det er et madd-bogstav, 2 slag (ii efter kasrah, aa efter fatḥah)."
+            }
+          ],
+          "source": "lesson:ch15/yaa-uden-tegn"
+        }
+      },
+      "practice": [
+        {
+          "item": "ch15-s007",
+          "rule": "ya-with-haraka"
+        },
+        {
+          "item": "ch15-s014",
+          "rule": "ya-with-haraka"
+        },
+        {
+          "item": "ch15-s010",
+          "rule": "alif-maqsurah-dagger"
+        },
+        {
+          "item": "ch15-s008",
+          "rule": "bare-final-ya"
+        },
+        {
+          "item": "ch15-s009",
+          "rule": "bare-final-ya"
+        },
+        {
+          "item": "ch15-s011",
+          "rule": "bare-final-ya"
+        },
+        {
+          "item": "ch15-s015",
+          "rule": "bare-final-ya"
+        },
+        {
+          "item": "ch15-s016",
+          "rule": "madd-natural"
+        }
+      ]
+    }
+  ]
+}

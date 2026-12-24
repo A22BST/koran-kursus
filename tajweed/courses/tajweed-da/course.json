@@ -1,0 +1,86 @@
+{
+  "id": "tajweed-da",
+  "title": "Tajweed for begyndere",
+  "author": "Tajweed Study Kit",
+  "edition": "open",
+  "language": "da",
+  "basedOn": "tajweed-intermediate",
+  "translitStyle": "spaced",
+  "requires": {
+    "course": "arabic-literacy-open-da",
+    "text": "Kurset fortsætter efter Arabisk læsning for begyndere. Du skal kunne læse arabiske ord med vokaltegn, før du går i gang."
+  },
+  "credit": "Opbygningen følger Learners’ Handbook of Tajweed (Intermediate), 2. udgave, af Drs. Islam Fekry (Arabic101). Den danske tekst er skrevet til dette kursus. Koranteksten er fra Tanzil Project (tanzil.net).",
+  "rulingsNote": "Reglerne følger Sayyid al-Sistani. Følg din egen marjaʿ, hvis den siger noget andet.",
+  "start": {
+    "about": "Tajweed er kunsten at læse Koranen rigtigt. Hvert kapitel har en lektion, der forklarer det hele fra bunden, og bagefter øver du dig med kort, quiz og opgaver.",
+    "daily": "Hver dag: 10 minutter. Læs et afsnit i lektionen, tag nogle kort, og ret dine fejl.",
+    "plan": []
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Grundbegreber og regler"
+    },
+    {
+      "n": 2,
+      "title": "Tegnene i Koranen"
+    },
+    {
+      "n": 3,
+      "title": "Stop og start"
+    },
+    {
+      "n": 4,
+      "title": "Madd 1: forlængelse"
+    },
+    {
+      "n": 5,
+      "title": "Madd 2: hamzah og sukuun"
+    },
+    {
+      "n": 6,
+      "title": "Hamzah"
+    },
+    {
+      "n": 7,
+      "title": "Laam saakinah"
+    },
+    {
+      "n": 8,
+      "title": "Nuun saakinah og tanween"
+    },
+    {
+      "n": 9,
+      "title": "Meem saakinah"
+    },
+    {
+      "n": 10,
+      "title": "Qalqalah"
+    },
+    {
+      "n": 11,
+      "title": "Sammensmeltning (idghaam)"
+    },
+    {
+      "n": 12,
+      "title": "Tunge og lette bogstaver"
+    },
+    {
+      "n": 13,
+      "title": "To sukuun efter hinanden"
+    },
+    {
+      "n": 14,
+      "title": "Enkeltbogstaver i begyndelsen af suraer"
+    },
+    {
+      "n": 15,
+      "title": "Vigtige sammenligninger"
+    },
+    {
+      "n": 16,
+      "title": "Særlige tilfælde"
+    }
+  ]
+}

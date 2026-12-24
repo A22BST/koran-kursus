@@ -1,0 +1,3579 @@
+{
+  "chapter": 7,
+  "title": "Laam saakinah",
+  "rewritten": [],
+  "dropped": [
+    "ch07-c037"
+  ],
+  "added": [],
+  "lesson": {
+    "intro": "Et laam uden vokal er som regel nemt. To steder skal du alligevel tænke dig om: i det lille ord ٱلْ foran navneord og i Allahs navn ٱللَّه. Her lærer du begge dele, og til sidst læser du hele vers.",
+    "sections": [
+      {
+        "id": "laam-uden-vokal",
+        "heading": "Laam uden vokal",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Laam** (ل) lyder som et dansk l i \"lille\": tungespidsen og forkanten af tungen rører gummen bag de øverste fortænder."
+          },
+          {
+            "type": "text",
+            "text": "Et bogstav uden vokal kaldes **saakin** (stille), og tegnet for ingen vokal er **sukuun** (ْ). **Laam saakinah** er altså et laam uden en vokal efter sig."
+          },
+          {
+            "type": "text",
+            "text": "Som regel siger du det bare som en almindelig, let l og går videre. (Et par tilfælde, hvor to bogstaver smelter sammen, kommer i en senere del.)"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "SIG!",
+                "ar": "قُلْ هُوَ",
+                "quran": "112:1",
+                "translit": "qul huwa",
+                "caption": "et udsagnsord: almindelig, let l"
+              },
+              {
+                "title": "VI GJORDE",
+                "ar": "جَعَلْنَا",
+                "quran": "74:31",
+                "translit": "jaʿalnaa",
+                "caption": "laam inde i ordet: stadig en let l"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "To steder har deres egne regler: artiklen ٱلْ og Allahs navn ٱللَّه."
+          }
+        ]
+      },
+      {
+        "id": "artiklen",
+        "heading": "Artiklen ٱلْ",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Det lille ord **ٱلْ** sættes foran et navneord og gør det bestemt, ligesom endelsen i \"huset\" eller \"månen\". Vi kalder det **artiklen**; det er det samme som kendeordet i kapitel 6. Fjerner du den, har du normalt stadig et ord: an-naas, \"menneskene\", bliver til naas, \"mennesker\"."
+          },
+          {
+            "type": "text",
+            "text": "Artiklen er i sig selv et laam uden vokal. Men et arabisk ord kan ikke begynde med et bogstav uden vokal. Derfor står der et hjælpe-alif foran: **ٱ**, som hedder **hamzat al-waṣl**. Sådan bliver قَلَمٌ (\"en pen\") først til لْقَلَمُ, som ikke kan siges alene, og så til ٱلْقَلَمُ (\"pennen\")."
+          },
+          {
+            "type": "text",
+            "text": "Hamzat al-waṣl siges kun, når du **begynder** ved ordet, og så med fatḥah (a-lyden): al. Læser du videre fra ordet før, falder den væk."
+          },
+          {
+            "type": "text",
+            "text": "Artiklens laam behandles på to måder. **Bogstavet lige efter laam** afgør hvilken. 14 bogstaver kaldes **månebogstaver** og 14 **solbogstaver**."
+          }
+        ]
+      },
+      {
+        "id": "maanelaam",
+        "heading": "Måne-laam: du siger laam",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Står der et **månebogstav** efter laam, udtales laam **tydeligt**. Det hedder **laam qamariyyah** (qamar betyder måne). Husk navnet på ordet al-qamar, \"månen\": dér hører du tydeligt laam."
+          },
+          {
+            "type": "text",
+            "text": "De 14 månebogstaver er أ ب غ ح ج ك و خ ف ع ق ي م ه (أ står her for hamzah, det lille hak i halsen). De står alle i huskesætningen **إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ** (ʔibghi ḥajjaka wa-khaf ʿaqiimah)."
+          },
+          {
+            "type": "text",
+            "text": "I koranskriften har laam et **sukuun**, og bogstavet efter har **ingen shaddah**, tegnet ـّ for dobbelt bogstav."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "MÅNEN",
+                "ar": "ٱلْقَمَرُ",
+                "quran": "54:1",
+                "translit": "al-qamar",
+                "caption": "standardeksemplet: ق er et månebogstav"
+              },
+              {
+                "title": "SKRIFTEN",
+                "ar": "ٱلْكِتَٰبُ",
+                "quran": "2:2",
+                "translit": "al-kitaab",
+                "caption": "sukuun på laam, før ك"
+              },
+              {
+                "title": "LOVPRISNINGEN",
+                "ar": "ٱلْحَمْدُ",
+                "quran": "1:2",
+                "translit": "al-ḥamd",
+                "caption": "før ح: sig l tydeligt"
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Se bogstavet",
+                "text": "Find ٱلْ, og se på bogstavet efter laam."
+              },
+              {
+                "title": "Sig laam",
+                "text": "Tungespidsen op bag fortænderne. En let l uden vokal efter."
+              },
+              {
+                "title": "Gå videre",
+                "text": "Sig næste bogstav én gang med sin vokal."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At springe laam over og fordoble næste bogstav, så al-fajr bliver til \"af-fajr\". At gøre laam mørk og tung."
+          }
+        ]
+      },
+      {
+        "id": "sollaam",
+        "heading": "Sol-laam: laam forsvinder",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Står der et **solbogstav** efter laam, siges laam **slet ikke**. Det smelter ind i bogstavet efter, som du holder dobbelt. Det hedder **laam shamsiyyah** (shams betyder sol). Husk navnet på ordet ash-shams, \"solen\": dér hører du intet laam."
+          },
+          {
+            "type": "text",
+            "text": "De 14 solbogstaver er ط ث ص ر ت ض ذ ن د س ظ ز ش ل. Kort sagt: alle bogstaver, der **ikke** står i månesætningen."
+          },
+          {
+            "type": "text",
+            "text": "I koranskriften har laam **intet tegn**, og bogstavet efter har **altid shaddah**."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "SOLEN",
+                "ar": "ٱلشَّمْسُ",
+                "quran": "75:9",
+                "translit": "ash-shams",
+                "caption": "standardeksemplet: intet l, dobbelt sh"
+              },
+              {
+                "title": "BØNNEN",
+                "ar": "ٱلصَّلَوٰةَ",
+                "quran": "2:3",
+                "translit": "aṣ-ṣalaah",
+                "caption": "gå direkte til et dobbelt ṣ"
+              },
+              {
+                "title": "DEN BARMHJERTIGE",
+                "ar": "ٱلرَّحِيمِ",
+                "quran": "1:3",
+                "translit": "ar-raḥiim",
+                "caption": "gå direkte til et dobbelt r"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Er solbogstavet et nuun (نّ), får du også **ghunnah**: en nynnende lyd gennem næsen i **2 slag**. Et slag er en tælling, cirka tiden til at bøje en finger (mere i kapitel 8)."
+          },
+          {
+            "type": "text",
+            "text": "**Ord, hvor artiklen er fast.** I ٱلَّذِى (\"den, som\", hankøn), ٱلَّتِى (\"den, som\", hunkøn), ٱلَّذِينَ (\"de, som\", hankøn) og ٱلَّٰٓـِٔى (\"de, som\", hunkøn) kan artiklen ikke fjernes: der findes ikke noget ord uden den. Laam er stadig en sol-laam. I alle fire skrives artiklens laam og ordets eget laam som ét laam med shaddah. Artiklen er også fast i Allahs navn, hvor det første laam er en sol-laam."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At sige et halvt l før det dobbelte bogstav (\"al-shams\"). At miste fordoblingen (\"a-shams\")."
+          }
+        ]
+      },
+      {
+        "id": "laese-videre",
+        "heading": "Når du læser videre",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læser du videre ind i et ord med ٱلْ, falder **ٱ** væk. Vokalen fra ordet før går direkte til det næste, der siges. Ved måne-laam hører man laam. Ved sol-laam falder **både ٱ og laam** væk."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "SOL-LAAM",
+                "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+                "quran": "1:4",
+                "translit": "maaliki yawmi-d-diin",
+                "caption": "her hører du yawmid-diin, uden ٱ og laam"
+              },
+              {
+                "title": "MED وَ",
+                "ar": "وَٱلشَّمْسِ وَضُحَىٰهَا",
+                "quran": "91:1",
+                "translit": "wa-sh-shamsi wa-ḍuḥaahaa",
+                "caption": "wa og det dobbelte sh sættes direkte sammen"
+              },
+              {
+                "title": "SOL OG MÅNE",
+                "ar": "ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ",
+                "quran": "9:36",
+                "translit": "dhaalika-d-diinu-l-qayyim",
+                "caption": "første laam tavst, andet laam høres"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et lille ord foran, fx وَ (\"og\") eller بِ (\"med\"), ændrer ikke reglen. Se stadig på bogstavet **efter laam**."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VED TIDEN",
+                "ar": "وَٱلْعَصْرِ",
+                "quran": "103:1",
+                "translit": "wa-l-ʿaṣr",
+                "caption": "ع er et månebogstav: laam bliver"
+              },
+              {
+                "title": "MED DET GODE",
+                "ar": "بِٱلْمَعْرُوفِ",
+                "quran": "3:104",
+                "translit": "bil-maʿruuf",
+                "caption": "م er et månebogstav: sig laam"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "allahs-navn",
+        "heading": "Laam i Allahs navn ٱللَّه",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Allahs navn skrives med to laam i træk. Det første hører til artiklen ٱلْ og er en sol-laam, så du hører det ikke for sig. (En udbredt forklaring er, at navnet er sat sammen af artiklen og إِلَٰه, \"gud\", hvor hamzah er gledet ud.) Derfor handler reglen her kun om det **andet** laam, som har to udtaler."
+          },
+          {
+            "type": "text",
+            "text": "Det kan være **tungt** (**mufakhkham**, kaldet tafkhiim, \"fyldig mund\") eller **let** (**muraqqaq**, tarqiiq, \"tom mund\"). **Vokalen lige før** afgør det."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Før laam",
+              "Laam"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "fatḥah (a) eller ḍammah (u)",
+                "tungt"
+              ],
+              [
+                "du begynder ved ordet (a fra ٱ)",
+                "tungt"
+              ],
+              [
+                "kasrah (i) eller tanween, når du læser videre",
+                "let"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Tanween** er det dobbelte vokaltegn sidst i et ord (-an, -un, -in)."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "TUNGT",
+                "ar": "خَلَقَ ٱللَّهُ",
+                "quran": "71:15",
+                "translit": "khalaqa-llaahu",
+                "caption": "fatḥah på ق før"
+              },
+              {
+                "title": "TUNGT",
+                "ar": "كَذَٰلِكَ يُضِلُّ ٱللَّهُ مَن يَشَآءُ",
+                "quran": "74:31",
+                "translit": "kadhaalika yuḍillu-llaahu man yashaaʔu",
+                "caption": "ḍammah før"
+              },
+              {
+                "title": "TUNGT",
+                "ar": "ٱللَّهُ ٱلصَّمَدُ",
+                "quran": "112:2",
+                "translit": "allaahu-ṣ-ṣamad",
+                "caption": "du begynder ved Allahs navn"
+              },
+              {
+                "title": "LET",
+                "ar": "مَن يَهْدِ ٱللَّهُ",
+                "quran": "7:178",
+                "translit": "man yahdi-llaahu",
+                "caption": "kasrah på د før"
+              },
+              {
+                "title": "LET",
+                "ar": "لِمَ تَعِظُونَ قَوْمًا ٱللَّهُ",
+                "quran": "7:164",
+                "translit": "lima taʿiẓuuna qawmani-llaahu",
+                "caption": "tanween før, du læser videre"
+              },
+              {
+                "title": "LET",
+                "ar": "لِّلَّهِ مَا فِى",
+                "quran": "2:284",
+                "translit": "lillaahi maa fii",
+                "caption": "لِ (\"til\") giver kasrah før laam"
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Sæt tungen",
+                "text": "Tungespidsen på samme sted som til l."
+              },
+              {
+                "title": "Tungt",
+                "text": "Løft bagtungen op mod ganen. Hold det dobbelte laam, så lyden fylder munden, også i det lange aa bagefter."
+              },
+              {
+                "title": "Let",
+                "text": "Hold bagtungen nede. Et tyndt dobbelt laam og et tyndt aa."
+              },
+              {
+                "title": "Læberne",
+                "text": "Lad dem være afslappede. De gør ikke lyden tung."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Det tunge laam lyder mørkt, lidt som l i det engelske \"all\". Prøv **bi-llaah** (let) og **qaala-llaah** (tungt) lige efter hinanden."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At sige hvert ٱللَّه tungt af vane. At skubbe læberne frem. At stoppe og begynde igen ved ordet, men beholde det lette laam: begynder du der, er det tungt."
+          }
+        ]
+      },
+      {
+        "id": "saadan-afgoer-du",
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Er det Allahs navn?",
+                "text": "Se på vokalen før: a, u eller en start giver tungt laam; i eller tanween giver let."
+              },
+              {
+                "title": "Er det artiklen?",
+                "text": "Se på bogstavet efter laam, også efter وَ og بِ."
+              },
+              {
+                "title": "Månebogstav",
+                "text": "Sig laam."
+              },
+              {
+                "title": "Solbogstav",
+                "text": "Spring laam over, og fordobl bogstavet."
+              },
+              {
+                "title": "Ellers",
+                "text": "En almindelig, let l."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Skriften hjælper: sukuun på laam uden shaddah efter betyder måne-laam. Intet tegn og shaddah efter betyder sol-laam."
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt, og begynd ved første ord. Find hvert artikel-laam og hvert Allahs navn, og sig reglen. Læs så igen, og tryk på Lyt for at sammenligne. Facit står under versene."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "1:2",
+                "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+                "quran": "1:2",
+                "caption": "Find tre steder."
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "110:1",
+                "ar": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+                "quran": "110:1",
+                "caption": "Find to steder."
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "112:2",
+                "ar": "ٱللَّهُ ٱلصَّمَدُ",
+                "quran": "112:2",
+                "caption": "Find to steder. Hvad sker der, hvis du begynder her?"
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "114:6",
+                "ar": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+                "quran": "114:6",
+                "caption": "Find to steder."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "1:2",
+                "ٱلْحَمْدُ: måne. لِلَّهِ: let laam. ٱلْعَٰلَمِينَ: måne."
+              ],
+              [
+                "110:1",
+                "نَصْرُ ٱللَّهِ: tungt laam. وَٱلْفَتْحُ: måne."
+              ],
+              [
+                "112:2",
+                "ٱللَّهُ: tungt, fordi du begynder her. ٱلصَّمَدُ: sol."
+              ],
+              [
+                "114:6",
+                "ٱلْجِنَّةِ: måne. وَٱلنَّاسِ: sol, med ghunnah på نّ."
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Vers 3, når du ikke begynder dér:",
+            "text": "Læser du videre fra 112:1, står der tanween før Allahs navn. Så er laam let."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Laam saakinah er et laam uden vokal. Som regel en almindelig, let l.",
+      "Artiklen ٱلْ: måne-laam siges, sol-laam smelter ind i næste bogstav.",
+      "Månebogstaverne står i månesætningen; alle andre er solbogstaver.",
+      "Læser du videre, falder ٱ væk, og ved sol-laam også laam.",
+      "Allahs navn: tungt efter a eller u og ved start; let efter i eller tanween."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 7",
+    "title": "Laam: sol eller måne?",
+    "subtitle": "Artiklens laam (ٱلْ) og laam i Allahs navn",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "Ved ٱلْ: se på **bogstavet efter** laam. **Måne**: sig laam. **Sol**: spring laam over, og fordobl bogstavet. Ved ٱللَّه: se på **vokalen før**. a eller u: **tungt**. i eller tanween: **let**.",
+    "coreIdeaNote": "Laam saakinah er et laam uden vokal. Andre steder er det en almindelig, let l.",
+    "sections": [
+      {
+        "heading": "Artiklen ٱلْ",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "MÅNE-LAAM",
+                "ar": "ٱلْكِتَٰبُ",
+                "quran": "2:2",
+                "translit": "al-kitaab",
+                "caption": "laam **siges** tydeligt",
+                "kicker": "qamariyyah",
+                "note": "Sukuun på laam, ingen shaddah efter."
+              },
+              {
+                "title": "SOL-LAAM",
+                "ar": "ٱلصَّمَدُ",
+                "quran": "112:2",
+                "translit": "aṣ-ṣamad",
+                "caption": "laam **siges ikke**: dobbelt bogstav",
+                "kicker": "shamsiyyah",
+                "note": "Intet tegn på laam, shaddah efter."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Bogstaverne",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Gruppe",
+              "Bogstaver"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "måne (14)",
+                "أ ب غ ح ج ك و خ ف ع ق ي م ه"
+              ],
+              [
+                "sol (14)",
+                "ط ث ص ر ت ض ذ ن د س ظ ز ش ل"
+              ],
+              [
+                "huskesætning",
+                "إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Allahs navn ٱللَّه",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "TUNGT",
+                "kicker": "tafkhiim",
+                "ar": "خَلَقَ ٱللَّهُ",
+                "quran": "71:15",
+                "translit": "khalaqa-llaahu",
+                "caption": "efter **a** eller **u**, eller når du begynder ved ordet"
+              },
+              {
+                "title": "LET",
+                "kicker": "tarqiiq",
+                "ar": "مَن يَهْدِ ٱللَّهُ",
+                "quran": "7:178",
+                "translit": "man yahdi-llaahu",
+                "caption": "efter **i** eller **tanween**, når du læser videre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Pas på",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Læser du videre?",
+            "text": "ٱ falder væk, og ved sol-laam også laam. I ٱلَّذِى og ٱلَّتِى er artiklen fast."
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: laam saakinah",
+    "instructions": "Læs hvert vers, og begynd ved første ord. Sæt streg under hvert ٱلْ og ٱللَّه, og skriv måne, sol, tungt eller let på linjen. Appen viser facit for ét sted i hvert vers; gennemgå de andre sammen.",
+    "find": [
+      {
+        "spot": "ch07-s003"
+      },
+      {
+        "spot": "ch07-s006"
+      },
+      {
+        "spot": "ch07-s007"
+      },
+      {
+        "spot": "ch07-s008"
+      },
+      {
+        "spot": "ch07-s012"
+      },
+      {
+        "spot": "ch07-s013"
+      },
+      {
+        "spot": "ch07-s018"
+      }
+    ],
+    "read": [
+      {
+        "quran": "1:2",
+        "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "look": "To gange måne-laam og ét let laam. Hører du laam tydeligt?"
+      },
+      {
+        "quran": "110:1",
+        "ar": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+        "look": "Tungt laam efter ḍammah. Mærk bagtungen løfte sig."
+      },
+      {
+        "quran": "114:6",
+        "ar": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+        "look": "Ét måne-laam og ét sol-laam med ghunnah."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch07-c001",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad er **laam saakinah**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et laam uden vokal: det har **sukuun**. Dette kapitel handler mest om det laam, der sættes foran navneord."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:laam-uden-vokal"
+    },
+    {
+      "id": "ch07-c003",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor begynder artiklen med hamzat al-waṣl (ٱ)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et arabisk ord kan ikke begynde med et bogstav uden vokal, så ٱ sættes foran laam: قَلَمٌ bliver til لْقَلَمُ og så til ٱلْقَلَمُ."
+      },
+      "tags": [
+        "concept",
+        "hamzat-al-wasl"
+      ],
+      "source": "lesson:artiklen"
+    },
+    {
+      "id": "ch07-c005",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Laam qamariyyah (måne-laam)"
+      },
+      "back": {
+        "ar": "",
+        "en": "Artiklens laam **udtales tydeligt** uden at smelte sammen med næste bogstav. Det sker før de 14 månebogstaver."
+      },
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c006",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Laam shamsiyyah (sol-laam)"
+      },
+      "back": {
+        "ar": "",
+        "en": "Artiklens laam **udtales ikke**: det smelter helt ind i næste bogstav. Det sker før de 14 solbogstaver."
+      },
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c007",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "De 14 månebogstaver?"
+      },
+      "back": {
+        "ar": "",
+        "en": "أ ب غ ح ج ك و خ ف ع ق ي م ه"
+      },
+      "tags": [
+        "moon-lam",
+        "letters"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c008",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilken huskesætning rummer de 14 månebogstaver?"
+      },
+      "back": {
+        "ar": "إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ",
+        "en": "Hvert bogstav i den giver måne-laam."
+      },
+      "tags": [
+        "moon-lam",
+        "letters"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c011",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor kaldes de \"månebogstaver\"?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Efter eksemplet **al-qamar**, \"månen\", hvor man tydeligt hører laam."
+      },
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c009",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "De 14 solbogstaver?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ط ث ص ر ت ض ذ ن د س ظ ز ش ل"
+      },
+      "tags": [
+        "sun-lam",
+        "letters"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c012",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor kaldes de \"solbogstaver\"?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Efter eksemplet **ash-shams**, \"solen\", hvor laam ikke høres."
+      },
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c013",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Det typiske eksempel på måne-laam?"
+      },
+      "back": {
+        "ar": "ٱلْقَمَرُ",
+        "en": "al-qamar, \"månen\" (ق er et månebogstav)."
+      },
+      "quran": "54:1",
+      "translit": "al-qamar",
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c014",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Det typiske eksempel på sol-laam?"
+      },
+      "back": {
+        "ar": "ٱلشَّمْسُ",
+        "en": "ash-shams, \"solen\" (ش er et solbogstav)."
+      },
+      "quran": "75:9",
+      "translit": "ash-shams",
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c051",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "ٱلْـ",
+        "en": "Sukuun på laam i ٱلْ (og ingen shaddah på næste bogstav)"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Måne-laam** (laam qamariyyah): laam udtales tydeligt."
+      },
+      "tags": [
+        "symbol",
+        "moon-lam",
+        "mushaf"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c052",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "ٱلصَّـ",
+        "en": "Laam i ٱلْ uden sukuun eller andet tegn, shaddah på næste bogstav"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sol-laam** (laam shamsiyyah): laam siges ikke; det smelter helt ind i næste bogstav."
+      },
+      "tags": [
+        "symbol",
+        "sun-lam",
+        "mushaf"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c010",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "En hurtig måde at kende solbogstaverne?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Lær månesætningen إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ: alle bogstaver, der **ikke** står i den, er solbogstaver."
+      },
+      "tags": [
+        "sun-lam",
+        "letters"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c035",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvordan er ordet ٱللَّه bygget op (en forklaring)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "إِلَٰه + ٱلْ. Hamzat al-qaṭʿ (den hamzah, der altid siges) faldt væk, så der står to laam: artiklens og ordets eget."
+      },
+      "tags": [
+        "honored-word"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c002",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvordan udtales laam saakinah normalt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Som et dansk l i \"lille\". Kun artiklen ٱلْ og Allahs navn ٱللَّه kræver ekstra opmærksomhed."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:laam-uden-vokal"
+    },
+    {
+      "id": "ch07-c015",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvordan ser måne-laam ud i koranskriften?"
+      },
+      "back": {
+        "ar": "ٱلْكِتَٰبُ",
+        "en": "**Sukuun** på laam og **ingen shaddah** på bogstavet efter (al-kitaab)."
+      },
+      "tags": [
+        "moon-lam",
+        "mushaf"
+      ],
+      "source": "lesson:maanelaam",
+      "quran": "2:2"
+    },
+    {
+      "id": "ch07-c016",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvordan ser sol-laam ud i koranskriften?"
+      },
+      "back": {
+        "ar": "ٱلصَّمَدُ",
+        "en": "Laam har **intet tegn**, og bogstavet efter har **altid shaddah** (aṣ-ṣamad)."
+      },
+      "tags": [
+        "sun-lam",
+        "mushaf"
+      ],
+      "source": "lesson:sollaam",
+      "quran": "112:2"
+    },
+    {
+      "id": "ch07-c030",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad får du som regel, hvis du fjerner ٱلْ fra et navneord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ordet i ubestemt form: an-naas, \"menneskene\", bliver til naas, \"mennesker\". Sol- og måne-laam er normalt et tillæg til ordet."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:artiklen"
+    },
+    {
+      "id": "ch07-c036",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvilken slags laam er det første laam i ٱللَّه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "En **sol-laam**: bogstavet efter er laam (et solbogstav), så det smelter ind i det andet laam."
+      },
+      "tags": [
+        "honored-word",
+        "sun-lam"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c038",
+      "rules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvilket laam i ٱللَّه har to udtaler?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun det **andet laam**. Det første falder væk som enhver sol-laam."
+      },
+      "tags": [
+        "honored-word"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c039",
+      "rules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "De to måder at udtale laam i ٱللَّه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungt** og mørkt (tafkhiim, \"fyldig mund\") eller **let** (tarqiiq, \"tom mund\")."
+      },
+      "tags": [
+        "honored-word"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c040",
+      "rules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad afgør, om laam i ٱللَّه er tungt eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Vokalen **lige før** det."
+      },
+      "tags": [
+        "honored-word"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c041",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvornår er laam i ٱللَّه mufakhkham (tungt)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Når der står **fatḥah** eller **ḍammah** før, også når du begynder ved ordet (ٱ får fatḥah)."
+      },
+      "tags": [
+        "honored-word",
+        "heavy"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c004",
+      "rules": [
+        "wasl-start-fathah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvilken vokal får hamzat al-waṣl i ٱلْ, når du begynder ved ordet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Fatḥah**: ٱلْ læses \"al\"."
+      },
+      "tags": [
+        "hamzat-al-wasl"
+      ],
+      "source": "lesson:artiklen"
+    },
+    {
+      "id": "ch07-c042",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvornår er laam i ٱللَّه muraqqaq (let)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Når der står **kasrah** eller **tanween** før, og du læser videre."
+      },
+      "tags": [
+        "honored-word",
+        "light"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c055",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Du læser dette ord. Hvad gør din tunge mellem a og f?",
+        "ar": "ٱلْفَجْرِ"
+      },
+      "back": {
+        "en": "Den rører gummen og giver en **let, tydelig l**, og så går du til ف. Ingen shaddah og ingen vokal efter laam.",
+        "ar": ""
+      },
+      "quran": "97:5",
+      "translit": "al-fajr",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c057",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Du kommer til dette ord. Hvor går tungen hen efter a?",
+        "ar": "ٱلرَّحْمَٰنُ"
+      },
+      "back": {
+        "en": "Direkte til **raaʔ**, som holdes dobbelt. Den stopper aldrig ved et laam: ar-raḥmaan.",
+        "ar": ""
+      },
+      "quran": "55:1",
+      "translit": "ar-raḥmaan",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c058",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Du vil sige et tungt laam. Hvad gør tunge og læber?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Bagtungen op** mod ganen; læberne er afslappede og skubbes ikke frem.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c017",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْكِتَٰبُ",
+        "en": "Sol- eller måne-laam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Måne-laam**: ك er et månebogstav, så sig laam: al-kitaab."
+      },
+      "quran": "2:2",
+      "translit": "al-kitaab",
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c018",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْحَمْدُ",
+        "en": "Sol- eller måne-laam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Måne-laam**: ح er et månebogstav: al-ḥamd."
+      },
+      "quran": "1:2",
+      "translit": "al-ḥamd",
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c019",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْمَلَٰٓئِكَةِ",
+        "en": "Sol- eller måne-laam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Måne-laam**: م er et månebogstav: al-malaaʔikah."
+      },
+      "quran": "2:31",
+      "translit": "al-malaaʔikah",
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c020",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْأَرْضِ",
+        "en": "Sol- eller måne-laam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Måne-laam**: hamzah (أ) er et månebogstav: al-ʔarḍ."
+      },
+      "quran": "2:284",
+      "translit": "al-ʔarḍ",
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c021",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلصَّلَوٰةَ",
+        "en": "Sol- eller måne-laam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sol-laam**: ص er et solbogstav; laam er tavst, og ص fordobles: aṣ-ṣalaah."
+      },
+      "quran": "2:3",
+      "translit": "aṣ-ṣalaah",
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c022",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلدِّينِ",
+        "en": "Sol- eller måne-laam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sol-laam**: د er et solbogstav: ad-diin."
+      },
+      "quran": "1:4",
+      "translit": "ad-diin",
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c023",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلضَّآلِّينَ",
+        "en": "Sol- eller måne-laam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sol-laam**: ض er et solbogstav: aḍ-ḍaalliin."
+      },
+      "quran": "1:7",
+      "translit": "aḍ-ḍaalliin",
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c024",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلرَّحِيمِ",
+        "en": "Sol- eller måne-laam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sol-laam**: ر er et solbogstav: ar-raḥiim."
+      },
+      "quran": "1:3",
+      "translit": "ar-raḥiim",
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c027",
+      "rules": [
+        "lam-shamsiyyah",
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+        "en": "Læs ordene sammen, og stop ved versets slutning. Hvordan lyder det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "maaliki yawmi-d-diin: når du læser videre, falder **både** hamzat al-waṣl og sol-laam væk."
+      },
+      "quran": "1:4",
+      "translit": "maaliki yawmi-d-diin",
+      "tags": [
+        "sun-lam",
+        "hamzat-al-wasl"
+      ],
+      "source": "lesson:laese-videre"
+    },
+    {
+      "id": "ch07-c028",
+      "rules": [
+        "lam-shamsiyyah",
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَٱلشَّمْسِ وَضُحَىٰهَا",
+        "en": "Hvordan læses dette?"
+      },
+      "back": {
+        "ar": "",
+        "en": "wa-sh-shamsi wa-ḍuḥaahaa: ٱ og laam i ٱلْ er tavse; وَ går direkte til det dobbelte ش."
+      },
+      "quran": "91:1",
+      "translit": "wa-sh-shamsi wa-ḍuḥaahaa",
+      "tags": [
+        "sun-lam",
+        "hamzat-al-wasl"
+      ],
+      "source": "lesson:laese-videre"
+    },
+    {
+      "id": "ch07-c029",
+      "rules": [
+        "lam-qamariyyah",
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ",
+        "en": "Hvilket laam udtales, når du læser videre?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun laam i ٱلْقَيِّمُ (måne-laam). Laam i ٱلدِّينُ er en sol-laam; begge ٱ falder væk: dhaalika-d-diinu-l-qayyim."
+      },
+      "quran": "9:36",
+      "translit": "dhaalika-d-diinu-l-qayyim",
+      "tags": [
+        "sun-lam",
+        "moon-lam"
+      ],
+      "source": "lesson:laese-videre"
+    },
+    {
+      "id": "ch07-c043",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "خَلَقَ ٱللَّهُ",
+        "en": "Tungt eller let laam i ٱللَّه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungt**: fatḥah på ق før det: khalaqa-llaahu."
+      },
+      "quran": "71:15",
+      "translit": "khalaqa-llaahu",
+      "tags": [
+        "honored-word",
+        "heavy"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c044",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "كَذَٰلِكَ يُضِلُّ ٱللَّهُ مَن يَشَآءُ",
+        "en": "Tungt eller let laam i ٱللَّه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungt**: ḍammah på لّ før det: yuḍillu-llaahu."
+      },
+      "quran": "74:31",
+      "translit": "kadhaalika yuḍillu-llaahu man yashaaʔu",
+      "tags": [
+        "honored-word",
+        "heavy"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c045",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱللَّهُ ٱلصَّمَدُ",
+        "en": "Du begynder din læsning her. Tungt eller let laam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungt**: begynder du ved ٱللَّه, får hamzat al-waṣl fatḥah: allaahu-ṣ-ṣamad."
+      },
+      "quran": "112:2",
+      "translit": "allaahu-ṣ-ṣamad",
+      "tags": [
+        "honored-word",
+        "heavy"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c046",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مَن يَهْدِ ٱللَّهُ",
+        "en": "Tungt eller let laam i ٱللَّه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: kasrah på د før det: man yahdi-llaahu."
+      },
+      "quran": "7:178",
+      "translit": "man yahdi-llaahu",
+      "tags": [
+        "honored-word",
+        "light"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c047",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "لِمَ تَعِظُونَ قَوْمًا ٱللَّهُ",
+        "en": "Du læser videre. Tungt eller let laam i ٱللَّه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: tanween før det (du læser videre)."
+      },
+      "quran": "7:164",
+      "translit": "lima taʿiẓuuna qawmani-llaahu",
+      "tags": [
+        "honored-word",
+        "light"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c048",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "لِّلَّهِ مَا فِى",
+        "en": "Tungt eller let laam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: ordet لِ sætter en kasrah før laam: lillaahi."
+      },
+      "quran": "2:284",
+      "translit": "lillaahi maa fii",
+      "tags": [
+        "honored-word",
+        "light"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c025",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلصِّرَٰطَ",
+        "en": "Udtales laam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej**: sol-laam, intet tegn på laam og shaddah på ص. Læs: aṣ-ṣiraaṭ."
+      },
+      "quran": "1:6",
+      "translit": "aṣ-ṣiraaṭ",
+      "tags": [
+        "sun-lam"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c026",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+        "en": "Udtales laam i ٱلْكَوْثَرَ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ja**: måne-laam, sukuun på laam og ingen shaddah på ك. Læs: ʔaʿṭaynaaka-l-kawthar."
+      },
+      "quran": "108:1",
+      "translit": "aʿṭaynaaka-l-kawthar",
+      "tags": [
+        "moon-lam"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c053",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "front": {
+        "ar": "ٱلۡقَ",
+        "en": "Laam med sukuun"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Måne-laam**: sukuun på laam, ingen shaddah efter: **udtal laam**."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "lam"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-c054",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "front": {
+        "ar": "ٱلشَّ",
+        "en": "Laam uden tegn, shaddah efter"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sol-laam**: intet tegn på laam, shaddah på næste bogstav: laam er **tavst**."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "lam"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c059",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Tungt eller let her, og hvad gør tungen?",
+        "ar": "أَفِى ٱللَّهِ"
+      },
+      "back": {
+        "en": "**Let** (kasrah på ف). Tungespidsen på gummen, bagtungen nede, tyndt aa.",
+        "ar": ""
+      },
+      "quran": "14:10",
+      "translit": "ʔa-fii-llaahi",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c031",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Undtagelse: i hvilke ord er sol-laam en fast del af ordet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "alladhii, allatii, alladhiina, allaaʔii (betyder \"den/de, som\") og Allahs navn ٱللَّه. Fjerner man artiklen, er der ikke noget rigtigt ord tilbage."
+      },
+      "tags": [
+        "exception",
+        "sun-lam"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c032",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱلَّذِى",
+        "en": "Hvad betyder ordet, og kan ٱلْ fjernes?"
+      },
+      "back": {
+        "ar": "",
+        "en": "\"Den, som\" (hankøn). **Nej**: لَذِى findes ikke; artiklen er en del af ordet."
+      },
+      "quran": "67:1",
+      "translit": "alladhii",
+      "tags": [
+        "exception"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c033",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱلَّتِى",
+        "en": "Hvad betyder ordet, og kan ٱلْ fjernes?"
+      },
+      "back": {
+        "ar": "",
+        "en": "\"Den, som\" (hunkøn). **Nej**: لَتِى findes ikke."
+      },
+      "quran": "2:24",
+      "translit": "allatii",
+      "tags": [
+        "exception"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c034",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱلَّٰٓـِٔى",
+        "en": "Hvad betyder ordet, og kan ٱلْ fjernes?"
+      },
+      "back": {
+        "ar": "",
+        "en": "\"De, som\" (hunkøn, flertal). **Nej**: artiklen er en fast del af ordet."
+      },
+      "quran": "33:4",
+      "translit": "allaaʔii",
+      "tags": [
+        "exception"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-c049",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Pas på: hvornår gælder reglerne om kasrah og tanween for ٱللَّه **ikke**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Når du **begynder** ved ٱللَّه: så står fatḥah fra hamzat al-waṣl før laam, og det er tungt."
+      },
+      "tags": [
+        "honored-word",
+        "caution"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c050",
+      "rules": [
+        "lam-shamsiyyah",
+        "lam-allah-light"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor giver لِ + ٱللَّه ordet لِلَّهِ, som om et bogstav er forsvundet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det første laam i ٱللَّه er en sol-laam, som aldrig siges. Når لِ sættes foran, fjernes artiklen, og laam fra لِ kommer til."
+      },
+      "tags": [
+        "honored-word",
+        "challenge"
+      ],
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-c056",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 4,
+      "front": {
+        "en": "En ven læser **af-fajr**. Hvad gik galt, og hvordan retter man det?",
+        "ar": ""
+      },
+      "back": {
+        "en": "Et månebogstav blev behandlet som et solbogstav. ف er et månebogstav: sig laam, derefter ét f: **al-fajr**.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:maanelaam"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch07-q012",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken gruppe indeholder kun månebogstaver?"
+      },
+      "options": [
+        {
+          "en": "ب ج ك ق"
+        },
+        {
+          "en": "ب ت ك ق"
+        },
+        {
+          "en": "ج ش ك م"
+        },
+        {
+          "en": "ل م ن ه"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ت, ش, ل og ن er solbogstaver; ب ج ك ق står alle i إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ.",
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-q013",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilket af disse er et solbogstav?"
+      },
+      "options": [
+        {
+          "en": "م"
+        },
+        {
+          "en": "ن"
+        },
+        {
+          "en": "ه"
+        },
+        {
+          "en": "ي"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ن er et solbogstav; م, ه og ي står i månesætningen.",
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q014",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilket af disse er et månebogstav?"
+      },
+      "options": [
+        {
+          "en": "ج"
+        },
+        {
+          "en": "ز"
+        },
+        {
+          "en": "ذ"
+        },
+        {
+          "en": "ض"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ج står i ordet حَجَّكَ i månesætningen; ز, ذ og ض er solbogstaver.",
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-q016",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Laam i ٱلْ har sukuun. Hvad fortæller det dig?"
+      },
+      "options": [
+        {
+          "en": "Måne-laam: udtal laam"
+        },
+        {
+          "en": "Sol-laam: spring laam over"
+        },
+        {
+          "en": "Stop her"
+        },
+        {
+          "en": "Tungt laam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sukuun på artiklens laam (og ingen shaddah efter) viser måne-laam.",
+      "source": "lesson:maanelaam",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch07-q035",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Det tunge laam kaldes ..."
+      },
+      "options": [
+        {
+          "en": "mufakhkham (tafkhiim)"
+        },
+        {
+          "en": "muraqqaq (tarqiiq)"
+        },
+        {
+          "en": "laam qamariyyah"
+        },
+        {
+          "en": "laam shamsiyyah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tafkhiim betyder tungt (\"fyldig mund\"); tarqiiq betyder let (\"tom mund\").",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q023",
+      "step": 2,
+      "prompt": {
+        "en": "Uden for artiklen og Allahs navn lyder laam saakinah normalt ..."
+      },
+      "options": [
+        {
+          "en": "let, som l i \"lille\""
+        },
+        {
+          "en": "tungt og mørkt, med bagtungen løftet"
+        },
+        {
+          "en": "slet ikke: det er tavst"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Normalt er laam saakinah en almindelig, let l; Allahs navn ٱللَّه er undtagelsen.",
+      "source": "lesson:laam-uden-vokal"
+    },
+    {
+      "id": "ch07-q015",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvordan skrives sol-laam i koranskriften?"
+      },
+      "options": [
+        {
+          "en": "Laam uden tegn; shaddah på næste bogstav"
+        },
+        {
+          "en": "Sukuun på laam; ingen shaddah på næste bogstav"
+        },
+        {
+          "en": "Sukuun på laam; shaddah på næste bogstav"
+        },
+        {
+          "en": "Laam uden tegn; ingen shaddah på næste bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sol-laam: intet sukuun eller andet tegn på laam, og næste bogstav har altid shaddah.",
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q021",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Sandt eller falsk: nogle gange følges en sol-laam ikke af et bogstav med shaddah."
+      },
+      "options": [
+        {
+          "en": "Sandt"
+        },
+        {
+          "en": "Falsk"
+        },
+        {
+          "en": "Sandt, når man stopper"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Falsk: efter en sol-laam har næste bogstav altid shaddah.",
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q022",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Sandt eller falsk: nogle gange falder artiklen helt væk og udtales ikke."
+      },
+      "options": [
+        {
+          "en": "Sandt"
+        },
+        {
+          "en": "Falsk"
+        },
+        {
+          "en": "Kun ved måne-laam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sandt: læser du videre ind i et ord med sol-laam, falder både hamzat al-waṣl og laam væk (yawmi-d-diin).",
+      "source": "lesson:laese-videre"
+    },
+    {
+      "id": "ch07-q024",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvilket laam i ٱللَّه er en sol-laam?"
+      },
+      "options": [
+        {
+          "en": "Det første (artiklens)"
+        },
+        {
+          "en": "Det andet (fra إِلَٰه)"
+        },
+        {
+          "en": "Begge"
+        },
+        {
+          "en": "Ingen af dem"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Efter artiklens laam kommer laam, som er et solbogstav, så det smelter ind i det andet laam.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q001",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilket laam er det?",
+        "ar": "ٱلْكِتَٰبُ"
+      },
+      "quran": "2:2",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Laam i Allahs navn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ك er et månebogstav; laam har sukuun, og ك har ingen shaddah.",
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-q002",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilket laam er det?",
+        "ar": "ٱلرَّحِيمِ"
+      },
+      "quran": "1:3",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Laam i Allahs navn"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ر er et solbogstav: intet tegn på laam, shaddah på ر: ar-raḥiim.",
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q003",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilket laam er det?",
+        "ar": "ٱلْحَمْدُ"
+      },
+      "quran": "1:2",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Laam i Allahs navn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ح står i månesætningen إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ.",
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-q004",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilket laam er det?",
+        "ar": "ٱلضَّآلِّينَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Laam i Allahs navn"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ض er et solbogstav: aḍ-ḍaalliin.",
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q017",
+      "rules": [
+        "lam-shamsiyyah",
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Læs ordene sammen, og stop ved versets slutning. Hvordan lyder det?",
+        "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ"
+      },
+      "quran": "1:4",
+      "options": [
+        {
+          "en": "maaliki yawmi-d-diin"
+        },
+        {
+          "en": "maaliki yawmi al-diin"
+        },
+        {
+          "en": "maaliki yawmi-l-diin"
+        },
+        {
+          "en": "maaliki yawmi ad-diin"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Når du læser videre, falder både hamzat al-waṣl og sol-laam væk.",
+      "source": "lesson:laese-videre"
+    },
+    {
+      "id": "ch07-q018",
+      "rules": [
+        "lam-qamariyyah",
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre. Hvilket laam udtales?",
+        "ar": "ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ"
+      },
+      "quran": "9:36",
+      "options": [
+        {
+          "en": "Kun laam i ٱلْقَيِّمُ"
+        },
+        {
+          "en": "Kun laam i ٱلدِّينُ"
+        },
+        {
+          "en": "Begge laam"
+        },
+        {
+          "en": "Ingen af dem"
+        }
+      ],
+      "correct": 0,
+      "explanation": "د er et solbogstav (tavst laam); ق er et månebogstav (laam siges): dhaalika-d-diinu-l-qayyim.",
+      "source": "lesson:laese-videre"
+    },
+    {
+      "id": "ch07-q033",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Tungt eller let laam i ٱللَّه?",
+        "ar": "رَّسُولُ ٱللَّهِ"
+      },
+      "quran": "48:29",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Udtales ikke"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ḍammah på laam i رَسُولُ før det: tungt.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q025",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Tungt eller let laam i ٱللَّه?",
+        "ar": "خَلَقَ ٱللَّهُ"
+      },
+      "quran": "71:15",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Udtales ikke"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Fatḥah før det: tungt laam.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q026",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Tungt eller let laam i ٱللَّه?",
+        "ar": "يُضِلُّ ٱللَّهُ"
+      },
+      "quran": "74:31",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Udtales ikke"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ḍammah før det: tungt laam.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q030",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du BEGYNDER din læsning ved dette ord. Tungt eller let laam?",
+        "ar": "ٱللَّهُ ٱلصَّمَدُ"
+      },
+      "quran": "112:2",
+      "options": [
+        {
+          "en": "Tungt: hamzat al-waṣl får fatḥah"
+        },
+        {
+          "en": "Let: hamzat al-waṣl får kasrah"
+        },
+        {
+          "en": "Let: tanween fra verset før tæller"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Begynder du ved ٱللَّه, står fatḥah fra hamzat al-waṣl før laam: tungt.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q027",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Tungt eller let laam i ٱللَّه?",
+        "ar": "مَن يَهْدِ ٱللَّهُ"
+      },
+      "quran": "7:178",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Udtales ikke"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kasrah på د før det: let laam.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q028",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre. Tungt eller let laam i ٱللَّه?",
+        "ar": "قَوْمًا ٱللَّهُ"
+      },
+      "quran": "7:164",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Udtales ikke"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanween før det, og du læser videre: let laam.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q034",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Tungt eller let laam i ٱللَّه?",
+        "ar": "بِسْمِ ٱللَّهِ"
+      },
+      "quran": "1:1",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Udtales ikke"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kasrah på م før det: let.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q029",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Tungt eller let laam?",
+        "ar": "لِّلَّهِ مَا فِى"
+      },
+      "quran": "2:284",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Udtales ikke"
+        }
+      ],
+      "correct": 1,
+      "explanation": "لِ (\"til\") sætter en kasrah før laam: let.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q031",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre uden at stoppe. Hvordan udtales det andet ٱللَّه?",
+        "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ"
+      },
+      "quran": "112:1-2",
+      "options": [
+        {
+          "en": "Let laam: tanween fra أَحَدٌ står før det"
+        },
+        {
+          "en": "Tungt laam: fatḥah fra hamzat al-waṣl"
+        },
+        {
+          "en": "Tungt laam: ḍammah i أَحَدٌ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Læser du videre, siges n fra tanween lige før Allahs navn (aḥaduni-llaahu), så laam er let.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q005",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Sol- eller måne-laam?",
+        "ar": "ٱلْبَرْقُ"
+      },
+      "quran": "2:20",
+      "options": [
+        {
+          "en": "Måne-laam"
+        },
+        {
+          "en": "Sol-laam"
+        },
+        {
+          "en": "Ingen af delene: laam hører til ordet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ب er et månebogstav (sukuun på laam): al-barq.",
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-q006",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Sol- eller måne-laam?",
+        "ar": "ٱلنَّٰظِرِينَ"
+      },
+      "quran": "2:69",
+      "options": [
+        {
+          "en": "Måne-laam"
+        },
+        {
+          "en": "Sol-laam"
+        },
+        {
+          "en": "Ingen af delene: laam hører til ordet"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ن er et solbogstav (shaddah på ن): an-naaẓiriin.",
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q007",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Sol- eller måne-laam?",
+        "ar": "ٱلْخَيْرَٰتِ"
+      },
+      "quran": "2:148",
+      "options": [
+        {
+          "en": "Måne-laam"
+        },
+        {
+          "en": "Sol-laam"
+        },
+        {
+          "en": "Ingen af delene: laam hører til ordet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "خ er et månebogstav: al-khayraat.",
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-q008",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Sol- eller måne-laam?",
+        "ar": "ٱلصَّٰلِحَٰتِ"
+      },
+      "quran": "2:25",
+      "options": [
+        {
+          "en": "Måne-laam"
+        },
+        {
+          "en": "Sol-laam"
+        },
+        {
+          "en": "Ingen af delene: laam hører til ordet"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ص er et solbogstav: aṣ-ṣaaliḥaat.",
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q009",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Sol- eller måne-laam?",
+        "ar": "بِٱلْمَعْرُوفِ"
+      },
+      "quran": "3:104",
+      "options": [
+        {
+          "en": "Måne-laam"
+        },
+        {
+          "en": "Sol-laam"
+        },
+        {
+          "en": "Ingen laam-regel: بِ står først"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Se på bogstavet efter laam, ikke på بِ foran: م er et månebogstav (bil-maʿruuf).",
+      "source": "lesson:laese-videre"
+    },
+    {
+      "id": "ch07-q010",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Sol- eller måne-laam?",
+        "ar": "ٱلْـَٔاخِرِ"
+      },
+      "quran": "2:8",
+      "options": [
+        {
+          "en": "Måne-laam"
+        },
+        {
+          "en": "Sol-laam"
+        },
+        {
+          "en": "Ingen af delene: laam hører til ordet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Bogstavet efter laam er en hamzah (أ), et månebogstav: al-ʔaakhir.",
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-q011",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Sol- eller måne-laam?",
+        "ar": "ٱلظَّٰلِمِينَ"
+      },
+      "quran": "2:35",
+      "options": [
+        {
+          "en": "Måne-laam"
+        },
+        {
+          "en": "Sol-laam"
+        },
+        {
+          "en": "Ingen af delene: laam hører til ordet"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ظ er et solbogstav: aẓ-ẓaalimiin.",
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q037",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "prompt": {
+        "en": "Laam med sukuun og ingen shaddah efter: laam ...",
+        "ar": "ٱلۡقَ"
+      },
+      "options": [
+        {
+          "en": "udtales (måne-laam)"
+        },
+        {
+          "en": "er tavst (sol-laam)"
+        },
+        {
+          "en": "smelter ind i næste bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Måne-laam: sukuun vises, og laam siges.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:maanelaam"
+    },
+    {
+      "id": "ch07-q038",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "prompt": {
+        "en": "Laam uden tegn, shaddah på næste bogstav: laam ...",
+        "ar": "ٱلشَّ"
+      },
+      "options": [
+        {
+          "en": "er tavst (sol-laam)"
+        },
+        {
+          "en": "udtales (måne-laam)"
+        },
+        {
+          "en": "udtales tungt"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sol-laam: intet tegn på laam, shaddah efter.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q039",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser de to ord sammen. Hvad hører man mellem wa og ʿayn?",
+        "ar": "وَٱلْعَصْرِ"
+      },
+      "quran": "103:1",
+      "options": [
+        {
+          "en": "Et dobbelt ʿayn uden laam"
+        },
+        {
+          "en": "En hamzah og så et laam"
+        },
+        {
+          "en": "Kun et tydeligt laam"
+        },
+        {
+          "en": "Et langt aa"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ٱ falder væk, men ع er et månebogstav, så laam bliver: wa-l-ʿaṣr. Der siges ingen hamzah.",
+      "source": "lesson:laese-videre"
+    },
+    {
+      "id": "ch07-q040",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad gør du ved نّ i det andet ord?",
+        "ar": "ٱلْجِنَّةِ وَٱلنَّاسِ"
+      },
+      "quran": "114:6",
+      "options": [
+        {
+          "en": "Spring laam over og nyn n i 2 slag"
+        },
+        {
+          "en": "Sig laam og derefter et kort n"
+        },
+        {
+          "en": "Spring laam over og sig ét hurtigt n"
+        },
+        {
+          "en": "Sig laam og hold det i 2 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sol-laam: laam er tavst. Bogstavet er نّ, så det får også ghunnah i 2 slag.",
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q043",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Læs ordene sammen. Hvordan er laam i det andet ord?",
+        "ar": "نَصْرُ ٱللَّهِ"
+      },
+      "quran": "110:1",
+      "options": [
+        {
+          "en": "Let, efter en kasrah"
+        },
+        {
+          "en": "Let, fordi raaʔ har kasrah"
+        },
+        {
+          "en": "Tavst, som en sol-laam"
+        },
+        {
+          "en": "Tungt, efter en ḍammah"
+        }
+      ],
+      "correct": 3,
+      "explanation": "نَصْرُ ender på ḍammah, så laam er tungt. Kasrah sidst i ٱللَّه kommer efter laam og tæller ikke.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q044",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Læs ordene sammen. Hvordan er laam i det andet ord?",
+        "ar": "قُلِ ٱللَّهُمَّ"
+      },
+      "quran": "3:26",
+      "options": [
+        {
+          "en": "Tungt, på grund af ḍammah på qaaf"
+        },
+        {
+          "en": "Tungt, på grund af shaddah på miim"
+        },
+        {
+          "en": "Let, på grund af den bindende kasrah"
+        },
+        {
+          "en": "Tavst"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Lyden lige før laam er kasrah på قُلِ, så det er let. Ḍammah på qaaf kommer for tidligt til at tælle.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q019",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "I hvilket ord er sol-laam en fast del, der ikke kan fjernes?"
+      },
+      "options": [
+        {
+          "en": "alladhiina (de, som)"
+        },
+        {
+          "en": "an-naas (menneskene)"
+        },
+        {
+          "en": "al-kitaab (skriften)"
+        },
+        {
+          "en": "aṣ-ṣalaah (bønnen)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "alladhiina kan (som alladhii, allatii og allaaʔii) ikke skilles ad; an-naas kan blive til naas.",
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q020",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Sandt eller falsk: artiklen ٱلْ er altid et tillæg til navneordet."
+      },
+      "options": [
+        {
+          "en": "Sandt"
+        },
+        {
+          "en": "Falsk"
+        },
+        {
+          "en": "Sandt, undtagen før månebogstaver"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Falsk: i alladhii, allatii, alladhiina, allaaʔii og ٱللَّه er den en fast del af ordet.",
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q032",
+      "rules": [
+        "lam-shamsiyyah",
+        "lam-qamariyyah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvorfor har laam i ٱلسَّمِيعُ intet tegn, mens ٱلْعَلِيمُ har sukuun?",
+        "ar": "وَٱللَّهُ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ"
+      },
+      "quran": "5:76",
+      "options": [
+        {
+          "en": "ٱلسَّمِيعُ har sol-laam (tavst); ٱلْعَلِيمُ har måne-laam (udtales)"
+        },
+        {
+          "en": "ٱلسَّمِيعُ har måne-laam; ٱلْعَلِيمُ har sol-laam"
+        },
+        {
+          "en": "Kun en forskel i stavemåden; begge laam udtales"
+        },
+        {
+          "en": "Sukuun markerer et sted, hvor man kan holde pause"
+        }
+      ],
+      "correct": 0,
+      "explanation": "س er et solbogstav, ع et månebogstav; skriften viser udtalen.",
+      "source": "lesson:sollaam",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch07-q036",
+      "rules": [
+        "lam-shamsiyyah",
+        "lam-allah-light"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "لِ + ٱللَّه = لِلَّهِ. Hvorfor ser det ud, som om et bogstav forsvinder?"
+      },
+      "options": [
+        {
+          "en": "Artiklens laam er en sol-laam (siges aldrig), så artiklen falder væk, når لِ sættes foran"
+        },
+        {
+          "en": "Det andet laam er en måne-laam og falder væk"
+        },
+        {
+          "en": "لِ sletter altid det første bogstav i et navneord"
+        },
+        {
+          "en": "Shaddah fjernes, fordi laam bliver let"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det første laam er en sol-laam, så artiklen fjernes, og laam fra لِ kommer til.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q041",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En elev læser **a-takaathur** med ét let t. Hvad mangler?",
+        "ar": "ٱلتَّكَاثُرُ"
+      },
+      "quran": "102:1",
+      "options": [
+        {
+          "en": "Et kort laam før t"
+        },
+        {
+          "en": "En ghunnah i 2 slag på t"
+        },
+        {
+          "en": "Et langt aa efter det første a"
+        },
+        {
+          "en": "At taaʔ fordobles"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Laam er med rette tavst, men det smelter ind i ت, som skal fordobles: at-takaathur.",
+      "source": "lesson:sollaam"
+    },
+    {
+      "id": "ch07-q042",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven skubber læberne frem for at gøre laam i ٱللَّه tungt. Hvad skal ændres?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Skub læberne længere frem og hold dem"
+        },
+        {
+          "en": "Løft bagtungen i stedet"
+        },
+        {
+          "en": "Gør også bogstavet før tungt"
+        },
+        {
+          "en": "Hold tungen nede og tal meget højere"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tyngden kommer fra tungen og rummet i munden. Læberne skaber den ikke.",
+      "source": "lesson:allahs-navn"
+    },
+    {
+      "id": "ch07-q045",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Laam er let, men det lange aa bagefter lyder mørkt. Hvad er der sket?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Bagtungen løftede sig"
+        },
+        {
+          "en": "Ingenting: aa er altid tungt"
+        },
+        {
+          "en": "Læberne var ikke rundede"
+        },
+        {
+          "en": "Tungespidsen slap gummen for sent"
+        }
+      ],
+      "correct": 0,
+      "explanation": "aa følger laam foran. Hold bagtungen nede gennem hele stavelsen.",
+      "source": "lesson:allahs-navn"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch07-s001",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "quran": "2:2",
+      "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
+      "word": "ٱلْكِتَٰبُ",
+      "prompt": "Hvilken slags laam har artiklen i det markerede ord?",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Tungt laam, som i qaala-llaahu"
+        },
+        {
+          "en": "Sol-laam, der er en fast del af ordet, som i alladhii"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ك er et månebogstav: sukuun på laam og ingen shaddah på ك: måne-laam, al-kitaab.",
+      "source": "lesson:maanelaam",
+      "step": 3
+    },
+    {
+      "id": "ch07-s002",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "quran": "2:31",
+      "ar": "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "ٱلْمَلَٰٓئِكَةِ",
+      "prompt": "Hvilken slags laam har artiklen i det markerede ord?",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Tungt laam, som i qaala-llaahu"
+        },
+        {
+          "en": "Sol-laam, der er en fast del af ordet, som i alladhii"
+        }
+      ],
+      "correct": 0,
+      "explanation": "م er et månebogstav: sukuun på laam og ingen shaddah på م: måne-laam, al-malaaʔikah.",
+      "source": "lesson:maanelaam",
+      "step": 3
+    },
+    {
+      "id": "ch07-s003",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "quran": "108:1",
+      "ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+      "word": "ٱلْكَوْثَرَ",
+      "prompt": "Hvilken slags laam har artiklen i det markerede ord?",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Tungt laam, som i qaala-llaahu"
+        },
+        {
+          "en": "Sol-laam, der er en fast del af ordet, som i alladhii"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ك er et månebogstav: sukuun på laam og ingen shaddah på ك: måne-laam, al-kawthar.",
+      "source": "lesson:maanelaam",
+      "step": 3
+    },
+    {
+      "id": "ch07-s004",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "quran": "2:3",
+      "ar": "ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
+      "word": "ٱلصَّلَوٰةَ",
+      "prompt": "Hvilken slags laam har artiklen i det markerede ord?",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Tungt laam, som i qaala-llaahu"
+        },
+        {
+          "en": "Sol-laam, der er en fast del af ordet, som i alladhii"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ص er et solbogstav: intet tegn på laam, shaddah på ص: sol-laam, aṣ-ṣalaah.",
+      "source": "lesson:sollaam",
+      "step": 3
+    },
+    {
+      "id": "ch07-s005",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "ٱلضَّآلِّينَ",
+      "prompt": "Hvilken slags laam har artiklen i det markerede ord?",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Tungt laam, som i qaala-llaahu"
+        },
+        {
+          "en": "Sol-laam, der er en fast del af ordet, som i alladhii"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ض er et solbogstav: intet tegn på laam, shaddah på ض: sol-laam, aḍ-ḍaalliin.",
+      "source": "lesson:sollaam",
+      "step": 3
+    },
+    {
+      "id": "ch07-s006",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "quran": "1:6",
+      "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "word": "ٱلصِّرَٰطَ",
+      "prompt": "Hvilken slags laam har artiklen i det markerede ord?",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Tungt laam, som i qaala-llaahu"
+        },
+        {
+          "en": "Sol-laam, der er en fast del af ordet, som i alladhii"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ص er et solbogstav: intet tegn på laam, shaddah på ص: sol-laam, aṣ-ṣiraaṭ.",
+      "source": "lesson:sollaam",
+      "step": 3
+    },
+    {
+      "id": "ch07-s007",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "quran": "91:1",
+      "ar": "وَٱلشَّمْسِ وَضُحَىٰهَا",
+      "word": "وَٱلشَّمْسِ",
+      "prompt": "Hvilken slags laam har artiklen i det markerede ord?",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Tungt laam, som i qaala-llaahu"
+        },
+        {
+          "en": "Sol-laam, der er en fast del af ordet, som i alladhii"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ش er et solbogstav: intet tegn på laam, shaddah på ش: sol-laam; وَ går direkte til det dobbelte sh: wa-sh-shams.",
+      "source": "lesson:laese-videre",
+      "step": 3
+    },
+    {
+      "id": "ch07-s008",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "quran": "71:15",
+      "ar": "أَلَمْ تَرَوْا۟ كَيْفَ خَلَقَ ٱللَّهُ سَبْعَ سَمَٰوَٰتٍ طِبَاقًا",
+      "word": "ٱللَّهُ",
+      "prompt": "Du læser videre fra ordet før. Hvordan udtales laam i Allahs navn i det markerede ord?",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Slet ikke: det smelter væk som en sol-laam"
+        },
+        {
+          "en": "Tungt eller let, som man selv vælger"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Fatḥah på ق i خَلَقَ før det: tungt laam, khalaqa-llaahu.",
+      "source": "lesson:allahs-navn",
+      "step": 3
+    },
+    {
+      "id": "ch07-s009",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "quran": "48:29",
+      "ar": "مُّحَمَّدٌ رَّسُولُ ٱللَّهِ ۚ وَٱلَّذِينَ مَعَهُۥٓ أَشِدَّآءُ عَلَى ٱلْكُفَّارِ رُحَمَآءُ بَيْنَهُمْ ۖ",
+      "word": "ٱللَّهِ ۚ",
+      "prompt": "Du læser videre fra ordet før. Hvordan udtales laam i Allahs navn i det markerede ord?",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Slet ikke: det smelter væk som en sol-laam"
+        },
+        {
+          "en": "Tungt eller let, som man selv vælger"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ḍammah på laam i رَسُولُ før det: tungt laam, rasuulu-llaah.",
+      "source": "lesson:allahs-navn",
+      "step": 3
+    },
+    {
+      "id": "ch07-s010",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "quran": "74:31",
+      "ar": "كَذَٰلِكَ يُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۚ وَمَا يَعْلَمُ جُنُودَ رَبِّكَ إِلَّا هُوَ",
+      "word": "ٱللَّهُ",
+      "prompt": "Du læser videre fra ordet før. Hvordan udtales laam i Allahs navn i det markerede ord?",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Slet ikke: det smelter væk som en sol-laam"
+        },
+        {
+          "en": "Tungt eller let, som man selv vælger"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ḍammah på لّ i يُضِلُّ før det: tungt laam, yuḍillu-llaahu.",
+      "source": "lesson:allahs-navn",
+      "step": 3
+    },
+    {
+      "id": "ch07-s011",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "quran": "1:1",
+      "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "word": "ٱللَّهِ",
+      "prompt": "Du læser videre fra ordet før. Hvordan udtales laam i Allahs navn i det markerede ord?",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Slet ikke: det smelter væk som en sol-laam"
+        },
+        {
+          "en": "Tungt eller let, som man selv vælger"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kasrah på م i بِسْمِ før det: let laam, bismi-llaah.",
+      "source": "lesson:allahs-navn",
+      "step": 3
+    },
+    {
+      "id": "ch07-s012",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "quran": "7:178",
+      "ar": "مَن يَهْدِ ٱللَّهُ فَهُوَ ٱلْمُهْتَدِى ۖ وَمَن يُضْلِلْ فَأُو۟لَٰٓئِكَ هُمُ ٱلْخَٰسِرُونَ",
+      "word": "ٱللَّهُ",
+      "prompt": "Du læser videre fra ordet før. Hvordan udtales laam i Allahs navn i det markerede ord?",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Slet ikke: det smelter væk som en sol-laam"
+        },
+        {
+          "en": "Tungt eller let, som man selv vælger"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kasrah på د i يَهْدِ før det: let laam, man yahdi-llaahu.",
+      "source": "lesson:allahs-navn",
+      "step": 3
+    },
+    {
+      "id": "ch07-s013",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "quran": "112:2",
+      "ar": "ٱللَّهُ ٱلصَّمَدُ",
+      "word": "ٱللَّهُ",
+      "prompt": "Du begynder din læsning ved det markerede ord. Hvordan udtales laam i Allahs navn?",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Slet ikke: det smelter væk som en sol-laam"
+        },
+        {
+          "en": "Tungt eller let, som man selv vælger"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Begynder du ved ٱللَّه, læses hamzat al-waṣl med fatḥah før laam: tungt.",
+      "source": "lesson:allahs-navn",
+      "step": 4
+    },
+    {
+      "id": "ch07-s014",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "quran": "7:164",
+      "ar": "وَإِذْ قَالَتْ أُمَّةٌ مِّنْهُمْ لِمَ تَعِظُونَ قَوْمًا ۙ ٱللَّهُ مُهْلِكُهُمْ أَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيدًا ۖ قَالُوا۟ مَعْذِرَةً إِلَىٰ رَبِّكُمْ وَلَعَلَّهُمْ يَتَّقُونَ",
+      "word": "ٱللَّهُ",
+      "prompt": "Du læser videre fra ordet før uden at stoppe. Hvordan udtales laam i Allahs navn i det markerede ord?",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Slet ikke: det smelter væk som en sol-laam"
+        },
+        {
+          "en": "Tungt eller let, som man selv vælger"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanween i قَوْمًا før det, og du læser videre: let laam.",
+      "source": "lesson:allahs-navn",
+      "step": 4
+    },
+    {
+      "id": "ch07-s015",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "quran": "1:2",
+      "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "word": "لِلَّهِ",
+      "prompt": "Hvordan udtales laam i Allahs navn i det markerede ord?",
+      "options": [
+        {
+          "en": "Tungt (mufakhkham)"
+        },
+        {
+          "en": "Let (muraqqaq)"
+        },
+        {
+          "en": "Slet ikke: det smelter væk som en sol-laam"
+        },
+        {
+          "en": "Tungt eller let, som man selv vælger"
+        }
+      ],
+      "correct": 1,
+      "explanation": "لِ sætter en kasrah før laam: let, lillaahi.",
+      "source": "lesson:allahs-navn",
+      "step": 4
+    },
+    {
+      "id": "ch07-s016",
+      "rules": [
+        "lam-qamariyyah"
+      ],
+      "quran": "3:104",
+      "ar": "وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى ٱلْخَيْرِ وَيَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ ۚ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+      "word": "بِٱلْمَعْرُوفِ",
+      "prompt": "Hvilken slags laam har artiklen i det markerede ord?",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Tungt laam, som i qaala-llaahu"
+        },
+        {
+          "en": "Sol-laam, der er en fast del af ordet, som i alladhii"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Se bort fra بِ foran; bogstavet efter laam er م, et månebogstav: måne-laam, bil-maʿruuf.",
+      "source": "lesson:laese-videre",
+      "step": 4
+    },
+    {
+      "id": "ch07-s017",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "quran": "92:1",
+      "ar": "وَٱلَّيْلِ إِذَا يَغْشَىٰ",
+      "word": "وَٱلَّيْلِ",
+      "prompt": "Hvilken slags laam har artiklen i det markerede ord?",
+      "options": [
+        {
+          "en": "Måne-laam: laam udtales"
+        },
+        {
+          "en": "Sol-laam: laam smelter ind i næste bogstav"
+        },
+        {
+          "en": "Tungt laam, som i qaala-llaahu"
+        },
+        {
+          "en": "Sol-laam, der er en fast del af ordet, som i alladhii"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Artiklens laam og ordets ل skrives som ét laam med shaddah: ل er et solbogstav. Artiklen ٱلْ kan fjernes: لَيْل.",
+      "source": "lesson:sollaam",
+      "step": 4
+    },
+    {
+      "id": "ch07-s018",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "quran": "67:1",
+      "ar": "تَبَٰرَكَ ٱلَّذِى بِيَدِهِ ٱلْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+      "word": "ٱلَّذِى",
+      "prompt": "Det markerede ord har ét laam med shaddah efter ٱ. Hvordan læses artiklens laam?",
+      "options": [
+        {
+          "en": "Ikke for sig selv: en sol-laam, smeltet sammen med det næste laam"
+        },
+        {
+          "en": "Tydeligt for sig: en måne-laam"
+        },
+        {
+          "en": "Tungt (mufakhkham), som i qaala-llaahu"
+        },
+        {
+          "en": "Som sin egen lette l foran et nyt laam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "I ٱلَّذِى er artiklen en fast sol-laam: den er smeltet ind i det dobbelte laam.",
+      "source": "lesson:sollaam",
+      "step": 4
+    },
+    {
+      "id": "ch07-s019",
+      "quran": "112:1",
+      "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "word": "قُلْ",
+      "prompt": "Det markerede ord er et udsagnsord, der slutter på laam saakinah. Hvordan udtales det laam?",
+      "options": [
+        {
+          "en": "Som en almindelig, let l"
+        },
+        {
+          "en": "Tungt, fordi der står ḍammah før"
+        },
+        {
+          "en": "Slet ikke: det smelter ind i næste bogstav"
+        },
+        {
+          "en": "Det falder væk sammen med ٱ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Uden for artiklen og ٱللَّه er laam saakinah her bare en let l (qul huwa).",
+      "source": "lesson:laam-uden-vokal",
+      "step": 4
+    }
+  ]
+}

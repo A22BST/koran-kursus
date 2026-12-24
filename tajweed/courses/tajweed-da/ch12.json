@@ -1,0 +1,5916 @@
+{
+  "chapter": 12,
+  "title": "Tunge og lette bogstaver",
+  "rewritten": [
+    "ch12-c090",
+    "ch12-c097",
+    "ch12-c098",
+    "ch12-q039",
+    "ch12-q066"
+  ],
+  "dropped": [
+    "ch12-c060",
+    "ch12-c099",
+    "ch12-q067"
+  ],
+  "added": [
+    "ch12-c103",
+    "ch12-c104",
+    "ch12-c105",
+    "ch12-c106"
+  ],
+  "lesson": {
+    "intro": "Nogle arabiske bogstaver lyder fyldige og mørke, andre tynde og lyse. I dette kapitel lærer du, hvilke der er hvilke, og hvordan munden laver forskellen. Vi begynder med et overblik over, hvor lydene dannes.",
+    "sections": [
+      {
+        "id": "hvor-lydene-dannes",
+        "heading": "Hvor lydene dannes",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Hvert bogstav har sit sted i halsen eller munden. Stedet kaldes bogstavets **makhraj**. Rammer du stedet, lyder bogstavet rigtigt. Her går vi indefra og ud."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Område",
+              "Sted",
+              "Bogstaver"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "halsen",
+                "dybest nede",
+                "ء ه"
+              ],
+              [
+                "halsen",
+                "midt i",
+                "ع ح"
+              ],
+              [
+                "halsen",
+                "øverst, nær munden",
+                "غ خ"
+              ],
+              [
+                "tungen",
+                "helt bagest mod den bløde gane",
+                "ق"
+              ],
+              [
+                "tungen",
+                "bagest, lidt længere fremme",
+                "ك"
+              ],
+              [
+                "tungen",
+                "midten mod den hårde gane",
+                "ج ش ي"
+              ],
+              [
+                "tungen",
+                "siden mod kindtænderne",
+                "ض"
+              ],
+              [
+                "tungen",
+                "spidsen og forkanten ved gummen",
+                "ل ن ر"
+              ],
+              [
+                "tungen",
+                "spidsen ved roden af de øverste fortænder",
+                "ط د ت"
+              ],
+              [
+                "tungen",
+                "spidsen tæt ved de nederste fortænder",
+                "ص س ز"
+              ],
+              [
+                "tungen",
+                "spidsen mod kanten af de øverste fortænder",
+                "ظ ذ ث"
+              ],
+              [
+                "læberne",
+                "underlæben mod de øverste fortænder",
+                "ف"
+              ],
+              [
+                "læberne",
+                "begge læber (ved waaw rundede)",
+                "ب م و"
+              ],
+              [
+                "næsen",
+                "den nynnende lyd, ghunnah",
+                "ن م"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "De lange vokaler aa, ii og uu har ikke ét bestemt punkt. De klinger frit ud gennem hals og mund."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Prøv selv:",
+            "text": "Sig en hamzah med en a-lyd og derefter bogstavet uden vokal, fx أَضْ. Mærk, hvor lyden lukkes."
+          }
+        ]
+      },
+      {
+        "id": "tung-og-let",
+        "heading": "Tung og let",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "At sige et bogstav **tungt** (fyldigt og mørkt) hedder **tafkhiim**, \"fyldig mund\". At sige det **let** (tyndt og lyst) hedder **tarqiiq**, \"tom mund\". Det hører til selve bogstavet. Bytter du om, kan ordet få en anden betydning:"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LET SIIN",
+                "ar": "وَأَسَرُّوا۟",
+                "quran": "10:54",
+                "translit": "wa ʔasarruu",
+                "caption": "\"og de skjulte\""
+              },
+              {
+                "title": "TUNGT ṢAAD",
+                "ar": "وَأَصَرُّوا۟",
+                "quran": "71:7",
+                "translit": "wa ʔaṣarruu",
+                "caption": "\"og de holdt stædigt fast\""
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Gruppe",
+              "Bogstaver"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "altid tunge (7)",
+                "خ ص ض غ ط ق ظ"
+              ],
+              [
+                "skiftende (3)",
+                "ا ل ر"
+              ],
+              [
+                "altid lette (19)",
+                "alle de andre"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Husk de syv tunge med sætningen **خُصَّ ضَغْطٍ قِظْ** (khuṣṣa ḍaghṭin qiẓ). Lær de 7 og de 3 skiftende, så er resten lette."
+          }
+        ]
+      },
+      {
+        "id": "de-syv-tunge",
+        "heading": "De syv tunge bogstaver",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Løft bagtungen",
+                "text": "Den bageste del af tungen går op mod ganen, så der bliver et hulrum, lyden kan fylde."
+              },
+              {
+                "title": "Lad læberne være",
+                "text": "Tyngden kommer indefra. Rund ikke læberne."
+              },
+              {
+                "title": "Hold tungen oppe",
+                "text": "Også gennem vokalen efter."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "En **fatḥah** (a-tegnet, ـَ) lyder efter et tungt bogstav mørkt som a'et i \"far\", efter et let bogstav lyst som i \"mad\". Af halsbogstaverne er kun غ og خ tunge."
+          },
+          {
+            "type": "text",
+            "text": "**Grader.** Tungest er bogstavet foran en **alif** (det lange aa). Mindst tungt er det med **kasrah** (i-tegnet, ـِ): stadig tungt, men tæt på let. Nogle regner med fem grader, men disse to er nemmest at høre."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "TUNGEST",
+                "ar": "ٱلطَّآمَّةُ",
+                "quran": "79:34",
+                "translit": "aṭ-ṭaammatu",
+                "caption": "ṭaaʔ foran alif"
+              },
+              {
+                "title": "TUNGEST",
+                "ar": "ٱلْقَارِعَةُ",
+                "quran": "101:1",
+                "translit": "al-qaariʿatu",
+                "caption": "qaaf foran alif"
+              },
+              {
+                "title": "MINDST TUNGT",
+                "ar": "صِرَٰطَ",
+                "quran": "1:7",
+                "translit": "ṣiraaṭa",
+                "caption": "ṣaad med kasrah"
+              },
+              {
+                "title": "MINDST TUNGT",
+                "ar": "طِينًا",
+                "quran": "17:61",
+                "translit": "ṭiinan",
+                "caption": "ṭaaʔ med kasrah"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At runde læberne som til et o, fx i خَيْرٌ. At miste tyngden helt ved kasrah. At sige ق som ك."
+          }
+        ]
+      },
+      {
+        "id": "lette-bogstaver",
+        "heading": "Lette bogstaver ved siden af tunge",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Alle bogstaver uden for de 7 tunge og de 3 skiftende er lette, også ء ه ع ح. Tungen bliver liggende lavt. Et let bogstav bliver ikke tungt, fordi naboen er det:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ÉT TUNGT",
+                "ar": "نَصِيرٍ",
+                "quran": "2:107",
+                "translit": "naṣiirin",
+                "caption": "tungt ṣaad mellem lette bogstaver"
+              },
+              {
+                "title": "LET I MIDTEN",
+                "ar": "خَلَقَ",
+                "quran": "96:2",
+                "translit": "khalaqa",
+                "caption": "let laam mellem khaaʔ og qaaf"
+              },
+              {
+                "title": "TO LETTE MIIM",
+                "ar": "مَخْمَصَةٍ",
+                "quran": "5:3",
+                "translit": "makhmaṣatin",
+                "caption": "khaaʔ og ṣaad er tunge, begge miim lette"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Øv et svært ord i fem trin:** Byg ordet op i bidder: først det vanskelige bogstav for sig, så sammen med bogstavet efter. Tag derefter bogstavet foran for sig, og sæt de to bidder sammen med et lille ophold imellem. Til sidst siger du ordet i ét stræk, og hver lyd skal være den samme som i bidderne."
+          }
+        ]
+      },
+      {
+        "id": "alif-og-laam",
+        "heading": "Alif og laam",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Alif** har ingen tyngde selv. Den **kopierer bogstavet lige før**: mørkt aa efter et tungt bogstav (også et tungt raaʔ), lyst aa efter et let. Et **madd** (ekstra stræk) eller en **shaddah** (ّ, dobbelt bogstav) ændrer intet. Den lille alif (ـٰ), en kort streg over linjen, tæller som alif. **Hamzah** (ء) er ikke en alif: den er altid let."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "TUNG ALIF",
+                "ar": "خَٰلِدِينَ",
+                "quran": "2:162",
+                "translit": "khaalidiina",
+                "caption": "efter khaaʔ"
+              },
+              {
+                "title": "LET ALIF",
+                "ar": "حَٰفِظُونَ",
+                "quran": "23:5",
+                "translit": "ḥaafiẓuuna",
+                "caption": "efter ḥaaʔ"
+              },
+              {
+                "title": "TUNG ALIF",
+                "ar": "ٱلضَّآلِّينَ",
+                "quran": "1:7",
+                "translit": "aḍ-ḍaalliina",
+                "caption": "efter ḍaad, trods madd"
+              },
+              {
+                "title": "LET ALIF",
+                "ar": "ٱلْقُرْءَانُ",
+                "quran": "2:185",
+                "translit": "al-qurʔaanu",
+                "caption": "efter hamzah"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Laam** er let overalt. Den eneste undtagelse er Allahs navn ٱللَّه (kapitel 7). Der er laam tungt efter fatḥah eller **ḍammah** (u-tegnet, ـُ), og når du begynder ved ordet. Det er let efter kasrah, og efter **tanween** (dobbelt vokaltegn: -an, -un, -in), når du læser videre."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "TUNGT LAAM",
+                "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ",
+                "quran": "10:10",
+                "translit": "subḥaanakal-laahumma",
+                "caption": "fatḥah før Allahs navn"
+              },
+              {
+                "title": "LET LAAM",
+                "ar": "قُلِ ٱللَّهُ",
+                "quran": "4:127",
+                "translit": "qulil-laahu",
+                "caption": "kasrah før Allahs navn"
+              },
+              {
+                "title": "LET LAAM",
+                "ar": "لِلْحَىِّ",
+                "quran": "20:111",
+                "translit": "lil-ḥayyi",
+                "caption": "ikke Allahs navn"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "raa",
+        "heading": "Raaʔ: tungt eller let",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Raaʔ** (ر) laves med tungespidsen, der slår **én gang** let mod gummen bag fortænderne. Det er ikke det danske r i halsen, og det må ikke rulle, heller ikke med shaddah. Raaʔ er **tungt som udgangspunkt** og let i fire tilfælde."
+          },
+          {
+            "type": "text",
+            "text": "**Sukuun** (ْ) viser, at et bogstav ikke har vokal. Stopper du på et ord, mister sidste bogstav sin vokal og får en **midlertidig sukuun**."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Let",
+              "Hvornår",
+              "Eksempel"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "1",
+                "raaʔ har kasrah",
+                "رِزْقًا"
+              ],
+              [
+                "2",
+                "raaʔ har sukuun efter en **oprindelig** kasrah i samme ord, uden et tungt bogstav lige efter",
+                "فِرْعَوْنَ"
+              ],
+              [
+                "3",
+                "du stopper: bogstavet før raaʔ har sukuun, og før det står kasrah",
+                "حِجْرٍ"
+              ],
+              [
+                "4",
+                "du stopper: et yaaʔ uden vokal står før raaʔ",
+                "خَبِيرٌ"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Tungt",
+              "Hvornår",
+              "Eksempel"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "1",
+                "raaʔ har fatḥah eller ḍammah",
+                "تَرَكَ"
+              ],
+              [
+                "2",
+                "raaʔ har sukuun efter fatḥah eller ḍammah",
+                "ٱلْقُرْبَىٰ"
+              ],
+              [
+                "3",
+                "et tungt bogstav følger raaʔ i samme ord",
+                "مِرْصَادًا"
+              ],
+              [
+                "4",
+                "raaʔ har sukuun efter hamzat al-waṣl",
+                "ٱرْجِعُوٓا۟"
+              ],
+              [
+                "5",
+                "du stopper: sukuun før raaʔ, og før det fatḥah eller ḍammah",
+                "وَٱلْفَجْرِ"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Hamzat al-waṣl** (ٱ) er et hjælpe-alif, som kun siges, når du begynder ved ordet. Dets kasrah er ikke oprindelig. Læser du videre, gælder stop-tilfældene ikke: خَبِيرٌ har tungt raaʔ, for det beholder sin ḍammah. I فِرْقٍ regnes både tungt og let for rigtigt: et tungt bogstav følger, men det har selv kasrah."
+          }
+        ]
+      },
+      {
+        "id": "daad",
+        "heading": "Ḍaad og ẓaaʔ",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Ḍaad** (ض) laves med den ene **side** af tungen mod de øverste kindtænder. Venstre side er lettest; højre eller begge sider er også rigtigt. Det er tungt og **stemt** (stemmen lyder med), og lyden strækker sig et øjeblik langs tungens kant."
+          },
+          {
+            "type": "text",
+            "text": "**Ẓaaʔ** (ظ) laves med tungespidsen mod kanten af de øverste fortænder og er også tungt. Bytter du om, skifter betydningen: نَّاضِرَةٌ er \"strålende\", نَاظِرَةٌ er \"som ser\"."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "ḌAAD",
+                "ar": "فَقَدْ ضَلَّ",
+                "quran": "4:116",
+                "translit": "faqad ḍalla",
+                "caption": "\"han er faret vild\""
+              },
+              {
+                "title": "ẒAAʔ",
+                "ar": "ظَلَّ",
+                "quran": "16:58",
+                "translit": "ẓalla",
+                "caption": "\"han blev ved\""
+              },
+              {
+                "title": "BEGGE",
+                "ar": "أَنقَضَ ظَهْرَكَ",
+                "quran": "94:3",
+                "translit": "ʔanqaḍa ẓahraka",
+                "caption": "side, så spids"
+              },
+              {
+                "title": "BEGGE",
+                "ar": "يَعَضُّ ٱلظَّالِمُ",
+                "quran": "25:27",
+                "translit": "yaʿaḍḍuẓ-ẓaalimu",
+                "caption": "hold ḍaad, så ẓaaʔ"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "Tungespidsen bag fortænderne giver et د. Tungespidsen på tænderne giver ظ. Når ض og ظ mødes, siges begge tydeligt, hver fra sit sted. Foran ط får ض hverken hop eller sammensmeltning."
+          }
+        ]
+      },
+      {
+        "id": "saadan-afgoer-du",
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Et af de syv?",
+                "text": "Så er det tungt, med alle vokaler."
+              },
+              {
+                "title": "Alif?",
+                "text": "Se på bogstavet lige før."
+              },
+              {
+                "title": "Laam?",
+                "text": "Kun i Allahs navn kan det være tungt."
+              },
+              {
+                "title": "Raaʔ?",
+                "text": "Passer et af de fire lette tilfælde? Ellers tungt."
+              },
+              {
+                "title": "Alt andet",
+                "text": "Let."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt. Find de tunge bogstaver, og bestem hver alif, hvert laam i Allahs navn og hvert raaʔ. Stop ved versets slutning. Læs igen, og tryk på Lyt for at sammenligne. Facit står under versene."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "89:5",
+                "ar": "هَلْ فِى ذَٰلِكَ قَسَمٌ لِّذِى حِجْرٍ",
+                "quran": "89:5",
+                "caption": "Stop på sidste ord."
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "113:3",
+                "ar": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+                "quran": "113:3",
+                "caption": "Find tre tunge bogstaver."
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "78:21",
+                "ar": "إِنَّ جَهَنَّمَ كَانَتْ مِرْصَادًا",
+                "quran": "78:21",
+                "caption": "To slags alif."
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "112:2",
+                "ar": "ٱللَّهُ ٱلصَّمَدُ",
+                "quran": "112:2",
+                "caption": "Begynd her."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "89:5",
+                "ذَٰلِكَ: let alif. قَسَمٌ: tungt qaaf. حِجْرٍ: let raaʔ ved stop."
+              ],
+              [
+                "113:3",
+                "شَرِّ: let raaʔ (kasrah). غَاسِقٍ: tungt ghayn og tung alif, let siin, tungt qaaf. إِذَا: let alif. وَقَبَ: tungt qaaf."
+              ],
+              [
+                "78:21",
+                "كَانَتْ: let alif. مِرْصَادًا: tungt raaʔ, tungt ṣaad og tung alif."
+              ],
+              [
+                "112:2",
+                "ٱللَّهُ: tungt laam. ٱلصَّمَدُ: tungt ṣaad; miim og daal er lette."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Altid tunge: خ ص ض غ ط ق ظ. Altid lette: alle andre undtagen ا ل ر.",
+      "Tunge lyde laves med løftet bagtunge, ikke med læberne.",
+      "Alif kopierer bogstavet før. Hamzah er altid let.",
+      "Laam er let, undtagen i Allahs navn efter fatḥah eller ḍammah og ved begyndelsen.",
+      "Raaʔ er tungt, undtagen i fire lette tilfælde.",
+      "Ḍaad laves med siden af tungen, ẓaaʔ med spidsen."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 12",
+    "title": "Tungt eller let?",
+    "subtitle": "Tafkhiim og tarqiiq: de tunge bogstaver, alif, laam og raaʔ",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "**Syv bogstaver er altid tunge** (خُصَّ ضَغْطٍ قِظْ), **tre skifter** (ا ل ر), resten er altid lette.",
+    "coreIdeaNote": "Tungt: løft **bagtungen**, og rund ikke læberne. Mindst tungt med kasrah, tungest foran alif.",
+    "sections": [
+      {
+        "heading": "Tre grupper",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Gruppe",
+              "Bogstaver",
+              "Udtale"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "tunge (7)",
+                "خ ص ض غ ط ق ظ",
+                "altid tunge"
+              ],
+              [
+                "skiftende (3)",
+                "ا ل ر",
+                "se nedenfor"
+              ],
+              [
+                "lette (19)",
+                "alle de andre",
+                "altid lette"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Alif og laam",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "TUNG ALIF",
+                "ar": "خَٰلِدِينَ",
+                "quran": "2:162",
+                "translit": "khaalidiina",
+                "caption": "efter et tungt bogstav"
+              },
+              {
+                "title": "LET ALIF",
+                "ar": "حَٰفِظُونَ",
+                "quran": "23:5",
+                "translit": "ḥaafiẓuuna",
+                "caption": "efter et let bogstav"
+              },
+              {
+                "title": "TUNGT LAAM",
+                "ar": "هُوَ ٱللَّهُ",
+                "quran": "112:1",
+                "translit": "huwa-llaahu",
+                "caption": "Allah efter fatḥah eller ḍammah"
+              },
+              {
+                "title": "LET LAAM",
+                "ar": "قُلِ ٱللَّهُ",
+                "quran": "4:127",
+                "translit": "qulil-laahu",
+                "caption": "Allah efter kasrah"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Raaʔ er let i fire tilfælde",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "1 KASRAH",
+                "ar": "رِزْقًا",
+                "quran": "2:22",
+                "translit": "rizqan",
+                "caption": "raaʔ har kasrah"
+              },
+              {
+                "title": "2 SUKUUN",
+                "ar": "فِرْعَوْنَ",
+                "quran": "2:49",
+                "translit": "firʿawna",
+                "caption": "kasrah før, let bogstav efter"
+              },
+              {
+                "title": "3 STOP",
+                "ar": "حِجْرٍ",
+                "quran": "89:5",
+                "translit": "ḥijr",
+                "caption": "kasrah, sukuun, raaʔ"
+              },
+              {
+                "title": "4 STOP",
+                "ar": "خَبِيرٌ",
+                "quran": "2:234",
+                "translit": "khabiir",
+                "caption": "yaaʔ uden vokal før"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ellers er raaʔ tungt",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Nr.",
+              "Raaʔ har",
+              "Eksempel"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "1",
+                "fatḥah eller ḍammah",
+                "تَرَكَ"
+              ],
+              [
+                "2",
+                "sukuun efter fatḥah eller ḍammah",
+                "ٱلْقُرْبَىٰ"
+              ],
+              [
+                "3",
+                "sukuun og et tungt bogstav efter",
+                "مِرْصَادًا"
+              ],
+              [
+                "4",
+                "sukuun efter hamzat al-waṣl",
+                "ٱرْجِعُوٓا۟"
+              ],
+              [
+                "5",
+                "stop: sukuun før raaʔ, og før det fatḥah eller ḍammah",
+                "وَٱلْفَجْرِ"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: tunge og lette bogstaver",
+    "instructions": "Sæt streg under alle de tunge bogstaver i verset. Vælg et raaʔ, en alif eller Allahs navn, og skriv på linjen, om det er tungt eller let, og hvorfor. Stop ved versets slutning.",
+    "find": [
+      {
+        "spot": "ch12-s022"
+      },
+      {
+        "spot": "ch12-s031"
+      },
+      {
+        "spot": "ch12-s006"
+      },
+      {
+        "spot": "ch12-s011"
+      },
+      {
+        "spot": "ch12-s017"
+      },
+      {
+        "spot": "ch12-s026"
+      },
+      {
+        "spot": "ch12-s027"
+      }
+    ],
+    "read": [
+      {
+        "quran": "113:3",
+        "ar": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+        "look": "Let raaʔ, tungt ghayn med tung alif og tungt qaaf."
+      },
+      {
+        "quran": "112:2",
+        "ar": "ٱللَّهُ ٱلصَّمَدُ",
+        "look": "Tungt laam i Allahs navn og tungt ṣaad."
+      },
+      {
+        "quran": "89:1",
+        "ar": "وَٱلْفَجْرِ",
+        "look": "Stop: er raaʔ tungt eller let?"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch12-c001",
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad betyder **tafkhiim** og **tarqiiq**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tafkhiim** = at sige et bogstav tungt (\"fyldig mund\"). **Tarqiiq** = at sige det let (\"tom mund\")."
+      },
+      "tags": [
+        "terms"
+      ],
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-c002",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor er tungt og let mere end et spørgsmål om stil?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det hører til selve bogstavet: bytter du om, kan ordet få en anden betydning. Det er en **tydelig fejl** (kapitel 1)."
+      },
+      "tags": [
+        "terms"
+      ],
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-c003",
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "De tre grupper af arabiske bogstaver (med antal)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tunge** 7 (altid tunge) · **Skiftende** 3 (ا ل ر, tunge eller lette) · **Lette** 19 (altid lette)."
+      },
+      "tags": [
+        "categories"
+      ],
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-c004",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "De syv tunge bogstaver og huskesætningen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "خ ص ض غ ط ق ظ, husket som **خُصَّ ضَغْطٍ قِظْ**. De siges altid med tafkhiim."
+      },
+      "tags": [
+        "heavy-letters"
+      ],
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-c014",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "De tre skiftende bogstaver?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ا ل ر**: de kan være tunge eller lette efter sammenhængen."
+      },
+      "tags": [
+        "hybrid"
+      ],
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-c037",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Oprindelig sukuun og midlertidig sukuun?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Oprindelig**: skrevet i ordet. **Midlertidig**: kommer kun, fordi du stopper sidst i et ord. Raaʔ let 3 og 4 og tungt 5 bygger på den."
+      },
+      "tags": [
+        "ra",
+        "stopping"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c044",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke bogstaver er lette, og hvordan lærer man dem nemmest?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Alle de andre (de fleste). Lær kun de 7 tunge og de 3 skiftende; alle andre er så lette."
+      },
+      "tags": [
+        "light-letters"
+      ],
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-c045",
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad vil det sige at holde bogstaverne adskilt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "At sige hvert tungt og let bogstav rigtigt, når de står side om side, **uden at det ene farver det næste**."
+      },
+      "tags": [
+        "disassociating"
+      ],
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-c052",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "De 7 altid tunge bogstaver og deres huskesætning?"
+      },
+      "back": {
+        "ar": "خُصَّ ضَغْطٍ قِظْ",
+        "en": "خ ص ض غ ط ق ظ: **khuṣṣa ḍaghṭin qiẓ**. Alle andre bogstaver er lette, undtagen de skiftende ا ل ر. خُصَّ ضَغْطٍ قِظْ"
+      },
+      "translit": "khuṣṣa ḍaghṭin qiẓ",
+      "tags": [
+        "heavy-letters"
+      ],
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-c053",
+      "rules": [
+        "light-letters",
+        "heavy-letters"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "ح ع ه kommer fra halsen. Er de tunge?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Nej, de er **lette**: hold a-lyden efter dem lys. Af halsbogstaverne er kun **خ** og **غ** tunge."
+      },
+      "tags": [
+        "throat",
+        "pair-h-kh"
+      ],
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-c103",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad er et bogstavs **makhraj**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Stedet i halsen eller munden, hvor lyden dannes.**"
+      },
+      "tags": [
+        "makhraj"
+      ],
+      "source": "lesson:hvor-lydene-dannes"
+    },
+    {
+      "id": "ch12-c104",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke bogstaver dannes i halsen, dybest nede først?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ء ه (dybest), ع ح (midt i), غ خ (øverst, nær munden)."
+      },
+      "tags": [
+        "makhraj"
+      ],
+      "source": "lesson:hvor-lydene-dannes"
+    },
+    {
+      "id": "ch12-c105",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke bogstaver dannes med læberne?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ف (underlæben mod de øverste fortænder) og ب م و (begge læber)."
+      },
+      "tags": [
+        "makhraj"
+      ],
+      "source": "lesson:hvor-lydene-dannes"
+    },
+    {
+      "id": "ch12-c106",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvor dannes ق, og hvor dannes ك?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Begge med bagtungen. ق **længst tilbage**, ك lidt længere fremme."
+      },
+      "tags": [
+        "makhraj"
+      ],
+      "source": "lesson:hvor-lydene-dannes"
+    },
+    {
+      "id": "ch12-c007",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvor mange grader af tyngde skal du kunne høre?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**To** vigtige: mindst tungt (med kasrah) og tungest (foran alif). Nogle regner med fem, men disse to er tydeligst."
+      },
+      "tags": [
+        "degrees"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c013",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvordan laver man tafkhiim?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Gør munden **hul** indvendigt: løft **bagtungen**, så tungen bliver skålformet, og lyden fylder munden."
+      },
+      "tags": [
+        "mouth"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c015",
+      "rules": [
+        "alif-heavy",
+        "alif-light"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Reglen for alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Alif **følger bogstavet før**: efter et tungt bogstav er den tung (a som i \"far\"), efter et let bogstav let (a som i \"mad\")."
+      },
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c023",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad er raaʔ som udgangspunkt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungt.** Det bliver kun let i **4 tilfælde**; alt andet forbliver tungt."
+      },
+      "tags": [
+        "ra"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c024",
+      "rules": [
+        "ra-light"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "رِجَالٌ",
+        "en": "Let raaʔ, tilfælde 1?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Raaʔ har **kasrah**: let, uanset hvad der står omkring det."
+      },
+      "quran": "7:46",
+      "translit": "rijaalun",
+      "tags": [
+        "ra",
+        "ra-light"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c025",
+      "rules": [
+        "ra-light"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Let raaʔ, tilfælde 2: de tre betingelser?"
+      },
+      "back": {
+        "ar": "",
+        "en": "(1) Raaʔ har **sukuun**, (2) bogstavet før har en **oprindelig kasrah** i samme ord, (3) bogstavet efter er **let**."
+      },
+      "tags": [
+        "ra",
+        "ra-light"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c031",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Fem situationer, hvor raaʔ forbliver tungt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "(1) fatḥah eller ḍammah på det; (2) sukuun efter fatḥah eller ḍammah; (3) sukuun + tungt bogstav efter det i samme ord; (4) sukuun efter hamzat al-waṣl; (5) stop: sukuun før det, og før det fatḥah eller ḍammah."
+      },
+      "tags": [
+        "ra",
+        "ra-heavy"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c038",
+      "rules": [
+        "lam-light"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Reglen for laam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Laam er **let i hele Koranen**, som l i \"lille\", med én undtagelse: Allahs navn اللّٰه."
+      },
+      "tags": [
+        "lam"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c039",
+      "rules": [
+        "lam-allah-heavy",
+        "lam-allah-light"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Laam i Allahs navn: hvornår tungt, hvornår let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungt** efter fatḥah eller ḍammah (eller når du begynder ved ordet); **let** efter kasrah eller tanween (kapitel 7)."
+      },
+      "tags": [
+        "lam",
+        "allah"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c049",
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "De 5 trin til svære ord med tunge og lette bogstaver?"
+      },
+      "back": {
+        "ar": "",
+        "en": "(1) bogstavet alene, (2) sammen med det næste, (3) bogstavet før alene, (4) begge dele med en kort pause, (5) hele ordet med de samme lyde."
+      },
+      "tags": [
+        "disassociating"
+      ],
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-c054",
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad afgør, om en fatḥah (og alif efter den) lyder tung eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Bogstavet, den sidder på.** Efter et af de 7 tunge er den mørk, a som i \"far\"; efter et let bogstav lys, a som i \"mad\"."
+      },
+      "tags": [
+        "heavy-light",
+        "rule"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c055",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad gør munden ved et tungt bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Bagtungen** løftes, så munden bliver hul og fyldes af lyden. Læberne forbliver neutrale."
+      },
+      "tags": [
+        "mouth"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c056",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvornår er et tungt bogstav tungest? Og mindst tungt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungest**, når der følger **alif**. **Mindst tungt** med **kasrah**: så er det tæt på et let bogstav."
+      },
+      "tags": [
+        "degrees"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c057",
+      "rules": [
+        "alif-heavy",
+        "alif-light"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Er alif tung eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ingen af delene af sig selv: alif **kopierer bogstavet før**. Tungt bogstav før: tung alif. Let bogstav før: let alif."
+      },
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c058",
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "خَلَقَ",
+        "en": "Hvordan øver du et ord, der skifter mellem tungt og let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Fem trin: bogstavet alene, så med det næste, bogstavet før alene, begge dele med kort pause, hele ordet. Her: tungt kha, let la, tungt qa."
+      },
+      "quran": "2:29",
+      "translit": "khalaqa",
+      "tags": [
+        "practice"
+      ],
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-c059",
+      "rules": [
+        "dad"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvor laves ض?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Med den ene **side (kant) af tungen** mod de **øverste kindtænder** og gummen ved dem: venstre, højre eller begge sider på én gang."
+      },
+      "tags": [
+        "dad",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c061",
+      "rules": [
+        "dad"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvilken side af tungen er lettest til ض?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Venstre** side er lettest og mest brugt; højre side eller begge sider samtidig er også rigtigt."
+      },
+      "tags": [
+        "dad",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c062",
+      "rules": [
+        "dad",
+        "heavy-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "To egenskaber ved ض, du skal holde fast i?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungt** (et af de 7: bagtungen løftes) og **stemt** (jahr: stemmen lyder igennem)."
+      },
+      "tags": [
+        "dad",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c102",
+      "rules": [
+        "ra-heavy",
+        "ra-light"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Hvor mange gange skal tungespidsen slå til et raaʔ?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Én gang**, let. Rul det ikke, og allermindst med shaddah.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to",
+        "extra"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c005",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَٱلضُّحَىٰ",
+        "en": "Hvilket bogstav gør dette ord tungt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ض**, et af de syv altid tunge bogstaver (خُصَّ ضَغْطٍ قِظْ)."
+      },
+      "quran": "93:1",
+      "translit": "waḍ-ḍuḥaa",
+      "tags": [
+        "heavy-letters"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c006",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "غَيْرِ ٱلْمَغْضُوبِ",
+        "en": "Hvilke tunge bogstaver er der i de to ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**غ** (to gange) og **ض**. Raaʔ i det første ord har kasrah, så det er let."
+      },
+      "quran": "1:7",
+      "translit": "ghayril-maghḍuubi",
+      "tags": [
+        "heavy-letters"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c008",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "صِرَٰطَ",
+        "en": "Hvilken grad har ص her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Mindst tungt**: et tungt bogstav med **kasrah** er på laveste trin, tæt på et let bogstav."
+      },
+      "quran": "1:7",
+      "translit": "ṣiraaṭa",
+      "tags": [
+        "degrees"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c009",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْقِيَٰمَةِ",
+        "en": "Hvilken grad har ق her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Mindst tungt**: ق har kasrah."
+      },
+      "quran": "2:85",
+      "translit": "al-qiyaamati",
+      "tags": [
+        "degrees"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c010",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْقَارِعَةُ",
+        "en": "Hvilken grad har ق her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungest**: ق efterfølges af alif, den højeste grad af fylde."
+      },
+      "quran": "101:1",
+      "translit": "al-qaariʿatu",
+      "tags": [
+        "degrees"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c011",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "صَٰبِرُونَ",
+        "en": "Hvilken grad har ص her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungest**: ص efterfølges af (lille) alif."
+      },
+      "quran": "8:65",
+      "translit": "ṣaabiruuna",
+      "tags": [
+        "degrees"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c017",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "يُخَٰدِعُونَ",
+        "en": "Er alif tung eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tung**: bogstavet før, خ, er et af de syv tunge bogstaver."
+      },
+      "quran": "2:9",
+      "translit": "yukhaadiʿuuna",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c018",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "نَادَىٰ",
+        "en": "Er alif tung eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: ن før den er et let bogstav."
+      },
+      "quran": "19:3",
+      "translit": "naadaa",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c020",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "إِيَّاكَ",
+        "en": "Er alif tung eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: bogstavet før, يّ, er let (shaddah betyder ikke noget)."
+      },
+      "quran": "1:5",
+      "translit": "ʔiyyaaka",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c026",
+      "rules": [
+        "ra-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فِرْعَوْنَ",
+        "en": "Hvorfor er dette raaʔ let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Let tilfælde 2: raaʔ uden vokal, ف før har en oprindelig kasrah, og ع efter er let."
+      },
+      "quran": "2:49",
+      "translit": "firʿawna",
+      "tags": [
+        "ra",
+        "ra-light"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c027",
+      "rules": [
+        "ra-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "حِجْرٍ",
+        "en": "Du stopper her: er raaʔ tungt eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let** (tilfælde 3): raaʔ får sukuun til sidst, bogstavet før har sukuun, og bogstavet før det har kasrah."
+      },
+      "quran": "89:5",
+      "translit": "ḥijr",
+      "tags": [
+        "ra",
+        "ra-light",
+        "stopping"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c028",
+      "rules": [
+        "ra-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "خَبِيرٌ",
+        "en": "Du stopper her: er raaʔ tungt eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let** (tilfælde 4): raaʔ får en midlertidig sukuun, og før det står et yaaʔ uden vokal."
+      },
+      "quran": "2:234",
+      "translit": "khabiir",
+      "tags": [
+        "ra",
+        "ra-light",
+        "stopping"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c032",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "تَرَكَ",
+        "en": "Hvorfor er dette raaʔ tungt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det har **fatḥah** (tungt tilfælde 1)."
+      },
+      "quran": "2:180",
+      "translit": "taraka",
+      "tags": [
+        "ra",
+        "ra-heavy"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c033",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْقُرْبَىٰ",
+        "en": "Hvorfor er dette raaʔ tungt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Raaʔ uden vokal efter en **ḍammah** (tungt tilfælde 2)."
+      },
+      "quran": "2:83",
+      "translit": "al-qurbaa",
+      "tags": [
+        "ra",
+        "ra-heavy"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c036",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَٱلْفَجْرِ",
+        "en": "Du stopper her: er raaʔ tungt eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungt** (tilfælde 5): midlertidig sukuun, ج før har sukuun, og bogstavet før det (ف) har fatḥah."
+      },
+      "quran": "89:1",
+      "translit": "wal-fajr",
+      "tags": [
+        "ra",
+        "ra-heavy",
+        "stopping"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c043",
+      "rules": [
+        "lam-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "لِلْحَىِّ",
+        "en": "Er laam tungt eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: alle laam uden for Allahs navn er lette."
+      },
+      "quran": "20:111",
+      "translit": "lil-ḥayyi",
+      "tags": [
+        "lam"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c046",
+      "rules": [
+        "lam-light",
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "خَلَقَ",
+        "en": "Hvad er det svære i dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et **let** ل står mellem to **tunge** bogstaver (خ, ق); hold ل let."
+      },
+      "quran": "96:2",
+      "translit": "khalaqa",
+      "tags": [
+        "disassociating"
+      ],
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-c047",
+      "rules": [
+        "light-letters",
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "نَصِيرٍ",
+        "en": "Hvad er det svære i dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et **tungt** ص er omgivet af **lette** bogstaver; hold ن og ي lette."
+      },
+      "quran": "2:107",
+      "translit": "naṣiirin",
+      "tags": [
+        "disassociating"
+      ],
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-c048",
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَٱلْمُطَلَّقَٰتُ",
+        "en": "Hvad er det svære i dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Du **skifter** hele tiden mellem tungt og let: ط og ق tunge, م og ل lette."
+      },
+      "quran": "2:228",
+      "translit": "wal-muṭallaqaatu",
+      "tags": [
+        "disassociating"
+      ],
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-c040",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قُلِ ٱللَّهُ",
+        "en": "Hvilket laam i Allahs navn er det her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: der står kasrah lige før."
+      },
+      "quran": "4:127",
+      "translit": "qulil-laahu",
+      "tags": [
+        "lam",
+        "allah"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c041",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قَوْمًا ۙ ٱللَّهُ",
+        "en": "Laam i Allahs navn her, når du læser videre?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: læser du videre, får tanween før en kort i-lyd (qawmanil-laahu), så laam er let (kapitel 7)."
+      },
+      "quran": "7:164",
+      "translit": "qawmanil-laahu",
+      "tags": [
+        "lam",
+        "allah"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c021",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْقُرْءَانُ",
+        "en": "Er alif tung eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: den følger efter en hamzah, og hamzah er altid let."
+      },
+      "quran": "2:185",
+      "translit": "al-qurʔaanu",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c022",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مَقَامَ",
+        "en": "Er alif tung eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tung**: den følger efter ق."
+      },
+      "quran": "55:46",
+      "translit": "maqaama",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c042",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ",
+        "en": "Hvordan er laam i Allahs navn her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungt**: fatḥah på كَ står før."
+      },
+      "quran": "10:10",
+      "translit": "subḥaanakal-laahumma",
+      "tags": [
+        "lam",
+        "allah"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c063",
+      "rules": [
+        "lam-light",
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Begge laam står nær et tungt ط. Hvad gør din bagtunge?",
+        "ar": "وَلْيَتَلَطَّفْ"
+      },
+      "back": {
+        "en": "Hold den lavt ved begge laam og ved ت; løft den først, når du når **ط**. Sænk den så igen.",
+        "ar": ""
+      },
+      "quran": "18:19",
+      "translit": "walyatalaṭṭaf",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-c064",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Dit raaʔ lyder her som \"r-r-r\". Hvad ændrer du?",
+        "ar": "ٱلرَّحْمَٰنِ"
+      },
+      "back": {
+        "en": "Lad spidsen røre gummen **én gang**, og hold det for shaddah, med let berøring.",
+        "ar": ""
+      },
+      "quran": "1:1",
+      "translit": "ar-raḥmaani",
+      "tags": [
+        "how-to",
+        "extra"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c065",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْعَٰلَمِينَ",
+        "en": "Tung eller let alif efter ع?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: ع er ikke et af de 7. Sig al-ʿaalamiin med a som i \"mad\", ikke som i \"far\"."
+      },
+      "quran": "1:2",
+      "translit": "al-ʿaalamiina",
+      "tags": [
+        "throat",
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c066",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَأَسَرُّوا۟",
+        "en": "Er fatḥah på س let eller tung?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: wa ʔasarruu (\"de skjulte\"). Den tunge tvilling: وَأَصَرُّوا۟ wa ʔaṣarruu (\"de holdt stædigt fast\")."
+      },
+      "quran": "10:54",
+      "translit": "wa ʔasarruu",
+      "tags": [
+        "pair-s-s"
+      ],
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-c067",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَأَصَرُّوا۟",
+        "en": "Er fatḥah på ص let eller tung?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tung**: wa ʔaṣarruu. Hamzah før forbliver let; رُّ efter (ḍammah) er også tungt."
+      },
+      "quran": "71:7",
+      "translit": "wa ʔaṣarruu",
+      "tags": [
+        "pair-s-s"
+      ],
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-c068",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "حَٰفِظُونَ",
+        "en": "Let eller tung alif efter ح?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: ḥaafiẓuuna. ح er let; det tunge ظ senere i ordet ændrer det ikke."
+      },
+      "quran": "23:5",
+      "translit": "ḥaafiẓuuna",
+      "tags": [
+        "pair-h-kh",
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c069",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "خَٰلِدِينَ",
+        "en": "Let eller tung alif efter خ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tung**: khaalidiina. Den lette tvilling: حَٰفِظُونَ ḥaafiẓuuna."
+      },
+      "quran": "2:162",
+      "translit": "khaalidiina",
+      "tags": [
+        "pair-h-kh",
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c070",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "دَلَّهُمْ",
+        "en": "Let eller tung a-lyd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let** د: dallahum (\"viste dem\"). Den tunge tvilling: ضَلَّ ḍalla (\"for vild\")."
+      },
+      "quran": "34:14",
+      "translit": "dallahum",
+      "tags": [
+        "pair-d-d"
+      ],
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-c071",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلطَّآمَّةُ",
+        "en": "Hvor tungt er ط her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungest**: et tungt bogstav efterfulgt af alif."
+      },
+      "quran": "79:34",
+      "translit": "aṭ-ṭaammatu",
+      "tags": [
+        "degrees"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c072",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "صِرَٰطَ",
+        "en": "Hvor tungt er ص her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Mindst tungt**: ص har kasrah, så det kommer tæt på et let bogstav. ط efter (fatḥah, ingen alif) er igen tydeligt tungt, men ikke på højeste grad."
+      },
+      "quran": "1:7",
+      "translit": "ṣiraaṭa",
+      "tags": [
+        "degrees"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c073",
+      "rules": [
+        "heavy-letters",
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "طَابَ",
+        "en": "Let eller tung a-lyd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tung**, højeste grad: ط + alif, ṭaaba (a som i \"far\"). Den lette tvilling: تَابَ taaba."
+      },
+      "quran": "4:3",
+      "translit": "ṭaaba",
+      "tags": [
+        "pair-t-t"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c074",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "صَاحِبُكُمْ",
+        "en": "Let eller tung alif efter ص?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tung** (højeste grad): ṣaaḥibukum. Derefter er ح let igen."
+      },
+      "quran": "53:2",
+      "translit": "ṣaaḥibukum",
+      "tags": [
+        "pair-s-s",
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c075",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ظَٰلِمُونَ",
+        "en": "Let eller tung alif efter ظ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tung**, højeste grad: ẓaalimuuna. Den lette tvilling: ذَٰلِكَ dhaalika."
+      },
+      "quran": "2:51",
+      "translit": "ẓaalimuuna",
+      "tags": [
+        "pair-dh-z",
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c076",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قَٰدِرِينَ",
+        "en": "Let eller tung alif efter ق?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tung**, højeste grad: qaadiriina."
+      },
+      "quran": "75:4",
+      "translit": "qaadiriina",
+      "tags": [
+        "pair-k-q",
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c077",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قَالَ",
+        "en": "Tung eller let alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tung**: ق før er tungt, så qaa lyder som \"far\". Laam efter er let igen."
+      },
+      "quran": "2:30",
+      "translit": "qaala",
+      "tags": [
+        "alif",
+        "pair-k-q"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c078",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "كَانَ",
+        "en": "Tung eller let alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: ك er et let bogstav, så kaa har a som i \"mad\". Gør den ikke mørk som i \"far\"."
+      },
+      "quran": "2:75",
+      "translit": "kaana",
+      "tags": [
+        "alif",
+        "pair-k-q"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c079",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "تَابَ",
+        "en": "Let eller tung a-lyd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: ت + alif, taaba (a som i \"mad\"). Den tunge tvilling: طَابَ ṭaaba."
+      },
+      "quran": "5:39",
+      "translit": "taaba",
+      "tags": [
+        "pair-t-t"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c080",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "سَادَتَنَا",
+        "en": "Let eller tung alif efter س?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: saadatanaa. Sammenlign صَاحِبُكُمْ ṣaaḥibukum, hvor alif efter ص er tung."
+      },
+      "quran": "33:67",
+      "translit": "saadatanaa",
+      "tags": [
+        "pair-s-s",
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c081",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ذَٰلِكَ",
+        "en": "Let eller tung alif efter ذ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: dhaalika. Den tunge tvilling: ظَٰلِمُونَ ẓaalimuuna (den lille alif tæller som alif)."
+      },
+      "quran": "2:2",
+      "translit": "dhaalika",
+      "tags": [
+        "pair-dh-z",
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c082",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "كَادُوا۟",
+        "en": "Let eller tung alif efter ك?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: kaaduu. Den tunge tvilling: قَٰدِرِينَ qaadiriina."
+      },
+      "quran": "2:71",
+      "translit": "kaaduu",
+      "tags": [
+        "pair-k-q",
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c083",
+      "rules": [
+        "alif-heavy",
+        "ra-heavy"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْأَبْرَارَ",
+        "en": "Det første raaʔ har fatḥah + alif. Tungt eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungt**: raaʔ med fatḥah er tungt, så alif efter det er også tung. Det sidste raaʔ (fatḥah) er også tungt."
+      },
+      "quran": "76:5",
+      "translit": "al-ʔabraara",
+      "tags": [
+        "ra",
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c084",
+      "rules": [
+        "dad"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فَقَدْ ضَلَّ",
+        "en": "Hvordan laves ض her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Siden af tungen mod de øverste kindtænder, tungt og stemt: ḍalla (\"for vild\"). Ikke dalla (د), ikke ẓalla (ظ)."
+      },
+      "quran": "4:116",
+      "translit": "faqad ḍalla",
+      "tags": [
+        "dad",
+        "pair-d-z",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c101",
+      "rules": [
+        "dad"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du øver ض. Hvilken side af tungen prøver du først?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Venstre**: den er som regel lettest. Højre eller begge sider er også fint. Pres den mod de øverste kindtænder.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to",
+        "dad",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c012",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Den mest almindelige begynderfejl, når et bogstav skal være tungt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**At runde læberne.** Tafkhiim laves ikke med læberne; hold dem urundede (fx i خَيْرٌ, khayrun)."
+      },
+      "tags": [
+        "caution",
+        "mouth"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c016",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Gælder alif-reglerne også for hamzah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** De gælder kun alif. Hamzah er et **let** bogstav og kan aldrig blive tungt."
+      },
+      "tags": [
+        "alif",
+        "caution"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c019",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱلضَّآلِّينَ",
+        "en": "Alif har madd, og ض har shaddah. Tung eller let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tung**: hverken madd eller shaddah før alif ændrer noget; den følger stadig ض."
+      },
+      "quran": "1:7",
+      "translit": "aḍ-ḍaalliina",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c030",
+      "rules": [
+        "ra-light",
+        "ra-heavy"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱلسِّحْرَ",
+        "en": "Stop eller læs videre: hvad er raaʔ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Læs videre:** fatḥah på raaʔ: tungt. **Stop:** sukuun, ح før har sukuun, og kasrah før det: **let** (tilfælde 3)."
+      },
+      "quran": "2:102",
+      "translit": "as-siḥra",
+      "tags": [
+        "ra",
+        "stopping"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c029",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "بَصِيرٌ",
+        "en": "Du læser videre uden at stoppe: tungt eller let raaʔ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungt**: raaʔ beholder sin ḍammah, så tilfælde 4 (stop efter yaaʔ uden vokal) gælder ikke."
+      },
+      "quran": "2:110",
+      "translit": "baṣiirun",
+      "tags": [
+        "ra",
+        "ra-heavy"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c034",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "مِرْصَادًا",
+        "en": "Kasrah før et raaʔ uden vokal, men alligevel tungt. Hvorfor?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et **tungt bogstav (ص) følger i samme ord** (tungt tilfælde 3), så let tilfælde 2 mangler sin tredje betingelse."
+      },
+      "quran": "78:21",
+      "translit": "mirṣaadan",
+      "tags": [
+        "ra",
+        "ra-heavy",
+        "caution"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c035",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱرْجِعُوٓا۟",
+        "en": "Du begynder med en i-lyd her, men raaʔ er ...?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tungt** (tilfælde 4): raaʔ uden vokal efter **hamzat al-waṣl**. Den kasrah er ikke en oprindelig kasrah i ordet."
+      },
+      "quran": "12:81",
+      "translit": "irjiʿuu",
+      "tags": [
+        "ra",
+        "ra-heavy",
+        "caution"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c050",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor regnes ر somme tider blandt de tunge bogstaver, men ikke ل og ا?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Raaʔ er tungt **fra grunden** og kun let i bestemte tilfælde, så det står sammen med **خُصَّ ضَغْطٍ قِظْ**; laam og alif er lette fra grunden."
+      },
+      "tags": [
+        "ra",
+        "exercise"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c051",
+      "rules": [
+        "ra-heavy",
+        "ra-light"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "فِرْقٍ",
+        "en": "Hvad er raaʔ her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Begge dele regnes for rigtigt.** Kasrah før, sukuun på raaʔ og et tungt ق efter, men ق har selv kasrah."
+      },
+      "quran": "26:63",
+      "translit": "firqin",
+      "tags": [
+        "ra",
+        "exercise"
+      ],
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-c085",
+      "rules": [
+        "light-letters",
+        "heavy-letters"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "حَيْثُ خَرَجْتَ",
+        "en": "Hvilket af de to første bogstaver er tungt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ḥaythu: ح er **let**. kharajta: خ er **tungt**, og raaʔ med fatḥah efter er også tungt. Skift rent mellem dem."
+      },
+      "quran": "2:149",
+      "translit": "ḥaythu kharajta",
+      "tags": [
+        "throat",
+        "pair-h-kh"
+      ],
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-c086",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "مَحْظُورًا",
+        "en": "Hvilket bogstav: ذ eller ظ? Hvordan lyder det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ظ, tungt: maḥẓuuran (\"forbeholdt\"). I samme surah står den lette tvilling: مَحْذُورًا maḥdhuuran (\"som frygtes\")."
+      },
+      "quran": "17:20",
+      "translit": "maḥẓuuran",
+      "tags": [
+        "pair-dh-z"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c087",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "خَيْرٌ",
+        "en": "Tunge lyde er \"fyldigere\". Skal læberne så runde sig som til \"o\"?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Nej. Runde læber er den mest almindelige begynderfejl. Fylden kommer fra den løftede bagtunge."
+      },
+      "quran": "2:54",
+      "translit": "khayrun",
+      "tags": [
+        "mouth",
+        "caution"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c088",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Er hamzah (أ ء) et skiftende bogstav ligesom alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Nej. **Hamzah er altid let.** Alif-reglerne gælder kun alif ا."
+      },
+      "tags": [
+        "alif",
+        "hamzah"
+      ],
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-c089",
+      "rules": [
+        "heavy-letters",
+        "alif-heavy"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Hvad gør tunge og læber på sidste del af dette ord?",
+        "ar": "طَغَىٰ"
+      },
+      "back": {
+        "en": "Bagtungen op til ط, og den bliver oppe til غ og det lange **aa**. Læberne er afslappede, ikke rundede.",
+        "ar": ""
+      },
+      "quran": "79:17",
+      "translit": "ṭaghaa",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-c090",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Du gør alif mørk efter et let bogstav. Hvordan retter du det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hold tungen lavt. Efter et let bogstav er alif let (kaana, al-ʿaalamiina); kun et tungt bogstav før gør den tung."
+      },
+      "tags": [
+        "alif",
+        "extra"
+      ],
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-c091",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Den mest almindelige fejl med ض?"
+      },
+      "back": {
+        "ar": "",
+        "en": "At bruge **tungespidsen** i stedet for siden. Så lyder det som **د**. Midten af tungen mod ganen giver en tung \"d\"-lyd: også forkert."
+      },
+      "tags": [
+        "dad",
+        "mistakes",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c092",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Dit ض lyder som ظ eller et summende \"z\". Hvorfor?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Tunge**spidsen** gik frem til fortænderne: det er stedet for ظ. Hold spidsen væk fra tænderne, og brug siden ved kindtænderne."
+      },
+      "tags": [
+        "dad",
+        "mistakes",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c093",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Dit ض lyder som et tyndt, let \"d\". Hvad mangler?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Tyngde og det rigtige sted: løft bagtungen, og pres **siden**, ikke spidsen."
+      },
+      "tags": [
+        "dad",
+        "mistakes",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c094",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱلضَّآلِّينَ",
+        "en": "To forkerte læsninger af dette ord, du skal undgå?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ikke **ad-daalliina** (د) og ikke **aẓ-ẓaalliina** eller **az-zaalliina** (ظ eller ز). Siden af tungen ved kindtænderne, tungt, og alif er også tung."
+      },
+      "quran": "1:7",
+      "translit": "aḍ-ḍaalliina",
+      "tags": [
+        "dad",
+        "mistakes",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c095",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "يَوْمَئِذٍ نَّاضِرَةٌ",
+        "en": "ض eller ظ, og betyder det noget?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ض: naaḍiratun = \"strålende\". Det næste vers har نَاظِرَةٌ naaẓiratun = \"som ser\". Bytter du bogstaverne, skifter betydningen."
+      },
+      "quran": "75:22",
+      "translit": "yawmaʔidhin naaḍiratun",
+      "tags": [
+        "dad",
+        "pair-d-z",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c096",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ظَلَّ",
+        "en": "Hvilket bogstav er dette, og hvor laves det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ظ: tunge**spidsen** mod kanten af de øverste fortænder. ẓalla = \"blev ved med at være\". Tvillingen med ض, ضَلَّ ḍalla, = \"for vild\"."
+      },
+      "quran": "16:58",
+      "translit": "ẓalla",
+      "tags": [
+        "pair-d-z",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c097",
+      "rules": [
+        "dad-zha"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "أَنقَضَ ظَهْرَكَ",
+        "en": "ض lige før ظ. Hvad skal du gøre?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Sig begge tydeligt: ض fra siden af tungen, derefter ظ fra spidsen. Smelt dem ikke sammen."
+      },
+      "quran": "94:3",
+      "translit": "ʔanqaḍa ẓahraka",
+      "tags": [
+        "dad",
+        "pair-d-z",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c098",
+      "rules": [
+        "dad-zha"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "يَعَضُّ ٱلظَّالِمُ",
+        "en": "Shaddah på ض, derefter ظ. Hvad skal du holde fast i?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et helt, tydeligt ض (shaddah: hold det), derefter et selvstændigt ظ: yaʿaḍḍu-ẓ-ẓaalimu."
+      },
+      "quran": "25:27",
+      "translit": "yaʿaḍḍuẓ-ẓaalimu",
+      "tags": [
+        "dad",
+        "pair-d-z",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-c100",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "قَضَىٰٓ",
+        "en": "ض eller د? Hvordan laves det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ض, tungt: qaḍaa. Sammenlign وَقَدَّتْ waqaddat med et let د fra tungespidsen."
+      },
+      "quran": "2:117",
+      "translit": "qaḍaa",
+      "tags": [
+        "dad",
+        "pair-d-d",
+        "extra"
+      ],
+      "source": "lesson:daad"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch12-q002",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvor mange bogstaver er altid tunge?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "5"
+        },
+        {
+          "en": "7"
+        },
+        {
+          "en": "10"
+        },
+        {
+          "en": "3"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Syv: خ ص ض غ ط ق ظ (خُصَّ ضَغْطٍ قِظْ). 3 er antallet af skiftende, 10 er tunge og skiftende tilsammen.",
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-q003",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilket bogstav er IKKE et af de syv tunge?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "غ (ghayn)"
+        },
+        {
+          "en": "ع (ʿayn)"
+        },
+        {
+          "en": "ظ (ẓaaʔ)"
+        },
+        {
+          "en": "ق (qaaf)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ع ligner غ, men er let. De syv er خ ص ض غ ط ق ظ.",
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-q001",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken gruppe hører ر til?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Altid tung"
+        },
+        {
+          "en": "Skiftende (tung eller let)"
+        },
+        {
+          "en": "Altid let"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ا ل ر er de tre skiftende; ر er tungt som udgangspunkt og let i fire tilfælde.",
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-q034",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Lette bogstaver læres bedst ved ...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "at kende de 10 tunge og skiftende bogstaver; alle andre er lette"
+        },
+        {
+          "en": "at lære alle 19 lette bogstaver udenad"
+        },
+        {
+          "en": "kun at kende deres makhraj"
+        },
+        {
+          "en": "at lede efter kasrah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lær de tunge og de skiftende; ethvert andet bogstav er let.",
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-q035",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilket af disse bogstaver er IKKE tungt?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ح"
+        },
+        {
+          "en": "خ"
+        },
+        {
+          "en": "غ"
+        },
+        {
+          "en": "ق"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ح er et let halsbogstav. خ غ ق er blandt de 7 tunge.",
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-q004",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Et tungt bogstav er på sin LAVESTE grad, når det ...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "har kasrah"
+        },
+        {
+          "en": "efterfølges af alif"
+        },
+        {
+          "en": "har shaddah"
+        },
+        {
+          "en": "har ḍammah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Med kasrah er det mindst tungt, tæt på et let bogstav; foran alif er det tungest.",
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-q033",
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Trin 1 i øvelsen, der holder tunge og lette bogstaver adskilt?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Sig det svære bogstav alene"
+        },
+        {
+          "en": "Sig hele ordet hurtigt"
+        },
+        {
+          "en": "Sig bogstavet før det"
+        },
+        {
+          "en": "Hold pause før ordet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Trinene: bogstavet alene, med det næste, det forrige alene, begge dele med pause, hele ordet.",
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-q036",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvordan gør du et bogstav tungt?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Løfter bagtungen; munden hul, læberne neutrale"
+        },
+        {
+          "en": "Runder læberne som til \"o\""
+        },
+        {
+          "en": "Skubber tungespidsen frem"
+        },
+        {
+          "en": "Siger det højere"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tafkhiim kommer fra den løftede bagtunge. Runde læber er den klassiske begynderfejl.",
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-q037",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "En alif efter et let bogstav lyder som a i ...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "\"mad\""
+        },
+        {
+          "en": "\"far\""
+        },
+        {
+          "en": "\"godt\""
+        }
+      ],
+      "correct": 0,
+      "explanation": "Let alif lyder lyst som i \"mad\"; tung alif mørkt som i \"far\".",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q038",
+      "rules": [
+        "dad"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvor laves ض?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Siden af tungen + de øverste kindtænder"
+        },
+        {
+          "en": "Tungespidsen + gummen bag de øverste fortænder"
+        },
+        {
+          "en": "Tungespidsen + kanten af de øverste fortænder"
+        },
+        {
+          "en": "Bagtungen + den bløde gane"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ض: tungens kant ved kindtænderne. De andre er stederne for د, ظ og ق.",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q039",
+      "rules": [
+        "dad"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvilken side af tungen må bruges til ض?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Venstre, højre eller begge"
+        },
+        {
+          "en": "Kun højre"
+        },
+        {
+          "en": "Kun venstre"
+        },
+        {
+          "en": "Kun spidsen"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Begge sider må bruges, hver for sig eller samtidig; venstre er lettest.",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q040",
+      "rules": [
+        "dad",
+        "heavy-letters"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "ض er ...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "tungt og stemt"
+        },
+        {
+          "en": "let og stemt"
+        },
+        {
+          "en": "tungt og uden stemme"
+        },
+        {
+          "en": "skiftende ligesom raaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ض er et af de 7 tunge bogstaver og er stemt (jahr).",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q005",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken grad af tyngde har ط?",
+        "ar": "ٱلطَّآمَّةُ"
+      },
+      "quran": "79:34",
+      "options": [
+        {
+          "en": "Tungest (foran alif)"
+        },
+        {
+          "en": "Mindst tungt (kasrah)"
+        },
+        {
+          "en": "Let"
+        },
+        {
+          "en": "Skiftende, efter bogstavet før"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ط står foran alif: højeste grad af tafkhiim.",
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-q006",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken grad af tyngde har ط?",
+        "ar": "طِينًا"
+      },
+      "quran": "17:61",
+      "options": [
+        {
+          "en": "Tungest (foran alif)"
+        },
+        {
+          "en": "Mindst tungt (kasrah)"
+        },
+        {
+          "en": "Let"
+        },
+        {
+          "en": "Skiftende, efter bogstavet før"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ط har kasrah: laveste grad af tyngde.",
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-q015",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "خ her er ...",
+        "ar": "خَٰلِدِينَ"
+      },
+      "quran": "2:162",
+      "options": [
+        {
+          "en": "tungt, højeste grad (foran alif)"
+        },
+        {
+          "en": "tungt, laveste grad"
+        },
+        {
+          "en": "let"
+        },
+        {
+          "en": "skiftende"
+        }
+      ],
+      "correct": 0,
+      "explanation": "خ er altid tungt; foran alif er det på højeste grad.",
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-q009",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Alif her er ...",
+        "ar": "قَالَ"
+      },
+      "quran": "2:30",
+      "options": [
+        {
+          "en": "Tung"
+        },
+        {
+          "en": "Let"
+        },
+        {
+          "en": "Begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif følger bogstavet før: ق er tungt, så alif er tung.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q010",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Alif her er ...",
+        "ar": "نَادَىٰ"
+      },
+      "quran": "19:3",
+      "options": [
+        {
+          "en": "Tung"
+        },
+        {
+          "en": "Let"
+        },
+        {
+          "en": "Begge dele, man vælger selv"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Bogstavet før alif er ن, et let bogstav: let alif.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q016",
+      "rules": [
+        "ra-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Raaʔ her er ...",
+        "ar": "رِزْقًا"
+      },
+      "quran": "2:22",
+      "options": [
+        {
+          "en": "let, fordi det har kasrah"
+        },
+        {
+          "en": "tungt som udgangspunkt"
+        },
+        {
+          "en": "let, fordi et let bogstav følger"
+        },
+        {
+          "en": "tungt, fordi ز følger"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Let tilfælde 1: raaʔ med kasrah er altid let.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q017",
+      "rules": [
+        "ra-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Raaʔ uden vokal her er ...",
+        "ar": "شِرْعَةً"
+      },
+      "quran": "5:48",
+      "options": [
+        {
+          "en": "let: oprindelig kasrah før, let bogstav efter"
+        },
+        {
+          "en": "tungt: raaʔ er tungt som udgangspunkt"
+        },
+        {
+          "en": "tungt: det har sukuun"
+        },
+        {
+          "en": "let, men kun ved stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Let tilfælde 2: alle tre betingelser er opfyldt (sukuun, oprindelig kasrah før i samme ord, let ع efter).",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q023",
+      "rules": [
+        "ra-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på dette ord. Raaʔ er ...",
+        "ar": "ٱلسِّحْرَ"
+      },
+      "quran": "2:102",
+      "options": [
+        {
+          "en": "let: sukuun før, og kasrah før det"
+        },
+        {
+          "en": "tungt: det har fatḥah"
+        },
+        {
+          "en": "tungt som udgangspunkt"
+        },
+        {
+          "en": "begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved stop får raaʔ sukuun; ح før har sukuun, og س før det har kasrah: let tilfælde 3. Læser du videre, gør fatḥah det tungt.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q026",
+      "rules": [
+        "ra-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på dette ord. Raaʔ er ...",
+        "ar": "بِخَيْرٍ"
+      },
+      "quran": "2:106",
+      "options": [
+        {
+          "en": "let: et yaaʔ uden vokal går forud"
+        },
+        {
+          "en": "tungt: fatḥah på خ"
+        },
+        {
+          "en": "tungt som udgangspunkt"
+        },
+        {
+          "en": "let: det har kasrah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Let tilfælde 4: raaʔ med midlertidig sukuun efter yaaʔ uden vokal.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q022",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Raaʔ uden vokal her er ...",
+        "ar": "مَرْيَمَ"
+      },
+      "quran": "19:16",
+      "options": [
+        {
+          "en": "tungt: sukuun efter fatḥah"
+        },
+        {
+          "en": "let: let ي følger"
+        },
+        {
+          "en": "let: kasrah senere i ordet"
+        },
+        {
+          "en": "begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tungt tilfælde 2: raaʔ uden vokal efter fatḥah (på م). Det lette bogstav efter betyder ikke noget uden kasrah før.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q021",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Raaʔ uden vokal her er ...",
+        "ar": "زُرْتُمُ"
+      },
+      "quran": "102:2",
+      "options": [
+        {
+          "en": "tungt: sukuun efter ḍammah"
+        },
+        {
+          "en": "let: let ت følger"
+        },
+        {
+          "en": "let som udgangspunkt"
+        },
+        {
+          "en": "begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tungt tilfælde 2: raaʔ uden vokal efter ḍammah.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q018",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Raaʔ uden vokal her er ...",
+        "ar": "مِرْصَادًا"
+      },
+      "quran": "78:21",
+      "options": [
+        {
+          "en": "tungt: et tungt bogstav følger i samme ord"
+        },
+        {
+          "en": "let: kasrah før det"
+        },
+        {
+          "en": "let: det har sukuun"
+        },
+        {
+          "en": "begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tungt tilfælde 3: ص efter raaʔ er tungt, så let tilfælde 2 mangler sin tredje betingelse.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q019",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Raaʔ uden vokal her er ...",
+        "ar": "قِرْطَاسٍ"
+      },
+      "quran": "6:7",
+      "options": [
+        {
+          "en": "tungt: et tungt bogstav følger i samme ord"
+        },
+        {
+          "en": "let: kasrah før det"
+        },
+        {
+          "en": "let: det har sukuun"
+        },
+        {
+          "en": "tungt: på grund af tanween"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ق før har kasrah, men ط efter raaʔ er tungt: tungt raaʔ.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q020",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du begynder ved dette ord. Raaʔ uden vokal er ...",
+        "ar": "ٱرْتَابُوٓا۟"
+      },
+      "quran": "24:50",
+      "options": [
+        {
+          "en": "tungt: det følger hamzat al-waṣl"
+        },
+        {
+          "en": "let: du begynder med kasrah"
+        },
+        {
+          "en": "let: et let bogstav følger"
+        },
+        {
+          "en": "begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tungt tilfælde 4: kasrah på hamzat al-waṣl er ikke en oprindelig kasrah i ordet.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q024",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på dette ord. Raaʔ er ...",
+        "ar": "وَٱلْفَجْرِ"
+      },
+      "quran": "89:1",
+      "options": [
+        {
+          "en": "tungt: sukuun før, fatḥah før det"
+        },
+        {
+          "en": "let: det har kasrah"
+        },
+        {
+          "en": "let: sukuun før det"
+        },
+        {
+          "en": "begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tungt tilfælde 5: ved stop falder kasrah bort; ج har sukuun, og ف før det har fatḥah. Læser du videre, gør kasrah det let.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q025",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på dette ord. Raaʔ er ...",
+        "ar": "عَشْرٍ"
+      },
+      "quran": "89:2",
+      "options": [
+        {
+          "en": "tungt: sukuun før, fatḥah før det"
+        },
+        {
+          "en": "let: det har tanween med kasrah"
+        },
+        {
+          "en": "let: efter et let bogstav"
+        },
+        {
+          "en": "begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tungt tilfælde 5: ش har sukuun, og ع før det har fatḥah; tanween med kasrah falder bort ved stop.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q030",
+      "rules": [
+        "lam-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Laam i dette ord er ...",
+        "ar": "لِلْحَىِّ"
+      },
+      "quran": "20:111",
+      "options": [
+        {
+          "en": "let"
+        },
+        {
+          "en": "tungt: ordet har shaddah"
+        },
+        {
+          "en": "tungt ligesom i Allahs navn"
+        },
+        {
+          "en": "begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Laam er let overalt i Koranen undtagen i Allahs navn.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q032",
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad er udfordringen i dette ord?",
+        "ar": "نَصِيرٍ"
+      },
+      "quran": "2:107",
+      "options": [
+        {
+          "en": "Et tungt ص blandt lette bogstaver"
+        },
+        {
+          "en": "Et let bogstav mellem to tunge"
+        },
+        {
+          "en": "Stadige skift mellem tungt og let"
+        },
+        {
+          "en": "Der er slet intet tungt bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ص er tungt, og bogstaverne omkring det er lette. خَلَقَ er det omvendte tilfælde.",
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-q028",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Laam i Allahs navn her er ...",
+        "ar": "ٱلْحَمْدُ لِلَّهِ"
+      },
+      "quran": "1:2",
+      "options": [
+        {
+          "en": "let: kasrah før"
+        },
+        {
+          "en": "tungt: altid i Allahs navn"
+        },
+        {
+          "en": "tungt: efter ḍammah"
+        },
+        {
+          "en": "begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Laam i Allahs navn er let efter kasrah (لِ).",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q029",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Laam i Allahs navn her er ...",
+        "ar": "سُبْحَٰنَكَ ٱللَّهُمَّ"
+      },
+      "quran": "10:10",
+      "options": [
+        {
+          "en": "tungt: fatḥah før"
+        },
+        {
+          "en": "let: laam er altid let"
+        },
+        {
+          "en": "let: på grund af shaddah"
+        },
+        {
+          "en": "begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Efter fatḥah (كَ) er laam i Allahs navn tungt.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q013",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Alif efter hamzah er ...",
+        "ar": "ٱلْقُرْءَانُ"
+      },
+      "quran": "2:185",
+      "options": [
+        {
+          "en": "Tung"
+        },
+        {
+          "en": "Let"
+        },
+        {
+          "en": "Begge dele, man vælger selv"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif følger bogstavet før; hamzah er let, så alif er let.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q014",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Alif (efter ʿayn) er ...",
+        "ar": "ٱلْعَٰلَمِينَ"
+      },
+      "quran": "1:2",
+      "options": [
+        {
+          "en": "Tung"
+        },
+        {
+          "en": "Let"
+        },
+        {
+          "en": "Begge dele, man vælger selv"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ع er et let bogstav, så alif efter det er let.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q041",
+      "rules": [
+        "light-letters",
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan skal de to miim i dette ord lyde?",
+        "ar": "مَخْمَصَةٍ"
+      },
+      "quran": "5:3",
+      "options": [
+        {
+          "en": "Begge lette"
+        },
+        {
+          "en": "Begge tunge"
+        },
+        {
+          "en": "Første let, andet tungt"
+        },
+        {
+          "en": "Første tungt, andet let"
+        }
+      ],
+      "correct": 0,
+      "explanation": "م er altid let. خ og ص ved siden af er tunge, men hvert bogstav har sin egen vægt.",
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-q042",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Laam i Allahs navn her er ...",
+        "ar": "قُلِ ٱللَّهُ"
+      },
+      "quran": "4:127",
+      "options": [
+        {
+          "en": "tungt: det er Allahs navn"
+        },
+        {
+          "en": "let: efter kasrah"
+        },
+        {
+          "en": "tungt: efter sukuun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Efter kasrah er laam i Allahs navn let.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q043",
+      "rules": [
+        "ra-heavy",
+        "ra-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad skal tungespidsen gøre for at lave et raaʔ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Slå hurtigt flere gange"
+        },
+        {
+          "en": "Røre gummen let én gang"
+        },
+        {
+          "en": "Presse hårdt og holde lyden tilbage"
+        },
+        {
+          "en": "Blive væk fra gummen"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Én let berøring. Flere slag er at rulle, et hårdt hold er ikke længere et slag, og uden berøring får man et engelsk r.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q044",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Fatḥah på ص her er ...",
+        "ar": "وَأَصَرُّوا۟"
+      },
+      "quran": "71:7",
+      "options": [
+        {
+          "en": "tung"
+        },
+        {
+          "en": "let, fordi hamzah før er let"
+        },
+        {
+          "en": "let, fordi raaʔ følger"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ص er altid tungt; den lette hamzah før ændrer det ikke.",
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-q045",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Fatḥah på س her er ...",
+        "ar": "وَأَسَرُّوا۟"
+      },
+      "quran": "10:54",
+      "options": [
+        {
+          "en": "tung, fordi raaʔ følger"
+        },
+        {
+          "en": "let"
+        },
+        {
+          "en": "tung, på grund af shaddah efter"
+        }
+      ],
+      "correct": 1,
+      "explanation": "س er let. Nabobogstaverne gør det ikke tungt: hold hvert bogstav for sig.",
+      "source": "lesson:tung-og-let"
+    },
+    {
+      "id": "ch12-q046",
+      "rules": [
+        "alif-heavy",
+        "light-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken del af dette ord er let?",
+        "ar": "غَاسِقٍ"
+      },
+      "quran": "113:3",
+      "options": [
+        {
+          "en": "غ og dets alif"
+        },
+        {
+          "en": "ق"
+        },
+        {
+          "en": "س"
+        },
+        {
+          "en": "ingen del"
+        }
+      ],
+      "correct": 2,
+      "explanation": "غ er tungt, så dets alif er tung, og ق er tungt også med kasrah. Kun س er let.",
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-q047",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Alif efter ح her er ...",
+        "ar": "حَٰفِظُونَ"
+      },
+      "quran": "23:5",
+      "options": [
+        {
+          "en": "tung: ح er et dybt halsbogstav"
+        },
+        {
+          "en": "let"
+        },
+        {
+          "en": "tung: ظ senere i ordet gør den tung"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ح er let. Hvert bogstav har sin egen vægt; det senere ظ breder sig ikke tilbage.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q048",
+      "rules": [
+        "alif-heavy",
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "طَابَ"
+      },
+      "quran": "4:3",
+      "options": [
+        {
+          "en": "ṭaaba, tung alif"
+        },
+        {
+          "en": "taaba, let alif"
+        },
+        {
+          "en": "ṭaaba, let alif"
+        },
+        {
+          "en": "taaba, tung alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ط er tungt, og alif kopierer det: højeste grad.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q049",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor tungt er ظ her?",
+        "ar": "ظَٰلِمُونَ"
+      },
+      "quran": "2:51",
+      "options": [
+        {
+          "en": "Tungest: foran alif"
+        },
+        {
+          "en": "Mindst tungt: som med kasrah"
+        },
+        {
+          "en": "Let: en lille alif tæller ikke"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et tungt bogstav foran alif (her den lille alif) er på højeste grad.",
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-q050",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor tungt er ص her?",
+        "ar": "صِرَٰطَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "Tungest"
+        },
+        {
+          "en": "Mindst tungt: det har kasrah"
+        },
+        {
+          "en": "Let: kasrah gør det til et let bogstav"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Med kasrah er et tungt bogstav på laveste grad, tæt på let, men det er stadig tungt.",
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-q051",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "En ven læser den første vokal her som a i \"far\". Hvordan rettes det?",
+        "ar": "مَٰلِكِ"
+      },
+      "quran": "1:4",
+      "options": [
+        {
+          "en": "Løft bagtungen mere"
+        },
+        {
+          "en": "Rund læberne"
+        },
+        {
+          "en": "Gør den kort, så der ingen vokal er"
+        },
+        {
+          "en": "Hold tungen lavt: et lyst a"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Bogstavet før alif er م, som er let, så alif er let. Løftet tunge hører til efter tunge bogstaver.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q052",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Er alif tung eller let her?",
+        "ar": "كَانَ"
+      },
+      "quran": "2:75",
+      "options": [
+        {
+          "en": "Tung: alif har madd"
+        },
+        {
+          "en": "Let: ك står før"
+        },
+        {
+          "en": "Tung: alle alif er fyldige"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ك er let, så alif er let: kaana, a som i \"mad\".",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q053",
+      "rules": [
+        "alif-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "تَابَ"
+      },
+      "quran": "5:39",
+      "options": [
+        {
+          "en": "ṭaaba, tung alif"
+        },
+        {
+          "en": "taaba, tung alif"
+        },
+        {
+          "en": "taaba, let alif"
+        },
+        {
+          "en": "ṭaaba, let alif"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ت er let, så alif er også let.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q054",
+      "rules": [
+        "ra-heavy",
+        "alif-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Alif efter det første raaʔ er ...",
+        "ar": "ٱلْأَبْرَارَ"
+      },
+      "quran": "76:5",
+      "options": [
+        {
+          "en": "tung: raaʔ med fatḥah er tungt"
+        },
+        {
+          "en": "let: raaʔ er et skiftende bogstav"
+        },
+        {
+          "en": "let: en sukuun går forud"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Raaʔ med fatḥah er tungt, og alif kopierer det.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q055",
+      "rules": [
+        "dad"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad er den rigtige læsning?",
+        "ar": "فَقَدْ ضَلَّ"
+      },
+      "quran": "4:116",
+      "options": [
+        {
+          "en": "ḍalla, ض fra siden af tungen"
+        },
+        {
+          "en": "dalla, let د"
+        },
+        {
+          "en": "ẓalla, ظ"
+        },
+        {
+          "en": "zalla, ز"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ض: siden af tungen mod de øverste kindtænder, tungt og stemt.",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q056",
+      "rules": [
+        "dad",
+        "alif-heavy"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken læsning er rigtig?",
+        "ar": "ٱلضَّآلِّينَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "aḍ-ḍaalliina"
+        },
+        {
+          "en": "ad-daalliina"
+        },
+        {
+          "en": "az-zaalliina"
+        },
+        {
+          "en": "aḍ-ḍalliina (kort a)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ض fra siden af tungen, tung alif, og stræk (madd) holdt.",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q069",
+      "rules": [
+        "ra-light"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad skal bagtungen gøre ved raaʔ her?",
+        "ar": "مِرْيَةٍ"
+      },
+      "quran": "11:17",
+      "options": [
+        {
+          "en": "Blive lavt"
+        },
+        {
+          "en": "Løftes højt"
+        },
+        {
+          "en": "Løftes og så sænkes"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Raaʔ uden vokal efter en oprindelig kasrah, fulgt af let ي: let raaʔ, så bagtungen bliver nede.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q070",
+      "rules": [
+        "heavy-letters",
+        "light-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor løftes bagtungen i dette ord?",
+        "ar": "طَغَىٰ"
+      },
+      "quran": "79:17",
+      "options": [
+        {
+          "en": "Kun ved غ"
+        },
+        {
+          "en": "Kun ved ط"
+        },
+        {
+          "en": "Ved ingen af dem"
+        },
+        {
+          "en": "Ved både ط og غ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ط og غ står begge i خُصَّ ضَغْطٍ قِظْ, så begge er tunge, og det lange aa efter غ er også tungt.",
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-q007",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvad er en FEJL, når du siger et bogstav tungt?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "At runde læberne"
+        },
+        {
+          "en": "At løfte bagtungen"
+        },
+        {
+          "en": "At gøre munden hul indvendigt"
+        },
+        {
+          "en": "At lade lyden fylde munden"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Rund ikke læberne. Tyngden kommer fra den løftede bagtunge og en hul mund.",
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-q011",
+      "rules": [
+        "alif-heavy"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Alif (med madd) her er ...",
+        "ar": "ٱلضَّآلِّينَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "tung: den følger ض"
+        },
+        {
+          "en": "let: madd gør den let"
+        },
+        {
+          "en": "let: shaddah spærrer for reglen"
+        },
+        {
+          "en": "begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Madd og shaddah gør ingen forskel: alif følger ض og er tung.",
+      "source": "lesson:alif-og-laam"
+    },
+    {
+      "id": "ch12-q012",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Kan hamzah (ء) nogensinde være tungt?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Nej, hamzah er altid let"
+        },
+        {
+          "en": "Ja, efter et tungt bogstav"
+        },
+        {
+          "en": "Ja, når alif følger"
+        },
+        {
+          "en": "Kun med fatḥah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif-reglerne gælder kun alif; hamzah er let og aldrig tungt.",
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-q027",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du læser videre UDEN at stoppe. Raaʔ er ...",
+        "ar": "خَبِيرٌ"
+      },
+      "quran": "2:234",
+      "options": [
+        {
+          "en": "tungt: det har ḍammah"
+        },
+        {
+          "en": "let: yaaʔ uden vokal står før"
+        },
+        {
+          "en": "let: kasrah på ب"
+        },
+        {
+          "en": "begge dele, man vælger selv"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tilfælde 4 gælder kun ved stop. Læser du videre, beholder raaʔ sin ḍammah og er tungt.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q031",
+      "rules": [
+        "ra-heavy",
+        "heavy-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilke bogstaver er tunge fra grunden, altså tunge, medmindre en regel gør dem lette?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "خُصَّ ضَغْطٍ قِظْ alene"
+        },
+        {
+          "en": "خُصَّ ضَغْطٍ قِظْ + ل ا ر"
+        },
+        {
+          "en": "خُصَّ ضَغْطٍ قِظْ + ل ر"
+        },
+        {
+          "en": "خُصَّ ضَغْطٍ قِظْ + ر"
+        }
+      ],
+      "correct": 3,
+      "explanation": "De syv og ر, fordi raaʔ er tungt fra grunden; laam og alif er lette fra grunden.",
+      "source": "lesson:raa"
+    },
+    {
+      "id": "ch12-q008",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilken mundform er den rigtige til dette ord?",
+        "ar": "قَالَ"
+      },
+      "quran": "2:30",
+      "options": [
+        {
+          "en": "Åben, læberne ikke rundede"
+        },
+        {
+          "en": "Læberne rundet fremad"
+        },
+        {
+          "en": "Læberne lukkede"
+        },
+        {
+          "en": "Læberne bredt som i et smil"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ingen runding; tyngden laves inde i munden.",
+      "source": "lesson:de-syv-tunge"
+    },
+    {
+      "id": "ch12-q057",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilket første bogstav er tungt her?",
+        "ar": "حَيْثُ خَرَجْتَ"
+      },
+      "quran": "2:149",
+      "options": [
+        {
+          "en": "خ i kharajta"
+        },
+        {
+          "en": "ح i ḥaythu"
+        },
+        {
+          "en": "Begge"
+        },
+        {
+          "en": "Ingen af dem"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ح er let; خ er et af de 7 tunge.",
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-q058",
+      "rules": [
+        "light-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilket bogstav er det, og hvor tungt?",
+        "ar": "دَلَّهُمْ"
+      },
+      "quran": "34:14",
+      "options": [
+        {
+          "en": "د, let"
+        },
+        {
+          "en": "ض, tungt"
+        },
+        {
+          "en": "ذ, let"
+        }
+      ],
+      "correct": 0,
+      "explanation": "dallahum: د er let. Den tunge tvilling er ضَلَّ ḍalla.",
+      "source": "lesson:lette-bogstaver"
+    },
+    {
+      "id": "ch12-q059",
+      "rules": [
+        "dad-zha"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven læser dette som \"yaʿaẓẓu-ẓ-ẓaalimu\". Hvad er galt?",
+        "ar": "يَعَضُّ ٱلظَّالِمُ"
+      },
+      "quran": "25:27",
+      "options": [
+        {
+          "en": "ض blev til ظ"
+        },
+        {
+          "en": "ظ skulle være ض"
+        },
+        {
+          "en": "ض skulle ikke have shaddah"
+        },
+        {
+          "en": "De to skulle smeltes helt sammen"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hvert bogstav beholder sit sted: et dobbelt ض fra siden af tungen, derefter ظ fra spidsen.",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q060",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "ض møder ط her. Hvad er rigtigt?",
+        "ar": "ٱضْطُرَّ"
+      },
+      "quran": "2:173",
+      "options": [
+        {
+          "en": "Smelt ض helt ind i ط"
+        },
+        {
+          "en": "ض fra siden, derefter ط"
+        },
+        {
+          "en": "Giv ض et hop før ط"
+        },
+        {
+          "en": "Sig ط to gange"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Begge skal høres. ض får intet hop (det er ikke et qalqalah-bogstav, kapitel 10), og det smelter ikke ind i ط.",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q061",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Den mest almindelige fejl med ض?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "At bruge tungespidsen, så det lyder som د"
+        },
+        {
+          "en": "At runde læberne"
+        },
+        {
+          "en": "At holde det for længe"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Spids i stedet for side er den mest almindelige fejl; så bliver ض til د.",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q062",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Dit ض lyder som ظ eller et tungt \"z\". Mest sandsynlige årsag?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Tungespidsen rører fortænderne"
+        },
+        {
+          "en": "Bagtungen er løftet"
+        },
+        {
+          "en": "Du brugte venstre side"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Spidsen på fortænderne er stedet for ظ. Løftet bagtunge er rigtigt, og venstre side er tilladt.",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q063",
+      "rules": [
+        "dad"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilket bogstav er det, og hvad betyder ordet?",
+        "ar": "يَوْمَئِذٍ نَّاضِرَةٌ"
+      },
+      "quran": "75:22",
+      "options": [
+        {
+          "en": "ض: naaḍiratun, \"strålende\""
+        },
+        {
+          "en": "ظ: naaẓiratun, \"som ser\""
+        },
+        {
+          "en": "د: naadiratun, \"sjælden\""
+        }
+      ],
+      "correct": 0,
+      "explanation": "ض her; det næste vers har naaẓiratun med ظ. Bogstavet ændrer betydningen.",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q064",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilket bogstav er det, og hvad betyder ordet?",
+        "ar": "نَاظِرَةٌ"
+      },
+      "quran": "75:23",
+      "options": [
+        {
+          "en": "ض: naaḍiratun, \"strålende\""
+        },
+        {
+          "en": "ظ: naaẓiratun, \"som ser\""
+        },
+        {
+          "en": "ز: naaziratun"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ظ, med tungespidsen ved fortænderne: \"som ser (mod deres Herre)\".",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q065",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilket bogstav er det, og hvor laves det?",
+        "ar": "ظَلَّ"
+      },
+      "quran": "16:58",
+      "options": [
+        {
+          "en": "ظ: tungespidsen ved de øverste fortænder"
+        },
+        {
+          "en": "ض: siden af tungen ved kindtænderne"
+        },
+        {
+          "en": "ذ: let, tungespidsen ved fortænderne"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ẓalla (\"blev ved med at være\") har ظ. ذ har samme sted, men er let.",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q066",
+      "rules": [
+        "dad-zha"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "ض møder ظ her. Hvad gør du?",
+        "ar": "أَنقَضَ ظَهْرَكَ"
+      },
+      "quran": "94:3",
+      "options": [
+        {
+          "en": "Siger begge tydeligt, hver fra sit sted"
+        },
+        {
+          "en": "Smelter ض ind i ظ"
+        },
+        {
+          "en": "Udelader ض og fordobler ظ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Når ض og ظ mødes, skal begge høres klart.",
+      "source": "lesson:daad"
+    },
+    {
+      "id": "ch12-q068",
+      "rules": [
+        "ra-heavy"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Er raaʔ her tungt eller let?",
+        "ar": "فِرْقَةٍ"
+      },
+      "quran": "9:122",
+      "options": [
+        {
+          "en": "Let: der står kasrah før"
+        },
+        {
+          "en": "Tungt: et tungt bogstav følger"
+        },
+        {
+          "en": "Tungt: alle raaʔ uden vokal er tunge"
+        },
+        {
+          "en": "Let: et raaʔ uden vokal er altid let"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Let kræver alle tre: sukuun, oprindelig kasrah før og intet tungt bogstav efter. ق følger i samme ord.",
+      "source": "lesson:raa"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch12-s001",
+      "rules": [
+        "heavy-letters"
+      ],
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "صِرَٰطَ",
+      "prompt": "Hvor tungt er ṣaad (ص) i det markerede ord?",
+      "options": [
+        {
+          "en": "Tungt, laveste grad (det har kasrah)"
+        },
+        {
+          "en": "Tungt, højeste grad (foran alif)"
+        },
+        {
+          "en": "Let: kasrah gør det til et let bogstav"
+        },
+        {
+          "en": "Let: raaʔ lige efter gør det let"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ص er altid tungt; med kasrah er det på laveste grad, tæt på et let bogstav.",
+      "source": "lesson:de-syv-tunge",
+      "step": 3
+    },
+    {
+      "id": "ch12-s002",
+      "rules": [
+        "alif-heavy"
+      ],
+      "quran": "2:9",
+      "ar": "يُخَٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُوا۟ وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
+      "word": "يُخَٰدِعُونَ",
+      "prompt": "Er den lille alif over khaaʔ (خ) i det markerede ord tung eller let?",
+      "options": [
+        {
+          "en": "Let: alif er et let bogstav fra grunden"
+        },
+        {
+          "en": "Tung: den følger det tunge bogstav خ"
+        },
+        {
+          "en": "Let: bogstavet efter (د) er let"
+        },
+        {
+          "en": "Begge dele, man vælger selv"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif følger bogstavet før: خ er et af de syv tunge, så alif er tung.",
+      "source": "lesson:alif-og-laam",
+      "step": 3
+    },
+    {
+      "id": "ch12-s003",
+      "rules": [
+        "alif-light"
+      ],
+      "quran": "19:3",
+      "ar": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا",
+      "word": "نَادَىٰ",
+      "prompt": "Er alif efter nuun (ن) i det markerede ord tung eller let?",
+      "options": [
+        {
+          "en": "Tung: alif er tung som udgangspunkt, ligesom raaʔ"
+        },
+        {
+          "en": "Tung: alif har madd"
+        },
+        {
+          "en": "Let: den følger det lette bogstav ن"
+        },
+        {
+          "en": "Begge dele, man vælger selv"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ن er let, så alif er let.",
+      "source": "lesson:alif-og-laam",
+      "step": 3
+    },
+    {
+      "id": "ch12-s004",
+      "rules": [
+        "ra-light"
+      ],
+      "quran": "7:46",
+      "ar": "وَبَيْنَهُمَا حِجَابٌ ۚ وَعَلَى ٱلْأَعْرَافِ رِجَالٌ يَعْرِفُونَ كُلًّۢا بِسِيمَىٰهُمْ ۚ وَنَادَوْا۟ أَصْحَٰبَ ٱلْجَنَّةِ أَن سَلَٰمٌ عَلَيْكُمْ ۚ لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ",
+      "word": "رِجَالٌ",
+      "prompt": "Er raaʔ i det markerede ord tungt eller let?",
+      "options": [
+        {
+          "en": "Let: raaʔ har kasrah"
+        },
+        {
+          "en": "Tungt: raaʔ er tungt som udgangspunkt"
+        },
+        {
+          "en": "Tungt: alif efter gør det tungt"
+        },
+        {
+          "en": "Let, men kun hvis du stopper på ordet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Let tilfælde 1: raaʔ med kasrah er let.",
+      "source": "lesson:raa",
+      "step": 3
+    },
+    {
+      "id": "ch12-s005",
+      "rules": [
+        "ra-light"
+      ],
+      "quran": "2:49",
+      "ar": "وَإِذْ نَجَّيْنَٰكُم مِّنْ ءَالِ فِرْعَوْنَ يَسُومُونَكُمْ سُوٓءَ ٱلْعَذَابِ يُذَبِّحُونَ أَبْنَآءَكُمْ وَيَسْتَحْيُونَ نِسَآءَكُمْ ۚ وَفِى ذَٰلِكُم بَلَآءٌ مِّن رَّبِّكُمْ عَظِيمٌ",
+      "word": "فِرْعَوْنَ",
+      "prompt": "Er raaʔ uden vokal i det markerede ord tungt eller let?",
+      "options": [
+        {
+          "en": "Tungt: sukuun efter fatḥah"
+        },
+        {
+          "en": "Tungt: raaʔ er tungt som udgangspunkt"
+        },
+        {
+          "en": "Let: oprindelig kasrah før, let bogstav efter, samme ord"
+        },
+        {
+          "en": "Let, men kun hvis du stopper på ordet"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Let tilfælde 2: ف før raaʔ har en oprindelig kasrah, og ع efter er let.",
+      "source": "lesson:raa",
+      "step": 3
+    },
+    {
+      "id": "ch12-s006",
+      "rules": [
+        "ra-light"
+      ],
+      "quran": "89:5",
+      "ar": "هَلْ فِى ذَٰلِكَ قَسَمٌ لِّذِى حِجْرٍ",
+      "word": "حِجْرٍ",
+      "prompt": "Du stopper på det markerede ord. Er raaʔ tungt eller let?",
+      "options": [
+        {
+          "en": "Let: sukuun før det og kasrah før det"
+        },
+        {
+          "en": "Tungt: sukuun før det og fatḥah før det"
+        },
+        {
+          "en": "Tungt: den midlertidige sukuun gør det tungt"
+        },
+        {
+          "en": "Tungt: raaʔ er tungt som udgangspunkt"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved stop får raaʔ en midlertidig sukuun; ج før har sukuun, og ح før det har kasrah: let.",
+      "source": "lesson:raa",
+      "step": 3
+    },
+    {
+      "id": "ch12-s007",
+      "rules": [
+        "ra-light"
+      ],
+      "quran": "2:234",
+      "ar": "وَٱلَّذِينَ يُتَوَفَّوْنَ مِنكُمْ وَيَذَرُونَ أَزْوَٰجًا يَتَرَبَّصْنَ بِأَنفُسِهِنَّ أَرْبَعَةَ أَشْهُرٍ وَعَشْرًا ۖ فَإِذَا بَلَغْنَ أَجَلَهُنَّ فَلَا جُنَاحَ عَلَيْكُمْ فِيمَا فَعَلْنَ فِىٓ أَنفُسِهِنَّ بِٱلْمَعْرُوفِ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ",
+      "word": "خَبِيرٌ",
+      "prompt": "Du stopper på det markerede ord. Er raaʔ tungt eller let?",
+      "options": [
+        {
+          "en": "Tungt: raaʔ har ḍammah"
+        },
+        {
+          "en": "Let: midlertidig sukuun efter yaaʔ uden vokal"
+        },
+        {
+          "en": "Tungt: خ i ordet er tungt"
+        },
+        {
+          "en": "Tungt: raaʔ uden vokal sidst i ordet"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Stoppet giver raaʔ en midlertidig sukuun; et yaaʔ uden vokal står før: let.",
+      "source": "lesson:raa",
+      "step": 3
+    },
+    {
+      "id": "ch12-s008",
+      "rules": [
+        "ra-heavy"
+      ],
+      "quran": "2:180",
+      "ar": "كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ إِن تَرَكَ خَيْرًا ٱلْوَصِيَّةُ لِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ بِٱلْمَعْرُوفِ ۖ حَقًّا عَلَى ٱلْمُتَّقِينَ",
+      "word": "تَرَكَ",
+      "prompt": "Er raaʔ i det markerede ord tungt eller let?",
+      "options": [
+        {
+          "en": "Let: ت før det er let"
+        },
+        {
+          "en": "Let: ك efter det er let"
+        },
+        {
+          "en": "Tungt: raaʔ har fatḥah"
+        },
+        {
+          "en": "Begge dele, man vælger selv"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tungt tilfælde 1: raaʔ med fatḥah er tungt.",
+      "source": "lesson:raa",
+      "step": 3
+    },
+    {
+      "id": "ch12-s009",
+      "rules": [
+        "ra-heavy"
+      ],
+      "quran": "19:16",
+      "ar": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ مَرْيَمَ إِذِ ٱنتَبَذَتْ مِنْ أَهْلِهَا مَكَانًا شَرْقِيًّا",
+      "word": "مَرْيَمَ",
+      "prompt": "Er raaʔ uden vokal i det markerede ord tungt eller let?",
+      "options": [
+        {
+          "en": "Let: et let bogstav (ي) følger"
+        },
+        {
+          "en": "Tungt: sukuun efter fatḥah"
+        },
+        {
+          "en": "Let: raaʔ uden vokal er altid let"
+        },
+        {
+          "en": "Let: der står kasrah før"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tungt tilfælde 2: raaʔ uden vokal efter fatḥah (på م).",
+      "source": "lesson:raa",
+      "step": 3
+    },
+    {
+      "id": "ch12-s010",
+      "rules": [
+        "ra-heavy"
+      ],
+      "quran": "6:7",
+      "ar": "وَلَوْ نَزَّلْنَا عَلَيْكَ كِتَٰبًا فِى قِرْطَاسٍ فَلَمَسُوهُ بِأَيْدِيهِمْ لَقَالَ ٱلَّذِينَ كَفَرُوٓا۟ إِنْ هَٰذَآ إِلَّا سِحْرٌ مُّبِينٌ",
+      "word": "قِرْطَاسٍ",
+      "prompt": "Er raaʔ uden vokal i det markerede ord tungt eller let?",
+      "options": [
+        {
+          "en": "Let: der står en oprindelig kasrah før"
+        },
+        {
+          "en": "Let: raaʔ har sukuun"
+        },
+        {
+          "en": "Tungt: et tungt bogstav (ط) følger i samme ord"
+        },
+        {
+          "en": "Tungt: på grund af tanween til sidst"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tungt tilfælde 3: kasrah før, men det tunge ط efter holder raaʔ tungt.",
+      "source": "lesson:raa",
+      "step": 3
+    },
+    {
+      "id": "ch12-s011",
+      "rules": [
+        "ra-heavy"
+      ],
+      "quran": "89:2",
+      "ar": "وَلَيَالٍ عَشْرٍ",
+      "word": "عَشْرٍ",
+      "prompt": "Du stopper på det markerede ord. Er raaʔ tungt eller let?",
+      "options": [
+        {
+          "en": "Let: raaʔ har tanween med kasrah"
+        },
+        {
+          "en": "Tungt: sukuun før det og fatḥah før det"
+        },
+        {
+          "en": "Let: sukuun før det og kasrah før det"
+        },
+        {
+          "en": "Let: det står efter det lette bogstav ش"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ved stop: ش har sukuun, og ع før det har fatḥah: tungt.",
+      "source": "lesson:raa",
+      "step": 3
+    },
+    {
+      "id": "ch12-s012",
+      "rules": [
+        "lam-light"
+      ],
+      "quran": "20:111",
+      "ar": "۞ وَعَنَتِ ٱلْوُجُوهُ لِلْحَىِّ ٱلْقَيُّومِ ۖ وَقَدْ خَابَ مَنْ حَمَلَ ظُلْمًا",
+      "word": "لِلْحَىِّ",
+      "prompt": "Er laam-bogstaverne i det markerede ord tunge eller lette?",
+      "options": [
+        {
+          "en": "Tunge ligesom laam i Allahs navn"
+        },
+        {
+          "en": "Lette: laam er let overalt undtagen i Allahs navn"
+        },
+        {
+          "en": "Tunge: de står efter ḍammah i ٱلْوُجُوهُ"
+        },
+        {
+          "en": "Begge dele, man vælger selv"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Den eneste undtagelse fra let laam er Allahs navn.",
+      "source": "lesson:alif-og-laam",
+      "step": 3
+    },
+    {
+      "id": "ch12-s013",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "quran": "10:10",
+      "ar": "دَعْوَىٰهُمْ فِيهَا سُبْحَٰنَكَ ٱللَّهُمَّ وَتَحِيَّتُهُمْ فِيهَا سَلَٰمٌ ۚ وَءَاخِرُ دَعْوَىٰهُمْ أَنِ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "word": "ٱللَّهُمَّ",
+      "prompt": "Du læser videre fra ordet før. Er laam i Allahs navn tungt eller let?",
+      "options": [
+        {
+          "en": "Let: laam er altid let"
+        },
+        {
+          "en": "Tungt: der står fatḥah (på كَ) før"
+        },
+        {
+          "en": "Let: der står kasrah før"
+        },
+        {
+          "en": "Let: på grund af det miim, der er sat til sidst"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Laam i Allahs navn er tungt efter fatḥah.",
+      "source": "lesson:alif-og-laam",
+      "step": 3
+    },
+    {
+      "id": "ch12-s021",
+      "rules": [
+        "heavy-letters"
+      ],
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "غَيْرِ",
+      "prompt": "Er fatḥah på غ i det markerede ord tung eller let?",
+      "options": [
+        {
+          "en": "Let: غ er et halsbogstav ligesom ع"
+        },
+        {
+          "en": "Tung: غ er et af de 7 tunge bogstaver"
+        },
+        {
+          "en": "Let: yaaʔ efter det er et let bogstav"
+        },
+        {
+          "en": "Let: en fatḥah uden alif er altid let"
+        }
+      ],
+      "correct": 1,
+      "explanation": "غ er et af de 7 (خُصَّ ضَغْطٍ قِظْ), så fatḥah er tung, uanset hvad der følger.",
+      "source": "lesson:de-syv-tunge",
+      "step": 3
+    },
+    {
+      "id": "ch12-s022",
+      "rules": [
+        "alif-heavy"
+      ],
+      "quran": "101:1",
+      "ar": "ٱلْقَارِعَةُ",
+      "word": "ٱلْقَارِعَةُ",
+      "prompt": "Er alif efter ق tung eller let?",
+      "options": [
+        {
+          "en": "Let: alif er altid let"
+        },
+        {
+          "en": "Let: raaʔ efter har kasrah"
+        },
+        {
+          "en": "Let: ق er et let bogstav ligesom ك"
+        },
+        {
+          "en": "Tung: ق er tungt, og alif følger det"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Alif følger bogstavet før: tung alif, højeste grad.",
+      "source": "lesson:alif-og-laam",
+      "step": 3
+    },
+    {
+      "id": "ch12-s023",
+      "rules": [
+        "alif-heavy"
+      ],
+      "quran": "2:9",
+      "ar": "يُخَٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُوا۟ وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
+      "word": "يُخَٰدِعُونَ",
+      "prompt": "Er den lille alif over خ tung eller let?",
+      "options": [
+        {
+          "en": "Let: خ er et halsbogstav ligesom ح"
+        },
+        {
+          "en": "Let: دِ efter har kasrah"
+        },
+        {
+          "en": "Tung: خ er et af de 7 tunge bogstaver"
+        },
+        {
+          "en": "Let: alif er altid let"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Bogstavet før alif er خ, så alif er tung.",
+      "source": "lesson:alif-og-laam",
+      "step": 3
+    },
+    {
+      "id": "ch12-s024",
+      "rules": [
+        "alif-light"
+      ],
+      "quran": "19:3",
+      "ar": "إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا",
+      "word": "نَادَىٰ",
+      "prompt": "Er alif efter ن tung eller let?",
+      "options": [
+        {
+          "en": "Let: ن er let, og alif følger det"
+        },
+        {
+          "en": "Tung: en alif med madd er altid tung"
+        },
+        {
+          "en": "Tung: alif er et skiftende bogstav, tungt fra grunden"
+        },
+        {
+          "en": "Tung: det tunge raaʔ i næste ord smitter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ن er let, så alif er let, a som i \"mad\".",
+      "source": "lesson:alif-og-laam",
+      "step": 3
+    },
+    {
+      "id": "ch12-s025",
+      "rules": [
+        "ra-heavy",
+        "alif-heavy"
+      ],
+      "quran": "76:5",
+      "ar": "إِنَّ ٱلْأَبْرَارَ يَشْرَبُونَ مِن كَأْسٍ كَانَ مِزَاجُهَا كَافُورًا",
+      "word": "ٱلْأَبْرَارَ",
+      "prompt": "Er alif efter det første raaʔ tung eller let?",
+      "options": [
+        {
+          "en": "Let: ب før raaʔ er et let bogstav"
+        },
+        {
+          "en": "Tung: raaʔ med fatḥah er tungt, og alif følger det"
+        },
+        {
+          "en": "Let: raaʔ er skiftende, så dets alif forbliver let"
+        },
+        {
+          "en": "Let: alif er altid let"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Raaʔ med fatḥah er tungt, og alif kopierer det.",
+      "source": "lesson:alif-og-laam",
+      "step": 3
+    },
+    {
+      "id": "ch12-s026",
+      "rules": [
+        "lam-allah-heavy"
+      ],
+      "quran": "112:1",
+      "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "word": "ٱللَّهُ",
+      "prompt": "Er laam i Allahs navn tungt eller let her?",
+      "options": [
+        {
+          "en": "Let: laam er let i hele Koranen"
+        },
+        {
+          "en": "Let: waaw før er et let bogstav"
+        },
+        {
+          "en": "Tungt: vokalen før er fatḥah (هُوَ)"
+        },
+        {
+          "en": "Let: vokalen før er kasrah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Efter fatḥah er laam i Allahs navn tungt.",
+      "source": "lesson:alif-og-laam",
+      "step": 3
+    },
+    {
+      "id": "ch12-s027",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "quran": "1:1",
+      "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "word": "ٱللَّهِ",
+      "prompt": "Er laam i Allahs navn tungt eller let her?",
+      "options": [
+        {
+          "en": "Tungt: laam i Allahs navn er altid tungt"
+        },
+        {
+          "en": "Tungt: vokalen før er fatḥah"
+        },
+        {
+          "en": "Tungt: miim før er et tungt bogstav"
+        },
+        {
+          "en": "Let: vokalen før er kasrah (بِسْمِ)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Efter kasrah i بِسْمِ er laam let.",
+      "source": "lesson:alif-og-laam",
+      "step": 3
+    },
+    {
+      "id": "ch12-s014",
+      "rules": [
+        "alif-heavy"
+      ],
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "ٱلضَّآلِّينَ",
+      "prompt": "Alif efter ḍaad (ض) har madd, og ḍaad har shaddah. Er alif tung eller let?",
+      "options": [
+        {
+          "en": "Let: madd gør den let"
+        },
+        {
+          "en": "Let: shaddah på ض spærrer for reglen"
+        },
+        {
+          "en": "Let: laam efter er let"
+        },
+        {
+          "en": "Tung: den følger ض; madd og shaddah ændrer intet"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Alif følger bogstavet før (ض, tungt).",
+      "source": "lesson:alif-og-laam",
+      "step": 4
+    },
+    {
+      "id": "ch12-s015",
+      "rules": [
+        "alif-light"
+      ],
+      "quran": "2:185",
+      "ar": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًى لِّلنَّاسِ وَبَيِّنَٰتٍ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ",
+      "word": "ٱلْقُرْءَانُ",
+      "prompt": "Er alif efter hamzah i det markerede ord tung eller let?",
+      "options": [
+        {
+          "en": "Tung: ق i ordet er tungt"
+        },
+        {
+          "en": "Tung: det tunge raaʔ før hamzah smitter"
+        },
+        {
+          "en": "Let: den følger hamzah, som er let"
+        },
+        {
+          "en": "Tung: alif efter hamzah er altid tung"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Hamzah er let og aldrig tungt, så alif er let.",
+      "source": "lesson:alif-og-laam",
+      "step": 4
+    },
+    {
+      "id": "ch12-s016",
+      "rules": [
+        "ra-light"
+      ],
+      "quran": "2:22",
+      "ar": "ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ فِرَٰشًا وَٱلسَّمَآءَ بِنَآءً وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَأَخْرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزْقًا لَّكُمْ ۖ فَلَا تَجْعَلُوا۟ لِلَّهِ أَندَادًا وَأَنتُمْ تَعْلَمُونَ",
+      "word": "رِزْقًا",
+      "prompt": "Et tungt ق kommer senere i det markerede ord. Er raaʔ tungt eller let?",
+      "options": [
+        {
+          "en": "Tungt: et tungt bogstav (ق) følger i samme ord"
+        },
+        {
+          "en": "Let: raaʔ har kasrah"
+        },
+        {
+          "en": "Tungt: raaʔ er tungt som udgangspunkt"
+        },
+        {
+          "en": "Begge dele, man vælger selv"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Let tilfælde 1: raaʔ med kasrah er let uanset bogstaverne omkring.",
+      "source": "lesson:raa",
+      "step": 4
+    },
+    {
+      "id": "ch12-s017",
+      "rules": [
+        "ra-heavy"
+      ],
+      "quran": "78:21",
+      "ar": "إِنَّ جَهَنَّمَ كَانَتْ مِرْصَادًا",
+      "word": "مِرْصَادًا",
+      "prompt": "Der står kasrah før raaʔ uden vokal i det markerede ord. Er raaʔ tungt eller let?",
+      "options": [
+        {
+          "en": "Let: der står en oprindelig kasrah før"
+        },
+        {
+          "en": "Tungt: et tungt bogstav (ص) følger i samme ord"
+        },
+        {
+          "en": "Let: raaʔ har sukuun"
+        },
+        {
+          "en": "Tungt: sukuun efter hamzat al-waṣl"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tungt tilfælde 3: det tunge ص efter i samme ord vejer tungere end kasrah.",
+      "source": "lesson:raa",
+      "step": 4
+    },
+    {
+      "id": "ch12-s018",
+      "rules": [
+        "ra-heavy"
+      ],
+      "quran": "12:81",
+      "ar": "ٱرْجِعُوٓا۟ إِلَىٰٓ أَبِيكُمْ فَقُولُوا۟ يَٰٓأَبَانَآ إِنَّ ٱبْنَكَ سَرَقَ وَمَا شَهِدْنَآ إِلَّا بِمَا عَلِمْنَا وَمَا كُنَّا لِلْغَيْبِ حَٰفِظِينَ",
+      "word": "ٱرْجِعُوٓا۟",
+      "prompt": "Du begynder verset ved det markerede ord. Er raaʔ uden vokal tungt eller let?",
+      "options": [
+        {
+          "en": "Let: du begynder med kasrah før det"
+        },
+        {
+          "en": "Let: et let bogstav (ج) følger"
+        },
+        {
+          "en": "Tungt: raaʔ uden vokal efter hamzat al-waṣl"
+        },
+        {
+          "en": "Tungt: et tungt bogstav følger"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Kasrah på hamzat al-waṣl er ikke oprindelig, så raaʔ forbliver tungt.",
+      "source": "lesson:raa",
+      "step": 4
+    },
+    {
+      "id": "ch12-s019",
+      "rules": [
+        "ra-heavy"
+      ],
+      "quran": "2:96",
+      "ar": "وَلَتَجِدَنَّهُمْ أَحْرَصَ ٱلنَّاسِ عَلَىٰ حَيَوٰةٍ وَمِنَ ٱلَّذِينَ أَشْرَكُوا۟ ۚ يَوَدُّ أَحَدُهُمْ لَوْ يُعَمَّرُ أَلْفَ سَنَةٍ وَمَا هُوَ بِمُزَحْزِحِهِۦ مِنَ ٱلْعَذَابِ أَن يُعَمَّرَ ۗ وَٱللَّهُ بَصِيرٌۢ بِمَا يَعْمَلُونَ",
+      "word": "بَصِيرٌۢ",
+      "prompt": "Du læser videre uden at stoppe. Er raaʔ i det markerede ord tungt eller let?",
+      "options": [
+        {
+          "en": "Let: midlertidig sukuun efter yaaʔ uden vokal"
+        },
+        {
+          "en": "Tungt: raaʔ beholder sin ḍammah (tanween)"
+        },
+        {
+          "en": "Let: raaʔ har kasrah"
+        },
+        {
+          "en": "Let: et let bogstav (ب) følger"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tilfælde 4 gælder kun ved stop; her har raaʔ ḍammah og er tungt.",
+      "source": "lesson:raa",
+      "step": 4
+    },
+    {
+      "id": "ch12-s020",
+      "rules": [
+        "lam-allah-light"
+      ],
+      "quran": "7:164",
+      "ar": "وَإِذْ قَالَتْ أُمَّةٌ مِّنْهُمْ لِمَ تَعِظُونَ قَوْمًا ۙ ٱللَّهُ مُهْلِكُهُمْ أَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيدًا ۖ قَالُوا۟ مَعْذِرَةً إِلَىٰ رَبِّكُمْ وَلَعَلَّهُمْ يَتَّقُونَ",
+      "word": "ٱللَّهُ",
+      "prompt": "Du læser videre fra قَوْمًا uden at stoppe. Er laam i Allahs navn tungt eller let?",
+      "options": [
+        {
+          "en": "Tungt: der står fatḥah (på مَ) før"
+        },
+        {
+          "en": "Tungt: Allahs navn er altid tungt"
+        },
+        {
+          "en": "Let: en tanween går lige forud"
+        },
+        {
+          "en": "Tungt: ligesom når du begynder ved det"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Læser du videre, får tanween i قَوْمًا en kort i-lyd lige før Allahs navn (qawmanil-laahu), så laam er let.",
+      "source": "lesson:alif-og-laam",
+      "step": 4
+    },
+    {
+      "id": "ch12-s028",
+      "rules": [
+        "alif-light"
+      ],
+      "quran": "1:2",
+      "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "word": "ٱلْعَٰلَمِينَ",
+      "prompt": "Er den lille alif over ع tung eller let?",
+      "options": [
+        {
+          "en": "Tung: ع er et dybt halsbogstav"
+        },
+        {
+          "en": "Let: ع er ikke et af de 7 tunge"
+        },
+        {
+          "en": "Tung: en alif med madd er altid tung"
+        },
+        {
+          "en": "Tung: alif er et skiftende bogstav, tungt fra grunden"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ع er let (ikke i خُصَّ ضَغْطٍ قِظْ), og alif følger det: a som i \"mad\".",
+      "source": "lesson:alif-og-laam",
+      "step": 4
+    },
+    {
+      "id": "ch12-s029",
+      "rules": [
+        "alif-light"
+      ],
+      "quran": "23:5",
+      "ar": "وَٱلَّذِينَ هُمْ لِفُرُوجِهِمْ حَٰفِظُونَ",
+      "word": "حَٰفِظُونَ",
+      "prompt": "Er den lille alif over ح tung eller let?",
+      "options": [
+        {
+          "en": "Tung: det tunge ظ senere i ordet gør den tung"
+        },
+        {
+          "en": "Tung: ح er et halsbogstav ligesom خ"
+        },
+        {
+          "en": "Tung: en alif med madd er altid tung"
+        },
+        {
+          "en": "Let: ح er let; ظ efter ændrer det ikke"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Alif følger kun bogstavet lige før.",
+      "source": "lesson:alif-og-laam",
+      "step": 4
+    },
+    {
+      "id": "ch12-s030",
+      "rules": [
+        "alif-heavy"
+      ],
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "ٱلضَّآلِّينَ",
+      "prompt": "Alif efter ض har madd, og ض har shaddah. Er alif tung eller let?",
+      "options": [
+        {
+          "en": "Let: madd gør alif let"
+        },
+        {
+          "en": "Tung: den følger ض; madd og shaddah ændrer intet"
+        },
+        {
+          "en": "Let: shaddah spærrer for reglen"
+        },
+        {
+          "en": "Let: laam efter er et let bogstav"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Alif følger bogstavet før, også med madd og efter shaddah.",
+      "source": "lesson:alif-og-laam",
+      "step": 4
+    },
+    {
+      "id": "ch12-s031",
+      "rules": [
+        "alif-light"
+      ],
+      "quran": "1:5",
+      "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "word": "إِيَّاكَ",
+      "prompt": "Er alif efter يَّ tung eller let?",
+      "options": [
+        {
+          "en": "Tung: shaddah gør bogstavet før alif tungt"
+        },
+        {
+          "en": "Tung: en alif med madd er altid tung"
+        },
+        {
+          "en": "Let: ي er et let bogstav; shaddah ændrer intet"
+        },
+        {
+          "en": "Tung: alif er et skiftende bogstav, tungt fra grunden"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ي er let, og alif følger det.",
+      "source": "lesson:alif-og-laam",
+      "step": 4
+    },
+    {
+      "id": "ch12-s032",
+      "rules": [
+        "alif-light"
+      ],
+      "quran": "73:4",
+      "ar": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+      "word": "ٱلْقُرْءَانَ",
+      "prompt": "Er alif efter hamzah (ءَ) tung eller let?",
+      "options": [
+        {
+          "en": "Tung: ordet begynder med det tunge ق"
+        },
+        {
+          "en": "Let: hamzah er let, og alif følger det"
+        },
+        {
+          "en": "Tung: hamzah er et skiftende bogstav ligesom alif"
+        },
+        {
+          "en": "Tung: raaʔ uden vokal før er tungt"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Hamzah er altid let; kun bogstavet lige før tæller.",
+      "source": "lesson:alif-og-laam",
+      "step": 4
+    },
+    {
+      "id": "ch12-s033",
+      "rules": [
+        "ra-heavy"
+      ],
+      "quran": "2:102",
+      "ar": "وَلَٰكِنَّ ٱلشَّيَٰطِينَ كَفَرُوا۟ يُعَلِّمُونَ ٱلنَّاسَ ٱلسِّحْرَ وَمَآ أُنزِلَ عَلَى ٱلْمَلَكَيْنِ بِبَابِلَ هَٰرُوتَ وَمَٰرُوتَ",
+      "word": "ٱلسِّحْرَ",
+      "prompt": "Du læser videre uden at stoppe. Er raaʔ (med fatḥah) tungt eller let?",
+      "options": [
+        {
+          "en": "Let: sukuun før det og kasrah før det"
+        },
+        {
+          "en": "Let: ح før det er et let bogstav"
+        },
+        {
+          "en": "Let: ordet har kasrah på س"
+        },
+        {
+          "en": "Tungt: raaʔ har fatḥah"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Læser du videre, har raaʔ fatḥah: tungt. Kun ved stop er det let.",
+      "source": "lesson:raa",
+      "step": 4
+    },
+    {
+      "id": "ch12-s034",
+      "rules": [
+        "ra-heavy",
+        "alif-heavy"
+      ],
+      "quran": "1:6",
+      "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "word": "ٱلصِّرَٰطَ",
+      "prompt": "Er den lille alif over raaʔ tung eller let?",
+      "options": [
+        {
+          "en": "Tung: raaʔ har fatḥah, så det er tungt, og alif følger det"
+        },
+        {
+          "en": "Let: ص før har kasrah"
+        },
+        {
+          "en": "Let: et raaʔ efter kasrah er let"
+        },
+        {
+          "en": "Let: alif er altid let"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Raaʔ med fatḥah er tungt; kasrah på ص betyder ikke noget her.",
+      "source": "lesson:raa",
+      "step": 4
+    },
+    {
+      "id": "ch12-s035",
+      "rules": [
+        "lam-light"
+      ],
+      "quran": "2:29",
+      "ar": "هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبْعَ سَمَٰوَٰتٍ ۚ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+      "word": "خَلَقَ",
+      "prompt": "Er fatḥah på laam tung eller let?",
+      "options": [
+        {
+          "en": "Tung: det står mellem to tunge bogstaver"
+        },
+        {
+          "en": "Let: laam er let; خ og ق omkring ændrer det ikke"
+        },
+        {
+          "en": "Tung: laam er skiftende, tungt med fatḥah"
+        },
+        {
+          "en": "Tung: det følger det tunge خ, ligesom en alif"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Laam er let overalt undtagen i Allahs navn.",
+      "source": "lesson:alif-og-laam",
+      "step": 4
+    }
+  ]
+}

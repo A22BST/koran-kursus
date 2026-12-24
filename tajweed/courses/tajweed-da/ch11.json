@@ -1,0 +1,3655 @@
+{
+  "chapter": 11,
+  "title": "Idghaam: ens og beslægtede bogstaver",
+  "lesson": {
+    "intro": "Nogle gange siger du ikke det bogstav, der står: det smelter sammen med det næste. I dette kapitel lærer du at se i teksten, hvornår det sker med to ens eller to beslægtede bogstaver, og hvordan det lyder. Til sidst læser du hele vers.",
+    "sections": [
+      {
+        "id": "med-eller-uden-tegn",
+        "heading": "Tegnet, der viser vejen",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Et bogstav uden vokal kaldes **saakin** (stille). Tegnet for ingen vokal er **sukuun** (ْ). Normalt siger du et saakin bogstav klart og helt. Det hedder **iẓhaar** (at gøre tydelig)."
+          },
+          {
+            "type": "text",
+            "text": "Nogle gange **smelter** det i stedet ind i det næste bogstav, så du kun hører ét bogstav, som du holder dobbelt. Det hedder **idghaam** (إِدْغَام, sammensmeltning). Tegnet for et dobbelt bogstav er **shaddah** (ّ). Kun et saakin bogstav kan smelte sammen."
+          },
+          {
+            "type": "text",
+            "text": "I koranskriften kan et saakin bogstav stå **med** sukuun-tegnet eller **helt uden tegn**. Det er din vigtigste ledetråd:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Du ser på det første bogstav",
+              "Det betyder"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "sukuun-tegn",
+                "iẓhaar: sig det helt ud"
+              ],
+              [
+                "intet tegn, og det er en lang vokal (ا و ى)",
+                "sig den lange vokal som normalt"
+              ],
+              [
+                "intet tegn ellers",
+                "en særlig regel: se på næste bogstav"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "En lang vokal af denne slags hedder **naturlig madd** (kapitel 4). Et andet bogstav uden tegn hører til en af fire grupper:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Gruppe",
+              "Hvad der sker"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "laam i artiklen ٱلْ før et solbogstav",
+                "idghaam (kapitel 7)"
+              ],
+              [
+                "nuun og meem uden vokal",
+                "idghaam, **ikhfaaʔ** (skjules) eller, kun for nuun, **iqlaab** (bliver til m): kapitel 8 og 9"
+              ],
+              [
+                "to ens bogstaver",
+                "idghaam: her i kapitlet"
+              ],
+              [
+                "to beslægtede bogstaver",
+                "idghaam: her i kapitlet"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ens-bogstaver",
+        "heading": "Ens bogstaver: det samme to gange",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Ens bogstaver** er præcis det samme bogstav to gange, også når vokaltegnene er forskellige, fx ك uden tegn og كَ. Er det første saakin, smelter det ind i det andet. Du hører **ét** bogstav med shaddah."
+          },
+          {
+            "type": "text",
+            "text": "Det sker mellem to ord:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "TO ب",
+                "ar": "ٱضْرِب بِّعَصَاكَ",
+                "quran": "2:60",
+                "translit": "iḍrib biʿaṣaaka",
+                "caption": "luk læberne én gang, og åbn med i"
+              },
+              {
+                "title": "TO د",
+                "ar": "وَقَد دَّخَلُوا۟",
+                "quran": "5:61",
+                "translit": "wa qad dakhaluu",
+                "caption": "ét dobbelt d"
+              },
+              {
+                "title": "TO ت",
+                "ar": "فَمَا رَبِحَت تِّجَٰرَتُهُمْ",
+                "quran": "2:16",
+                "translit": "famaa rabiḥat tijaaratuhum",
+                "caption": "ét dobbelt t"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Og inde i ét ord:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "TO ك",
+                "ar": "يُدْرِككُّمُ ٱلْمَوْتُ",
+                "quran": "4:78",
+                "translit": "yudrikkumul-mawtu",
+                "caption": "ét langt k-luk, så u"
+              },
+              {
+                "title": "TO ه",
+                "ar": "وَمَن يُكْرِههُّنَّ",
+                "quran": "24:33",
+                "translit": "wa may yukrihhunna",
+                "caption": "ét langt, dobbelt h"
+              },
+              {
+                "title": "TO ه IGEN",
+                "ar": "يُوَجِّههُّ",
+                "quran": "16:76",
+                "translit": "yuwajjihhu",
+                "caption": "samme mønster i et andet vers"
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find parret",
+                "text": "Samme bogstav to gange: det første uden tegn, det andet med shaddah."
+              },
+              {
+                "title": "Gå til stedet én gang",
+                "text": "Sæt læber eller tunge dér, hvor bogstavet dannes."
+              },
+              {
+                "title": "Bliv et øjeblik",
+                "text": "Det er shaddahen: ét langt, dobbelt bogstav."
+              },
+              {
+                "title": "Slip",
+                "text": "Gå videre med det andet bogstavs vokal."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Er parret نّ eller مّ, får du også **ghunnah**: en nynnende lyd gennem næsen i **to slag**. Et slag er cirka den tid, det tager at bøje en finger."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At sige bogstavet to gange med et lille ophold. Eller at give det første et smæld (**qalqalah**, det lille hop, man ellers hører på fx ب og د uden vokal, kapitel 10). Luk én gang, og åbn én gang."
+          }
+        ]
+      },
+      {
+        "id": "ingen-idghaam",
+        "heading": "Når du ikke smelter sammen",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "To ens bogstaver efter hinanden er ikke altid idghaam. Tjek tre ting:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Har det første en vokal?",
+                "text": "Så er det ikke saakin. Sig begge."
+              },
+              {
+                "title": "Er det første en lang vokal?",
+                "text": "و eller ى som naturlig madd smelter ikke ind i et følgende و eller ى. Sig den lange vokal færdig, og begynd så på medlyden."
+              },
+              {
+                "title": "Stopper du?",
+                "text": "Idghaam mellem to ord sker kun, når du **læser videre**. Stopper du på det første ord, siger du dets sidste bogstav helt ud."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Hvorfor tæller en lang vokal ikke? Bogstavet ser ens ud, men lyder og dannes anderledes. Som lang vokal er و et langt uu, men som medlyd lyder det som w i engelsk \"water\". ى er enten et langt ii eller lyder som j i \"ja\"."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "VOKAL PÅ DET FØRSTE",
+                "ar": "نُؤْمِنُ بِبَعْضٍ",
+                "quran": "4:150",
+                "translit": "nuʔminu bibaʿḍin",
+                "caption": "ب har kasrah: sig begge"
+              },
+              {
+                "title": "KASRAH PÅ ه",
+                "ar": "مِنۢ بَعْدِ إِكْرَٰهِهِنَّ",
+                "quran": "24:33",
+                "translit": "mim baʿdi ʔikraahihinna",
+                "caption": "sig begge h"
+              },
+              {
+                "title": "LANG VOKAL ى",
+                "ar": "فِى يُوسُفَ",
+                "quran": "12:7",
+                "translit": "fii yuusufa",
+                "caption": "langt ii, så yuu"
+              },
+              {
+                "title": "LANG VOKAL و",
+                "ar": "ءَامَنُوا۟ وَعَمِلُوا۟",
+                "quran": "11:23",
+                "translit": "ʔaamanuu wa ʿamiluu",
+                "caption": "langt uu, så wa"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "beslaegtede-bogstaver",
+        "heading": "Beslægtede bogstaver: fuld idghaam",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Beslægtede bogstaver** er to forskellige bogstaver, der har noget til fælles: stedet, hvor de dannes, eller en **egenskab**, altså måden de lyder på. Stedet, hvor et bogstav dannes, hedder **makhraj**. ت og ط dannes samme sted, med tungespidsen ved roden af de øverste fortænder, men ت er let, og ط er tungt, fordi bagtungen løftes."
+          },
+          {
+            "type": "text",
+            "text": "I de otte par herunder smelter det første **helt** ind i det andet. Det hedder **fuld idghaam**. Det første står uden tegn, og det andet har shaddah."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Par",
+              "Eksempel",
+              "Læses",
+              "Findes"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "ت før ط",
+                "وَقَالَت طَّآئِفَةٌ",
+                "wa qaalaṭ ṭaaʔifah",
+                "mellem to ord"
+              ],
+              [
+                "ذ før ظ",
+                "إِذ ظَّلَمْتُمْ",
+                "ʔiẓ ẓalamtum",
+                "to steder"
+              ],
+              [
+                "ب før م",
+                "ٱرْكَب مَّعَنَا",
+                "irkam maʿanaa",
+                "ét sted"
+              ],
+              [
+                "ق før ك",
+                "أَلَمْ نَخْلُقكُّم",
+                "ʔalam nakhlukkum",
+                "ét sted, inde i ordet"
+              ],
+              [
+                "د før ت",
+                "قَد تَّبَيَّنَ",
+                "qat tabayyana",
+                "også inde i et ord"
+              ],
+              [
+                "ت før د",
+                "أَثْقَلَت دَّعَوَا",
+                "ʔathqalad daʿawaa",
+                "to steder"
+              ],
+              [
+                "ل før ر",
+                "بَل رَّفَعَهُ",
+                "bar rafaʿahu",
+                "mellem to ord"
+              ],
+              [
+                "ث før ذ",
+                "يَلْهَث ۚ ذَّٰلِكَ",
+                "yalhadh dhaalika",
+                "ét sted"
+              ]
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Spring det første over",
+                "text": "Læg straks tunge eller læber klar til det andet bogstav."
+              },
+              {
+                "title": "Hold",
+                "text": "Bliv på det andet bogstav, og slip det med dets vokal."
+              },
+              {
+                "title": "Ved ب før م",
+                "text": "Luk læberne til meem, og nyn i to slag."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "ب BLIVER TIL م",
+                "ar": "يَٰبُنَىَّ ٱرْكَب مَّعَنَا",
+                "quran": "11:42",
+                "translit": "yaa bunayya-rkam maʿanaa",
+                "caption": "læberne lukket, lyd i næsen"
+              },
+              {
+                "title": "ت BLIVER TIL د",
+                "ar": "أُجِيبَت دَّعْوَتُكُمَا",
+                "quran": "10:89",
+                "translit": "ʔujiibad daʿwatukumaa",
+                "caption": "tungen rører kun én gang"
+              },
+              {
+                "title": "د BLIVER TIL ت",
+                "ar": "مَّا عَبَدتُّمْ",
+                "quran": "109:4",
+                "translit": "maa ʿabattum",
+                "caption": "inde i ét ord"
+              },
+              {
+                "title": "ل BLIVER TIL ر",
+                "ar": "بَل رَّفَعَهُ",
+                "quran": "4:158",
+                "translit": "bar rafaʿahu",
+                "caption": "intet l at høre"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Pas på tre ting. بَل og قُل er ikke artiklen, så deres laam før ر er ikke sol-laam. I إِذ ذَّهَبَ står ذ to gange: det er ens bogstaver, ikke ذ før ظ. Og i den modsatte rækkefølge, م før ب, er det ikke idghaam, men **ikhfaaʔ shafawii**: meem skjules ved læberne (kapitel 9)."
+          }
+        ]
+      },
+      {
+        "id": "delvis-idghaam",
+        "heading": "Delvis idghaam: ط før ت",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Ét par smelter kun halvt: ط uden tegn før ت. ط er et stærkt og tungt bogstav og kan ikke forsvinde ind i det lette ت. Derfor hører man lidt af begge. Det hedder **delvis idghaam**. ت har **ingen shaddah**."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Stil tungen til ط",
+                "text": "Spidsen ved roden af de øverste fortænder, bagtungen løftet."
+              },
+              {
+                "title": "Intet smæld",
+                "text": "Slip ikke tungen som et ط, og lav ingen qalqalah."
+              },
+              {
+                "title": "Slip som ت",
+                "text": "Sig et let ت med dets vokal. Tung begyndelse, let slutning."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Det sker fire steder i Koranen, hver gang inde i ét ord:"
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "DU RAKTE UD",
+                "ar": "لَئِنۢ بَسَطتَ",
+                "quran": "5:28",
+                "translit": "laʔim basaṭta",
+                "caption": "tungt ṭ, let t"
+              },
+              {
+                "title": "I SVIGTEDE",
+                "ar": "مَا فَرَّطتُمْ",
+                "quran": "12:80",
+                "translit": "maa farraṭtum",
+                "caption": "intet hop på ط"
+              },
+              {
+                "title": "JEG HAR ERFARET",
+                "ar": "أَحَطتُ",
+                "quran": "27:22",
+                "translit": "ʔaḥaṭtu",
+                "caption": "tung start, let tu"
+              },
+              {
+                "title": "JEG FORSØMTE",
+                "ar": "مَا فَرَّطتُ",
+                "quran": "39:56",
+                "translit": "maa farraṭtu",
+                "caption": "tre trin: ṭ, intet smæld, tu"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At miste ط helt, så det lyder \"basatta\" med tynd lyd. Eller at give ط et smæld: \"basaṭ-ta\". Tungen åbner kun én gang, på ت."
+          }
+        ]
+      },
+      {
+        "id": "saadan-afgoer-du",
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Se det første bogstav",
+                "text": "Sukuun-tegn, vokal eller lang vokal: ingen idghaam."
+              },
+              {
+                "title": "Stopper du her?",
+                "text": "Så siger du det helt ud."
+              },
+              {
+                "title": "Se det næste",
+                "text": "Samme bogstav: ens. ط før ت: delvis. Et af de otte par: fuld."
+              },
+              {
+                "title": "Andre tilfælde",
+                "text": "Artiklens laam: kapitel 7. Nuun og meem: kapitel 8 og 9."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Hurtigt tjek: **intet tegn** på et bogstav og **shaddah** på det næste betyder fuld idghaam. Ved ط før ت mangler shaddah. Og husk fra kapitel 8, at et nuun kan smelte ind i ي eller و, uden at der står shaddah."
+          }
+        ]
+      },
+      {
+        "id": "laes-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt. Find stederne, sig reglen, og læs igen. Tryk på Lyt for at sammenligne. Facit står under versene."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "27:28",
+                "ar": "ٱذْهَب بِّكِتَٰبِى هَٰذَا فَأَلْقِهْ إِلَيْهِمْ ثُمَّ تَوَلَّ عَنْهُمْ فَٱنظُرْ مَاذَا يَرْجِعُونَ",
+                "quran": "27:28",
+                "caption": "Find to ens bogstaver."
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "3:122",
+                "ar": "إِذْ هَمَّت طَّآئِفَتَانِ مِنكُمْ أَن تَفْشَلَا وَٱللَّهُ وَلِيُّهُمَا ۗ وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ",
+                "quran": "3:122",
+                "caption": "Find to beslægtede bogstaver."
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "27:22",
+                "ar": "فَمَكَثَ غَيْرَ بَعِيدٍ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍ يَقِينٍ",
+                "quran": "27:22",
+                "caption": "Find to steder med ط."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Sted",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "1",
+                "ٱذْهَب بِّكِتَٰبِى",
+                "ens bogstaver: ét dobbelt b"
+              ],
+              [
+                "2",
+                "هَمَّت طَّآئِفَتَانِ",
+                "ت før ط: fuld idghaam"
+              ],
+              [
+                "3",
+                "أَحَطتُ",
+                "ط før ت: delvis idghaam"
+              ],
+              [
+                "3",
+                "تُحِطْ بِهِۦ",
+                "ط har sukuun-tegn: ingen idghaam"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Kun et saakin bogstav kan smelte ind i det næste.",
+      "Intet tegn og derefter shaddah: fuld idghaam.",
+      "Ens bogstaver og de otte beslægtede par giver ét dobbelt bogstav.",
+      "ط før ت er delvis idghaam: tung start, let slutning, intet smæld.",
+      "Vokal på det første, en lang vokal eller et stop: ingen idghaam."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 11",
+    "title": "Intet tegn? Smelt sammen",
+    "subtitle": "Idghaam af ens og beslægtede bogstaver",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "Et bogstav **helt uden tegn** før et bogstav med **shaddah**: sig kun det andet, **dobbelt**.",
+    "coreIdeaNote": "**Sukuun-tegn** = iẓhaar. Lange vokaler har intet tegn og smelter ikke.",
+    "sections": [
+      {
+        "heading": "Ens bogstaver: det samme to gange",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "TO ORD",
+                "kicker": "idghaam",
+                "ar": "وَقَد دَّخَلُوا۟",
+                "quran": "5:61",
+                "translit": "wa qad dakhaluu",
+                "caption": "ét dobbelt d"
+              },
+              {
+                "title": "ÉT ORD",
+                "kicker": "idghaam",
+                "ar": "يُدْرِككُّمُ",
+                "quran": "4:78",
+                "translit": "yudrikkumu",
+                "caption": "ét dobbelt k"
+              },
+              {
+                "title": "VOKAL",
+                "kicker": "ingen idghaam",
+                "ar": "نُؤْمِنُ بِبَعْضٍ",
+                "quran": "4:150",
+                "translit": "nuʔminu bibaʿḍin",
+                "caption": "sig begge ب"
+              },
+              {
+                "title": "LANG VOKAL",
+                "kicker": "ingen idghaam",
+                "ar": "فِى يُوسُفَ",
+                "quran": "12:7",
+                "translit": "fii yuusufa",
+                "caption": "langt ii, så yuu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Beslægtede bogstaver: fuld idghaam",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Par",
+              "Eksempel",
+              "Vers"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "ت før ط",
+                "وَقَالَت طَّآئِفَةٌ",
+                "3:72"
+              ],
+              [
+                "ذ før ظ",
+                "إِذ ظَّلَمْتُمْ",
+                "43:39"
+              ],
+              [
+                "ب før م",
+                "ٱرْكَب مَّعَنَا",
+                "11:42"
+              ],
+              [
+                "ق før ك",
+                "أَلَمْ نَخْلُقكُّم",
+                "77:20"
+              ],
+              [
+                "د før ت",
+                "قَد تَّبَيَّنَ",
+                "2:256"
+              ],
+              [
+                "ت før د",
+                "أَثْقَلَت دَّعَوَا",
+                "7:189"
+              ],
+              [
+                "ل før ر",
+                "بَل رَّفَعَهُ",
+                "4:158"
+              ],
+              [
+                "ث før ذ",
+                "يَلْهَث ۚ ذَّٰلِكَ",
+                "7:176"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Delvis idghaam: ط før ت",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "TUNG START",
+                "ar": "لَئِنۢ بَسَطتَ",
+                "quran": "5:28",
+                "translit": "laʔim basaṭta",
+                "caption": "slip som et let ت"
+              },
+              {
+                "title": "INTET SMÆLD",
+                "ar": "مَا فَرَّطتُمْ",
+                "quran": "12:80",
+                "translit": "maa farraṭtum",
+                "caption": "ingen shaddah på ت"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Pas på",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Tre ting",
+            "text": "Stopper du på det første ord, er der ingen idghaam. Et bogstav, der smelter, får intet smæld. Laam i بَل og قُل er ikke sol-laam."
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: idghaam af bogstaver",
+    "instructions": "Find de steder, hvor to ens eller beslægtede bogstaver mødes. Sæt streg under, og skriv på linjen: ens, fuld, delvis eller ingen idghaam. Appen viser facit for ét sted i hvert vers; gennemgå de andre sammen.",
+    "find": [
+      {
+        "spot": "ch11-s005"
+      },
+      {
+        "spot": "ch11-s009"
+      },
+      {
+        "spot": "ch11-s018"
+      },
+      {
+        "spot": "ch11-s012"
+      },
+      {
+        "spot": "ch11-s015"
+      },
+      {
+        "spot": "ch11-s017"
+      }
+    ],
+    "read": [
+      {
+        "quran": "2:16",
+        "ar": "أُو۟لَٰٓئِكَ ٱلَّذِينَ ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ فَمَا رَبِحَت تِّجَٰرَتُهُمْ وَمَا كَانُوا۟ مُهْتَدِينَ",
+        "look": "Find to ens bogstaver over to ord: tungen rører kun én gang."
+      },
+      {
+        "quran": "43:39",
+        "ar": "وَلَن يَنفَعَكُمُ ٱلْيَوْمَ إِذ ظَّلَمْتُمْ أَنَّكُمْ فِى ٱلْعَذَابِ مُشْتَرِكُونَ",
+        "look": "ذ før ظ: læg tungen klar til ظ fra start. Find også et nuun med shaddah."
+      },
+      {
+        "quran": "61:5",
+        "ar": "وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِۦ يَٰقَوْمِ لِمَ تُؤْذُونَنِى وَقَد تَّعْلَمُونَ أَنِّى رَسُولُ ٱللَّهِ إِلَيْكُمْ ۖ فَلَمَّا زَاغُوٓا۟ أَزَاغَ ٱللَّهُ قُلُوبَهُمْ ۚ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلْفَٰسِقِينَ",
+        "look": "Find stedet, hvor tungen kun rører én gang for to bogstaver."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch11-c001",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvordan udtales et bogstav i Koranen, hvis ingen særlig regel gælder?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: klart og helt."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:med-eller-uden-tegn"
+    },
+    {
+      "id": "ch11-c003",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "På hvilke to måder kan et bogstav uden vokal stå i koranskriften?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Med sukuun-tegnet** (بْ) eller **helt uden tegn** (ب)."
+      },
+      "tags": [
+        "concept",
+        "sukun"
+      ],
+      "source": "lesson:med-eller-uden-tegn"
+    },
+    {
+      "id": "ch11-c004",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Et bogstav har et sukuun-tegn. Hvad betyder det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: sig bogstavet helt og tydeligt."
+      },
+      "tags": [
+        "symbol",
+        "sukun"
+      ],
+      "source": "lesson:med-eller-uden-tegn"
+    },
+    {
+      "id": "ch11-c005",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Et bogstav er uden vokal, men har intet sukuun-tegn (og er ikke en lang vokal). Hvad betyder det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "En særlig regel: **idghaam** (smelter sammen), **ikhfaaʔ** (skjules) eller **iqlaab** (bliver til m)."
+      },
+      "tags": [
+        "symbol",
+        "sukun"
+      ],
+      "source": "lesson:med-eller-uden-tegn"
+    },
+    {
+      "id": "ch11-c006",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke fire grupper af bogstaver uden tegn har en særlig regel?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Laam** før solbogstav, **nuun og meem** uden vokal, **ens** bogstaver og **beslægtede** bogstaver."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:med-eller-uden-tegn"
+    },
+    {
+      "id": "ch11-c011",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad er **ens bogstaver**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Præcis det samme bogstav** to gange, også med forskellige vokaltegn (fx ك og كَ)."
+      },
+      "tags": [
+        "identical"
+      ],
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-c012",
+      "rules": [
+        "assimilation-similar-full",
+        "assimilation-similar-partial"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad er **beslægtede bogstaver**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "To bogstaver, der deler **stedet, de dannes** (makhraj), eller **en egenskab**. ت og ط dannes samme sted, men lyder forskelligt."
+      },
+      "tags": [
+        "similar"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c052",
+      "rules": [
+        "assimilation-identical",
+        "assimilation-similar-full"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "د دّ",
+        "en": "Et bogstav helt uden tegn og derefter et bogstav med shaddah"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Fuld idghaam**: det første smelter helt ind i det andet, som siges dobbelt."
+      },
+      "tags": [
+        "symbol",
+        "signs"
+      ],
+      "source": "lesson:med-eller-uden-tegn"
+    },
+    {
+      "id": "ch11-c002",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvornår kan et bogstav smelte ind i det næste?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kun når det er saakin** (uden vokal)."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:med-eller-uden-tegn"
+    },
+    {
+      "id": "ch11-c007",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Laam i artiklen før et solbogstav: hvilken slags idghaam, og hvad hedder den?"
+      },
+      "back": {
+        "ar": "إِدْغَامٌ شَمْسِيٌّ",
+        "en": "**Fuld idghaam**: idghaam shamsii, altså laam shamsiyyah fra kapitel 7."
+      },
+      "tags": [
+        "concept",
+        "sun-lam"
+      ],
+      "source": "lesson:med-eller-uden-tegn"
+    },
+    {
+      "id": "ch11-c008",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Nuun eller meem uden tegn: hvilke tre ting kan der ske?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam** (smelter sammen), **ikhfaaʔ** (skjules) eller, for nuun, **iqlaab** (bliver til m). Se kapitel 8 og 9."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:med-eller-uden-tegn"
+    },
+    {
+      "id": "ch11-c013",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "To ens bogstaver efter hinanden, det første uden vokal. Hvordan læses de?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det første **smelter helt ind** i det andet: du siger ét bogstav **med shaddah**."
+      },
+      "tags": [
+        "identical"
+      ],
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-c018",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvor kan idghaam af ens bogstaver ske?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Mellem to ord** (yusrif fii) og **inde i ét ord** (yudrikkumu)."
+      },
+      "tags": [
+        "identical"
+      ],
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-c026",
+      "rules": [
+        "assimilation-similar-full",
+        "assimilation-similar-partial"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "To beslægtede bogstaver, det første uden vokal. Hvad sker der?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Fuld eller delvis idghaam**, alt efter hvor stærkt det første bogstav er. Ved fuld idghaam får det andet shaddah."
+      },
+      "tags": [
+        "similar"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c027",
+      "rules": [
+        "assimilation-similar-full",
+        "assimilation-similar-partial"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvor mange par af beslægtede bogstaver smelter fuldt, og hvor mange delvist?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**8 par med fuld idghaam og 1 par med delvis.**"
+      },
+      "tags": [
+        "similar"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c039",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvilke fulde par findes kun ét sted i Koranen? Hvilke to steder?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ét sted: **ب før م, ق før ك, ث før ذ**. To steder: **ذ før ظ, ت før د**."
+      },
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c040",
+      "rules": [
+        "assimilation-similar-partial"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvilket par giver delvis idghaam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ط før ت**: begge høres, men kun delvist."
+      },
+      "tags": [
+        "similar",
+        "partial"
+      ],
+      "source": "lesson:delvis-idghaam"
+    },
+    {
+      "id": "ch11-c041",
+      "rules": [
+        "assimilation-similar-partial"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor kan ط ikke smelte helt ind i ت?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Fordi ط har så **stærke egenskaber**: det er tungt og kraftigt."
+      },
+      "tags": [
+        "similar",
+        "partial"
+      ],
+      "source": "lesson:delvis-idghaam"
+    },
+    {
+      "id": "ch11-c042",
+      "rules": [
+        "assimilation-similar-partial"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvordan udfører du delvis idghaam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Stil tungen til **ط uden qalqalah** (intet smæld), og slip lyden som **ت**."
+      },
+      "tags": [
+        "similar",
+        "partial"
+      ],
+      "source": "lesson:delvis-idghaam"
+    },
+    {
+      "id": "ch11-c038",
+      "rules": [
+        "assimilation-similar-full",
+        "assimilation-similar-partial"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvilket beslægtet par findes både mellem to ord og inde i ét ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**د før ت** (qat tabayyana og ʿabattum). Det delvise par ط før ت findes kun inde i et ord."
+      },
+      "tags": [
+        "similar"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c047",
+      "rules": [
+        "assimilation-identical",
+        "assimilation-similar-full"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvilke to tegn viser fuld idghaam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. **Bogstavet har intet tegn.** 2. **Det næste bogstav har shaddah.** (Ved ط før ت har ت ingen shaddah.)"
+      },
+      "tags": [
+        "signs"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch11-c014",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فَلَا يُسْرِف فِّى ٱلْقَتْلِ",
+        "en": "Hvad sker der med det første ف?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ens bogstaver, fuld idghaam**: ف uden tegn smelter ind i فِّ: ét f med shaddah."
+      },
+      "quran": "17:33",
+      "translit": "falaa yusrif fil-qatli",
+      "tags": [
+        "identical"
+      ],
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-c015",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَقَد دَّخَلُوا۟",
+        "en": "Hvilken regel gælder for د i قَد?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ens bogstaver, fuld idghaam**: د ind i دَّ, ét dobbelt d."
+      },
+      "quran": "5:61",
+      "translit": "wa qad dakhaluu",
+      "tags": [
+        "identical"
+      ],
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-c016",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَمَن يُكْرِههُّنَّ",
+        "en": "Hvor er der idghaam, og hvilken slags?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ens bogstaver inde i ét ord**: ه uden tegn ind i هُّ."
+      },
+      "quran": "24:33",
+      "translit": "wa may yukrihhunna",
+      "tags": [
+        "identical"
+      ],
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-c017",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "يُدْرِككُّمُ ٱلْمَوْتُ",
+        "en": "Hvor er der idghaam, og hvilken slags?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ens bogstaver inde i ét ord**: ك uden tegn ind i كُّ."
+      },
+      "quran": "4:78",
+      "translit": "yudrikkumul-mawtu",
+      "tags": [
+        "identical"
+      ],
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-c028",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَقَالَت طَّآئِفَةٌ",
+        "en": "Hvilket par af beslægtede bogstaver er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ت før ط**: ت smelter helt ind i طّ. Kun mellem to ord."
+      },
+      "quran": "3:72",
+      "translit": "wa qaalaṭ ṭaaʔifatun",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c029",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "إِذ ظَّلَمْتُمْ",
+        "en": "Hvilket par af beslægtede bogstaver er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ذ før ظ**: ذ smelter helt ind i ظّ. Kun to steder i Koranen (også ʔiẓ ẓalamuu, 4:64)."
+      },
+      "quran": "43:39",
+      "translit": "ʔiẓ ẓalamtum",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c030",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "يَٰبُنَىَّ ٱرْكَب مَّعَنَا",
+        "en": "Hvordan læses irkab maʿanaa, når du læser videre?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ب før م**: ب smelter helt ind i مّ. Det eneste sted af sin slags i Koranen."
+      },
+      "quran": "11:42",
+      "translit": "yaa bunayya-rkam maʿanaa",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c032",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "أَلَمْ نَخْلُقكُّم",
+        "en": "Hvilket par af beslægtede bogstaver er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ق før ك**: ق smelter helt ind i كّ. Det eneste sted af sin slags."
+      },
+      "quran": "77:20",
+      "translit": "ʔalam nakhlukkum",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c033",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قَد تَّبَيَّنَ",
+        "en": "Hvilket par af beslægtede bogstaver er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**د før ت**: د smelter helt ind i تّ, her mellem to ord."
+      },
+      "quran": "2:256",
+      "translit": "qat tabayyana",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c034",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مَّا عَبَدتُّمْ",
+        "en": "Hvilket par er det, og hvor?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**د før ت inde i ét ord**: د ind i تّ."
+      },
+      "quran": "109:4",
+      "translit": "maa ʿabattum",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c035",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "أَثْقَلَت دَّعَوَا",
+        "en": "Hvilket par af beslægtede bogstaver er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ت før د**: ت smelter helt ind i دّ. Kun mellem to ord, og kun to steder i Koranen."
+      },
+      "quran": "7:189",
+      "translit": "ʔathqalad daʿawaa",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c036",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "بَل رَّفَعَهُ",
+        "en": "Hvilket par af beslægtede bogstaver er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ل før ر**: ل smelter helt ind i رّ. Kun mellem to ord."
+      },
+      "quran": "4:158",
+      "translit": "bar rafaʿahu",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c037",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "يَلْهَث ۚ ذَّٰلِكَ",
+        "en": "Hvilket par af beslægtede bogstaver er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ث før ذ**: ث smelter helt ind i ذّ, når du læser videre. Det eneste sted af sin slags."
+      },
+      "quran": "7:176",
+      "translit": "yalhadh dhaalika",
+      "tags": [
+        "similar",
+        "full"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c043",
+      "rules": [
+        "assimilation-similar-partial"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "لَئِنۢ بَسَطتَ",
+        "en": "Hvordan læses ط før ت her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Delvis idghaam**: begynd på ط uden qalqalah, og slip som ت."
+      },
+      "quran": "5:28",
+      "translit": "laʔim basaṭta",
+      "tags": [
+        "similar",
+        "partial"
+      ],
+      "source": "lesson:delvis-idghaam"
+    },
+    {
+      "id": "ch11-c044",
+      "rules": [
+        "assimilation-similar-partial"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مَا فَرَّطتُمْ",
+        "en": "Hvilken slags idghaam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Delvis (ط før ت)**: ط går ikke tabt, intet smæld, slip som ت."
+      },
+      "quran": "12:80",
+      "translit": "maa farraṭtum",
+      "tags": [
+        "similar",
+        "partial"
+      ],
+      "source": "lesson:delvis-idghaam"
+    },
+    {
+      "id": "ch11-c045",
+      "rules": [
+        "assimilation-similar-partial"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "أَحَطتُ",
+        "en": "Hvilken slags idghaam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Delvis idghaam (ط før ت)** inde i ét ord."
+      },
+      "quran": "27:22",
+      "translit": "ʔaḥaṭtu",
+      "tags": [
+        "similar",
+        "partial"
+      ],
+      "source": "lesson:delvis-idghaam"
+    },
+    {
+      "id": "ch11-c048",
+      "rules": [
+        "assimilation-identical",
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَٰحِدٍ",
+        "en": "Hvilke regler gælder her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ens bogstaver og idghaam af nuun saakinah**: ن ind i نَّ."
+      },
+      "quran": "2:61",
+      "translit": "lan naṣbira ʿalaa ṭaʿaamiw waaḥidin",
+      "tags": [
+        "discussion",
+        "identical"
+      ],
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-c049",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فَمَا رَبِحَت تِّجَٰرَتُهُمْ",
+        "en": "Er der idghaam? Hvilken slags?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ens bogstaver**: ت uden tegn ind i تِّ."
+      },
+      "quran": "2:16",
+      "translit": "famaa rabiḥat tijaaratuhum",
+      "tags": [
+        "discussion",
+        "identical"
+      ],
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-c051",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَقُل رَّبِّ زِدْنِى عِلْمًا",
+        "en": "Er der idghaam? Hvilken slags?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Beslægtede bogstaver**: ل ind i رّ."
+      },
+      "quran": "20:114",
+      "translit": "wa qur rabbi zidnii ʿilmaa",
+      "tags": [
+        "discussion",
+        "similar"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c053",
+      "front": {
+        "ar": "ب",
+        "en": "Et bogstav helt uden tegn (ikke en lang vokal)"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Uden vokal, med en særlig regel**: idghaam, ikhfaaʔ eller iqlaab."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "no-sign"
+      ],
+      "source": "lesson:med-eller-uden-tegn"
+    },
+    {
+      "id": "ch11-c054",
+      "rules": [
+        "assimilation-identical",
+        "assimilation-similar-full"
+      ],
+      "front": {
+        "ar": "ت تِّ",
+        "en": "Intet tegn på et bogstav, shaddah på det næste"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Fuld idghaam**: det bare bogstav smelter ind i det næste: læs ét dobbelt bogstav."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "assimilation"
+      ],
+      "source": "lesson:med-eller-uden-tegn"
+    },
+    {
+      "id": "ch11-c055",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du læser videre: hvad gør læberne ved de to ب?",
+        "ar": "ٱضْرِب بِّعَصَاكَ"
+      },
+      "back": {
+        "en": "Luk **én gang**, hold et øjeblik, og åbn med kasrah: iḍrib-biʿaṣaak. Intet smæld på det første ب.",
+        "ar": ""
+      },
+      "quran": "2:60",
+      "translit": "iḍrib biʿaṣaaka",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-c056",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du læser videre: hvor mange gange rører tungen for ت og د?",
+        "ar": "أُجِيبَت دَّعْوَتُكُمَا"
+      },
+      "back": {
+        "en": "**Én gang**, som د, holdt på shaddahen: ʔujiibad-daʿwatukumaa. ت høres ikke.",
+        "ar": ""
+      },
+      "quran": "10:89",
+      "translit": "ʔujiibad daʿwatukumaa",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c058",
+      "rules": [
+        "assimilation-similar-partial"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Sig det her i tre trin.",
+        "ar": "مَا فَرَّطتُ"
+      },
+      "back": {
+        "en": "1) Tungen klar til et tungt ط. 2) Intet smæld. 3) Slip som et let ت: farraṭtu.",
+        "ar": ""
+      },
+      "quran": "39:56",
+      "translit": "maa farraṭtu",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:delvis-idghaam"
+    },
+    {
+      "id": "ch11-c009",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Undtagelse: hvilke bogstaver er uden vokal og uden tegn, men siges alligevel helt ud?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Den naturlige madds bogstaver** (lange vokaler): de får iẓhaar."
+      },
+      "tags": [
+        "exception",
+        "sukun"
+      ],
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-c019",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Idghaam mellem to ord: hvad hvis du stopper på det første ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ingen idghaam**: du siger det første ord helt, med iẓhaar."
+      },
+      "tags": [
+        "caution",
+        "stopping"
+      ],
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-c020",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Hvornår smelter to ens bogstaver **ikke** sammen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. **Det første har vokal.** 2. **Det første er en lang vokal**, و eller ى (madd)."
+      },
+      "tags": [
+        "caution",
+        "identical"
+      ],
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-c021",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "نُؤْمِنُ بِبَعْضٍ",
+        "en": "To ب efter hinanden. Smelter de sammen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej**: det første ب har kasrah, ikke sukuun."
+      },
+      "quran": "4:150",
+      "translit": "nuʔminu bibaʿḍin",
+      "tags": [
+        "caution",
+        "identical"
+      ],
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-c022",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "مِنۢ بَعْدِ إِكْرَٰهِهِنَّ",
+        "en": "To ه efter hinanden. Smelter de sammen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej**: det første ه har kasrah, ikke sukuun (sammenlign yukrihhunna i samme vers)."
+      },
+      "quran": "24:33",
+      "translit": "mim baʿdi ʔikraahihinna",
+      "tags": [
+        "caution",
+        "identical"
+      ],
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-c023",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "فِى يُوسُفَ",
+        "en": "ى og derefter يُ. Smelter de sammen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej**: dette ى er en lang vokal (madd) og dannes et andet sted end medlyden يُ."
+      },
+      "quran": "12:7",
+      "translit": "fii yuusufa",
+      "tags": [
+        "caution",
+        "identical"
+      ],
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-c024",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ءَامَنُوا۟ وَعَمِلُوا۟",
+        "en": "و og derefter وَ. Smelter de sammen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej**: det første و er en lang vokal, som dannes et andet sted end medlyden وَ."
+      },
+      "quran": "11:23",
+      "translit": "ʔaamanuu wa ʿamiluu",
+      "tags": [
+        "caution",
+        "identical"
+      ],
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-c025",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor regnes en lang vokal و eller ى og et følgende و eller ى ikke for ens?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Samme bogstav, forskellig lyd**: som lang vokal er و et langt uu, som medlyd et w. ى er tilsvarende langt ii eller j."
+      },
+      "tags": [
+        "caution",
+        "identical"
+      ],
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-c031",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Byt om på ب og م, så meem kommer først. Hvad hedder den regel?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfaaʔ shafawii**: meem uden vokal skjules ved læberne før ب (kapitel 9). Det er ikke idghaam."
+      },
+      "tags": [
+        "similar",
+        "review"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c046",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Du må stoppe pludseligt efter irkab (11:42). Hvordan læser du ب?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Helt ud.** ب smelter kun ind i مّ, når du læser videre til næste ord."
+      },
+      "tags": [
+        "caution",
+        "stopping"
+      ],
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-c050",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "وَظِلَٰلُهُم بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ",
+        "en": "To و efter hinanden. Er der idghaam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej**: det første و har kasrah, så det kan ikke smelte sammen."
+      },
+      "quran": "13:15",
+      "translit": "wa ẓilaaluhum bil-ghuduwwi wal-ʔaaṣaali",
+      "tags": [
+        "discussion",
+        "caution"
+      ],
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-c057",
+      "rules": [
+        "assimilation-similar-full",
+        "ghunnah-mushaddad"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Når ب er smeltet sammen med م: hvad gør læber og næse?",
+        "ar": "ٱرْكَب مَّعَنَا"
+      },
+      "back": {
+        "en": "Læberne lukker én gang til **meem**, og næsen nynner i to slag, som ved ethvert meem med shaddah.",
+        "ar": ""
+      },
+      "quran": "11:42",
+      "translit": "irkam maʿanaa",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-c059",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "front": {
+        "en": "و og derefter و: hvad gør læberne?",
+        "ar": "قَالُوا۟ وَهُمْ"
+      },
+      "back": {
+        "en": "Hold det lange **uu** med runde læber, og lav så et nyt **wa**. En lang vokal smelter ikke sammen.",
+        "ar": ""
+      },
+      "quran": "26:96",
+      "translit": "qaaluu wahum",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:ingen-idghaam"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch11-q016",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Et bogstav har et sukuun-tegn. Hvad betyder det?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sukuun-tegnet er tegn på iẓhaar: sig bogstavet helt ud.",
+      "source": "lesson:med-eller-uden-tegn",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch11-q017",
+      "step": 1,
+      "prompt": {
+        "en": "Et bogstav uden vokal (ikke en lang vokal) har intet sukuun-tegn. Hvad betyder det?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Iẓhaar: sig det helt ud"
+        },
+        {
+          "en": "En særlig regel: idghaam, ikhfaaʔ eller iqlaab"
+        },
+        {
+          "en": "Qalqalah"
+        },
+        {
+          "en": "Bogstavet er altid stumt"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Bortset fra lange vokaler viser et bogstav uden tegn, at der gælder idghaam, ikhfaaʔ eller iqlaab.",
+      "source": "lesson:med-eller-uden-tegn",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch11-q019",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilket par er ens bogstaver?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ك og كَ"
+        },
+        {
+          "en": "ت og ط"
+        },
+        {
+          "en": "د og ت"
+        },
+        {
+          "en": "ذ og ظ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ens betyder præcis samme bogstav, også med forskellige vokaltegn. De andre par er beslægtede.",
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-q020",
+      "rules": [
+        "assimilation-similar-full",
+        "assimilation-similar-partial"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvorfor kaldes ت og ط beslægtede bogstaver?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "De dannes samme sted, men har forskellige egenskaber"
+        },
+        {
+          "en": "De er samme bogstav med forskellige vokaltegn"
+        },
+        {
+          "en": "De har alle egenskaber til fælles"
+        },
+        {
+          "en": "Begge får altid qalqalah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Beslægtede bogstaver deler makhraj eller en egenskab. ت og ط deler makhraj.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q034",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvad gør du med de to ه inde i dette ord?",
+        "ar": "يُوَجِّههُّ"
+      },
+      "quran": "16:76",
+      "options": [
+        {
+          "en": "Siger begge med et lille ophold"
+        },
+        {
+          "en": "Udelader begge"
+        },
+        {
+          "en": "Siger to, det første med en vokal"
+        },
+        {
+          "en": "Siger ét langt, dobbelt h"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Idghaam sker også inde i ét ord: det første har intet tegn, det andet har shaddah.",
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-q037",
+      "rules": [
+        "assimilation-similar-full",
+        "assimilation-similar-partial"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "To beslægtede bogstaver, det første uden vokal: hvad afgør, om idghaam er fuld eller delvis?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Hvor stærkt det første bogstav er"
+        },
+        {
+          "en": "Om de står i ét ord eller to"
+        },
+        {
+          "en": "Vokalen på det andet bogstav"
+        },
+        {
+          "en": "Om der står et stoptegn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det første bogstavs styrke afgør det: et meget stærkt bogstav kan ikke forsvinde helt.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q015",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvordan læses dette ord?",
+        "ar": "كِدتَّ"
+      },
+      "quran": "37:56",
+      "options": [
+        {
+          "en": "kidta"
+        },
+        {
+          "en": "kitta"
+        },
+        {
+          "en": "kidda"
+        },
+        {
+          "en": "kiṭṭa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "د har intet tegn, og ت har shaddah: د smelter ind i ت inde i ordet. I \"kidta\" siges det د, der skal forsvinde.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q014",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvor er tungen, når du laver den sammensmeltede lyd?",
+        "ar": "قَد تَّبَيَّنَ"
+      },
+      "quran": "2:256",
+      "options": [
+        {
+          "en": "Spidsen mellem tænderne, som til ذ"
+        },
+        {
+          "en": "Bagtungen løftet, som til ق"
+        },
+        {
+          "en": "Ved de øverste fortænder, som til ت"
+        },
+        {
+          "en": "Siden mod kindtænderne, som til ض"
+        }
+      ],
+      "correct": 2,
+      "explanation": "د smelter ind i ت, så kun ت laves: med spidsen ved roden af de øverste fortænder.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q022",
+      "rules": [
+        "assimilation-similar-partial"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvorfor er ط før ت kun delvis idghaam?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ط har så stærke egenskaber, at det ikke kan forsvinde ind i ت"
+        },
+        {
+          "en": "ت er stærkere end ط"
+        },
+        {
+          "en": "De to bogstaver er ens"
+        },
+        {
+          "en": "Delvis idghaam findes kun mellem to ord"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ط er så stærkt, at det ikke kan smelte helt ind i ت.",
+      "source": "lesson:delvis-idghaam"
+    },
+    {
+      "id": "ch11-q021",
+      "rules": [
+        "assimilation-similar-partial"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvordan udfører du delvis idghaam af ط før ت?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Stil tungen til ط uden qalqalah, og slip lyden som ت"
+        },
+        {
+          "en": "Sig ط med qalqalah og så ت"
+        },
+        {
+          "en": "Udelad ط helt, og læs تّ"
+        },
+        {
+          "en": "Sig ت først og så ط"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Begge høres delvist: man begynder på ط uden smæld og slipper som ت.",
+      "source": "lesson:delvis-idghaam"
+    },
+    {
+      "id": "ch11-q033",
+      "rules": [
+        "assimilation-identical",
+        "assimilation-similar-full"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvilke to tegn viser fuld idghaam?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Intet tegn på bogstavet og shaddah på det næste"
+        },
+        {
+          "en": "Sukuun-tegn på bogstavet og shaddah på det næste"
+        },
+        {
+          "en": "Intet tegn på bogstavet og sukuun-tegn på det næste"
+        },
+        {
+          "en": "En lille meem og shaddah på det næste"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Bogstavet har intet tegn, og bogstavet efter har shaddah.",
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch11-q001",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad sker der med det første ف her?",
+        "ar": "يُسْرِف فِّى"
+      },
+      "quran": "17:33",
+      "options": [
+        {
+          "en": "Ens bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam: sig begge ف"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Samme bogstav to gange, det første uden tegn: fuld idghaam, ét ف med shaddah.",
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-q035",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad hører du, når ت står før ط her?",
+        "ar": "وَقَالَت طَّآئِفَةٌ"
+      },
+      "quran": "3:72",
+      "options": [
+        {
+          "en": "Ét ط med shaddah"
+        },
+        {
+          "en": "Ét ت med shaddah"
+        },
+        {
+          "en": "ت og så ط hver for sig"
+        },
+        {
+          "en": "Tungen klar til ط, sluppet som ت"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ت smelter helt ind i ط, som får shaddah.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q013",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad sker der med ذ i إِذ?",
+        "ar": "إِذ ظَّلَمُوٓا۟"
+      },
+      "quran": "4:64",
+      "options": [
+        {
+          "en": "Ens bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam ind i ظ"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam: ذ siges helt ud"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ذ og ظ er beslægtede, ikke ens: ذ smelter ind i ظّ.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q007",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan læses dette, når du læser videre?",
+        "ar": "ٱرْكَب مَّعَنَا"
+      },
+      "quran": "11:42",
+      "options": [
+        {
+          "en": "ب helt ud og så م (iẓhaar)"
+        },
+        {
+          "en": "ب smelter helt ind i مّ"
+        },
+        {
+          "en": "ب skjules med ghunnah (ikhfaaʔ)"
+        },
+        {
+          "en": "ب begyndes og slippes som م (delvist)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ب før م er fuld idghaam, og det er det eneste sted i Koranen.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q009",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilket bogstav smelter ind i hvilket?",
+        "ar": "أَلَمْ نَخْلُقكُّم"
+      },
+      "quran": "77:20",
+      "options": [
+        {
+          "en": "ق ind i ك (كّ)"
+        },
+        {
+          "en": "ك ind i ق (قّ)"
+        },
+        {
+          "en": "ق skjules med ghunnah, og så siges ك"
+        },
+        {
+          "en": "Ingen: ق får qalqalah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ق før ك: ق smelter ind i ك, som får shaddah. Det sker kun her.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q002",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for د i قَد?",
+        "ar": "قَد تَّبَيَّنَ"
+      },
+      "quran": "2:256",
+      "options": [
+        {
+          "en": "Ens bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam (iẓhaar)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "د før ت er et beslægtet par: د forsvinder ind i تّ.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q023",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor er der idghaam, og hvilken slags?",
+        "ar": "مَّا عَبَدتُّمْ"
+      },
+      "quran": "109:4",
+      "options": [
+        {
+          "en": "د ind i ت, beslægtede bogstaver, inde i ét ord"
+        },
+        {
+          "en": "ت ind i د, beslægtede bogstaver, mellem to ord"
+        },
+        {
+          "en": "Ens bogstaver: ت og ت"
+        },
+        {
+          "en": "Ingen: د har sukuun-tegn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "د før ت findes også inde i ét ord: ʿabattum.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q010",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilket par af beslægtede bogstaver er det?",
+        "ar": "أَثْقَلَت دَّعَوَا"
+      },
+      "quran": "7:189",
+      "options": [
+        {
+          "en": "د før ت"
+        },
+        {
+          "en": "ت før د"
+        },
+        {
+          "en": "ت før ط"
+        },
+        {
+          "en": "ث før ذ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ت uden tegn før دَّ: ت smelter helt ind i د.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q011",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for laam i بَل?",
+        "ar": "بَل رَّفَعَهُ"
+      },
+      "quran": "4:158",
+      "options": [
+        {
+          "en": "Laam shamsiyyah (sol-laam)"
+        },
+        {
+          "en": "Beslægtede bogstaver: ل ind i ر"
+        },
+        {
+          "en": "Ens bogstaver"
+        },
+        {
+          "en": "Iẓhaar af laam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "بَل er ikke artiklen. ل før ر er et beslægtet par med fuld idghaam.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q012",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre: hvilket par gælder?",
+        "ar": "يَلْهَث ۚ ذَّٰلِكَ"
+      },
+      "quran": "7:176",
+      "options": [
+        {
+          "en": "ث før ذ: fuld idghaam"
+        },
+        {
+          "en": "ذ før ظ: fuld idghaam"
+        },
+        {
+          "en": "ت før د: fuld idghaam"
+        },
+        {
+          "en": "Ingen idghaam: forskellige bogstaver"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ث smelter helt ind i ذّ. Det er det eneste sted af sin slags.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q003",
+      "rules": [
+        "assimilation-similar-partial"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for ط før ت her?",
+        "ar": "أَحَطتُ"
+      },
+      "quran": "27:22",
+      "options": [
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam ind i ت"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Qalqalah på ط og ingen idghaam"
+        },
+        {
+          "en": "Ens bogstaver: fuld idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ط før ت er det delvise par: begynd på ط uden qalqalah, og slip som ت.",
+      "source": "lesson:delvis-idghaam"
+    },
+    {
+      "id": "ch11-q036",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken slags idghaam rammer ذ i إِذ?",
+        "ar": "إِذ ذَّهَبَ"
+      },
+      "quran": "21:87",
+      "options": [
+        {
+          "en": "Ens bogstaver"
+        },
+        {
+          "en": "Beslægtede bogstaver (ذ før ظ)"
+        },
+        {
+          "en": "Laam shamsiyyah"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ذ uden tegn før ذَّ: det samme bogstav, fuld idghaam.",
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-q025",
+      "rules": [
+        "assimilation-identical",
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilke regler gælder her?",
+        "ar": "لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَٰحِدٍ"
+      },
+      "quran": "2:61",
+      "options": [
+        {
+          "en": "Ens bogstaver og idghaam af nuun saakinah"
+        },
+        {
+          "en": "Kun beslægtede bogstaver"
+        },
+        {
+          "en": "Laam shamsiyyah og ens bogstaver"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun uden tegn smelter ind i نَّ: ens bogstaver og samtidig idghaam af nuun saakinah.",
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-q026",
+      "rules": [
+        "assimilation-identical",
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilke regler gælder her?",
+        "ar": "قَدْ جَآءَتْكُم مَّوْعِظَةٌ"
+      },
+      "quran": "10:57",
+      "options": [
+        {
+          "en": "Ens bogstaver og idghaam af meem saakinah"
+        },
+        {
+          "en": "Beslægtede bogstaver (د og ج)"
+        },
+        {
+          "en": "Laam shamsiyyah"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Meem uden tegn smelter ind i مّ: ens bogstaver og idghaam af meem saakinah. د i qad har sukuun-tegn.",
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-q024",
+      "rules": [
+        "assimilation-similar-full",
+        "lam-shamsiyyah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilke regler gælder her?",
+        "ar": "قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ"
+      },
+      "quran": "2:256",
+      "options": [
+        {
+          "en": "Beslægtede bogstaver og laam shamsiyyah"
+        },
+        {
+          "en": "Ens bogstaver og laam shamsiyyah"
+        },
+        {
+          "en": "Kun beslægtede bogstaver"
+        },
+        {
+          "en": "Nuun eller meem saakinah og beslægtede bogstaver"
+        }
+      ],
+      "correct": 0,
+      "explanation": "د smelter ind i تّ (beslægtede), og artiklens laam i ar-rushdu er sol-laam.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q029",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken slags idghaam?",
+        "ar": "فَمَا رَبِحَت تِّجَٰرَتُهُمْ"
+      },
+      "quran": "2:16",
+      "options": [
+        {
+          "en": "Ens bogstaver"
+        },
+        {
+          "en": "Beslægtede bogstaver (ت før ط)"
+        },
+        {
+          "en": "Delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ت uden tegn før تِّ: ens bogstaver mellem to ord.",
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-q028",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken slags idghaam?",
+        "ar": "ٱذْهَب بِّكِتَٰبِى"
+      },
+      "quran": "27:28",
+      "options": [
+        {
+          "en": "Ens bogstaver"
+        },
+        {
+          "en": "Beslægtede bogstaver"
+        },
+        {
+          "en": "Delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam: ب får qalqalah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ب uden tegn før بِّ med shaddah: ens bogstaver, fuld idghaam.",
+      "source": "lesson:ens-bogstaver"
+    },
+    {
+      "id": "ch11-q031",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken slags idghaam?",
+        "ar": "بِمَا عَقَّدتُّمُ"
+      },
+      "quran": "5:89",
+      "options": [
+        {
+          "en": "Ens bogstaver (ت og ت)"
+        },
+        {
+          "en": "Beslægtede bogstaver (د før ت)"
+        },
+        {
+          "en": "Delvis idghaam (ط før ت)"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "د uden tegn før تُّ: beslægtede bogstaver, fuld idghaam inde i ét ord.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q030",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken slags idghaam?",
+        "ar": "وَقُل رَّبِّ"
+      },
+      "quran": "20:114",
+      "options": [
+        {
+          "en": "Laam shamsiyyah"
+        },
+        {
+          "en": "Ens bogstaver"
+        },
+        {
+          "en": "Beslægtede bogstaver (ل før ر)"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Laam i قُل er ikke artiklen. ل før ر er et beslægtet par: ل smelter ind i رّ.",
+      "source": "lesson:beslaegtede-bogstaver"
+    },
+    {
+      "id": "ch11-q032",
+      "rules": [
+        "assimilation-similar-partial",
+        "iqlab"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilke regler gælder her?",
+        "ar": "لَئِنۢ بَسَطتَ"
+      },
+      "quran": "5:28",
+      "options": [
+        {
+          "en": "En regel for nuun saakinah og delvis idghaam"
+        },
+        {
+          "en": "Kun ens bogstaver"
+        },
+        {
+          "en": "Kun fuld idghaam af beslægtede bogstaver"
+        },
+        {
+          "en": "Kun en regel for nuun saakinah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun før ب er iqlaab (lille meem), og ط før ت er delvis idghaam.",
+      "source": "lesson:delvis-idghaam"
+    },
+    {
+      "id": "ch11-q038",
+      "rules": [
+        "izhar"
+      ],
+      "prompt": {
+        "en": "Et nuun eller meem uden vokal står helt uden tegn. Hvad fortæller det dig?",
+        "ar": "ن  م"
+      },
+      "options": [
+        {
+          "en": "Ikke iẓhaar: det smelter sammen eller skjules (se næste bogstav)"
+        },
+        {
+          "en": "Iẓhaar: sig det klart"
+        },
+        {
+          "en": "Bogstavet er stumt"
+        },
+        {
+          "en": "Altid iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Intet tegn betyder idghaam eller ikhfaaʔ, og for nuun også iqlaab, som vises med en lille meem.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:med-eller-uden-tegn",
+      "plain": true
+    },
+    {
+      "id": "ch11-q039",
+      "rules": [
+        "assimilation-identical",
+        "assimilation-similar-full"
+      ],
+      "prompt": {
+        "en": "Intet tegn på et bogstav og shaddah på det næste: hvad sker der?",
+        "ar": "ت تِّ"
+      },
+      "options": [
+        {
+          "en": "Fuld idghaam: læs ét dobbelt bogstav"
+        },
+        {
+          "en": "Iẓhaar: sig begge bogstaver"
+        },
+        {
+          "en": "Det første får qalqalah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det bare bogstav smelter helt ind i det næste, som bærer shaddah.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:med-eller-uden-tegn"
+    },
+    {
+      "id": "ch11-q018",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Undtagelse: hvilke bogstaver er uden vokal og uden tegn, men siges helt ud?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Den naturlige madds bogstaver"
+        },
+        {
+          "en": "Solbogstaverne"
+        },
+        {
+          "en": "Qalqalah-bogstaverne"
+        },
+        {
+          "en": "Nuun og meem uden vokal"
+        }
+      ],
+      "correct": 0,
+      "explanation": "De lange vokaler har intet sukuun-tegn, men får iẓhaar.",
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-q004",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "To ب følger efter hinanden. Hvad sker der?",
+        "ar": "بِبَعْضٍ"
+      },
+      "quran": "4:150",
+      "options": [
+        {
+          "en": "Ens bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Ingen idghaam: det første ب har vokal"
+        },
+        {
+          "en": "Ens bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam: bogstaverne står i ét ord"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Idghaam kræver, at det første bogstav er saakin. Dette ب har kasrah.",
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-q005",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Smelter ى i فِى sammen med يُ?",
+        "ar": "فِى يُوسُفَ"
+      },
+      "quran": "12:7",
+      "options": [
+        {
+          "en": "Ja: ens bogstaver, læs ét يّ"
+        },
+        {
+          "en": "Nej: det første ى er en lang vokal (madd)"
+        },
+        {
+          "en": "Nej: det første ى har kasrah"
+        },
+        {
+          "en": "Ja: beslægtede bogstaver, delvist"
+        }
+      ],
+      "correct": 1,
+      "explanation": "En lang vokal ى dannes et andet sted end medlyden يُ, så de regnes ikke for ens.",
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-q006",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Smelter و i ءَامَنُوا۟ sammen med وَ?",
+        "ar": "ءَامَنُوا۟ وَعَمِلُوا۟"
+      },
+      "quran": "11:23",
+      "options": [
+        {
+          "en": "Ja: ens bogstaver, fuld idghaam"
+        },
+        {
+          "en": "Ja: beslægtede bogstaver"
+        },
+        {
+          "en": "Nej: det første و er en lang vokal (madd)"
+        },
+        {
+          "en": "Nej: det første و har sukuun-tegn"
+        }
+      ],
+      "correct": 2,
+      "explanation": "En lang vokal و eller ى smelter ikke ind i det samme bogstav efter.",
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-q008",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du stopper pludseligt efter irkab (11:42). Hvordan læses ب?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Helt ud"
+        },
+        {
+          "en": "Stadig smeltet ind i م"
+        },
+        {
+          "en": "Som en skjult meem"
+        },
+        {
+          "en": "Slet ikke"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Idghaam mellem to ord sker kun, når man binder dem sammen. Ved stop bevares ب helt.",
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-q027",
+      "rules": [
+        "assimilation-none"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Er der idghaam mellem de to و?",
+        "ar": "وَظِلَٰلُهُم بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ"
+      },
+      "quran": "13:15",
+      "options": [
+        {
+          "en": "Ja: ens bogstaver"
+        },
+        {
+          "en": "Nej: det første و har vokal (kasrah)"
+        },
+        {
+          "en": "Ja: beslægtede bogstaver"
+        },
+        {
+          "en": "Nej: det første و er en lang vokal"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Det første و har shaddah med kasrah, ikke sukuun, så det kan ikke smelte sammen.",
+      "source": "lesson:ingen-idghaam"
+    },
+    {
+      "id": "ch11-q040",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven siger et ت før ط her. Hvad skal man høre i stedet?",
+        "ar": "هَمَّت طَّآئِفَتَانِ"
+      },
+      "quran": "3:122",
+      "options": [
+        {
+          "en": "Kun et dobbelt ط"
+        },
+        {
+          "en": "Kun et dobbelt ت"
+        },
+        {
+          "en": "Begge, hver halvt"
+        },
+        {
+          "en": "ت med et smæld og så ط"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ت smelter helt ind i ط. Halvt hørt bliver det kun i den omvendte rækkefølge, ط før ت, og ت får aldrig qalqalah.",
+      "source": "lesson:beslaegtede-bogstaver"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch11-s001",
+      "rules": [
+        "lam-shamsiyyah"
+      ],
+      "quran": "23:4",
+      "ar": "وَٱلَّذِينَ هُمْ لِلزَّكَوٰةِ فَٰعِلُونَ",
+      "word": "لِلزَّكَوٰةِ",
+      "prompt": "Hvilken slags idghaam rammer det andet laam (før ز) i det markerede ord?",
+      "options": [
+        {
+          "en": "Laam shamsiyyah (sol-laam)"
+        },
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Idghaam af nuun eller meem (kapitel 8 og 9)"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Artiklens laam har intet tegn, og ز har shaddah: laam shamsiyyah (kapitel 7).",
+      "source": "lesson:med-eller-uden-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch11-s002",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "quran": "2:61",
+      "ar": "وَإِذْ قُلْتُمْ يَٰمُوسَىٰ لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَٰحِدٍ فَٱدْعُ لَنَا رَبَّكَ",
+      "word": "طَعَامٍ وَٰحِدٍ",
+      "prompt": "Læser du videre: hvad sker der med tanween i طَعَامٍ?",
+      "options": [
+        {
+          "en": "Idghaam af nuun eller meem (kapitel 8 og 9)"
+        },
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween lyder som et nuun saakinah. Før و er det idghaam med ghunnah (kapitel 8).",
+      "source": "lesson:med-eller-uden-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch11-s003",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "quran": "17:33",
+      "ar": "وَلَا تَقْتُلُوا۟ ٱلنَّفْسَ ٱلَّتِى حَرَّمَ ٱللَّهُ إِلَّا بِٱلْحَقِّ ۗ وَمَن قُتِلَ مَظْلُومًا فَقَدْ جَعَلْنَا لِوَلِيِّهِۦ سُلْطَٰنًا فَلَا يُسْرِف فِّى ٱلْقَتْلِ ۖ إِنَّهُۥ كَانَ مَنصُورًا",
+      "word": "يُسْرِف فِّى",
+      "prompt": "Læser du videre: hvilken slags idghaam sker der ved de markerede ord?",
+      "options": [
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ف uden tegn før فِّ: ens bogstaver, ét ف med shaddah.",
+      "source": "lesson:ens-bogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch11-s004",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "quran": "5:61",
+      "ar": "وَإِذَا جَآءُوكُمْ قَالُوٓا۟ ءَامَنَّا وَقَد دَّخَلُوا۟ بِٱلْكُفْرِ وَهُمْ قَدْ خَرَجُوا۟ بِهِۦ ۚ وَٱللَّهُ أَعْلَمُ بِمَا كَانُوا۟ يَكْتُمُونَ",
+      "word": "وَقَد دَّخَلُوا۟",
+      "prompt": "Læser du videre: hvilken slags idghaam sker der ved de markerede ord?",
+      "options": [
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Laam shamsiyyah (sol-laam)"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "د uden tegn før دَّ: ens bogstaver, ét د med shaddah.",
+      "source": "lesson:ens-bogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch11-s005",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "quran": "4:78",
+      "ar": "أَيْنَمَا تَكُونُوا۟ يُدْرِككُّمُ ٱلْمَوْتُ وَلَوْ كُنتُمْ فِى بُرُوجٍ مُّشَيَّدَةٍ",
+      "word": "يُدْرِككُّمُ",
+      "prompt": "Hvilken slags idghaam sker der inde i det markerede ord?",
+      "options": [
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ك uden tegn før كُّ i samme ord: ens bogstaver.",
+      "source": "lesson:ens-bogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch11-s006",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "quran": "3:72",
+      "ar": "وَقَالَت طَّآئِفَةٌ مِّنْ أَهْلِ ٱلْكِتَٰبِ ءَامِنُوا۟ بِٱلَّذِىٓ أُنزِلَ عَلَى ٱلَّذِينَ ءَامَنُوا۟ وَجْهَ ٱلنَّهَارِ وَٱكْفُرُوٓا۟ ءَاخِرَهُۥ لَعَلَّهُمْ يَرْجِعُونَ",
+      "word": "وَقَالَت طَّآئِفَةٌ",
+      "prompt": "Læser du videre: hvilken slags idghaam sker der ved de markerede ord?",
+      "options": [
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ت uden tegn før طَّ: beslægtede bogstaver, ت smelter helt ind i ط.",
+      "source": "lesson:beslaegtede-bogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch11-s007",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "quran": "4:64",
+      "ar": "وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا لِيُطَاعَ بِإِذْنِ ٱللَّهِ ۚ وَلَوْ أَنَّهُمْ إِذ ظَّلَمُوٓا۟ أَنفُسَهُمْ جَآءُوكَ فَٱسْتَغْفَرُوا۟ ٱللَّهَ وَٱسْتَغْفَرَ لَهُمُ ٱلرَّسُولُ لَوَجَدُوا۟ ٱللَّهَ تَوَّابًا رَّحِيمًا",
+      "word": "إِذ ظَّلَمُوٓا۟",
+      "prompt": "Læser du videre: hvilken slags idghaam sker der ved de markerede ord?",
+      "options": [
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ذ uden tegn før ظَّ: beslægtede bogstaver, ذ smelter helt ind i ظ.",
+      "source": "lesson:beslaegtede-bogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch11-s008",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "quran": "11:42",
+      "ar": "وَهِىَ تَجْرِى بِهِمْ فِى مَوْجٍ كَٱلْجِبَالِ وَنَادَىٰ نُوحٌ ٱبْنَهُۥ وَكَانَ فِى مَعْزِلٍ يَٰبُنَىَّ ٱرْكَب مَّعَنَا وَلَا تَكُن مَّعَ ٱلْكَٰفِرِينَ",
+      "word": "ٱرْكَب مَّعَنَا",
+      "prompt": "Læser du videre: hvilken slags idghaam sker der ved de markerede ord?",
+      "options": [
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Idghaam af nuun eller meem (kapitel 8 og 9)"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ب uden tegn før مَّ: beslægtede bogstaver, ب smelter ind i م. Det sker kun dette ene sted.",
+      "source": "lesson:beslaegtede-bogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch11-s009",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "quran": "77:20",
+      "ar": "أَلَمْ نَخْلُقكُّم مِّن مَّآءٍ مَّهِينٍ",
+      "word": "نَخْلُقكُّم",
+      "prompt": "Hvilken slags idghaam sker der inde i det markerede ord?",
+      "options": [
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Idghaam af nuun eller meem (kapitel 8 og 9)"
+        },
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ق uden tegn før كُّ: beslægtede bogstaver, ق smelter helt ind i ك.",
+      "source": "lesson:beslaegtede-bogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch11-s010",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "quran": "2:256",
+      "ar": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+      "word": "قَد تَّبَيَّنَ",
+      "prompt": "Læser du videre: hvilken slags idghaam rammer د i قَد?",
+      "options": [
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "د uden tegn før تَّ: beslægtede bogstaver, د smelter helt ind i ت.",
+      "source": "lesson:beslaegtede-bogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch11-s011",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "quran": "7:189",
+      "ar": "۞ هُوَ ٱلَّذِى خَلَقَكُم مِّن نَّفْسٍ وَٰحِدَةٍ وَجَعَلَ مِنْهَا زَوْجَهَا لِيَسْكُنَ إِلَيْهَا ۖ فَلَمَّا تَغَشَّىٰهَا حَمَلَتْ حَمْلًا خَفِيفًا فَمَرَّتْ بِهِۦ ۖ فَلَمَّآ أَثْقَلَت دَّعَوَا ٱللَّهَ رَبَّهُمَا لَئِنْ ءَاتَيْتَنَا صَٰلِحًا لَّنَكُونَنَّ مِنَ ٱلشَّٰكِرِينَ",
+      "word": "أَثْقَلَت دَّعَوَا",
+      "prompt": "Læser du videre: hvilken slags idghaam sker der ved de markerede ord?",
+      "options": [
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ت uden tegn før دَّ: beslægtede bogstaver, ت smelter helt ind i د.",
+      "source": "lesson:beslaegtede-bogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch11-s012",
+      "rules": [
+        "assimilation-similar-partial"
+      ],
+      "quran": "12:80",
+      "ar": "قَدْ أَخَذَ عَلَيْكُم مَّوْثِقًا مِّنَ ٱللَّهِ وَمِن قَبْلُ مَا فَرَّطتُمْ فِى يُوسُفَ",
+      "word": "فَرَّطتُمْ",
+      "prompt": "Hvilken slags idghaam rammer ط i det markerede ord?",
+      "options": [
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ط før ت er delvis idghaam: begynd på ط uden qalqalah, og slip som ت. ت har ingen shaddah.",
+      "source": "lesson:delvis-idghaam",
+      "step": 3
+    },
+    {
+      "id": "ch11-s013",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "quran": "21:87",
+      "ar": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+      "word": "إِذ ذَّهَبَ",
+      "prompt": "Læser du videre: hvilken slags idghaam rammer ذ i إِذ?",
+      "options": [
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver (ذ før ظ)"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ذ uden tegn før ذَّ: det samme bogstav, altså ens bogstaver og ikke ذ før ظ.",
+      "source": "lesson:ens-bogstaver",
+      "step": 4
+    },
+    {
+      "id": "ch11-s014",
+      "rules": [
+        "assimilation-none"
+      ],
+      "quran": "4:150",
+      "ar": "إِنَّ ٱلَّذِينَ يَكْفُرُونَ بِٱللَّهِ وَرُسُلِهِۦ وَيُرِيدُونَ أَن يُفَرِّقُوا۟ بَيْنَ ٱللَّهِ وَرُسُلِهِۦ وَيَقُولُونَ نُؤْمِنُ بِبَعْضٍ وَنَكْفُرُ بِبَعْضٍ وَيُرِيدُونَ أَن يَتَّخِذُوا۟ بَيْنَ ذَٰلِكَ سَبِيلًا",
+      "word": "بِبَعْضٍ",
+      "prompt": "Smelter det første ب i det markerede ord ind i det andet?",
+      "options": [
+        {
+          "en": "Ja: ens bogstaver, ét ب med shaddah"
+        },
+        {
+          "en": "Nej: det første ب har vokal"
+        },
+        {
+          "en": "Ja: beslægtede bogstaver, fuld idghaam"
+        },
+        {
+          "en": "Ja: beslægtede bogstaver, delvis idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Det første ب har kasrah, ikke sukuun. Kun et saakin bogstav kan smelte, så begge ب siges.",
+      "source": "lesson:ingen-idghaam",
+      "step": 4
+    },
+    {
+      "id": "ch11-s015",
+      "rules": [
+        "assimilation-none"
+      ],
+      "quran": "12:7",
+      "ar": "۞ لَّقَدْ كَانَ فِى يُوسُفَ وَإِخْوَتِهِۦٓ ءَايَٰتٌ لِّلسَّآئِلِينَ",
+      "word": "فِى يُوسُفَ",
+      "prompt": "Smelter ى i فِى ind i det følgende يُ?",
+      "options": [
+        {
+          "en": "Ja: ens bogstaver, læs ét يّ"
+        },
+        {
+          "en": "Nej: ى i فِى er en lang vokal"
+        },
+        {
+          "en": "Ja: beslægtede bogstaver, fuld idghaam"
+        },
+        {
+          "en": "Ja: beslægtede bogstaver, delvis idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "En lang vokal ى og medlyden يُ dannes forskellige steder, så der er ingen idghaam.",
+      "source": "lesson:ingen-idghaam",
+      "step": 4
+    },
+    {
+      "id": "ch11-s016",
+      "rules": [
+        "assimilation-none"
+      ],
+      "quran": "13:15",
+      "ar": "وَلِلَّهِ يَسْجُدُ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ طَوْعًا وَكَرْهًا وَظِلَٰلُهُم بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ ۩",
+      "word": "بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ",
+      "prompt": "Smelter و sidst i بِٱلْغُدُوِّ ind i det følgende وَ?",
+      "options": [
+        {
+          "en": "Ja: ens bogstaver"
+        },
+        {
+          "en": "Nej: det første و har vokal"
+        },
+        {
+          "en": "Ja: beslægtede bogstaver, fuld idghaam"
+        },
+        {
+          "en": "Ja: det er laam shamsiyyah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Det første و har shaddah med kasrah, ikke sukuun, så det kan ikke smelte sammen.",
+      "source": "lesson:ingen-idghaam",
+      "step": 4
+    },
+    {
+      "id": "ch11-s017",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "quran": "109:4",
+      "ar": "وَلَآ أَنَا۠ عَابِدٌ مَّا عَبَدتُّمْ",
+      "word": "عَبَدتُّمْ",
+      "prompt": "Hvilken slags idghaam rammer د i det markerede ord?",
+      "options": [
+        {
+          "en": "Ens bogstaver (ت og ت)"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "د uden tegn før تُّ: د og ت er beslægtede, ikke ens. Fuld idghaam inde i ét ord.",
+      "source": "lesson:beslaegtede-bogstaver",
+      "step": 4
+    },
+    {
+      "id": "ch11-s018",
+      "rules": [
+        "assimilation-similar-full"
+      ],
+      "quran": "4:158",
+      "ar": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًا",
+      "word": "بَل رَّفَعَهُ",
+      "prompt": "Læser du videre: hvilken slags idghaam rammer laam i بَل?",
+      "options": [
+        {
+          "en": "Laam shamsiyyah (sol-laam)"
+        },
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Ingen idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "بَل er ikke artiklen ٱل, så det er ikke sol-laam: ل før ر er beslægtede bogstaver.",
+      "source": "lesson:beslaegtede-bogstaver",
+      "step": 4
+    },
+    {
+      "id": "ch11-s019",
+      "rules": [
+        "assimilation-similar-partial"
+      ],
+      "quran": "5:28",
+      "ar": "لَئِنۢ بَسَطتَ إِلَىَّ يَدَكَ لِتَقْتُلَنِى مَآ أَنَا۠ بِبَاسِطٍ يَدِىَ إِلَيْكَ لِأَقْتُلَكَ ۖ إِنِّىٓ أَخَافُ ٱللَّهَ رَبَّ ٱلْعَٰلَمِينَ",
+      "word": "بَسَطتَ",
+      "prompt": "Hvilken slags idghaam rammer ط i det markerede ord?",
+      "options": [
+        {
+          "en": "Beslægtede bogstaver: fuld idghaam"
+        },
+        {
+          "en": "Beslægtede bogstaver: delvis idghaam"
+        },
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Ingen idghaam: ط får qalqalah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ط før ت er delvis og aldrig fuld: ط uden qalqalah, slip som ت, ingen shaddah på ت.",
+      "source": "lesson:delvis-idghaam",
+      "step": 4
+    },
+    {
+      "id": "ch11-s020",
+      "rules": [
+        "assimilation-none"
+      ],
+      "quran": "7:176",
+      "ar": "وَلَوْ شِئْنَا لَرَفَعْنَٰهُ بِهَا وَلَٰكِنَّهُۥٓ أَخْلَدَ إِلَى ٱلْأَرْضِ وَٱتَّبَعَ هَوَىٰهُ ۚ فَمَثَلُهُۥ كَمَثَلِ ٱلْكَلْبِ إِن تَحْمِلْ عَلَيْهِ يَلْهَثْ أَوْ تَتْرُكْهُ يَلْهَث ۚ ذَّٰلِكَ مَثَلُ ٱلْقَوْمِ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَٰتِنَا ۚ فَٱقْصُصِ ٱلْقَصَصَ لَعَلَّهُمْ يَتَفَكَّرُونَ",
+      "word": "يَلْهَث",
+      "prompt": "Stopper du på det markerede ord, hvordan læses ث så?",
+      "options": [
+        {
+          "en": "Ingen idghaam: ث siges helt ud"
+        },
+        {
+          "en": "Beslægtede bogstaver: ث ind i ذ"
+        },
+        {
+          "en": "Ens bogstaver: idghaam"
+        },
+        {
+          "en": "Delvis idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Idghaam mellem to ord sker kun, når man binder dem sammen. Ved stop på يَلْهَث siges ث helt (iẓhaar).",
+      "source": "lesson:ingen-idghaam",
+      "step": 4
+    }
+  ]
+}

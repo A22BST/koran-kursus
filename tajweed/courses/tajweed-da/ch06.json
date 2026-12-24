@@ -1,0 +1,3696 @@
+{
+  "chapter": 6,
+  "title": "Hamzah",
+  "rewritten": [],
+  "dropped": [],
+  "added": [],
+  "lesson": {
+    "intro": "Hamzah møder du hele tiden. Nogle hamzaher skal altid siges, andre forsvinder helt, når du læser videre. I dette kapitel lærer du at se forskellen, og hvilken vokal den får, når du starter på sådan et ord.",
+    "sections": [
+      {
+        "id": "hamzah",
+        "heading": "Hvad er hamzah?",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Hamzah** (ء) er en konsonant, altså en rigtig lyd. Den dannes dybt nede i halsen: stemmebåndene lukker helt, luften stopper et øjeblik, og så slipper du. Det er det lille hak i halsen, som du kender fra læsekurset."
+          },
+          {
+            "type": "text",
+            "text": "Hamzah er ikke det samme som **alif** (ا). Alif forlænger en a-lyd til en lang aa. Hamzah kan stå alene (ء) eller sidde på et andet bogstav, som kun er en stol for den."
+          },
+          {
+            "type": "text",
+            "text": "Der er to slags hamzah:"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "HAMZAT AL-QAṬʿ",
+                "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ",
+                "quran": "2:156",
+                "translit": "qaaluu innaa lillaahi",
+                "caption": "Den skærende hamzah. Siges **altid**."
+              },
+              {
+                "title": "HAMZAT AL-WAṢL",
+                "ar": "حَجَّ ٱلْبَيْتَ",
+                "quran": "2:158",
+                "translit": "ḥajja l-bayta",
+                "caption": "Den forbindende hamzah. Siges **kun**, når du starter på ordet."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hamzat-al-qat",
+        "heading": "Hamzah, der altid siges",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Hamzat al-qaṭʿ** betyder \"den skærende hamzah\", fordi lyden skærer luften over. Den siges altid, både når du starter på ordet, og når du læser videre til det. Du kender den på tegnet ء med sin egen vokal eller **sukuun** (ْ, tegnet for ingen vokal). Den kan stå først, midt i eller sidst i et ord."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "أ",
+                "ar": "شَأْنٍ",
+                "quran": "55:29",
+                "translit": "shaʔnin",
+                "caption": "fatḥah, ḍammah eller sukuun på en alif"
+              },
+              {
+                "title": "إ",
+                "ar": "إِبْرَٰهِيمَ",
+                "quran": "9:114",
+                "translit": "ibraahiima",
+                "caption": "kasrah: hamzah under alif"
+              },
+              {
+                "title": "ؤ",
+                "ar": "يُؤْمِنُونَ",
+                "quran": "2:3",
+                "translit": "yuʔminuuna",
+                "caption": "på en waaw"
+              },
+              {
+                "title": "ئ / ـئـ",
+                "ar": "يُبْدِئُ",
+                "quran": "85:13",
+                "translit": "yubdiʔu",
+                "caption": "på en yaaʔ uden prikker"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Læser du قَالُوٓا۟ إِنَّا uden pause, skal hamzah i إِنَّا stadig høres. Den falder ikke væk, selv om der står et ord foran."
+          },
+          {
+            "type": "text",
+            "text": "En hamzah med sukuun lukkes helt: stop et øjeblik, og gå så videre. Den må ikke blive til en lang vokal, og den må ikke hoppe. Et lille hop efter lyden hedder **qalqalah**, og det hører kun til ق ط ب ج د (kapitel 10)."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "SUKUUN MIDT I ORDET",
+                "ar": "بِئْسَ",
+                "translit": "biʔsa",
+                "caption": "et rent lille stop, så videre"
+              },
+              {
+                "title": "TO HAMZAH I TRÆK",
+                "ar": "ءَأَنتُمْ",
+                "quran": "79:27",
+                "translit": "ʔa-ʔantum",
+                "caption": "sig begge fuldt ud: ʔa, så ʔan"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "Hamzah bliver blød eller forsvinder, især med sukuun. Den hopper. Den presses frem som et host. Eller den springes over, når man læser videre."
+          }
+        ]
+      },
+      {
+        "id": "hamzat-al-wasl",
+        "heading": "Hamzah, der forsvinder",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Hamzat al-waṣl** betyder \"den forbindende hamzah\". I koranen skrives den som en alif med en lille ص ovenover og uden vokaltegn: ٱ. Det lille ص står for صِلَة, \"forbindelse\"."
+          },
+          {
+            "type": "text",
+            "text": "Den står kun **først** i et ord, aldrig midt i eller sidst. Oftest ser du den i **kendeordet** ٱلْ, som gør \"et hus\" til \"huset\"."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Situation",
+              "Hvad gør du?"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "Du starter på ordet",
+                "Sig en hamzah med fatḥah, kasrah eller ḍammah"
+              ],
+              [
+                "Du læser videre fra ordet før",
+                "Spring ٱ helt over, og bind den sidste vokal til næste bogstav"
+              ],
+              [
+                "Der sidder وَ, فَ eller بِ foran ٱ",
+                "Spring også ٱ over"
+              ]
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LÆS VIDERE",
+                "ar": "حَجَّ ٱلْبَيْتَ",
+                "quran": "2:158",
+                "translit": "ḥajja l-bayta",
+                "caption": "lyden går direkte fra ḥajja til l"
+              },
+              {
+                "title": "LÆS VIDERE",
+                "ar": "أَوِ ٱعْتَمَرَ",
+                "quran": "2:158",
+                "translit": "awi ʿtamara",
+                "caption": "kasrah i أَوِ går direkte til ع"
+              },
+              {
+                "title": "LÆS VIDERE",
+                "ar": "رَبِّكَ ٱلَّذِى",
+                "quran": "96:1",
+                "translit": "rabbika lladhii",
+                "caption": "a fra rabbika går direkte til l"
+              },
+              {
+                "title": "LÆS VIDERE",
+                "ar": "إِسْرَٰٓءِيلَ ٱذْكُرُوا۟",
+                "quran": "2:40",
+                "translit": "israaʔiila dhkuruu",
+                "caption": "intet hak før dh"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Hvorfor har ٱ intet vokaltegn? Fordi du for det meste slet ikke skal sige den. Uden tegn bliver du mindet om først at se, om du starter på ordet eller kommer fra ordet før."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At sige en hamzah midt i læsningen, fx \"bi-ismi\" i stedet for \"bismi\" i بِٱسْمِ, eller at holde en lille pause før ٱ."
+          }
+        ]
+      },
+      {
+        "id": "start-paa-navneord",
+        "heading": "Start på ٱ: navneord",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Starter du på et ord med ٱ, skal du vælge en vokal. Se først, om ordet er et **navneord** (en ting, en person, et begreb) eller et **udsagnsord** (noget man gør, også kaldet et verbum)."
+          },
+          {
+            "type": "text",
+            "text": "**Med kendeordet ٱلْ: fatḥah.** Sig al-. Det gælder også ٱلَّذِينَ (\"de, som\") og ٱللَّه. Foran nogle bogstaver, fx ن, smelter l sammen med det næste bogstav (sol-laam, kapitel 7): an-n i stedet for al-n. Vokalen er stadig a."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "AL-",
+                "ar": "ٱلْبَيْتَ",
+                "quran": "2:158",
+                "translit": "al-bayta",
+                "caption": "klart l"
+              },
+              {
+                "title": "AL-",
+                "ar": "ٱلْقَارِعَةُ",
+                "quran": "101:1",
+                "translit": "al-qaariʿah",
+                "caption": "klart l, ved stop"
+              },
+              {
+                "title": "AN-",
+                "ar": "ٱلنَّاسُ",
+                "quran": "2:21",
+                "translit": "an-naasu",
+                "caption": "l smelter ind i n"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Fire navneord uden ٱلْ: kasrah.** Det er ism (navn), ibn (søn), imraʔah (kvinde) og ithnaan (to)."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "ISM",
+                "ar": "ٱسْمُهُۥٓ",
+                "quran": "61:6",
+                "translit": "ismuhuu",
+                "caption": "navn"
+              },
+              {
+                "title": "IBN",
+                "ar": "ٱبْنَ",
+                "quran": "4:157",
+                "translit": "ibna",
+                "caption": "søn"
+              },
+              {
+                "title": "IMRAʔAH",
+                "ar": "ٱمْرَأَتُ",
+                "quran": "12:30",
+                "translit": "imraʔatu",
+                "caption": "kvinde"
+              },
+              {
+                "title": "ITHNAAN",
+                "ar": "ٱثْنَانِ",
+                "quran": "5:106",
+                "translit": "ithnaani",
+                "caption": "to"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Verbalnavneord: kasrah.** Det er et navneord dannet af et udsagnsord, som \"læsning\" af \"at læse\"."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "SØGEN OM TILGIVELSE",
+                "ar": "ٱسْتِغْفَارُ",
+                "quran": "9:114",
+                "translit": "istighfaaru",
+                "caption": "start med i"
+              },
+              {
+                "title": "HOVMOD",
+                "ar": "ٱسْتِكْبَارًا",
+                "quran": "35:43",
+                "translit": "istikbaaran",
+                "caption": "start med i"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "start-paa-udsagnsord",
+        "heading": "Start på ٱ: udsagnsord",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Ved udsagnsord ser du på vokalen på **det tredje bogstav**. ٱ tæller som det første. Det gælder, uanset hvor langt ordet er."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Tredje bogstav har",
+              "Start med"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "ḍammah",
+                "ḍammah: u"
+              ],
+              [
+                "fatḥah",
+                "kasrah: i"
+              ],
+              [
+                "kasrah",
+                "kasrah: i"
+              ]
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "U",
+                "ar": "ٱدْعُ",
+                "quran": "16:125",
+                "translit": "udʿu",
+                "caption": "د er nummer 2, ع nummer 3 med ḍammah"
+              },
+              {
+                "title": "U",
+                "ar": "ٱرْكُضْ",
+                "quran": "38:42",
+                "translit": "urkuḍ",
+                "caption": "ك har ḍammah"
+              },
+              {
+                "title": "I",
+                "ar": "ٱقْتَرَبَتِ",
+                "quran": "54:1",
+                "translit": "iqtarabati",
+                "caption": "ت har fatḥah"
+              },
+              {
+                "title": "I",
+                "ar": "ٱهْدِنَا",
+                "quran": "1:6",
+                "translit": "ihdinaa",
+                "caption": "د har kasrah"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Fatḥah på det tredje bogstav giver **aldrig** fatḥah på ٱ. Fatḥah ved start hører kun til ٱلْ. Sukuun på det tredje bogstav forekommer ikke i disse udsagnsord, så der er kun de tre muligheder. Når du skal sige u, så gør læberne runde fra første lyd."
+          }
+        ]
+      },
+      {
+        "id": "undtagelser",
+        "heading": "Undtagelser og lange lyde",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Fem udsagnsord har ḍammah på det tredje bogstav, men starter alligevel med **kasrah**:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "1",
+                "ar": "ٱبْنُوا۟",
+                "quran": "18:21",
+                "translit": "ibnuu",
+                "caption": "byg!"
+              },
+              {
+                "title": "2",
+                "ar": "ٱقْضُوٓا۟",
+                "quran": "10:71",
+                "translit": "iqḍuu",
+                "caption": "gennemfør!"
+              },
+              {
+                "title": "3",
+                "ar": "ٱمْشُوا۟",
+                "quran": "38:6",
+                "translit": "imshuu",
+                "caption": "gå!"
+              },
+              {
+                "title": "4",
+                "ar": "ٱئْتُونِى",
+                "quran": "46:4",
+                "translit": "ʔiituunii",
+                "caption": "bring mig!"
+              },
+              {
+                "title": "5",
+                "ar": "ٱئْتُوا۟",
+                "quran": "20:64",
+                "translit": "ʔiituu",
+                "caption": "kom!"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "I nummer 4 og 5 står der en hamzah med sukuun lige efter ٱ. Starter du dér, siger du kun **én** hamzah, og den anden bliver til en lang ii: ʔiituunii, ʔiituu. Læser du videre til ordet, falder ٱ væk, og hamzah med sukuun siges som en hamzah."
+          },
+          {
+            "type": "text",
+            "text": "Det samme sker i ٱؤْتُمِنَ. Den starter med ḍammah, og hamzah med sukuun bliver til en lang uu:"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LANG UU",
+                "ar": "ٱؤْتُمِنَ",
+                "quran": "2:283",
+                "translit": "ʔuutumina",
+                "caption": "når du starter på ordet"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Kun når du starter:",
+            "text": "Startreglerne gælder kun, når du faktisk begynder på ordet. De fortæller, hvordan en start lyder, ikke hvor du bør starte. Vælg et sted, hvor meningen begynder naturligt (kapitel 3). Må du tage fat midt inde, fordi du mistede vejret, eller bliver du spurgt i undervisningen, så har du reglen klar."
+          }
+        ]
+      },
+      {
+        "id": "saadan-afgoer-du",
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Se tegnet",
+                "text": "ٱ er hamzat al-waṣl. Tegnet ء, alene eller på en stol, er hamzat al-qaṭʿ: sig den altid."
+              },
+              {
+                "title": "Læser du videre?",
+                "text": "Så spring ٱ helt over."
+              },
+              {
+                "title": "Starter du på et navneord?",
+                "text": "Med ٱلْ siger du a. Ved de fire navneord og verbalnavneord siger du i."
+              },
+              {
+                "title": "Starter du på et udsagnsord?",
+                "text": "Se det tredje bogstav. Ḍammah giver u, ellers i. Tjek de fem undtagelser."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Du ser",
+              "Det betyder"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "أ إ ؤ ئ ء",
+                "siges altid"
+              ],
+              [
+                "ٱ",
+                "siges kun ved start"
+              ],
+              [
+                "alif uden ء og uden ص",
+                "ingen hamzah"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt. Find hver hamzah, og afgør, om den er en qaṭʿ eller en waṣl. Læs igen, og tryk på Lyt for at sammenligne. Facit står i tabellen."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "96:1",
+                "ar": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+                "quran": "96:1",
+                "caption": "Tre ٱ og én qaṭʿ."
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "54:1",
+                "ar": "ٱقْتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلْقَمَرُ",
+                "quran": "54:1",
+                "caption": "Fire ٱ."
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "112:1",
+                "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+                "quran": "112:1",
+                "caption": "En qaṭʿ og en waṣl."
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "2:21",
+                "ar": "يَٰٓأَيُّهَا ٱلنَّاسُ ٱعْبُدُوا۟ رَبَّكُمُ ٱلَّذِى خَلَقَكُمْ وَٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+                "quran": "2:21",
+                "caption": "Hvor falder ٱ væk?"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit, når du starter på første ord"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "96:1",
+                "ٱقْرَأْ: start iqraʔ, og hamzah til sidst siges. ٱ i بِٱسْمِ og ٱلَّذِى falder væk."
+              ],
+              [
+                "54:1",
+                "ٱقْتَرَبَتِ: start iqtarabati. ٱ i ٱلسَّاعَةُ, وَٱنشَقَّ og ٱلْقَمَرُ falder væk."
+              ],
+              [
+                "112:1",
+                "ٱ i ٱللَّهُ falder væk. Hamzah i أَحَدٌ siges."
+              ],
+              [
+                "2:21",
+                "Hamzah i يَٰٓأَيُّهَا siges. ٱ i ٱلنَّاسُ, ٱعْبُدُوا۟, ٱلَّذِى og وَٱلَّذِينَ falder væk."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Hamzah er en konsonant, et lille hak i halsen. Alif er ikke hamzah.",
+      "Hamzat al-qaṭʿ (ء أ إ ؤ ئ) siges altid.",
+      "Hamzat al-waṣl (ٱ) siges kun, når du starter på ordet.",
+      "Med ٱلْ starter du med fatḥah.",
+      "De fire navneord og verbalnavneord starter med kasrah.",
+      "Udsagnsord: ḍammah på tredje bogstav giver ḍammah, ellers kasrah.",
+      "Fem udsagnsord er undtagelser og starter med kasrah.",
+      "Startreglerne gælder kun, når du virkelig starter på ordet."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 6",
+    "title": "Hamzah: sig den, eller bind videre",
+    "subtitle": "Hamzat al-qaṭʿ og hamzat al-waṣl",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "**Hamzat al-qaṭʿ** (أ إ ؤ ئ ء) siges **altid**. **Hamzat al-waṣl** (ٱ) siges **kun, når du starter** på ordet.",
+    "coreIdeaNote": "Læser du videre, falder ٱ helt væk.",
+    "sections": [
+      {
+        "heading": "De to slags",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "HAMZAT AL-QAṬʿ",
+                "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ",
+                "quran": "2:156",
+                "translit": "qaaluu innaa lillaahi",
+                "caption": "hamzah i إِنَّا siges, også når du læser videre"
+              },
+              {
+                "title": "HAMZAT AL-WAṢL",
+                "ar": "حَجَّ ٱلْبَيْتَ",
+                "quran": "2:158",
+                "translit": "ḥajja l-bayta",
+                "caption": "ٱ falder væk efter ḥajja"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Start på ٱ: hvilken vokal?",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "FATḤAH",
+                "ar": "ٱلْبَيْتَ",
+                "quran": "2:158",
+                "translit": "al-bayta",
+                "caption": "med ٱلْ"
+              },
+              {
+                "title": "KASRAH",
+                "ar": "ٱبْنَ",
+                "quran": "4:157",
+                "translit": "ibna",
+                "caption": "ism, ibn, imraʔah, ithnaan og verbalnavneord"
+              },
+              {
+                "title": "ḌAMMAH",
+                "ar": "ٱدْعُ",
+                "quran": "16:125",
+                "translit": "udʿu",
+                "caption": "udsagnsord, ḍammah på 3. bogstav"
+              },
+              {
+                "title": "KASRAH",
+                "ar": "ٱقْتَرَبَتِ",
+                "quran": "54:1",
+                "translit": "iqtarabati",
+                "caption": "udsagnsord, fatḥah eller kasrah på 3. bogstav"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Fem undtagelser med kasrah",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "3. BOGSTAV HAR ḌAMMAH",
+                "rows": [
+                  {
+                    "label": "ibnuu",
+                    "ar": "ٱبْنُوا۟",
+                    "quran": "18:21",
+                    "translit": ""
+                  },
+                  {
+                    "label": "iqḍuu",
+                    "ar": "ٱقْضُوٓا۟",
+                    "quran": "10:71",
+                    "translit": ""
+                  },
+                  {
+                    "label": "imshuu",
+                    "ar": "ٱمْشُوا۟",
+                    "quran": "38:6",
+                    "translit": ""
+                  }
+                ]
+              },
+              {
+                "title": "MED LANG II",
+                "rows": [
+                  {
+                    "label": "ʔiituunii",
+                    "ar": "ٱئْتُونِى",
+                    "quran": "46:4",
+                    "translit": ""
+                  },
+                  {
+                    "label": "ʔiituu",
+                    "ar": "ٱئْتُوا۟",
+                    "quran": "20:64",
+                    "translit": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Se tegnet",
+                "text": "ٱ er waṣl. ء er qaṭʿ: sig den altid."
+              },
+              {
+                "title": "Læser du videre?",
+                "text": "Spring ٱ over."
+              },
+              {
+                "title": "Starter du?",
+                "text": "Navneord: ٱلْ giver a, ellers i. Udsagnsord: se 3. bogstav."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: hamzah",
+    "instructions": "Streg under hver hamzah, der altid siges, og sæt ring om hver ٱ. Skriv på linjen, hvilken vokal ٱ får, hvis du starter dér. Appen viser facit for ét ord i hvert vers; gennemgå resten sammen.",
+    "find": [
+      {
+        "spot": "ch06-s002"
+      },
+      {
+        "spot": "ch06-s004"
+      },
+      {
+        "spot": "ch06-s007"
+      },
+      {
+        "spot": "ch06-s008"
+      },
+      {
+        "spot": "ch06-s010"
+      },
+      {
+        "spot": "ch06-s012"
+      },
+      {
+        "spot": "ch06-s014"
+      }
+    ],
+    "read": [
+      {
+        "quran": "96:1",
+        "ar": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+        "look": "Start med iqraʔ. De to andre ٱ falder væk."
+      },
+      {
+        "quran": "54:1",
+        "ar": "ٱقْتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلْقَمَرُ",
+        "look": "Fire ٱ. Kun den første siges, når du læser verset fra starten."
+      },
+      {
+        "quran": "112:1",
+        "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+        "look": "Hvilken hamzah siges, og hvilken falder væk?"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch06-c001",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Er hamzah det samme som alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Hamzah er en konsonant, en rigtig lyd. Alif er en lang vokal, et madd-bogstav."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:hamzah"
+    },
+    {
+      "id": "ch06-c002",
+      "rules": [
+        "hamzat-wasl",
+        "hamzat-qat"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke to slags hamzah findes der?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Hamzat al-qaṭʿ** هَمْزَةُ الْقَطْعِ og **hamzat al-waṣl** هَمْزَةُ الْوَصْلِ."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:hamzah"
+    },
+    {
+      "id": "ch06-c003",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "هَمْزَةُ الْقَطْعِ",
+        "en": "Hvad betyder navnet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**\"Den skærende hamzah\"**: lyden dannes ved at stoppe og skære luften over."
+      },
+      "translit": "hamzatu l-qaṭʿ",
+      "tags": [
+        "qat",
+        "term"
+      ],
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-c052",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "ء",
+        "en": "hamzah-tegnet ء, alene eller på en stol (أ إ ؤ ئ ـئـ)"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Hamzat al-qaṭʿ** (den skærende hamzah): siges altid, både når du starter på ordet, og når du læser videre."
+      },
+      "tags": [
+        "symbol",
+        "qat"
+      ],
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-c008",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "شَأْنٍ",
+        "en": "Hvilken form har hamzah her, og hvorfor?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**أ**: en hamzah med fatḥah, ḍammah eller sukuun sidder oven på en alif."
+      },
+      "quran": "55:29",
+      "translit": "shaʔnin",
+      "tags": [
+        "qat",
+        "shapes"
+      ],
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-c009",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "إِبْرَٰهِيمَ",
+        "en": "Hvilken form har hamzah her, og hvorfor?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**إ**: en hamzah med kasrah skrives under alif."
+      },
+      "quran": "9:114",
+      "translit": "ibraahiima",
+      "tags": [
+        "qat",
+        "shapes"
+      ],
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-c010",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "يُؤْمِنُونَ",
+        "en": "Hvad er tegnet på waaw?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hamzat al-qaṭʿ skrevet på en waaw (**ؤ**): det er stadig en hamzah, og den siges altid."
+      },
+      "quran": "2:3",
+      "translit": "yuʔminuuna",
+      "tags": [
+        "qat",
+        "shapes",
+        "symbol"
+      ],
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-c011",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "يُبْدِئُ",
+        "en": "Hvad er tegnet sidst i ordet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hamzat al-qaṭʿ på en yaaʔ uden prikker (**ئ**, stolen ى): den siges."
+      },
+      "quran": "85:13",
+      "translit": "yubdiʔu",
+      "tags": [
+        "qat",
+        "shapes",
+        "symbol"
+      ],
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-c012",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "وَبِئْرٍ",
+        "en": "Er der en hamzah i dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ja**: hamzat al-qaṭʿ midt i ordet, formen **ـئـ** (en yaaʔ som stol)."
+      },
+      "quran": "22:45",
+      "translit": "wa biʔrin",
+      "tags": [
+        "qat",
+        "shapes",
+        "symbol"
+      ],
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-c004",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "هَمْزَةُ الْوَصْلِ",
+        "en": "Hvad betyder navnet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**\"Den forbindende hamzah\"**. Det lille ص ovenover står for صِلَة, \"forbindelse\"."
+      },
+      "translit": "hamzatu l-waṣl",
+      "tags": [
+        "wasl",
+        "term"
+      ],
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-c013",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvordan ser hamzat al-waṣl ud i koranen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "En alif med en lille **ص** ovenover (ٱ) og **intet vokaltegn**."
+      },
+      "tags": [
+        "wasl",
+        "symbol"
+      ],
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-c051",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "ٱ",
+        "en": "alif med en lille ص ovenover og intet vokaltegn"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Hamzat al-waṣl** (den forbindende hamzah): siges kun, når du starter på ordet; den falder væk, når du læser videre fra ordet før."
+      },
+      "tags": [
+        "symbol",
+        "wasl"
+      ],
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-c015",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvor i et ord kan hamzat al-waṣl stå?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kun først** i ordet, aldrig midt i eller sidst. Oftest i kendeordet ٱلْ."
+      },
+      "tags": [
+        "wasl"
+      ],
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-c054",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 1,
+      "front": {
+        "en": "To hamzah i træk: hvad gør du her?",
+        "ar": "ءَأَنتُمْ"
+      },
+      "back": {
+        "en": "Sig **begge** fuldt ud: ʔa og så ʔan, hver med sit eget lukke i halsen.",
+        "ar": ""
+      },
+      "translit": "ʔa-ʔantum",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:hamzat-al-qat",
+      "quran": "79:27"
+    },
+    {
+      "id": "ch06-c005",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvornår siges hamzat al-qaṭʿ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Altid**, både når du starter på ordet, og når du læser videre fra ordet før. Det gælder alle dens former."
+      },
+      "tags": [
+        "qat"
+      ],
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-c016",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvornår siges hamzat al-waṣl?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kun når du starter** på ordet. Læser du videre fra ordet før, falder den **helt væk**."
+      },
+      "tags": [
+        "wasl"
+      ],
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-c020",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Du starter på hamzat al-waṣl. Hvad afgør du først?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Om ordet er et **navneord eller et udsagnsord** (verbum). De har hver sin regel for vokalen."
+      },
+      "tags": [
+        "wasl",
+        "method"
+      ],
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-c021",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Navneord uden ٱلْ, der begynder med ٱ: hvilken vokal, når du starter?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Altid **kasrah**. De fire navneord er **ism, ibn, imraʔah, ithnaan** (fx ٱبْنَ: ibna)."
+      },
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-c022",
+      "rules": [
+        "wasl-start-fathah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Navneord med ٱلْ: hvilken vokal, når du starter?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Altid **fatḥah**: det siges اَلْ (**al-**)."
+      },
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-c027",
+      "rules": [
+        "wasl-start-dammah",
+        "wasl-start-kasrah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Udsagnsord med ٱ: hvad ser du på for at vælge startvokalen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Vokalen på **tredje bogstav** (ٱ er det første), uanset hvor langt ordet er."
+      },
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-c028",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Udsagnsord: tredje bogstav har ḍammah. Startvokal?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ḍammah** (اُ)."
+      },
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-c029",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Udsagnsord: tredje bogstav har fatḥah eller kasrah. Startvokal?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kasrah** (اِ) i begge tilfælde."
+      },
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-c030",
+      "rules": [
+        "wasl-start-dammah",
+        "wasl-start-kasrah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Udsagnsord med hamzat al-waṣl: kan tredje bogstav have sukuun?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Der er kun ḍammah, fatḥah og kasrah at vælge imellem: udsagnsord af den slags har aldrig sukuun på tredje bogstav."
+      },
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-c038",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "ٱسْتِغْفَارُ",
+        "en": "Et verbalnavneord med hamzat al-waṣl: hvordan starter du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**istighfaaru**: verbalnavneord starter med **kasrah**."
+      },
+      "quran": "9:114",
+      "translit": "istighfaaru",
+      "tags": [
+        "wasl",
+        "verbal-noun"
+      ],
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-c014",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor er der intet vokaltegn på hamzat al-waṣl?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Fordi du **for det meste slet ikke skal sige den**. Uden tegn bliver du mindet om først at se, om du starter på ordet eller kommer fra ordet før."
+      },
+      "tags": [
+        "wasl"
+      ],
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-c006",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ",
+        "en": "Du læser direkte videre fra قَالُوا: siges hamzah i إِنَّا?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ja.** Det er hamzat al-qaṭʿ, som siges hver gang."
+      },
+      "quran": "2:156",
+      "translit": "qaaluu innaa lillaahi",
+      "tags": [
+        "qat"
+      ],
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-c007",
+      "rules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُهْتَدُونَ",
+        "en": "Hvilke hamzah siges her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Qaṭʿ-hamzaherne i أُولَٰئِكَ (أُ og ئ), også efter وَ. ٱ i ٱلْمُهْتَدُونَ er waṣl og falder væk."
+      },
+      "quran": "2:157",
+      "tags": [
+        "qat",
+        "wasl"
+      ],
+      "source": "lesson:laes-hele-vers"
+    },
+    {
+      "id": "ch06-c017",
+      "rules": [
+        "wasl-start-fathah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْبَيْتَ",
+        "en": "Du begynder at læse ved dette ord. Hvordan?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**al-bayta**: et navneord med ٱلْ får altid fatḥah (اَلْبَيْتَ)."
+      },
+      "quran": "2:158",
+      "translit": "al-bayta",
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-c018",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فَمَنْ حَجَّ ٱلْبَيْتَ",
+        "en": "Du læser direkte videre: hvad er den første lyd i ٱلْبَيْتَ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ل**: waṣl-hamzah falder væk: **ḥajja l-bayta**."
+      },
+      "quran": "2:158",
+      "translit": "fa man ḥajja l-bayta",
+      "tags": [
+        "wasl"
+      ],
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-c019",
+      "rules": [
+        "hamzat-wasl",
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "أَوِ ٱعْتَمَرَ",
+        "en": "Hvordan siges ٱعْتَمَرَ, når du læser videre, og når du starter på ordet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Læser du videre: **awi ʿtamara** (slet ingen hamzah). Starter du: **iʿtamara** (اِعْتَمَرَ)."
+      },
+      "quran": "2:158",
+      "translit": "awi ʿtamara",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-c023",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱسْمُهُۥٓ",
+        "en": "Hvordan starter du på dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ismuhuu**: et af de fire navneord, altså kasrah (اِسْمُهُ)."
+      },
+      "quran": "61:6",
+      "translit": "ismuhuu",
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-c024",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱبْنَ",
+        "en": "Hvordan starter du på dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ibna**: et af de fire navneord, altså kasrah (اِبْنَ)."
+      },
+      "quran": "4:157",
+      "translit": "ibna",
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-c025",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱمْرَأَتُ",
+        "en": "Hvordan starter du på dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**imraʔatu**: et af de fire navneord, altså kasrah (اِمْرَأَتُ)."
+      },
+      "quran": "12:30",
+      "translit": "imraʔatu",
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-c026",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱثْنَانِ",
+        "en": "Hvordan starter du på dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ithnaani**: et af de fire navneord, altså kasrah (اِثْنَانِ)."
+      },
+      "quran": "5:106",
+      "translit": "ithnaani",
+      "tags": [
+        "wasl",
+        "start-noun"
+      ],
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-c031",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱدْعُ",
+        "en": "Hvordan starter du på dette udsagnsord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**udʿu**: tredje bogstav ع har ḍammah, altså ḍammah (اُدْعُ)."
+      },
+      "quran": "16:125",
+      "translit": "udʿu",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-c032",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱنظُرْ",
+        "en": "Hvordan starter du på dette udsagnsord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**unẓur**: tredje bogstav ظ har ḍammah, altså ḍammah (اُنْظُرْ)."
+      },
+      "quran": "4:50",
+      "translit": "unẓur",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-c033",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱضْطُرَّ",
+        "en": "Hvordan starter du på dette udsagnsord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**uḍṭurra**: tredje bogstav ط har ḍammah, altså ḍammah (اُضْطُرَّ)."
+      },
+      "quran": "2:173",
+      "translit": "uḍṭurra",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-c034",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱقْتَرَبَتِ",
+        "en": "Hvordan starter du på dette udsagnsord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**iqtarabati**: tredje bogstav ت har fatḥah, altså kasrah (اِقْتَرَبَتِ)."
+      },
+      "quran": "54:1",
+      "translit": "iqtarabati",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-c035",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱذْهَبُوا۟",
+        "en": "Hvordan starter du på dette udsagnsord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**idhhabuu**: tredje bogstav ه har fatḥah, altså kasrah (اِذْهَبُوا)."
+      },
+      "quran": "12:87",
+      "translit": "idhhabuu",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-c036",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱرْجِعُوٓا۟",
+        "en": "Hvordan starter du på dette udsagnsord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**irjiʿuu**: tredje bogstav ج har kasrah, altså kasrah (اِرْجِعُوا)."
+      },
+      "quran": "12:81",
+      "translit": "irjiʿuu",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-c037",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱهْدِنَا",
+        "en": "Hvordan starter du på dette udsagnsord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ihdinaa**: tredje bogstav د har kasrah, altså kasrah (اِهْدِنَا)."
+      },
+      "quran": "1:6",
+      "translit": "ihdinaa",
+      "tags": [
+        "wasl",
+        "start-verb"
+      ],
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-c039",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱسْتِكْبَارًا",
+        "en": "Hvordan starter du på dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**istikbaaran**: et verbalnavneord, altså kasrah (اِسْتِكْبَارًا)."
+      },
+      "quran": "35:43",
+      "translit": "istikbaaran",
+      "tags": [
+        "wasl",
+        "verbal-noun"
+      ],
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-c049",
+      "rules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+        "en": "Du starter her: hvilke hamzah siges?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Begge qaṭʿ-hamzaher (إِ، أَ). ٱ i ٱلْكَوْثَرَ er waṣl og falder væk efter أَعْطَيْنَاكَ."
+      },
+      "quran": "108:1",
+      "translit": "innaa aʿṭaynaaka l-kawthara",
+      "tags": [
+        "qat",
+        "wasl"
+      ],
+      "source": "lesson:laes-hele-vers"
+    },
+    {
+      "id": "ch06-c050",
+      "rules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+        "en": "Hvilken hamzah siges midt i læsningen, og hvilken falder væk?"
+      },
+      "back": {
+        "ar": "",
+        "en": "أَحَدٌ: qaṭʿ, siges også, når du læser videre. ٱللَّهُ: waṣl, falder væk efter هُوَ."
+      },
+      "quran": "112:1",
+      "translit": "qul huwa llaahu aḥad",
+      "tags": [
+        "qat",
+        "wasl"
+      ],
+      "source": "lesson:laes-hele-vers"
+    },
+    {
+      "id": "ch06-c048",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟",
+        "en": "Du læser videre: siges ٱ i ٱذْكُرُوا?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej**, den falder væk, når du læser videre: ...israaʔiila dhkuruu."
+      },
+      "quran": "2:40",
+      "translit": "yaa banii israaʔiila dhkuruu",
+      "tags": [
+        "wasl"
+      ],
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-c053",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Hvordan siger du en hamzah med sukuun midt i et ord?",
+        "ar": "بِئْسَ"
+      },
+      "back": {
+        "en": "Luk halsen helt, stop et øjeblik, og gå videre. Intet hop og ingen lang vokal.",
+        "ar": ""
+      },
+      "translit": "biʔsa",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-c055",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du læser videre: hvordan binder du de to ord sammen?",
+        "ar": "رَبِّكَ ٱلَّذِى"
+      },
+      "back": {
+        "en": "Gå fra **a** i rabbika direkte til laam: rabbika-lladhii, uden hak i halsen.",
+        "ar": ""
+      },
+      "translit": "rabbika lladhii",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:hamzat-al-wasl",
+      "quran": "96:1"
+    },
+    {
+      "id": "ch06-c056",
+      "rules": [
+        "wasl-start-fathah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du starter på dette ord. Hvad er din første lyd?",
+        "ar": "ٱلْقَارِعَةُ"
+      },
+      "back": {
+        "en": "En hamzah med et kort **a**: al-qaariʿah, når du stopper på det.",
+        "ar": ""
+      },
+      "translit": "al-qaariʿah",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:start-paa-navneord",
+      "quran": "101:1"
+    },
+    {
+      "id": "ch06-c057",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Hvis du skal starte på dette ord, hvad siger du så?",
+        "ar": "ٱضْرِب"
+      },
+      "back": {
+        "en": "**iḍrib**: tredje bogstav (raaʔ) har kasrah, så start med et kort i.",
+        "ar": ""
+      },
+      "translit": "iḍrib",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:start-paa-udsagnsord",
+      "quran": "2:60"
+    },
+    {
+      "id": "ch06-c058",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du starter på dette ord. Hvordan siges hamzah med sukuun?",
+        "ar": "ٱئْتُونِى"
+      },
+      "back": {
+        "en": "Som en lang ii: **ʔiituunii**, kun én hamzah. Læser du videre fra ordet før, siges hamzah med sukuun som en hamzah.",
+        "ar": ""
+      },
+      "translit": "ʔiituunii",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:undtagelser",
+      "quran": "46:4"
+    },
+    {
+      "id": "ch06-c040",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Hvilke fem udsagnsord er undtagelser fra reglen om tredje bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ibnuu, iqḍuu, imshuu, ʔiituunii** og **ʔiituu** (18:21, 10:71, 38:6, 46:4, 20:64): ḍammah på tredje bogstav, men de starter med **kasrah**."
+      },
+      "tags": [
+        "wasl",
+        "exception"
+      ],
+      "source": "lesson:undtagelser"
+    },
+    {
+      "id": "ch06-c041",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱبْنُوا۟",
+        "en": "Hvordan starter du på dette udsagnsord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ibnuu**, en undtagelse: tredje bogstav har ḍammah, men det starter med kasrah (اِبْنُوا)."
+      },
+      "quran": "18:21",
+      "translit": "ibnuu",
+      "tags": [
+        "wasl",
+        "exception"
+      ],
+      "source": "lesson:undtagelser"
+    },
+    {
+      "id": "ch06-c042",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱقْضُوٓا۟",
+        "en": "Hvordan starter du på dette udsagnsord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**iqḍuu**, en undtagelse: kasrah, ikke ḍammah (اِقْضُوا)."
+      },
+      "quran": "10:71",
+      "translit": "iqḍuu",
+      "tags": [
+        "wasl",
+        "exception"
+      ],
+      "source": "lesson:undtagelser"
+    },
+    {
+      "id": "ch06-c043",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱمْشُوا۟",
+        "en": "Hvordan starter du på dette udsagnsord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**imshuu**, en undtagelse: kasrah, ikke ḍammah (اِمْشُوا)."
+      },
+      "quran": "38:6",
+      "translit": "imshuu",
+      "tags": [
+        "wasl",
+        "exception"
+      ],
+      "source": "lesson:undtagelser"
+    },
+    {
+      "id": "ch06-c044",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱئْتُونِى",
+        "en": "Hvilken vokal får ٱ, når du starter her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kasrah**, selv om tredje bogstav ت har ḍammah: en af de fem undtagelser. Du siger **ʔiituunii**: hamzah med sukuun bliver til en lang ii."
+      },
+      "quran": "46:4",
+      "tags": [
+        "wasl",
+        "exception"
+      ],
+      "source": "lesson:undtagelser"
+    },
+    {
+      "id": "ch06-c045",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱئْتُوا۟",
+        "en": "Hvilken vokal får ٱ, når du starter her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kasrah**: et undtagelsesord, så følg ikke ḍammah på ت. Du siger **ʔiituu**: hamzah med sukuun bliver til en lang ii."
+      },
+      "quran": "20:64",
+      "tags": [
+        "wasl",
+        "exception"
+      ],
+      "source": "lesson:undtagelser"
+    },
+    {
+      "id": "ch06-c046",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Pas på: skal du begynde hvor som helst midt i et vers, bare fordi du kender startvokalen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Startvokalen fortæller kun, hvordan en start lyder. Vælg et sted, hvor meningen begynder naturligt (kapitel 3). Skal du tage fat midt inde, har du reglen klar."
+      },
+      "tags": [
+        "caution"
+      ],
+      "source": "lesson:undtagelser"
+    },
+    {
+      "id": "ch06-c047",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Gælder startreglerne for hamzat al-waṣl, når du læser videre fra ordet før?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Når du læser videre, falder ٱ helt væk, så ingen af reglerne gælder."
+      },
+      "tags": [
+        "wasl",
+        "remember"
+      ],
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-c059",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Form munden: hvordan starter du på dette udsagnsord?",
+        "ar": "ٱعْبُدُوا۟"
+      },
+      "back": {
+        "en": "Rund læberne: **uʿbuduu**, et kort u, fordi baaʔ (tredje bogstav) har ḍammah.",
+        "ar": ""
+      },
+      "translit": "uʿbuduu",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:start-paa-udsagnsord",
+      "quran": "2:21"
+    },
+    {
+      "id": "ch06-c060",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Du starter på dette udsagnsord. Hvad sker der med hamzah med sukuun?",
+        "ar": "ٱؤْتُمِنَ"
+      },
+      "back": {
+        "en": "Den siges som en lang uu: **ʔuutumina**.",
+        "ar": ""
+      },
+      "translit": "ʔuutumina",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:undtagelser",
+      "quran": "2:283"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch06-q027",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvad er det lille tegn oven på hamzat al-waṣl (ٱ)?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Et lille ص, fra صِلَة, \"forbindelse\""
+        },
+        {
+          "en": "Et lille س, tegnet for saktah (en kort pause)"
+        },
+        {
+          "en": "Et sukuun: alif er stum"
+        },
+        {
+          "en": "Et madd-tegn: forlæng den"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det lille ص står for صِلَة og markerer en forbindende hamzah.",
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-q033",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvor i et ord kan hamzat al-waṣl stå?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Kun først"
+        },
+        {
+          "en": "Først eller midt i ordet"
+        },
+        {
+          "en": "Alle steder, ligesom hamzat al-qaṭʿ"
+        },
+        {
+          "en": "Kun sidst"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Aldrig midt i eller sidst. Oftest i kendeordet ٱلْ.",
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-q038",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Du starter på det første ord og læser videre. Hvilken ٱ siges?",
+        "ar": "ٱقْرَأْ بِٱسْمِ"
+      },
+      "options": [
+        {
+          "en": "Begge"
+        },
+        {
+          "en": "Kun den anden"
+        },
+        {
+          "en": "Kun den første"
+        },
+        {
+          "en": "Ingen af dem"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Den første starter du på. Den anden står efter et ord (og forstavelsen بِ), så den falder væk.",
+      "source": "lesson:hamzat-al-wasl",
+      "quran": "96:1"
+    },
+    {
+      "id": "ch06-q030",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvilken form har hamzat al-qaṭʿ, når den har kasrah?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "",
+          "ar": "إ"
+        },
+        {
+          "en": "",
+          "ar": "أ"
+        },
+        {
+          "en": "",
+          "ar": "ؤ"
+        },
+        {
+          "en": "",
+          "ar": "ٱ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Med kasrah skrives hamzah under alif (إ), som i إِبْرَٰهِيمَ. أ bruges med fatḥah, ḍammah eller sukuun; ٱ er waṣl.",
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-q025",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvor mange navneord uden ٱلْ har du lært at starte med kasrah på hamzat al-waṣl?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Tre"
+        },
+        {
+          "en": "Fire"
+        },
+        {
+          "en": "Fem"
+        },
+        {
+          "en": "Seks"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Fire: ism, ibn, imraʔah, ithnaan. (Fem er antallet af undtagelser blandt udsagnsordene.)",
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-q024",
+      "rules": [
+        "wasl-start-dammah",
+        "wasl-start-kasrah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Du starter på et udsagnsord, der begynder med ٱ. Hvilket bogstavs vokal ser du på?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Det tredje bogstav (ٱ tæller som det første)"
+        },
+        {
+          "en": "Det andet bogstav, lige efter ٱ"
+        },
+        {
+          "en": "Det sidste bogstav"
+        },
+        {
+          "en": "Bogstavet med shaddah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Altid det tredje bogstav, uanset hvor langt ordet er.",
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-q040",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Du skal starte på dette udsagnsord. Hvilken start er rigtig?",
+        "ar": "ٱرْجِعِىٓ"
+      },
+      "options": [
+        {
+          "en": "a-rjiʿii"
+        },
+        {
+          "en": "i-rjiʿii"
+        },
+        {
+          "en": "u-rjiʿii"
+        },
+        {
+          "en": "rjiʿii, uden vokal"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tredje bogstav (jiim) har kasrah. Et ord kan ikke begynde på raaʔ med sukuun.",
+      "source": "lesson:start-paa-udsagnsord",
+      "quran": "89:28"
+    },
+    {
+      "id": "ch06-q041",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Du skal starte på dette udsagnsord. Hvilken vokal, og hvorfor?",
+        "ar": "ٱتْلُ"
+      },
+      "options": [
+        {
+          "en": "Kasrah, fordi ordet er en befaling"
+        },
+        {
+          "en": "Fatḥah, på grund af laam"
+        },
+        {
+          "en": "Ḍammah, fordi tredje bogstav har ḍammah"
+        },
+        {
+          "en": "Kasrah, fordi det er en undtagelse"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ٱ er nummer 1, taaʔ nummer 2, og laam med ḍammah er nummer 3. Det er ikke en af de fem undtagelser.",
+      "source": "lesson:start-paa-udsagnsord",
+      "quran": "29:45"
+    },
+    {
+      "id": "ch06-q028",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser direkte videre. Hvad er den første lyd i ٱلْبَيْتَ?",
+        "ar": "فَمَنْ حَجَّ ٱلْبَيْتَ"
+      },
+      "quran": "2:158",
+      "options": [
+        {
+          "en": "a (al-bayta)"
+        },
+        {
+          "en": "i (il-bayta)"
+        },
+        {
+          "en": "l (ḥajja l-bayta)"
+        },
+        {
+          "en": "b (ḥajja bayta)"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Waṣl-hamzah falder væk, når du læser videre, så ordet begynder med ل.",
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-q029",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan læses dette, når du fortsætter fra أَوِ?",
+        "ar": "أَوِ ٱعْتَمَرَ"
+      },
+      "quran": "2:158",
+      "options": [
+        {
+          "en": "awi ʿtamara"
+        },
+        {
+          "en": "awi iʿtamara"
+        },
+        {
+          "en": "aw iʿtamara"
+        },
+        {
+          "en": "aw aʿtamara"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzat al-waṣl falder væk, og kasrah i أَوِ går direkte til ع. iʿtamara siger du kun, når du starter på ordet.",
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-q021",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du starter på dette navneord. Hvad får hamzat al-waṣl?",
+        "ar": "ٱثْنَانِ"
+      },
+      "quran": "5:106",
+      "options": [
+        {
+          "en": "Fatḥah, som kendeordet"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ٱثْنَانِ er et af de fire navneord uden ٱلْ, som altid får kasrah: ithnaani.",
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-q022",
+      "rules": [
+        "wasl-start-fathah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du starter på ٱلَّذِينَ. Hvad får hamzat al-waṣl?",
+        "ar": "ٱلَّذِينَ يُنفِقُونَ"
+      },
+      "quran": "3:134",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ordet begynder med kendeordet ٱلْ, som altid får fatḥah: alladhiina.",
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-q023",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du har holdt pause ved slutningen af verset før. Hvordan starter du her?",
+        "ar": "ٱسْتِكْبَارًا فِى ٱلْأَرْضِ"
+      },
+      "quran": "35:43",
+      "options": [
+        {
+          "en": "Kasrah: verbalnavneord følger kasrah-reglen"
+        },
+        {
+          "en": "Fatḥah: det er et navneord, ligesom ved ٱلْ"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Ingen vokal: hamzah siges aldrig"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Verbalnavneord som ٱسْتِكْبَارًا starter med kasrah: istikbaaran.",
+      "source": "lesson:start-paa-navneord"
+    },
+    {
+      "id": "ch06-q032",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Siges hamzah i أَحَدٌ, når du læser verset uden at stoppe?",
+        "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+      },
+      "quran": "112:1",
+      "options": [
+        {
+          "en": "Ja: hamzat al-qaṭʿ siges altid"
+        },
+        {
+          "en": "Nej: den falder væk efter et ord"
+        },
+        {
+          "en": "Kun hvis du stopper før den"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Qaṭʿ siges, både når du starter, og når du læser videre. Kun waṣl-hamzah i ٱللَّهُ falder væk her.",
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-q031",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre fra يَٰبَنِىٓ إِسْرَٰٓءِيلَ. Hvad sker der med ٱ i ٱذْكُرُوا?",
+        "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟"
+      },
+      "quran": "2:40",
+      "options": [
+        {
+          "en": "Den falder væk"
+        },
+        {
+          "en": "Den siges med ḍammah"
+        },
+        {
+          "en": "Den siges med kasrah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzat al-waṣl siges kun, når du starter: israaʔiila dhkuruu. (Starter du dér, får den ḍammah.)",
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-q001",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken slags hamzah står først i ٱلْفِرَاقُ?",
+        "ar": "وَظَنَّ أَنَّهُ ٱلْفِرَاقُ"
+      },
+      "quran": "75:28",
+      "options": [
+        {
+          "en": "Hamzat al-waṣl"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med fatḥah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med kasrah"
+        },
+        {
+          "en": "Ingen hamzah: det er en madd-alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et ٱ (lille ص, ingen vokal) er hamzat al-waṣl; her falder den væk efter أَنَّهُ.",
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-q002",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken hamzah er der i أَنَّهُ?",
+        "ar": "وَظَنَّ أَنَّهُ ٱلْفِرَاقُ"
+      },
+      "quran": "75:28",
+      "options": [
+        {
+          "en": "Hamzat al-waṣl"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med fatḥah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med kasrah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med ḍammah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "أَ har sin egen fatḥah: hamzat al-qaṭʿ, som siges, også efter وَظَنَّ.",
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-q004",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor mange hamzah i dette vers er hamzat al-waṣl?",
+        "ar": "وَٱلْتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ"
+      },
+      "quran": "75:29",
+      "options": [
+        {
+          "en": "Ingen"
+        },
+        {
+          "en": "En"
+        },
+        {
+          "en": "To"
+        },
+        {
+          "en": "Tre"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ٱلْتَفَّتِ، ٱلسَّاقُ، بِٱلسَّاقِ har alle hamzat al-waṣl, og alle er stumme her, fordi der står noget foran.",
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-q003",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad er hamzah i يَوْمَئِذٍ?",
+        "ar": "إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ"
+      },
+      "quran": "75:30",
+      "options": [
+        {
+          "en": "Hamzat al-waṣl, som falder væk"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med kasrah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med fatḥah"
+        },
+        {
+          "en": "Der er ingen hamzah i ordet"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ئِ er en hamzah med en yaaʔ som stol og kasrah: qaṭʿ, altid sagt.",
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-q005",
+      "rules": [
+        "saktah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan læses dette vers bedst?",
+        "ar": "وَقِيلَ مَنْ ۜ رَاقٍ"
+      },
+      "quran": "75:27",
+      "options": [
+        {
+          "en": "Hold en kort pause ved det lille س uden at trække vejret, og læs så رَاقٍ"
+        },
+        {
+          "en": "Stop ved مَنْ, træk vejret, og start ved رَاقٍ"
+        },
+        {
+          "en": "Læs مَنْ رَاقٍ helt igennem uden pause"
+        },
+        {
+          "en": "Stop ved مَنْ, og læs ikke videre"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det lille س markerer en kort, stille pause uden indånding før رَاقٍ.",
+      "source": "lesson:laes-hele-vers"
+    },
+    {
+      "id": "ch06-q006",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan slutter ٱلتَّرَاقِىَ, hvis du stopper på det?",
+        "ar": "إِذَا بَلَغَتِ ٱلتَّرَاقِىَ"
+      },
+      "quran": "75:26",
+      "options": [
+        {
+          "en": "Med naturlig madd i 2 slag (at-taraaqii)"
+        },
+        {
+          "en": "Med fatḥah på yaaʔ (at-taraaqiya)"
+        },
+        {
+          "en": "Med madd i 4-5 slag"
+        },
+        {
+          "en": "Med sukuun på qaaf (at-taraaq)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved stop falder fatḥah på yaaʔ væk, så der bliver et madd-bogstav tilbage: naturlig madd, 2 slag. Læser du videre, siges fatḥah, og der er ingen madd.",
+      "source": "lesson:laes-hele-vers"
+    },
+    {
+      "id": "ch06-q007",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilket ord har KUN hamzat al-waṣl?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "bil-maʿruufi (2:178)"
+        },
+        {
+          "en": "labiʔsa (5:62)"
+        },
+        {
+          "en": "akhṭaʔnaa (2:286)"
+        },
+        {
+          "en": "taftaʔu (12:85)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "bil-maʿruufi har kun ٱ i kendeordet. De andre har hamzah med vokal eller sukuun (qaṭʿ) på en yaaʔ, en alif og en waaw.",
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-q008",
+      "rules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad indeholder dette ord?",
+        "ar": "وَٱلْإِنجِيلَ"
+      },
+      "quran": "3:3",
+      "options": [
+        {
+          "en": "Både hamzat al-waṣl og hamzat al-qaṭʿ"
+        },
+        {
+          "en": "Kun hamzat al-waṣl"
+        },
+        {
+          "en": "Kun hamzat al-qaṭʿ"
+        },
+        {
+          "en": "Ingen hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ٱ i kendeordet er waṣl (stum efter وَ); إِ er qaṭʿ med kasrah og siges.",
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-q009",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad indeholder dette ord?",
+        "ar": "مَلَٰٓئِكَةٌ"
+      },
+      "quran": "17:95",
+      "options": [
+        {
+          "en": "Kun hamzat al-qaṭʿ"
+        },
+        {
+          "en": "Kun hamzat al-waṣl"
+        },
+        {
+          "en": "Begge slags"
+        },
+        {
+          "en": "Ingen hamzah: ئ er et madd-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Der er intet ٱ i begyndelsen; ئ midt i ordet er hamzat al-qaṭʿ (formen ـئـ).",
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-q010",
+      "rules": [
+        "hamzat-qat",
+        "hamzat-wasl"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad indeholder dette ord?",
+        "ar": "وَٱلصَّٰبِـُٔونَ"
+      },
+      "quran": "5:69",
+      "options": [
+        {
+          "en": "Både hamzat al-waṣl og hamzat al-qaṭʿ"
+        },
+        {
+          "en": "Kun hamzat al-waṣl"
+        },
+        {
+          "en": "Kun hamzat al-qaṭʿ"
+        },
+        {
+          "en": "Ingen hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ٱ i kendeordet er waṣl; hamzah med ḍammah lige før وُ er qaṭʿ.",
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-q011",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken hamzah er der i يُؤْفَكُونَ?",
+        "ar": "يُؤْفَكُونَ"
+      },
+      "quran": "5:75",
+      "options": [
+        {
+          "en": "Hamzat al-qaṭʿ på en waaw"
+        },
+        {
+          "en": "Hamzat al-waṣl"
+        },
+        {
+          "en": "Ingen hamzah: waaw er et madd-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ؤْ er en hamzah med sukuun skrevet på waaw: qaṭʿ, og den siges (yuʔfakuuna).",
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-q012",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du begynder at læse ved ٱرْكُضْ. Hvilken vokal får hamzah?",
+        "ar": "ٱرْكُضْ بِرِجْلِكَ"
+      },
+      "quran": "38:42",
+      "options": [
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Ingen: den er stum"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et udsagnsord; tredje bogstav كُ har ḍammah, så start med ḍammah: urkuḍ.",
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-q013",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du starter på dette udsagnsord. Hvad får hamzat al-waṣl?",
+        "ar": "ٱشْمَأَزَّتْ"
+      },
+      "quran": "39:45",
+      "options": [
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Ḍammah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tredje bogstav مَ har fatḥah, så kasrah: ishmaʔazzat. Fatḥah på tredje bogstav giver aldrig fatḥah på ٱ.",
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-q014",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du starter på dette udsagnsord. Hvad får hamzat al-waṣl?",
+        "ar": "ٱدْخُلُوا۟"
+      },
+      "quran": "2:58",
+      "options": [
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Fatḥah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tredje bogstav خُ har ḍammah, så ḍammah: udkhuluu.",
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-q015",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du starter på dette udsagnsord. Hvad får hamzat al-waṣl?",
+        "ar": "ٱغْفِرْ"
+      },
+      "quran": "7:151",
+      "options": [
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tredje bogstav فِ har kasrah, så kasrah: ighfir.",
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-q016",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du starter på dette udsagnsord. Hvad får hamzat al-waṣl?",
+        "ar": "ٱرْتَضَىٰ"
+      },
+      "quran": "72:27",
+      "options": [
+        {
+          "en": "Fatḥah, som tredje bogstav"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tredje bogstav تَ har fatḥah, så kasrah: irtaḍaa. Både fatḥah og kasrah på tredje bogstav giver kasrah.",
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-q017",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du starter på dette udsagnsord. Hvad får hamzat al-waṣl?",
+        "ar": "ٱصْطَفَىٰهُ"
+      },
+      "quran": "2:247",
+      "options": [
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Fatḥah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tredje bogstav طَ har fatḥah, så kasrah: iṣṭafaahu.",
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-q018",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du starter på dette udsagnsord. Hvad får hamzat al-waṣl?",
+        "ar": "ٱسْتَزَلَّهُمُ"
+      },
+      "quran": "3:155",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Kasrah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tredje bogstav تَ har fatḥah, så kasrah: istazallahumu.",
+      "source": "lesson:start-paa-udsagnsord"
+    },
+    {
+      "id": "ch06-q035",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "prompt": {
+        "en": "Hvad gør du med denne hamzah?",
+        "ar": "ء"
+      },
+      "options": [
+        {
+          "en": "Siger den altid, både ved start og videre læsning"
+        },
+        {
+          "en": "Siger den kun, når du starter på ordet"
+        },
+        {
+          "en": "Den er altid stum"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ء (på en stol eller alene) er hamzat al-qaṭʿ og siges altid. Kun ٱ (hamzat al-waṣl) falder væk, når du læser videre.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-q036",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ٱ"
+      },
+      "options": [
+        {
+          "en": "Springer den over, når du læser videre; siger den kun, når du starter"
+        },
+        {
+          "en": "Siger den altid"
+        },
+        {
+          "en": "Den er altid stum"
+        },
+        {
+          "en": "Siger den kun, når du stopper"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzat al-waṣl siges kun, når du starter læsningen dér.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:hamzat-al-wasl"
+    },
+    {
+      "id": "ch06-q037",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "En læser laver et lille hop efter hamzah, som ved qalqalah. Hvorfor er det forkert?",
+        "ar": "أَأْ"
+      },
+      "options": [
+        {
+          "en": "Hamzah er en blød lyd, hvor luften løber videre"
+        },
+        {
+          "en": "Hamzah er ikke et qalqalah-bogstav"
+        },
+        {
+          "en": "Hamzah må kun hoppe, når du stopper på den"
+        },
+        {
+          "en": "Hamzah dannes med læberne, som ikke kan hoppe"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Qalqalah-bogstaverne er ق ط ب ج د. Hamzah lukkes rent.",
+      "source": "lesson:hamzat-al-qat"
+    },
+    {
+      "id": "ch06-q026",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvor mange udsagnsord er undtagelser fra reglen om tredje bogstav?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Tre"
+        },
+        {
+          "en": "Fire"
+        },
+        {
+          "en": "Fem"
+        },
+        {
+          "en": "Syv"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Fem: ibnuu, iqḍuu, imshuu, ʔiituunii og ʔiituu (18:21, 10:71, 38:6, 46:4, 20:64). Alle starter med kasrah.",
+      "source": "lesson:undtagelser"
+    },
+    {
+      "id": "ch06-q019",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du starter på dette udsagnsord. Hvad får hamzat al-waṣl?",
+        "ar": "ٱمْشُوا۟"
+      },
+      "quran": "38:6",
+      "options": [
+        {
+          "en": "Ḍammah, fordi tredje bogstav har ḍammah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Fatḥah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ٱمْشُوا er en af de fem undtagelser: ḍammah på tredje bogstav, men det starter med kasrah (imshuu).",
+      "source": "lesson:undtagelser"
+    },
+    {
+      "id": "ch06-q020",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du starter på ٱئْتُونِى. Hvad får hamzat al-waṣl?",
+        "ar": "ٱئْتُونِى بِكِتَٰبٍ"
+      },
+      "quran": "46:4",
+      "options": [
+        {
+          "en": "Ḍammah, fordi ت har ḍammah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Fatḥah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ٱئْتُونِي er en af de fem undtagelser og starter med kasrah.",
+      "source": "lesson:undtagelser"
+    },
+    {
+      "id": "ch06-q034",
+      "step": 4,
+      "prompt": {
+        "en": "Hvornår bør du starte på et ord med hamzat al-waṣl midt i et vers?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Kun hvis du er nødt til det, eller din lærer prøver dig"
+        },
+        {
+          "en": "Når som helst, nu hvor du kan reglerne"
+        },
+        {
+          "en": "Aldrig, under nogen omstændigheder"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Reglen siger, hvordan en start lyder, ikke at du bør starte dér. Den får du brug for, når du må begynde netop dér, eller når du bliver spurgt.",
+      "source": "lesson:undtagelser"
+    },
+    {
+      "id": "ch06-q039",
+      "rules": [
+        "wasl-start-fathah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du starter på dette ord. Hvordan begynder det?",
+        "ar": "ٱلنَّاسُ"
+      },
+      "options": [
+        {
+          "en": "al-n..., med et tydeligt laam"
+        },
+        {
+          "en": "il-n..."
+        },
+        {
+          "en": "ul-n..."
+        },
+        {
+          "en": "an-n..., med et dobbelt nuun"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Kendeordet får fatḥah, og foran nuun smelter laam sammen med det.",
+      "source": "lesson:start-paa-navneord",
+      "quran": "2:21"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch06-s001",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "quran": "9:114",
+      "ar": "وَمَا كَانَ ٱسْتِغْفَارُ إِبْرَٰهِيمَ لِأَبِيهِ إِلَّا عَن مَّوْعِدَةٍ وَعَدَهَآ إِيَّاهُ فَلَمَّا تَبَيَّنَ لَهُۥٓ أَنَّهُۥ عَدُوٌّ لِّلَّهِ تَبَرَّأَ مِنْهُ ۚ إِنَّ إِبْرَٰهِيمَ لَأَوَّٰهٌ حَلِيمٌ",
+      "word": "إِبْرَٰهِيمَ",
+      "prompt": "Hvilken hamzah er det første bogstav i det markerede ord?",
+      "options": [
+        {
+          "en": "Hamzat al-qaṭʿ med fatḥah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med kasrah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med ḍammah"
+        },
+        {
+          "en": "Hamzat al-waṣl"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Hamzah med kasrah skrevet under alif (إ): hamzat al-qaṭʿ, som altid siges.",
+      "source": "lesson:hamzat-al-qat",
+      "step": 3
+    },
+    {
+      "id": "ch06-s002",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "quran": "2:156",
+      "ar": "ٱلَّذِينَ إِذَآ أَصَٰبَتْهُم مُّصِيبَةٌ قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ",
+      "word": "أَصَٰبَتْهُم",
+      "prompt": "Hvilken hamzah er det første bogstav i det markerede ord?",
+      "options": [
+        {
+          "en": "Hamzat al-qaṭʿ med fatḥah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med kasrah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med ḍammah"
+        },
+        {
+          "en": "Hamzat al-waṣl"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzah med fatḥah på alif (أ): hamzat al-qaṭʿ, som siges, også efter إِذَآ.",
+      "source": "lesson:hamzat-al-qat",
+      "step": 3
+    },
+    {
+      "id": "ch06-s003",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "quran": "2:157",
+      "ar": "أُو۟لَٰٓئِكَ عَلَيْهِمْ صَلَوَٰتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُهْتَدُونَ",
+      "word": "أُو۟لَٰٓئِكَ",
+      "prompt": "Hvilken hamzah er det første bogstav i det markerede ord?",
+      "options": [
+        {
+          "en": "Hamzat al-qaṭʿ med fatḥah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med kasrah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med ḍammah"
+        },
+        {
+          "en": "Hamzat al-waṣl"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Hamzah med ḍammah på alif (أُ): hamzat al-qaṭʿ, som altid siges.",
+      "source": "lesson:hamzat-al-qat",
+      "step": 3
+    },
+    {
+      "id": "ch06-s004",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "quran": "108:1",
+      "ar": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+      "word": "ٱلْكَوْثَرَ",
+      "prompt": "Hvilken hamzah er det første bogstav i det markerede ord?",
+      "options": [
+        {
+          "en": "Hamzat al-qaṭʿ med fatḥah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med kasrah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med ḍammah"
+        },
+        {
+          "en": "Hamzat al-waṣl"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Alif med et lille ص og ingen vokal (ٱ) i kendeordet ٱلْ: hamzat al-waṣl, som falder væk efter أَعْطَيْنَٰكَ.",
+      "source": "lesson:hamzat-al-wasl",
+      "step": 3
+    },
+    {
+      "id": "ch06-s005",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "quran": "2:158",
+      "ar": "۞ إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ ۖ فَمَنْ حَجَّ ٱلْبَيْتَ أَوِ ٱعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ۚ وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ ٱللَّهَ شَاكِرٌ عَلِيمٌ",
+      "word": "ٱلْبَيْتَ",
+      "prompt": "Hvilken hamzah er det første bogstav i det markerede ord?",
+      "options": [
+        {
+          "en": "Hamzat al-qaṭʿ med fatḥah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med kasrah"
+        },
+        {
+          "en": "Hamzat al-qaṭʿ med ḍammah"
+        },
+        {
+          "en": "Hamzat al-waṣl"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ٱ uden vokal først i kendeordet: hamzat al-waṣl; den falder væk, når du læser videre (ḥajja l-bayta).",
+      "source": "lesson:hamzat-al-wasl",
+      "step": 3
+    },
+    {
+      "id": "ch06-s006",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "quran": "2:158",
+      "ar": "۞ إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ ۖ فَمَنْ حَجَّ ٱلْبَيْتَ أَوِ ٱعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ۚ وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ ٱللَّهَ شَاكِرٌ عَلِيمٌ",
+      "word": "ٱعْتَمَرَ",
+      "prompt": "Du starter læsningen ved det markerede ord. Hvilken vokal får dets hamzat al-waṣl?",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Ingen: hamzat al-waṣl er stum"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Udsagnsord: tredje bogstav تَ har fatḥah, så kasrah: iʿtamara.",
+      "source": "lesson:start-paa-udsagnsord",
+      "step": 3
+    },
+    {
+      "id": "ch06-s007",
+      "rules": [
+        "wasl-start-fathah"
+      ],
+      "quran": "3:134",
+      "ar": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+      "word": "ٱلَّذِينَ",
+      "prompt": "Du starter læsningen ved det markerede ord. Hvilken vokal får dets hamzat al-waṣl?",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Ingen: hamzat al-waṣl er stum"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Navneord med kendeordet ٱلْ får altid fatḥah: alladhiina.",
+      "source": "lesson:start-paa-navneord",
+      "step": 3
+    },
+    {
+      "id": "ch06-s008",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "quran": "4:157",
+      "ar": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ",
+      "word": "ٱبْنَ",
+      "prompt": "Du starter læsningen ved det markerede ord. Hvilken vokal får dets hamzat al-waṣl?",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Ingen: hamzat al-waṣl er stum"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ٱبْنَ er et af de fire navneord (ism, ibn, imraʔah, ithnaan), så kasrah: ibna.",
+      "source": "lesson:start-paa-navneord",
+      "step": 3
+    },
+    {
+      "id": "ch06-s009",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "quran": "5:106",
+      "ar": "إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ حِينَ ٱلْوَصِيَّةِ ٱثْنَانِ ذَوَا عَدْلٍ مِّنكُمْ",
+      "word": "ٱثْنَانِ",
+      "prompt": "Du starter læsningen ved det markerede ord. Hvilken vokal får dets hamzat al-waṣl?",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Ingen: hamzat al-waṣl er stum"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ٱثْنَانِ er et af de fire navneord, så kasrah: ithnaani.",
+      "source": "lesson:start-paa-navneord",
+      "step": 3
+    },
+    {
+      "id": "ch06-s010",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "quran": "16:125",
+      "ar": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+      "word": "ٱدْعُ",
+      "prompt": "Du starter læsningen ved det markerede ord. Hvilken vokal får dets hamzat al-waṣl?",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Ingen: hamzat al-waṣl er stum"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Udsagnsord: tredje bogstav عُ har ḍammah, så ḍammah: udʿu.",
+      "source": "lesson:start-paa-udsagnsord",
+      "step": 3
+    },
+    {
+      "id": "ch06-s011",
+      "rules": [
+        "wasl-start-dammah"
+      ],
+      "quran": "2:173",
+      "ar": "إِنَّمَا حَرَّمَ عَلَيْكُمُ ٱلْمَيْتَةَ وَٱلدَّمَ وَلَحْمَ ٱلْخِنزِيرِ وَمَآ أُهِلَّ بِهِۦ لِغَيْرِ ٱللَّهِ ۖ فَمَنِ ٱضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَلَآ إِثْمَ عَلَيْهِ ۚ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+      "word": "ٱضْطُرَّ",
+      "prompt": "Du starter læsningen ved det markerede ord. Hvilken vokal får dets hamzat al-waṣl?",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Ingen: hamzat al-waṣl er stum"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Udsagnsord: tredje bogstav طُ har ḍammah, så ḍammah: uḍṭurra.",
+      "source": "lesson:start-paa-udsagnsord",
+      "step": 3
+    },
+    {
+      "id": "ch06-s012",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "quran": "1:6",
+      "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "word": "ٱهْدِنَا",
+      "prompt": "Du starter læsningen ved det markerede ord. Hvilken vokal får dets hamzat al-waṣl?",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Ingen: hamzat al-waṣl er stum"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Udsagnsord: tredje bogstav دِ har kasrah, så kasrah: ihdinaa.",
+      "source": "lesson:start-paa-udsagnsord",
+      "step": 3
+    },
+    {
+      "id": "ch06-s013",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "quran": "35:43",
+      "ar": "ٱسْتِكْبَارًا فِى ٱلْأَرْضِ وَمَكْرَ ٱلسَّيِّئِ ۚ وَلَا يَحِيقُ ٱلْمَكْرُ ٱلسَّيِّئُ إِلَّا بِأَهْلِهِۦ ۚ فَهَلْ يَنظُرُونَ إِلَّا سُنَّتَ ٱلْأَوَّلِينَ ۚ فَلَن تَجِدَ لِسُنَّتِ ٱللَّهِ تَبْدِيلًا ۖ وَلَن تَجِدَ لِسُنَّتِ ٱللَّهِ تَحْوِيلًا",
+      "word": "ٱسْتِكْبَارًا",
+      "prompt": "Du starter læsningen ved det markerede ord. Hvilken vokal får dets hamzat al-waṣl?",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Ingen: hamzat al-waṣl er stum"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Verbalnavneord følger kasrah-reglen: istikbaaran (ikke fatḥah som ved ٱلْ).",
+      "source": "lesson:start-paa-navneord",
+      "step": 4
+    },
+    {
+      "id": "ch06-s014",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "quran": "18:21",
+      "ar": "إِذْ يَتَنَٰزَعُونَ بَيْنَهُمْ أَمْرَهُمْ ۖ فَقَالُوا۟ ٱبْنُوا۟ عَلَيْهِم بُنْيَٰنًا ۖ رَّبُّهُمْ أَعْلَمُ بِهِمْ",
+      "word": "ٱبْنُوا۟",
+      "prompt": "Du starter læsningen ved det markerede ord. Hvilken vokal får dets hamzat al-waṣl?",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Ingen: hamzat al-waṣl er stum"
+        }
+      ],
+      "correct": 1,
+      "explanation": "En af de fem undtagelser: tredje bogstav نُ har ḍammah, men det starter med kasrah: ibnuu.",
+      "source": "lesson:undtagelser",
+      "step": 4
+    },
+    {
+      "id": "ch06-s015",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "quran": "10:71",
+      "ar": "ثُمَّ لَا يَكُنْ أَمْرُكُمْ عَلَيْكُمْ غُمَّةً ثُمَّ ٱقْضُوٓا۟ إِلَىَّ وَلَا تُنظِرُونِ",
+      "word": "ٱقْضُوٓا۟",
+      "prompt": "Du starter læsningen ved det markerede ord. Hvilken vokal får dets hamzat al-waṣl?",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Ingen: hamzat al-waṣl er stum"
+        }
+      ],
+      "correct": 1,
+      "explanation": "En af de fem undtagelser: ḍammah på ضُ, men det starter med kasrah: iqḍuu.",
+      "source": "lesson:undtagelser",
+      "step": 4
+    },
+    {
+      "id": "ch06-s016",
+      "rules": [
+        "wasl-start-kasrah"
+      ],
+      "quran": "46:4",
+      "ar": "قُلْ أَرَءَيْتُم مَّا تَدْعُونَ مِن دُونِ ٱللَّهِ أَرُونِى مَاذَا خَلَقُوا۟ مِنَ ٱلْأَرْضِ أَمْ لَهُمْ شِرْكٌ فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى بِكِتَٰبٍ مِّن قَبْلِ هَٰذَآ أَوْ أَثَٰرَةٍ مِّنْ عِلْمٍ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "ٱئْتُونِى",
+      "prompt": "Du starter læsningen ved det markerede ord. Hvilken vokal får dets hamzat al-waṣl?",
+      "options": [
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Kasrah"
+        },
+        {
+          "en": "Ḍammah"
+        },
+        {
+          "en": "Ingen: hamzat al-waṣl er stum"
+        }
+      ],
+      "correct": 1,
+      "explanation": "En af de fem undtagelser: ḍammah på تُ, men det starter med kasrah.",
+      "source": "lesson:undtagelser",
+      "step": 4
+    },
+    {
+      "id": "ch06-s017",
+      "rules": [
+        "hamzat-wasl"
+      ],
+      "quran": "2:40",
+      "ar": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟ نِعْمَتِىَ ٱلَّتِىٓ أَنْعَمْتُ عَلَيْكُمْ وَأَوْفُوا۟ بِعَهْدِىٓ أُوفِ بِعَهْدِكُمْ وَإِيَّٰىَ فَٱرْهَبُونِ",
+      "word": "ٱذْكُرُوا۟",
+      "prompt": "Du læser videre fra ordet før uden at stoppe. Hvad sker der med hamzah først i det markerede ord?",
+      "options": [
+        {
+          "en": "Den siges med fatḥah"
+        },
+        {
+          "en": "Den siges med kasrah"
+        },
+        {
+          "en": "Den siges med ḍammah"
+        },
+        {
+          "en": "Den falder væk"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Hamzat al-waṣl falder væk, når du læser videre: israaʔiila dhkuruu. Ḍammah får den kun, når du starter dér.",
+      "source": "lesson:hamzat-al-wasl",
+      "step": 4
+    },
+    {
+      "id": "ch06-s018",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "quran": "112:1",
+      "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "word": "أَحَدٌ",
+      "prompt": "Du læser videre fra ordet før uden at stoppe. Hvad sker der med hamzah først i det markerede ord?",
+      "options": [
+        {
+          "en": "Den siges med fatḥah"
+        },
+        {
+          "en": "Den siges med kasrah"
+        },
+        {
+          "en": "Den siges med ḍammah"
+        },
+        {
+          "en": "Den falder væk"
+        }
+      ],
+      "correct": 0,
+      "explanation": "أَ er hamzat al-qaṭʿ og siges med sin fatḥah, også når du læser videre. Kun ٱ i ٱللَّهُ falder væk.",
+      "source": "lesson:hamzat-al-qat",
+      "step": 4
+    }
+  ]
+}

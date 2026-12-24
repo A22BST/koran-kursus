@@ -1,0 +1,3793 @@
+{
+  "chapter": 3,
+  "title": "Stop og start",
+  "rewritten": [
+    "ch03-c015",
+    "ch03-c023",
+    "ch03-q005",
+    "ch03-q012",
+    "ch03-s003"
+  ],
+  "dropped": [
+    "ch03-c033",
+    "ch03-q022"
+  ],
+  "added": [
+    "ch03-c061",
+    "ch03-c062",
+    "ch03-c063",
+    "ch03-c064",
+    "ch03-q041",
+    "ch03-q042",
+    "ch03-s019",
+    "ch03-s020",
+    "ch03-s021",
+    "ch03-s022"
+  ],
+  "lesson": {
+    "intro": "Når du læser højt, må du en gang imellem trække vejret. Hvor du stopper, og hvor du begynder igen, afgør, om den, der lytter, får en hel mening. Her lærer du at begynde, stoppe, læse videre og slutte, og hvordan det sidste ord lyder, når du stopper.",
+    "sections": [
+      {
+        "id": "fire-handlinger",
+        "heading": "Fire ting, du gør",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Et **vers** (aayah) er en nummereret del af en **surah**, et af koranens kapitler. I hver læsning gør du fire ting:"
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "BEGYNDE",
+                "caption": "du starter din læsning, fra en koran eller i bønnen"
+              },
+              {
+                "title": "STOPPE",
+                "caption": "du holder op et øjeblik og vil læse videre, fx efter et åndedrag"
+              },
+              {
+                "title": "GENOPTAGE",
+                "caption": "du læser videre efter et stop"
+              },
+              {
+                "title": "SLUTTE",
+                "caption": "du afslutter læsningen, fx før rukuuʿ, bøjningen i bønnen"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Én tanke binder dem sammen: **meningen skal være hel**. Du begynder ikke midt i noget, der hænger på ordene før, og du slutter ikke, før sætningen er færdig. Forstår du ikke arabisk, kan du stadig gøre det godt med nogle få, sikre regler."
+          }
+        ]
+      },
+      {
+        "id": "at-begynde",
+        "heading": "At begynde: aʿuudhu billaah og basmalah",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Når man begynder at læse koranen, siger man først to korte sætninger. Med den første søger man tilflugt hos Allah mod djævelen. Koranen beder selv om det:"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "NÅR DU LÆSER",
+                "ar": "فَإِذَا قَرَأْتَ ٱلْقُرْءَانَ فَٱسْتَعِذْ بِٱللَّهِ مِنَ ٱلشَّيْطَٰنِ ٱلرَّجِيمِ",
+                "quran": "16:98",
+                "translit": "fa-ʔidhaa qaraʔta l-qurʔaana fa-staʿidh billaahi mina sh-shayṭaani r-rajiim",
+                "caption": "\"Når du læser koranen, så søg tilflugt hos Allah mod Satan, den forstødte.\""
+              },
+              {
+                "title": "AʿUUDHU BILLAAH",
+                "kicker": "først",
+                "ar": "أَعُوذُ بِٱللَّهِ مِنَ ٱلشَّيْطَٰنِ ٱلرَّجِيمِ",
+                "translit": "ʔaʿuudhu billaahi mina sh-shayṭaani r-rajiim",
+                "caption": "\"Jeg søger tilflugt hos Allah mod Satan, den forstødte.\""
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Den anden sætning kaldes **basmalah**. I koranen står den foran hver surah, **undtagen surah 9** (at-Tawbah). Læser du surah 9 fra begyndelsen, siger du altså aʿuudhu billaah og går direkte til første vers, uden basmalah. I surah 1 er basmalah selve vers 1."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "BASMALAH",
+                "kicker": "derefter",
+                "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+                "quran": "1:1",
+                "translit": "bismi llaahi r-raḥmaani r-raḥiim",
+                "caption": "\"I Allahs navn, den Nådige, den Barmhjertige.\""
+              },
+              {
+                "title": "SURAH 9",
+                "ar": "بَرَآءَةٌ مِّنَ ٱللَّهِ",
+                "quran": "9:1",
+                "translit": "baraaʔatun mina llaahi",
+                "caption": "begynder uden basmalah"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "En **rakʿah** er en runde i bønnen, og **al-Faatiḥah** er surah 1, som læses i hver bøn. Mærket **Anbefalet** betyder, at det er godt at gøre. Reglerne følger Sayyid al-Sistani, hvor der ikke står andet."
+          },
+          {
+            "type": "ruling",
+            "level": "anbefalet",
+            "text": "I bønnen anbefales det at sige \"aʿuudhu billaahi mina sh-shayṭaani r-rajiim\" før al-Faatiḥah i den første rakʿah.",
+            "ref": "R16",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "1003",
+              "url": "https://www.sistani.org/english/book/48/2233/"
+            }
+          },
+          {
+            "type": "text",
+            "text": "Læg mærke til, at denne regel handler om **bønnen**. Den er ikke en regel om al anden læsning."
+          }
+        ]
+      },
+      {
+        "id": "hvor-du-begynder",
+        "heading": "Hvor du må begynde",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Du må begynde et sted, hvor teksten ikke hænger sammen med det foregående, hverken i mening eller i grammatik. Det kræver, at du forstår teksten. Gør du ikke det endnu, så følg tre regler:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Begynd ved et vers",
+                "text": "Start altid ved første ord i et vers."
+              },
+              {
+                "title": "Ikke efter لا",
+                "text": "Start ikke lige efter et vers, der slutter med et lille لا."
+              },
+              {
+                "title": "Ikke på kasrah",
+                "text": "Start ikke ved et ord, der ender på kasrah eller kasrah-tanween."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et lille **لا** (laa, \"nej\") betyder, at meningen ikke er færdig. Nogle trykte koraner sætter det over cirklen, hvor verset slutter. Ikke alle gør det, og appens tekst viser det ikke."
+          },
+          {
+            "type": "text",
+            "text": "En **endelsesvokal** er vokalen på et ords sidste bogstav. Den viser, hvilken rolle ordet har i sætningen. Ender ordet på **kasrah** (i), peger det tit tilbage på noget før. **Tanween** er det dobbelte vokaltegn, der giver -an, -un eller -in."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "EFTER لا",
+                "ar": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ",
+                "quran": "2:220",
+                "translit": "fii d-dunyaa wal-ʔaakhirati",
+                "caption": "vers 219 slutter med لا: begynd ikke her"
+              },
+              {
+                "title": "KASRAH",
+                "ar": "ٱللَّهِ ٱلَّذِى لَهُۥ",
+                "quran": "14:2",
+                "translit": "allaahi lladhii lahuu",
+                "caption": "hænger sammen med vers 1"
+              },
+              {
+                "title": "KASRAH",
+                "ar": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+                "quran": "1:3",
+                "translit": "ar-raḥmaani r-raḥiim",
+                "caption": "hænger sammen med verset før"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hvor-du-stopper",
+        "heading": "Hvor du stopper",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Versets slutning** er det tryggeste sted at stoppe. Du må gerne læse videre, når meningen fortsætter. Er verset for langt til ét åndedrag, så stop ved et **stoptegn**. Dem kender du fra kapitel 2. Procenterne er kun en huskeregel for, hvor stærkt tegnet beder dig stoppe:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Tegn",
+              "Betyder",
+              "Huskeregel"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "ـۘ lille meem",
+                "stop her, ellers ændres betydningen",
+                "100 %"
+              ],
+              [
+                "ـۗ qila",
+                "bedst at stoppe",
+                "70 %"
+              ],
+              [
+                "ـۚ jiim",
+                "stop eller læs videre",
+                "50 %"
+              ],
+              [
+                "ـۖ ṣila",
+                "bedst at læse videre",
+                "30 %"
+              ],
+              [
+                "ـۛ tre prikker, to steder",
+                "stop ved ét af de to",
+                ""
+              ],
+              [
+                "ـۙ lille لا",
+                "slut ikke læsningen her",
+                ""
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Står der لا ved en versslutning, må du gerne holde en pause dér og fortsætte med næste vers. Du må bare ikke slutte læsningen der."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 4",
+                "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+                "quran": "107:4",
+                "translit": "fa-waylul-lil-muṣalliin",
+                "caption": "pause er i orden, slutning er ikke"
+              },
+              {
+                "title": "VERS 5",
+                "ar": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+                "quran": "107:5",
+                "translit": "alladhiina hum ʿan ṣalaatihim saahuun",
+                "caption": "fortsæt her efter pausen"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et **acceptabelt** stop er et, du kun bruger i nød: meningen ændres ikke nødvendigvis, men det var bedre ikke at stoppe."
+          },
+          {
+            "type": "ruling",
+            "level": "anbefalet",
+            "text": "I bønnen anbefales det at læse tydeligt, stoppe ved slutningen af hvert vers og tænke over betydningen.",
+            "ref": "R17",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "1003",
+              "url": "https://www.sistani.org/english/book/48/2233/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genoptag",
+        "heading": "Når du læser videre efter et stop",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Når du har holdt pause, er der to sikre valg: Fortsæt ved **næste vers** (det går altid, også efter لا, for reglen om لا ovenfor gælder kun, når du begynder en ny læsning), eller fortsæt **lige efter et stoptegn** uden at gentage noget. Slipper luften op midt i et vers, har du to metoder. Gør altid ordet færdigt først. Del aldrig et ord."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "STOP OG FORTSÆT",
+                "ar": "تَسُؤْهُمْ وَإِن تُصِبْكُمْ",
+                "quran": "3:120",
+                "translit": "tasuʔhum wa ʔin tuṣibkum",
+                "caption": "kun hvis du forstår arabisk: stop efter تَسُؤْهُمْ, og læs videre fra وَإِن"
+              },
+              {
+                "title": "STOP OG GENTAG",
+                "ar": "وَٱلْفُلْكِ ٱلَّتِى تَجْرِى",
+                "quran": "2:164",
+                "translit": "wal-fulki llatii tajrii",
+                "caption": "for alle: stoppede du ved تَجْرِى, så begynd igen ved وَٱلْفُلْكِ (2-3 ord tilbage)"
+              },
+              {
+                "title": "FORKERT BEGYNDELSE",
+                "ar": "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ",
+                "quran": "2:6",
+                "translit": "sawaaʔun ʿalayhim ʔaʔandhartahum",
+                "caption": "det er i orden at stoppe ved عَلَيْهِمْ, men begynd ikke ved ءَأَنذَرْتَهُمْ igen"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "At begynde midt i en sætning, så meningen ikke bliver hel, kaldes en **forkert begyndelse** (ibtidaaʔ qabiiḥ). Vers 2:6 er én sætning."
+          },
+          {
+            "type": "text",
+            "text": "I 1:7 holder mange pause efter عَلَيْهِمْ og læser videre ved غَيْرِ. Det er ikke den bedste vane, for غَيْرِ ender på kasrah. Læs helst hele verset i ét træk."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Pas på قَالَ og قَالُوا:",
+            "text": "De betyder \"han sagde\" og \"de sagde\", og bagefter kommer et citat. I 3:181 må du ikke begynde ved إِنَّ, for så lyder det, som om ordene \"Allah er fattig\" er Allahs egne. Gå tilbage til قَالُوٓا۟. I 2:156 ødelægger det ikke meningen at begynde efter قَالُوٓا۟, men lad være, så længe du ikke forstår ordene."
+          }
+        ]
+      },
+      {
+        "id": "stoplyden",
+        "heading": "Sådan lyder det sidste ord",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Stopper du ved et ord, får sidste bogstav **sukuun**, tegnet for ingen vokal. Den kaldes en **midlertidig sukuun** (sukuun ʿaariḍ), fordi den ikke hører til ordet. Læser du videre, siger du vokalen, som den står."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "VOKAL BLIVER STUM",
+                "kicker": "fatḥah, ḍammah, kasrah",
+                "ar": "ٱلرَّسُولِ",
+                "quran": "29:18",
+                "translit": "ar-rasuuli",
+                "rows": [
+                  {
+                    "label": "ved stop",
+                    "ar": "ٱلرَّسُولْ",
+                    "translit": "ar-rasuul"
+                  }
+                ]
+              },
+              {
+                "title": "TANWEEN FALDER",
+                "kicker": "ḍammah eller kasrah",
+                "ar": "جَنَّٰتٍ",
+                "quran": "2:25",
+                "translit": "jannaatin",
+                "rows": [
+                  {
+                    "label": "ved stop",
+                    "ar": "جَنَّٰتْ",
+                    "translit": "jannaat"
+                  }
+                ]
+              },
+              {
+                "title": "BLIVER TIL AA",
+                "kicker": "tanween fatḥah",
+                "ar": "بِنَآءً",
+                "quran": "40:64",
+                "translit": "binaaʔan",
+                "rows": [
+                  {
+                    "label": "ved stop",
+                    "ar": "بِنَآءَا",
+                    "translit": "binaaʔaa"
+                  }
+                ],
+                "caption": "også uden skrevet alif"
+              },
+              {
+                "title": "BLIVER TIL H",
+                "kicker": "taaʔ marbuuṭah",
+                "ar": "وَرَحْمَةً",
+                "quran": "46:12",
+                "translit": "wa raḥmatan",
+                "rows": [
+                  {
+                    "label": "ved stop",
+                    "ar": "وَرَحْمَهْ",
+                    "translit": "wa raḥmah"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Står tanween fatḥah på en alif, på en hamzah (ء) eller på et ى (fx هُدًى), siger du ved stop en lang **aa** på to slag. **Taaʔ marbuuṭah** (ة) er den runde taaʔ med to prikker: ved stop er den et h, læser du videre, er den et t."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find ordet",
+                "text": "Kun det ord, du stopper ved, ændres."
+              },
+              {
+                "title": "Se til sidst",
+                "text": "Hvilket bogstav og hvilket tegn står sidst?"
+              },
+              {
+                "title": "Stop rent",
+                "text": "Ingen halv vokal efter sidste bogstav, og slug ikke bogstavet."
+              }
+            ]
+          },
+          {
+            "type": "ruling",
+            "level": "anbefalet",
+            "strength": "anbefalet forsigtighed",
+            "text": "I bønnen: stop ikke på en udtalt vokal, og læs ikke videre fra et bogstav med sukuun, der skulle have haft sin vokal.",
+            "ref": "R15",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "990",
+              "url": "https://www.sistani.org/english/book/48/2233/"
+            }
+          },
+          {
+            "type": "text",
+            "text": "**Anbefalet forsigtighed** er godt at følge, men ikke et krav."
+          }
+        ]
+      },
+      {
+        "id": "at-slutte",
+        "heading": "At slutte læsningen",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Vælg dit slutsted, **før du når det**: se et par linjer frem, og find et sted, hvor sætningen og emnet er færdige. To regler gælder altid:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Aldrig ved لا",
+                "text": "Slutter du ved 107:4, ender du på en trussel mod dem, der beder, og meningen mangler."
+              },
+              {
+                "title": "Aldrig midt i en sætning",
+                "text": "Læs sætningen færdig, helst til versets slutning."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Sidste ord udtaler du i stopformen. Bagefter kan du sige:"
+          },
+          {
+            "type": "ruling",
+            "level": "anbefalet",
+            "ref": "R18",
+            "text": "Det anbefales at slutte læsningen med \"ṣadaqa llaahu l-ʿaliyyu l-ʿaẓiim\" (Allah, den Ophøjede, den Mægtige, har talt sandt). Denne regel er ikke fra al-Sistani, men fra et svar af Zaid Alsalami på al-islam.org.",
+            "source": {
+              "name": "Zaid Alsalami, al-islam.org",
+              "url": "https://al-islam.org/ask/i-have-heard-that-saying-sadaq-allah-al-azeem-after-reciting-the-quran-is-an-innovation-is-that-true/zaid-alsalami"
+            }
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt. Begynd med aʿuudhu billaah og basmalah. Bestem, hvor du stopper, og hvordan sidste ord lyder. Tryk på Lyt og sammenlign. Facit står under versene."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "1:5",
+                "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+                "quran": "1:5",
+                "translit": "ʔiyyaaka naʿbudu wa ʔiyyaaka nastaʿiin",
+                "caption": "Hvordan lyder sidste ord?"
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "101:1",
+                "ar": "ٱلْقَارِعَةُ",
+                "quran": "101:1",
+                "translit": "al-qaariʿah",
+                "caption": "Hvordan lyder ordet?"
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "78:6",
+                "ar": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ مِهَٰدًا",
+                "quran": "78:6",
+                "translit": "ʔalam najʿali l-ʔarḍa mihaadaa",
+                "caption": "Hvordan lyder sidste ord?"
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "110:3",
+                "ar": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+                "quran": "110:3",
+                "translit": "fa-sabbiḥ biḥamdi rabbika wa-staghfirh, ʔinnahuu kaana tawwaabaa",
+                "caption": "Find det sted, du kan stoppe undervejs."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "1:5",
+                "نَسْتَعِينُ: ḍammah falder væk, nastaʿiin."
+              ],
+              [
+                "101:1",
+                "ٱلْقَارِعَةُ: den runde taaʔ bliver til h, al-qaariʿah."
+              ],
+              [
+                "78:6",
+                "مِهَٰدًا: tanween fatḥah bliver til aa, mihaadaa."
+              ],
+              [
+                "110:3",
+                "Ved ج efter وَٱسْتَغْفِرْهُ må du stoppe (wa-staghfirh) og fortsætte fra إِنَّهُۥ. Til sidst: tawwaabaa."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Begynd med aʿuudhu billaah og basmalah. Surah 9 har ingen basmalah.",
+      "Forstår du ikke arabisk: begynd ved et vers, ikke efter لا og ikke på kasrah.",
+      "Versets slutning er det tryggeste sted at stoppe; ellers et stoptegn.",
+      "Efter et stop: næste vers, efter et tegn, eller gentag 2-3 ord.",
+      "Ved stop: vokal og tanween ḍammah eller kasrah bliver til sukuun.",
+      "Tanween fatḥah bliver til aa, og ة bliver til h.",
+      "Slut aldrig ved لا eller midt i en sætning."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 3",
+    "title": "Stop, hvor meningen er hel",
+    "subtitle": "Begynde, stoppe, genoptage og slutte din læsning",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "Stop ved **versets slutning**, ellers ved et **stoptegn**. Begynd og slut aldrig midt i en sætning.",
+    "coreIdeaNote": "Først aʿuudhu billaah og basmalah. **Surah 9** begynder uden basmalah.",
+    "sections": [
+      {
+        "heading": "Gør og undgå",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Handling",
+              "Gør",
+              "Undgå"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "Begynde",
+                "ved første ord i et vers",
+                "efter لا; ord med kasrah til sidst"
+              ],
+              [
+                "Stoppe",
+                "versets slutning eller et stoptegn",
+                "midt i et ord"
+              ],
+              [
+                "Genoptage",
+                "næste vers, efter et tegn, eller 2-3 ord tilbage",
+                "midt i en sætning eller lige efter قَالُوا"
+              ],
+              [
+                "Slutte",
+                "hvor sætningen er færdig",
+                "ved لا eller midt i en sætning"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sådan lyder sidste ord ved stop",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "VOKAL VÆK",
+                "kicker": "sukuun",
+                "ar": "ٱلرَّسُولِ",
+                "quran": "29:18",
+                "translit": "ar-rasuuli",
+                "rows": [
+                  {
+                    "label": "ved stop",
+                    "ar": "ٱلرَّسُولْ",
+                    "translit": "ar-rasuul"
+                  }
+                ]
+              },
+              {
+                "title": "TANWEEN VÆK",
+                "kicker": "ḍammah, kasrah",
+                "ar": "جَنَّٰتٍ",
+                "quran": "2:25",
+                "translit": "jannaatin",
+                "rows": [
+                  {
+                    "label": "ved stop",
+                    "ar": "جَنَّٰتْ",
+                    "translit": "jannaat"
+                  }
+                ]
+              },
+              {
+                "title": "LANG AA",
+                "kicker": "tanween fatḥah",
+                "ar": "بِنَآءً",
+                "quran": "40:64",
+                "translit": "binaaʔan",
+                "rows": [
+                  {
+                    "label": "ved stop",
+                    "ar": "بِنَآءَا",
+                    "translit": "binaaʔaa"
+                  }
+                ]
+              },
+              {
+                "title": "ET H",
+                "kicker": "ة",
+                "ar": "وَرَحْمَةً",
+                "quran": "46:12",
+                "translit": "wa raḥmatan",
+                "rows": [
+                  {
+                    "label": "ved stop",
+                    "ar": "وَرَحْمَهْ",
+                    "translit": "wa raḥmah"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Stoptegn",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "STOP HER",
+                "ar": "ـۘ",
+                "caption": "ellers ændres betydningen"
+              },
+              {
+                "title": "BEDST AT STOPPE",
+                "ar": "ـۗ",
+                "caption": "qila"
+              },
+              {
+                "title": "BEGGE DELE",
+                "ar": "ـۚ",
+                "caption": "jiim"
+              },
+              {
+                "title": "BEDST AT LÆSE VIDERE",
+                "ar": "ـۖ",
+                "caption": "ṣila"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Til sidst",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Anbefalet",
+            "text": "Slut læsningen med \"ṣadaqa llaahu l-ʿaliyyu l-ʿaẓiim\" (al-islam.org, ikke al-Sistani)."
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: stop og start",
+    "instructions": "Nr. 1-4: Skriv, hvordan versets sidste ord lyder, når du stopper, og reglen. Nr. 5: Verset har et lille لا til sidst. Må du slutte her? Nr. 6 er verset lige efter. Må du genoptage her efter en pause? Nr. 7: Må du begynde her?",
+    "find": [
+      {
+        "spot": "ch03-s019"
+      },
+      {
+        "spot": "ch03-s020"
+      },
+      {
+        "spot": "ch03-s021"
+      },
+      {
+        "spot": "ch03-s022"
+      },
+      {
+        "spot": "ch03-s005"
+      },
+      {
+        "spot": "ch03-s013"
+      },
+      {
+        "spot": "ch03-s002"
+      }
+    ],
+    "read": [
+      {
+        "quran": "110:3",
+        "ar": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+        "look": "Stop eventuelt ved ج. Hvordan lyder de to ord, du stopper på?"
+      },
+      {
+        "quran": "1:7",
+        "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+        "look": "Læs gerne i ét træk. Begynd ikke igen ved غَيْرِ."
+      },
+      {
+        "quran": "2:6",
+        "ar": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+        "look": "Én sætning: hvis du er nødt til at stoppe, hvor begynder du så igen?"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch03-c001",
+      "front": {
+        "ar": "",
+        "en": "Hvilke fire ting gør du, når du læser koranen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Begynde, stoppe, genoptage og slutte.** Hver af dem skal gøres, så meningen forbliver hel."
+      },
+      "tags": [
+        "four-actions"
+      ],
+      "step": 1,
+      "source": "lesson:fire-handlinger"
+    },
+    {
+      "id": "ch03-c002",
+      "front": {
+        "ar": "",
+        "en": "Handling: **Begynde**"
+      },
+      "back": {
+        "ar": "",
+        "en": "At starte læsningen, fra en koran eller i bønnen."
+      },
+      "tags": [
+        "four-actions"
+      ],
+      "step": 1,
+      "source": "lesson:fire-handlinger"
+    },
+    {
+      "id": "ch03-c003",
+      "front": {
+        "ar": "",
+        "en": "Handling: **Stoppe**"
+      },
+      "back": {
+        "ar": "",
+        "en": "At holde op **med tanke på at læse videre**, for at trække vejret eller af en anden grund."
+      },
+      "tags": [
+        "four-actions"
+      ],
+      "step": 1,
+      "source": "lesson:fire-handlinger"
+    },
+    {
+      "id": "ch03-c004",
+      "front": {
+        "ar": "",
+        "en": "Handling: **Genoptage**"
+      },
+      "back": {
+        "ar": "",
+        "en": "At læse videre, efter at du har holdt pause eller stoppet."
+      },
+      "tags": [
+        "four-actions"
+      ],
+      "step": 1,
+      "source": "lesson:fire-handlinger"
+    },
+    {
+      "id": "ch03-c005",
+      "front": {
+        "ar": "",
+        "en": "Handling: **Slutte**"
+      },
+      "back": {
+        "ar": "",
+        "en": "At afslutte læsningen: gå i rukuuʿ i bønnen eller bare holde op."
+      },
+      "tags": [
+        "four-actions"
+      ],
+      "step": 1,
+      "source": "lesson:fire-handlinger"
+    },
+    {
+      "id": "ch03-c053",
+      "rules": [
+        "la-no-end",
+        "start"
+      ],
+      "front": {
+        "ar": "ـۙ",
+        "en": "Lille لا ved slutningen af et vers (fx 2:219). Hvad betyder det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Laa**: meningen er ikke færdig og fortsætter i næste vers. Begynd ikke en læsning ved næste vers, og slut ikke her. En pause og derefter næste vers er i orden."
+      },
+      "tags": [
+        "symbol",
+        "start"
+      ],
+      "step": 1,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-c013",
+      "front": {
+        "ar": "",
+        "en": "Hvad er en **endelsesvokal**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Vokalen på et ords sidste bogstav. Den viser ordets rolle i sætningen."
+      },
+      "tags": [
+        "case-ending"
+      ],
+      "step": 1,
+      "source": "lesson:hvor-du-begynder"
+    },
+    {
+      "id": "ch03-c022",
+      "rules": [
+        "resume"
+      ],
+      "front": {
+        "ar": "",
+        "en": "**Forkert begyndelse** (الِابْتِدَاءُ الْقَبِيحُ)"
+      },
+      "back": {
+        "ar": "",
+        "en": "At begynde eller læse videre midt i en sætning, så meningen ikke bliver hel."
+      },
+      "translit": "al-ibtidaaʔ al-qabiiḥ",
+      "tags": [
+        "unsound-beginning"
+      ],
+      "step": 1,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c029",
+      "front": {
+        "ar": "",
+        "en": "Hvad er et **acceptabelt** stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et stop, du måtte tage i nød. Det ændrer ikke nødvendigvis meningen, men det var bedre slet ikke at stoppe."
+      },
+      "tags": [
+        "stop"
+      ],
+      "step": 1,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-c035",
+      "rules": [
+        "stop-sukun"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvad er en **midlertidig sukuun** (سُكُونٌ عَارِضٌ)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Den sukuun, du sætter på sidste bogstav, når du stopper. Den hører ikke til ordet."
+      },
+      "translit": "sukuun ʿaariḍ",
+      "tags": [
+        "stop-form"
+      ],
+      "step": 1,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c048",
+      "front": {
+        "ar": "",
+        "en": "Hvor stærkt beder hvert tegn dig stoppe? (huskeregel)"
+      },
+      "back": {
+        "ar": "",
+        "en": "م 100 % · قلى 70 % · ج 50 % · صلى 30 %. Versets slutning kommer før dem."
+      },
+      "tags": [
+        "symbol",
+        "poster"
+      ],
+      "step": 1,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-c061",
+      "front": {
+        "ar": "",
+        "en": "Hvad siger du, før du begynder at læse koranen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Aʿuudhu billaah** (jeg søger tilflugt hos Allah mod Satan) og derefter **basmalah**."
+      },
+      "tags": [
+        "start"
+      ],
+      "step": 1,
+      "source": "lesson:at-begynde"
+    },
+    {
+      "id": "ch03-c062",
+      "front": {
+        "ar": "",
+        "en": "Hvilken surah begynder uden basmalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Surah 9**, at-Tawbah."
+      },
+      "tags": [
+        "start"
+      ],
+      "step": 1,
+      "source": "lesson:at-begynde"
+    },
+    {
+      "id": "ch03-c006",
+      "front": {
+        "ar": "",
+        "en": "Hvorfor skal de fire handlinger gøres rigtigt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ellers får lytteren en halv eller forkert mening, enten i begyndelsen eller til sidst."
+      },
+      "tags": [
+        "four-actions"
+      ],
+      "step": 2,
+      "source": "lesson:fire-handlinger"
+    },
+    {
+      "id": "ch03-c007",
+      "rules": [
+        "start"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvornår kan du begynde hvor som helst?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Når stedet ikke hænger sammen med det foregående, hverken i **mening** eller i **grammatik**."
+      },
+      "tags": [
+        "start"
+      ],
+      "step": 2,
+      "source": "lesson:hvor-du-begynder"
+    },
+    {
+      "id": "ch03-c008",
+      "rules": [
+        "start"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Begynderregel 1 for at begynde"
+      },
+      "back": {
+        "ar": "",
+        "en": "Begynd **altid** ved begyndelsen af et vers."
+      },
+      "tags": [
+        "start"
+      ],
+      "step": 2,
+      "source": "lesson:hvor-du-begynder"
+    },
+    {
+      "id": "ch03-c009",
+      "rules": [
+        "start",
+        "la-no-end"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Begynderregel 2 for at begynde"
+      },
+      "back": {
+        "ar": "",
+        "en": "Begynd **aldrig** efter et vers, der slutter med tegnet لا: meningen fortsætter."
+      },
+      "tags": [
+        "start",
+        "symbol"
+      ],
+      "step": 2,
+      "source": "lesson:hvor-du-begynder"
+    },
+    {
+      "id": "ch03-c011",
+      "rules": [
+        "start"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Begynderregel 3 for at begynde"
+      },
+      "back": {
+        "ar": "",
+        "en": "Begynd **ikke** ved et ord, der ender på **kasrah** som endelsesvokal, hverken i starten eller midt i et vers."
+      },
+      "tags": [
+        "start",
+        "case-ending"
+      ],
+      "step": 2,
+      "source": "lesson:hvor-du-begynder"
+    },
+    {
+      "id": "ch03-c014",
+      "rules": [
+        "ayah-end-stop"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Dine to muligheder, når du vil stoppe"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. Ved **slutningen af hvert vers** (det tryggeste). 2. Ved et af de andre **stoptegn**."
+      },
+      "tags": [
+        "stop"
+      ],
+      "step": 2,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-c015",
+      "rules": [
+        "ayah-end-stop"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvorfor er versets slutning førstevalget, når du stopper?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det er **det tryggeste sted** at stoppe. Man må gerne læse videre, hvis meningen fortsætter."
+      },
+      "tags": [
+        "stop"
+      ],
+      "step": 2,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-c017",
+      "rules": [
+        "ayah-end-stop"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvornår bruger du stoptegnene i stedet for versets slutning?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Når verset er meget langt, eller luften slipper op før slutningen. Tegnene fra kapitel 2: م قلى ج صلى og flere."
+      },
+      "tags": [
+        "stop",
+        "symbol"
+      ],
+      "step": 2,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-c018",
+      "rules": [
+        "resume"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Dine to muligheder, når du vil læse videre"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. Ved **begyndelsen af næste vers** (efter en pause går det altid, også efter لا). 2. **Efter et stoptegn** (næstbedst)."
+      },
+      "tags": [
+        "resume"
+      ],
+      "step": 2,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c020",
+      "rules": [
+        "stop-and-continue"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Metoden **Stop og fortsæt**"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun hvis du forstår arabisk: stop midt i et vers (ikke ved et tegn), og læs videre **efter** det sted, uden at dele en sætning i to."
+      },
+      "tags": [
+        "stop-continue"
+      ],
+      "step": 2,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c024",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Metoden **Stop og gentag**"
+      },
+      "back": {
+        "ar": "",
+        "en": "For alle, når du er nødt til at stoppe et vilkårligt sted: når du læser videre, **gentager du to eller tre ord** fra før stoppet."
+      },
+      "tags": [
+        "stop-repeat"
+      ],
+      "step": 2,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c026",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvorfor bevarer stop og gentag meningen i lange vers?"
+      },
+      "back": {
+        "ar": "",
+        "en": "De gentagne ord overlapper stoppet, så delene hænger sammen."
+      },
+      "tags": [
+        "stop-repeat"
+      ],
+      "step": 2,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c032",
+      "rules": [
+        "discontinue"
+      ],
+      "front": {
+        "ar": "",
+        "en": "De to regler for at slutte læsningen"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. Slut aldrig ved tegnet لا. 2. Slut aldrig midt i en sætning."
+      },
+      "tags": [
+        "discontinue"
+      ],
+      "step": 2,
+      "source": "lesson:at-slutte"
+    },
+    {
+      "id": "ch03-c034",
+      "rules": [
+        "stop-sukun"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvad sker der med endelsesvokalen, når du stopper på et ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Normalt falder vokal og tanween ḍammah eller kasrah væk, og sidste bogstav får **sukuun**. Undtagelser: tanween fatḥah på alif eller hamzah giver **aa** til sidst, og taaʔ marbuuṭah bliver til **h**."
+      },
+      "tags": [
+        "stop-form"
+      ],
+      "step": 2,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c041",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Undtagelse: hvornår **lægger du en alif til**, når du stopper?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Når ordet ender på alif eller hamzah med **tanween fatḥah** (fx شُكْرًا، مَآءً): stop med en lang aa, også uden skrevet alif."
+      },
+      "tags": [
+        "stop-form",
+        "tanwin-fath"
+      ],
+      "step": 2,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c045",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvordan stopper du på et ord, der ender på ـة eller ـه?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Begge udtales som ـه, altså et h."
+      },
+      "tags": [
+        "stop-form",
+        "ta-marbutah"
+      ],
+      "step": 2,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c049",
+      "rules": [
+        "stop-and-repeat",
+        "stop-and-continue"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Intet versslut og intet tegn: hvad gør du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Stop og gentag** 2-3 ord. **Stop og fortsæt** er for de øvede (del ikke sætningen)."
+      },
+      "tags": [
+        "poster",
+        "stop-repeat"
+      ],
+      "step": 2,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c054",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Din luft slipper op midt i en sætning. Hvad gør du først?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Gør ordet færdigt**, stop på det, træk vejret, og gå 2-3 ord tilbage. Del aldrig et ord.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c055",
+      "rules": [
+        "discontinue"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Hvornår skal du vælge, hvor du slutter?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Før du når dertil**: se fremad efter en færdig sætning uden لا.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:at-slutte"
+    },
+    {
+      "id": "ch03-c063",
+      "front": {
+        "ar": "",
+        "en": "Hvad anbefales før al-Faatiḥah i bønnens første rakʿah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "At sige **aʿuudhu billaahi mina sh-shayṭaani r-rajiim**. Reglen handler om bønnen."
+      },
+      "tags": [
+        "start"
+      ],
+      "step": 2,
+      "source": "lesson:at-begynde"
+    },
+    {
+      "id": "ch03-c064",
+      "front": {
+        "ar": "",
+        "en": "Hvad anbefales det at sige, når du slutter din læsning?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ṣadaqa llaahu l-ʿaliyyu l-ʿaẓiim** (fra al-islam.org, ikke al-Sistani)."
+      },
+      "tags": [
+        "discontinue"
+      ],
+      "step": 2,
+      "source": "lesson:at-slutte",
+      "rules": [
+        "discontinue"
+      ]
+    },
+    {
+      "id": "ch03-c010",
+      "rules": [
+        "start",
+        "la-no-end"
+      ],
+      "front": {
+        "ar": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ",
+        "en": "Vers 219 slutter med لا. Må du begynde din læsning ved vers 220?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Det er midt i sætningen, så meningen bliver ikke hel."
+      },
+      "quran": "2:220",
+      "translit": "fid-dunyaa wal-ʔaakhirati",
+      "tags": [
+        "start",
+        "symbol"
+      ],
+      "step": 3,
+      "source": "lesson:hvor-du-begynder"
+    },
+    {
+      "id": "ch03-c012",
+      "rules": [
+        "start"
+      ],
+      "front": {
+        "ar": "ٱللَّهِ ٱلَّذِى لَهُۥ",
+        "en": "Vers 2 i Ibrahim begynder her. Er det et godt sted at begynde?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** ٱللَّهِ ender på kasrah og hænger grammatisk sammen med vers 1. En sætning kan ikke begynde med det."
+      },
+      "quran": "14:2",
+      "translit": "allaahil-ladhii lahuu",
+      "tags": [
+        "start",
+        "case-ending"
+      ],
+      "step": 3,
+      "source": "lesson:hvor-du-begynder"
+    },
+    {
+      "id": "ch03-c016",
+      "rules": [
+        "ayah-end-stop",
+        "la-no-end"
+      ],
+      "front": {
+        "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+        "en": "Dette vers slutter med لا. Må du holde pause her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ja.** Hold pause, og fortsæt med næste vers. Bare **slut** ikke læsningen her."
+      },
+      "quran": "107:4",
+      "translit": "fa waylul lil-muṣalliin",
+      "tags": [
+        "stop",
+        "symbol"
+      ],
+      "step": 3,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-c021",
+      "rules": [
+        "stop-and-continue"
+      ],
+      "front": {
+        "ar": "تَسُؤْهُمْ وَإِن تُصِبْكُمْ",
+        "en": "Stop og fortsæt: hvor kan du stoppe her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Efter تَسُؤْهُمْ, og læs videre fra وَإِن. Meningen påvirkes ikke."
+      },
+      "quran": "3:120",
+      "translit": "tasuʔhum wa ʔin tuṣibkum",
+      "tags": [
+        "stop-continue"
+      ],
+      "step": 3,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c023",
+      "rules": [
+        "stop-and-continue"
+      ],
+      "front": {
+        "ar": "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ",
+        "en": "Du stoppede ved عَلَيْهِمْ. Kan du læse videre ved ءَأَنذَرْتَهُمْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Det er i orden at stoppe her, men begynd ikke her igen: hele verset er én sætning."
+      },
+      "quran": "2:6",
+      "translit": "sawaaʔun ʿalayhim ʔaʔandhartahum",
+      "tags": [
+        "unsound-beginning"
+      ],
+      "step": 3,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c025",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "front": {
+        "ar": "وَٱلْفُلْكِ ٱلَّتِى تَجْرِى",
+        "en": "Stop og gentag: du stoppede ved تَجْرِى. Hvor begynder du igen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ved **وَٱلْفُلْكِ**. Gentag 2-3 ord, så sætningen hænger sammen med det, du allerede har læst."
+      },
+      "quran": "2:164",
+      "translit": "wal-fulkil-latii tajrii",
+      "tags": [
+        "stop-repeat"
+      ],
+      "step": 3,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c031",
+      "rules": [
+        "discontinue",
+        "la-no-end"
+      ],
+      "front": {
+        "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+        "en": "Hvorfor må du aldrig **slutte** din læsning efter dette vers?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det slutter med لا: du ville ende på en trussel mod dem, der beder, og det er ikke meningen."
+      },
+      "quran": "107:4",
+      "translit": "fa waylul lil-muṣalliin",
+      "tags": [
+        "discontinue",
+        "symbol"
+      ],
+      "step": 3,
+      "source": "lesson:at-slutte"
+    },
+    {
+      "id": "ch03-c036",
+      "rules": [
+        "stop-sukun"
+      ],
+      "front": {
+        "ar": "ٱلرَّسُولِ",
+        "en": "Hvordan udtaler du det, hvis du stopper her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ٱلرَّسُولْ (ar-rasuul): kasrah bliver til sukuun."
+      },
+      "quran": "29:18",
+      "translit": "ar-rasuuli",
+      "tags": [
+        "stop-form"
+      ],
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c037",
+      "rules": [
+        "stop-sukun"
+      ],
+      "front": {
+        "ar": "ٱلرَّسُولِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
+        "en": "Du læser videre og stopper ved versets slutning. Hvordan lyder ٱلرَّسُولِ og ٱلْمُبِينُ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ٱلرَّسُولِ beholder sin kasrah. ٱلْمُبِينُ mister sin ḍammah: ٱلْمُبِينْ (al-mubiin)."
+      },
+      "quran": "29:18",
+      "translit": "ar-rasuuli ʔillal-balaaghul-mubiin",
+      "tags": [
+        "stop-form"
+      ],
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c038",
+      "rules": [
+        "stop-sukun"
+      ],
+      "front": {
+        "ar": "جَنَّٰتٍ",
+        "en": "Hvordan lyder ordet ved stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "جَنَّٰتْ (jannaat): tanween kasrah falder væk, og taaʔ får sukuun."
+      },
+      "quran": "2:25",
+      "translit": "jannaatin",
+      "tags": [
+        "stop-form"
+      ],
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c039",
+      "rules": [
+        "stop-sukun"
+      ],
+      "front": {
+        "ar": "يَسْتَهْزِئُ",
+        "en": "Hvordan lyder ordet ved stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "يَسْتَهْزِئْ (yastahziʔ): ḍammah bliver til sukuun."
+      },
+      "quran": "2:15",
+      "translit": "yastahziʔu",
+      "tags": [
+        "stop-form"
+      ],
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c040",
+      "rules": [
+        "stop-sukun"
+      ],
+      "front": {
+        "ar": "عَلِيمٌ",
+        "en": "Hvordan lyder ordet ved stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "عَلِيمْ (ʿaliim): tanween ḍammah falder væk, og meem får sukuun."
+      },
+      "quran": "2:29",
+      "translit": "ʿaliimun",
+      "tags": [
+        "stop-form"
+      ],
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c042",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "front": {
+        "ar": "قَرَارًا",
+        "en": "Hvordan siger du ordet, når du stopper? Og når du læser videre?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Stop: قَرَارَا (qaraaraa). Videre: qaraaran."
+      },
+      "quran": "40:64",
+      "translit": "qaraaran",
+      "tags": [
+        "stop-form",
+        "tanwin-fath"
+      ],
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c043",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "front": {
+        "ar": "بِنَآءً",
+        "en": "Der er ingen skrevet alif til sidst. Hvordan stopper du her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "بِنَآءَا (binaaʔaa): tanween fatḥah giver altid en hel alif ved stop. Videre: binaaʔan."
+      },
+      "quran": "40:64",
+      "translit": "binaaʔan",
+      "tags": [
+        "stop-form",
+        "tanwin-fath"
+      ],
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c044",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "front": {
+        "ar": "أَعْدَآءً",
+        "en": "Hvordan lyder ordet ved stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "أَعْدَآءَا (ʔaʿdaaʔaa). Videre: ʔaʿdaaʔan."
+      },
+      "quran": "46:6",
+      "translit": "aʿdaaʔan",
+      "tags": [
+        "stop-form",
+        "tanwin-fath"
+      ],
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c046",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "front": {
+        "ar": "وَرَحْمَةً",
+        "en": "Hvordan lyder ordet ved stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "وَرَحْمَهْ (wa raḥmah), med h som sidste lyd."
+      },
+      "quran": "46:12",
+      "translit": "wa raḥmatan",
+      "tags": [
+        "stop-form",
+        "ta-marbutah"
+      ],
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c047",
+      "rules": [
+        "stop-sukun"
+      ],
+      "front": {
+        "ar": "وَمِن قَبْلِهِۦ",
+        "en": "Stop ved قَبْلِهِۦ, og læs så videre: hvordan lyder det hver gang?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Stop: قَبْلِهْ (qablih), kasrah bliver til sukuun. Videre: kasrah siges normalt (qablihii)."
+      },
+      "quran": "46:12",
+      "translit": "wa min qablihii",
+      "tags": [
+        "stop-form"
+      ],
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c050",
+      "rules": [
+        "start"
+      ],
+      "front": {
+        "ar": "عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ",
+        "en": "Pause ved عَلَيْهِمْ og videre ved غَيْرِ: er det godt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ikke den bedste vane: غَيْرِ ender på kasrah, så du begynder en sætning med det. Læs hellere hele verset i ét træk."
+      },
+      "quran": "1:7",
+      "translit": "ʿalayhim ghayril-maghḍuubi",
+      "tags": [
+        "exercise",
+        "case-ending"
+      ],
+      "step": 3,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c051",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "front": {
+        "ar": "سَوَآءً",
+        "en": "Hvordan lyder ordet ved stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "سَوَآءَا (sawaaʔaa): tanween fatḥah på hamzah, så læg en alif til."
+      },
+      "quran": "41:10",
+      "translit": "sawaaʔan",
+      "tags": [
+        "exercise",
+        "tanwin-fath"
+      ],
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c052",
+      "rules": [
+        "stop-sukun"
+      ],
+      "front": {
+        "ar": "سَوَآءٌ",
+        "en": "Hvordan lyder ordet ved stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "سَوَآءْ (sawaaʔ): ingen tanween fatḥah, så intet lægges til; tanween falder bare væk."
+      },
+      "quran": "26:136",
+      "translit": "sawaaʔun",
+      "tags": [
+        "exercise",
+        "stop-form"
+      ],
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-c056",
+      "rules": [
+        "start"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du vil begynde ved dette vers. Hvad advarer dig imod det?",
+        "ar": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+      },
+      "back": {
+        "en": "Det begynder med ord, der ender på **kasrah**, og hænger derfor på verset før. Begynd tidligere.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:hvor-du-begynder",
+      "quran": "1:3"
+    },
+    {
+      "id": "ch03-c057",
+      "rules": [
+        "stop-sukun"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Stop på sidste ord. Hvad hører du til sidst?",
+        "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
+      },
+      "back": {
+        "en": "Et rent **n** uden vokal: nastaʿiin. Ḍammah er væk.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:stoplyden",
+      "quran": "1:5"
+    },
+    {
+      "id": "ch03-c058",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du stopper her. Hvad gør din tunge IKKE?",
+        "ar": "مِهَٰدًا"
+      },
+      "back": {
+        "en": "Den laver ikke noget n: tungespidsen rører ikke gummen bag de øverste tænder. Sig **mihaadaa** med en lang aa på 2 slag.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:stoplyden",
+      "quran": "78:6"
+    },
+    {
+      "id": "ch03-c059",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Hvordan laver du den sidste lyd, når du stopper?",
+        "ar": "ٱلْقَارِعَةُ"
+      },
+      "back": {
+        "en": "Et blødt **h** fra bunden af halsen med lidt luft: al-qaariʿah.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:stoplyden",
+      "quran": "101:1"
+    },
+    {
+      "id": "ch03-c060",
+      "rules": [
+        "resume"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du stoppede ved ج-tegnet. Hvor begynder du igen?",
+        "ar": "رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ"
+      },
+      "back": {
+        "en": "Med ordet **lige efter tegnet**, uden at gentage noget.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:genoptag",
+      "quran": "110:3"
+    },
+    {
+      "id": "ch03-c019",
+      "rules": [
+        "start",
+        "resume"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Efter et vers, der slutter med لا: må du BEGYNDE der? Må du GENOPTAGE der?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Begynde: nej** (begynderregel 2). **Genoptage efter pause: ja**, næste vers går altid."
+      },
+      "tags": [
+        "start",
+        "resume",
+        "symbol"
+      ],
+      "step": 4,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c027",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Pas på ordet قَالَ / قَالُوا (sagde)"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det, der følger, er et **citat**, som Allah fortæller om. Skil det ikke fra, ellers kan meningen blive forkert."
+      },
+      "tags": [
+        "qalu",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c028",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "front": {
+        "ar": "قَالُوٓا۟ إِنَّ ٱللَّهَ فَقِيرٌ",
+        "en": "Er du nødt til at stoppe i dette vers: hvor må du så **ikke** begynde igen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ikke ved إِنَّ: så skiller du citatet (\"Allah er fattig\") fra dem, der sagde det. Et stop ved فَقِيرٌ går an; begynd igen ved **قَالُوٓا۟**."
+      },
+      "quran": "3:181",
+      "translit": "qaaluu ʔinnallaaha faqiirun",
+      "tags": [
+        "qalu",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-c030",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "front": {
+        "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ",
+        "en": "Er det altid dårligt at begynde efter قَالُوٓا۟, som her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ikke altid: her forbliver meningen rigtig. Men forstår du ikke arabisk endnu, så undgå at begynde efter قَالُوا."
+      },
+      "quran": "2:156",
+      "translit": "qaaluu ʔinnaa lillaahi",
+      "tags": [
+        "qalu"
+      ],
+      "step": 4,
+      "source": "lesson:genoptag"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch03-q001",
+      "prompt": {
+        "en": "Hvilken handling er at afslutte sin læsning, fx for at gå i rukuuʿ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Begynde"
+        },
+        {
+          "en": "Stoppe"
+        },
+        {
+          "en": "Genoptage"
+        },
+        {
+          "en": "Slutte"
+        }
+      ],
+      "correct": 3,
+      "explanation": "At slutte er at afslutte. Et stop gøres med tanke på at læse videre.",
+      "step": 1,
+      "source": "lesson:fire-handlinger"
+    },
+    {
+      "id": "ch03-q002",
+      "prompt": {
+        "en": "Du stopper for at trække vejret og vil læse videre. Hvilken handling er det?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Slutte"
+        },
+        {
+          "en": "Stoppe"
+        },
+        {
+          "en": "Begynde"
+        },
+        {
+          "en": "Genoptage"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Et stop gøres med tanke på at læse videre.",
+      "step": 1,
+      "source": "lesson:fire-handlinger"
+    },
+    {
+      "id": "ch03-q013",
+      "rules": [
+        "resume"
+      ],
+      "prompt": {
+        "en": "Hvad betyder **forkert begyndelse** (ibtidaaʔ qabiiḥ)?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "At begynde midt i en sætning, så meningen ikke bliver hel"
+        },
+        {
+          "en": "At slutte læsningen ved لا"
+        },
+        {
+          "en": "At stoppe, hvor der ikke er et tegn"
+        },
+        {
+          "en": "At begynde med et ord, der har sukuun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det er at begynde eller læse videre midt i en sætning uden hel mening.",
+      "step": 1,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q020",
+      "prompt": {
+        "en": "Hvad er et **acceptabelt** stop?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Tilladt i nød, men det var bedre ikke at stoppe"
+        },
+        {
+          "en": "Det bedste sted at stoppe"
+        },
+        {
+          "en": "Et stop, der altid ødelægger meningen"
+        },
+        {
+          "en": "Et stop, du altid skal gøre"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Meningen ændres ikke nødvendigvis, men det er bedre slet ikke at stoppe dér.",
+      "step": 1,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-q024",
+      "rules": [
+        "stop-sukun"
+      ],
+      "prompt": {
+        "en": "Hvad kaldes den sukuun, der lægges til, når man stopper?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Midlertidig sukuun (sukuun ʿaariḍ)"
+        },
+        {
+          "en": "Oprindelig sukuun"
+        },
+        {
+          "en": "Fast sukuun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den er midlertidig: den hører ikke til ordet.",
+      "step": 1,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-q005",
+      "rules": [
+        "ayah-end-stop"
+      ],
+      "prompt": {
+        "en": "Hvor er det første og tryggeste sted at stoppe?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Ved slutningen af hvert vers"
+        },
+        {
+          "en": "Ved et hvilket som helst ج-tegn"
+        },
+        {
+          "en": "Der, hvor luften slipper op"
+        },
+        {
+          "en": "Ved hvert ord med sukuun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Versets slutning er det tryggeste sted. Du må gerne læse videre.",
+      "step": 2,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-q007",
+      "rules": [
+        "ayah-end-stop"
+      ],
+      "prompt": {
+        "en": "Verset er meget langt, og luften slipper op. Hvad er næstbedste sted at stoppe?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Et stoptegn"
+        },
+        {
+          "en": "Et vilkårligt ord, og så videre fra det næste"
+        },
+        {
+          "en": "Nærmeste ord med kasrah"
+        },
+        {
+          "en": "Intet: du må læse hele verset færdigt"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Efter versets slutning er stoptegnene næstbedst.",
+      "step": 2,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-q008",
+      "rules": [
+        "resume"
+      ],
+      "prompt": {
+        "en": "Du har stoppet ved slutningen af et vers. Hvad er første valg, når du læser videre?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Begyndelsen af næste vers"
+        },
+        {
+          "en": "Ordet lige før, hvor du stoppede"
+        },
+        {
+          "en": "Et ord med kasrah til sidst"
+        },
+        {
+          "en": "Begyndelsen af surahen"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Næste vers går altid, også hvis verset før slutter med لا.",
+      "step": 2,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q009",
+      "rules": [
+        "stop-and-continue"
+      ],
+      "prompt": {
+        "en": "Hvem bør bruge metoden **stop og fortsæt**?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Kun den, der forstår arabisk og følger meningen"
+        },
+        {
+          "en": "Alle læsere"
+        },
+        {
+          "en": "Kun den, der beder"
+        },
+        {
+          "en": "Kun ved stoptegn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Man skal vide, hvor sætningen ender; ellers bruger man stop og gentag.",
+      "step": 2,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q014",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "prompt": {
+        "en": "Hvor meget gentager du ved stop og gentag, når du læser videre?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "To eller tre ord fra før stoppet"
+        },
+        {
+          "en": "Kun det ord, du stoppede på"
+        },
+        {
+          "en": "Hele verset"
+        },
+        {
+          "en": "Intet: du fortsætter fra næste ord"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Gentag 2-3 ord, så sætningen hænger sammen.",
+      "step": 2,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q015",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "prompt": {
+        "en": "Hvilken metode virker, selv om du ikke forstår arabisk?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Stop og gentag"
+        },
+        {
+          "en": "Stop og fortsæt"
+        },
+        {
+          "en": "At begynde ved et hvilket som helst ord"
+        },
+        {
+          "en": "At slutte ved لا"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stop og gentag virker for alle; stop og fortsæt kræver forståelse.",
+      "step": 2,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q023",
+      "rules": [
+        "stop-sukun"
+      ],
+      "prompt": {
+        "en": "Bortset fra tanween fatḥah og taaʔ marbuuṭah: hvad sker der med sidste vokal eller tanween ved stop?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Sukuun"
+        },
+        {
+          "en": "Shaddah"
+        },
+        {
+          "en": "Fatḥah"
+        },
+        {
+          "en": "Den bliver, som den er"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Endelsesvokalen bliver til sukuun ved stop (undtagelser: tanween fatḥah og ـة).",
+      "step": 2,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-q032",
+      "rules": [
+        "waqf-lazim"
+      ],
+      "prompt": {
+        "en": "Hvilket tegn beder dig altid stoppe?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "م"
+        },
+        {
+          "en": "قلى"
+        },
+        {
+          "en": "ج"
+        },
+        {
+          "en": "صلى"
+        }
+      ],
+      "correct": 0,
+      "explanation": "م beder altid om stop. Huskeregel: م 100 %, قلى 70 %, ج 50 %, صلى 30 %.",
+      "step": 2,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-q033",
+      "rules": [
+        "sila"
+      ],
+      "prompt": {
+        "en": "Ved hvilket tegn er det bedst at læse videre?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "صلى"
+        },
+        {
+          "en": "ج"
+        },
+        {
+          "en": "قلى"
+        },
+        {
+          "en": "م"
+        }
+      ],
+      "correct": 0,
+      "explanation": "صلى betyder, at det er bedst at læse videre (30 % i huskereglen).",
+      "step": 2,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-q041",
+      "prompt": {
+        "ar": "",
+        "en": "Du læser surah 9 fra begyndelsen. Hvad siger du før første vers?"
+      },
+      "options": [
+        {
+          "en": "Aʿuudhu billaah, uden basmalah"
+        },
+        {
+          "en": "Aʿuudhu billaah og basmalah"
+        },
+        {
+          "en": "Kun basmalah"
+        },
+        {
+          "en": "Ṣadaqa llaahu l-ʿaliyyu l-ʿaẓiim"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Surah 9 begynder uden basmalah.",
+      "step": 2,
+      "source": "lesson:at-begynde"
+    },
+    {
+      "id": "ch03-q042",
+      "prompt": {
+        "ar": "",
+        "en": "Hvor i bønnen anbefales \"aʿuudhu billaahi mina sh-shayṭaani r-rajiim\"?"
+      },
+      "options": [
+        {
+          "en": "Før al-Faatiḥah i den første rakʿah"
+        },
+        {
+          "en": "Lige efter al-Faatiḥah"
+        },
+        {
+          "en": "Efter hvert vers"
+        },
+        {
+          "en": "Efter den sidste rakʿah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Før al-Faatiḥah i bønnens første rakʿah.",
+      "step": 2,
+      "source": "lesson:at-begynde"
+    },
+    {
+      "id": "ch03-q003",
+      "rules": [
+        "start",
+        "la-no-end"
+      ],
+      "prompt": {
+        "en": "Vers 219 slutter med لا. Er det godt at BEGYNDE din læsning ved vers 220?",
+        "ar": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ"
+      },
+      "quran": "2:220",
+      "options": [
+        {
+          "en": "Nej, meningen fortsætter fra vers 219"
+        },
+        {
+          "en": "Ja, hver begyndelse af et vers er et godt sted"
+        },
+        {
+          "en": "Ja, men kun uden for bønnen"
+        },
+        {
+          "en": "Nej, man må aldrig begynde efter et stoptegn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Begynd aldrig efter et vers, der slutter med لا: det er midt i sætningen.",
+      "step": 3,
+      "source": "lesson:hvor-du-begynder"
+    },
+    {
+      "id": "ch03-q004",
+      "rules": [
+        "start"
+      ],
+      "prompt": {
+        "en": "Hvorfor bør du ikke begynde din læsning ved vers 2 i Ibrahim (det starter med ٱللَّهِ)?",
+        "ar": "ٱللَّهِ ٱلَّذِى لَهُۥ"
+      },
+      "quran": "14:2",
+      "options": [
+        {
+          "en": "Ordet ender på kasrah og hænger sammen med vers 1"
+        },
+        {
+          "en": "Vers 1 slutter med لا"
+        },
+        {
+          "en": "Vers 2 har et م-tegn"
+        },
+        {
+          "en": "Man må aldrig begynde med Allahs navn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En sætning kan ikke begynde med dette ord; grammatisk hører det til vers 1.",
+      "step": 3,
+      "source": "lesson:hvor-du-begynder"
+    },
+    {
+      "id": "ch03-q006",
+      "rules": [
+        "ayah-end-stop",
+        "la-no-end"
+      ],
+      "prompt": {
+        "en": "Dette vers slutter med لا. Hvad må du her?",
+        "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ"
+      },
+      "quran": "107:4",
+      "options": [
+        {
+          "en": "Holde pause og læse videre med næste vers"
+        },
+        {
+          "en": "Slutte din læsning her"
+        },
+        {
+          "en": "Ingenting: en pause her er forbudt"
+        },
+        {
+          "en": "Gå i rukuuʿ her"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Du må holde pause ved et versslut med لا, når du ikke slutter dér.",
+      "step": 3,
+      "source": "lesson:hvor-du-stopper"
+    },
+    {
+      "id": "ch03-q010",
+      "rules": [
+        "stop-and-continue"
+      ],
+      "prompt": {
+        "en": "Stop efter تَسُؤْهُمْ og læs videre fra وَإِن: er det et rigtigt stop og fortsæt?",
+        "ar": "إِن تَمْسَسْكُمْ حَسَنَةٌ تَسُؤْهُمْ"
+      },
+      "quran": "3:120",
+      "options": [
+        {
+          "en": "Ja, sætningen er færdig, og meningen påvirkes ikke"
+        },
+        {
+          "en": "Nej, du skal gentage 2-3 ord"
+        },
+        {
+          "en": "Nej, du må kun stoppe ved et tegn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ingen sætning bliver delt.",
+      "step": 3,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q011",
+      "rules": [
+        "stop-and-continue"
+      ],
+      "prompt": {
+        "en": "Du stopper ved عَلَيْهِمْ og læser videre ved ءَأَنذَرْتَهُمْ. Hvad er det?",
+        "ar": "سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ"
+      },
+      "quran": "2:6",
+      "options": [
+        {
+          "en": "En forkert begyndelse"
+        },
+        {
+          "en": "Et rigtigt stop og fortsæt"
+        },
+        {
+          "en": "Et rigtigt stop og gentag"
+        },
+        {
+          "en": "Et stop, du altid skal gøre"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hele verset er én sætning; begynder du lige efter عَلَيْهِمْ, bliver meningen forvredet.",
+      "step": 3,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q016",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "prompt": {
+        "en": "Du stopper ved تَجْرِى og vil gentage 2-3 ord. Hvor begynder du?",
+        "ar": "وَٱلْفُلْكِ ٱلَّتِى تَجْرِى"
+      },
+      "quran": "2:164",
+      "options": [
+        {
+          "ar": "وَٱلْفُلْكِ"
+        },
+        {
+          "ar": "فِى ٱلْبَحْرِ"
+        },
+        {
+          "ar": "بِمَا يَنفَعُ"
+        },
+        {
+          "en": "Ved versets begyndelse"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Du går 2 ord tilbage og begynder ved وَٱلْفُلْكِ.",
+      "step": 3,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q021",
+      "rules": [
+        "discontinue",
+        "la-no-end"
+      ],
+      "prompt": {
+        "en": "Hvorfor må du ikke SLUTTE din læsning efter dette vers?",
+        "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ"
+      },
+      "quran": "107:4",
+      "options": [
+        {
+          "en": "Du ville ende på en trussel mod dem, der beder"
+        },
+        {
+          "en": "لا betyder, at du skal stoppe"
+        },
+        {
+          "en": "Sidste ord har kasrah til sidst"
+        },
+        {
+          "en": "Man må aldrig holde pause ved et versslut"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Slut aldrig ved لا: meningen fortsætter i vers 5.",
+      "step": 3,
+      "source": "lesson:at-slutte"
+    },
+    {
+      "id": "ch03-q025",
+      "rules": [
+        "stop-sukun"
+      ],
+      "prompt": {
+        "en": "Hvordan udtaler du ordet, når du stopper her?",
+        "ar": "ٱلرَّسُولِ"
+      },
+      "quran": "29:18",
+      "options": [
+        {
+          "en": "ar-rasuul"
+        },
+        {
+          "en": "ar-rasuuli"
+        },
+        {
+          "en": "ar-rasuula"
+        },
+        {
+          "en": "ar-rasuulaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kasrah bliver til en midlertidig sukuun.",
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-q026",
+      "rules": [
+        "stop-sukun"
+      ],
+      "prompt": {
+        "en": "Hvordan stopper du på جَنَّٰتٍ?",
+        "ar": "جَنَّٰتٍ"
+      },
+      "quran": "2:25",
+      "options": [
+        {
+          "en": "jannaat"
+        },
+        {
+          "en": "jannaah"
+        },
+        {
+          "en": "jannaataa"
+        },
+        {
+          "en": "jannaatin"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween kasrah falder væk, og taaʔ får sukuun: جَنَّٰتْ. Kun tanween fatḥah giver en alif.",
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-q027",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "prompt": {
+        "en": "Hvordan udtaler du ordet, når du stopper her?",
+        "ar": "قَرَارًا"
+      },
+      "quran": "40:64",
+      "options": [
+        {
+          "en": "qaraaraa"
+        },
+        {
+          "en": "qaraar"
+        },
+        {
+          "en": "qaraaran"
+        },
+        {
+          "en": "qaraarah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween fatḥah ved stop giver en lang aa.",
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-q028",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "prompt": {
+        "en": "Der står ingen alif efter hamzah. Hvordan stopper du her?",
+        "ar": "بِنَآءً"
+      },
+      "quran": "40:64",
+      "options": [
+        {
+          "en": "binaaʔaa"
+        },
+        {
+          "en": "binaaʔ"
+        },
+        {
+          "en": "binaaʔan"
+        },
+        {
+          "en": "binaah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween fatḥah giver altid en hel alif ved stop, også uden skrevet alif.",
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-q029",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "prompt": {
+        "en": "Hvis du læser videre (intet stop), hvordan udtales ordet så?",
+        "ar": "أَعْدَآءً"
+      },
+      "quran": "46:6",
+      "options": [
+        {
+          "en": "aʿdaaʔan"
+        },
+        {
+          "en": "aʿdaaʔaa"
+        },
+        {
+          "en": "aʿdaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Uden stop siges tanween normalt; ʔaʿdaaʔaa er stopformen.",
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-q030",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "prompt": {
+        "en": "Hvordan udtaler du ordet, når du stopper her?",
+        "ar": "وَرَحْمَةً"
+      },
+      "quran": "46:12",
+      "options": [
+        {
+          "en": "wa raḥmah"
+        },
+        {
+          "en": "wa raḥmataa"
+        },
+        {
+          "en": "wa raḥmat"
+        },
+        {
+          "en": "wa raḥmatan"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ـة udtales som ـه, altså h, ved stop, også med tanween fatḥah.",
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-q031",
+      "rules": [
+        "stop-sukun"
+      ],
+      "prompt": {
+        "en": "Hvordan udtaler du قَبْلِهِۦ, når du stopper på det?",
+        "ar": "وَمِن قَبْلِهِۦ"
+      },
+      "quran": "46:12",
+      "options": [
+        {
+          "en": "qablih"
+        },
+        {
+          "en": "qablihii"
+        },
+        {
+          "en": "qablihi"
+        },
+        {
+          "en": "qablah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stoppet gør kasrah til sukuun; læser du videre, siges den normalt.",
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-q034",
+      "rules": [
+        "start"
+      ],
+      "prompt": {
+        "en": "Mange holder pause ved عَلَيْهِمْ og læser videre ved غَيْرِ. Er det godt?",
+        "ar": "عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "Ikke den bedste vane: غَيْرِ ender på kasrah"
+        },
+        {
+          "en": "Ja, det er et stop og fortsæt"
+        },
+        {
+          "en": "Ja, der står et stoptegn"
+        },
+        {
+          "en": "Nej, fordi عَلَيْهِمْ slutter med لا"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Du ville begynde en sætning med et ord med kasrah; læs hellere hele verset i ét træk.",
+      "step": 3,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q036",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "prompt": {
+        "en": "Hvordan stopper du på dette ord?",
+        "ar": "سَوَآءً"
+      },
+      "quran": "41:10",
+      "options": [
+        {
+          "en": "sawaaʔaa"
+        },
+        {
+          "en": "sawaaʔ"
+        },
+        {
+          "en": "sawaaʔan"
+        },
+        {
+          "en": "sawaah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween fatḥah: læg en alif til efter hamzah.",
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-q037",
+      "rules": [
+        "stop-sukun"
+      ],
+      "prompt": {
+        "en": "Hvordan stopper du på dette ord?",
+        "ar": "سَوَآءٌ"
+      },
+      "quran": "26:136",
+      "options": [
+        {
+          "en": "sawaaʔ"
+        },
+        {
+          "en": "sawaaʔaa"
+        },
+        {
+          "en": "sawaaʔun"
+        },
+        {
+          "en": "sawaah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ingen tanween fatḥah, så intet lægges til; tanween falder væk.",
+      "step": 3,
+      "source": "lesson:stoplyden"
+    },
+    {
+      "id": "ch03-q038",
+      "rules": [
+        "stop-sukun"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på sidste ord. Hvad er rigtigt?",
+        "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+      },
+      "options": [
+        {
+          "en": "aḥad, uden vokal efter daal"
+        },
+        {
+          "en": "aḥadun, med tanween"
+        },
+        {
+          "en": "aḥaduu, med en lang ḍammah til uu"
+        },
+        {
+          "en": "aḥa, uden daal"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween ḍammah falder til sukuun. Bogstavet bliver; kun endelsen forsvinder.",
+      "source": "lesson:stoplyden",
+      "quran": "112:1"
+    },
+    {
+      "id": "ch03-q012",
+      "rules": [
+        "stop-and-continue"
+      ],
+      "prompt": {
+        "en": "I 2:6: må du stoppe ved عَلَيْهِمْ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Ja, det er i orden at stoppe, men begynd ikke lige efter igen"
+        },
+        {
+          "en": "Ja, og du læser bare videre med næste ord"
+        },
+        {
+          "en": "Nej, man må slet ikke stoppe dér"
+        },
+        {
+          "en": "Ja, for dér står et tegn, der kræver stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det er i orden at stoppe her, men begynd ikke her igen: hele verset er én sætning.",
+      "step": 4,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q017",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "prompt": {
+        "en": "Du er nødt til at stoppe ved فَقِيرٌ i dette vers. Hvor bør du begynde igen?",
+        "ar": "قَالُوٓا۟ إِنَّ ٱللَّهَ فَقِيرٌ"
+      },
+      "quran": "3:181",
+      "options": [
+        {
+          "ar": "قَالُوٓا۟"
+        },
+        {
+          "ar": "إِنَّ ٱللَّهَ"
+        },
+        {
+          "ar": "وَنَحْنُ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Begynder du ved إِنَّ, skilles citatet \"Allah er fattig\" fra dem, der sagde det; gå tilbage til قَالُوٓا۟.",
+      "step": 4,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q018",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "prompt": {
+        "en": "Hvorfor skal du undgå at begynde lige efter قَالَ / قَالُوا?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Det følgende er et citat, og skilles det fra, kan meningen blive forkert"
+        },
+        {
+          "en": "قَالُوا har altid et لا-tegn"
+        },
+        {
+          "en": "قَالُوا slutter en sætning, så man skal stoppe"
+        },
+        {
+          "en": "Der står altid et م-tegn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ordene efter قَالُوا er nogens udtalelse, som Allah gengiver.",
+      "step": 4,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q019",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "prompt": {
+        "en": "Du begynder lige efter قَالُوٓا۟ i 2:156. Hvad gælder?",
+        "ar": "قَالُوٓا۟ إِنَّا لِلَّهِ"
+      },
+      "quran": "2:156",
+      "options": [
+        {
+          "en": "Meningen holder her, men begyndere bør stadig undgå det"
+        },
+        {
+          "en": "Det ødelægger altid meningen"
+        },
+        {
+          "en": "Det er det bedste sted at begynde"
+        },
+        {
+          "en": "Der står et tegn, der kræver stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nogle steder går det, men forstår du ikke arabisk, så begynd ikke efter قَالُوا.",
+      "step": 4,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q035",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "prompt": {
+        "en": "Tænk på reglen om قَالَ og قَالُوا: efter hvilket ord i verset skal du passe på med at begynde?",
+        "ar": "قَالُوٓا۟ ءَامَنَّا"
+      },
+      "quran": "2:76",
+      "options": [
+        {
+          "ar": "قَالُوٓا۟"
+        },
+        {
+          "ar": "ءَامَنُوا۟"
+        },
+        {
+          "ar": "بَعْضٍ"
+        },
+        {
+          "ar": "رَبِّكُمْ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Begynder du ved ءَامَنَّا, skilles ordene fra dem, der sagde dem.",
+      "step": 4,
+      "source": "lesson:genoptag"
+    },
+    {
+      "id": "ch03-q039",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven stopper her og siger binaaʔ med en stum hamzah til sidst. Hvad mangler?",
+        "ar": "بِنَآءً"
+      },
+      "options": [
+        {
+          "en": "Den lange aa efter hamzah"
+        },
+        {
+          "en": "En h-lyd efter hamzah"
+        },
+        {
+          "en": "n-lyden fra tanween"
+        },
+        {
+          "en": "Et kort ophold uden vejrtrækning før ordet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween fatḥah bliver til aa, også uden skrevet alif. h hører til taaʔ marbuuṭah.",
+      "source": "lesson:stoplyden",
+      "quran": "2:22"
+    },
+    {
+      "id": "ch03-q040",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du er nødt til at afbryde en lang sætning og forstår ikke arabisk. Hvilken plan er sikker?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Gør ordet færdigt, træk vejret, gentag 2-3 ord"
+        },
+        {
+          "en": "Gør ordet færdigt, træk vejret, fortsæt med det næste"
+        },
+        {
+          "en": "Stop midt i ordet og begynd det forfra"
+        },
+        {
+          "en": "Slut læsningen ved det ord"
+        }
+      ],
+      "correct": 0,
+      "explanation": "At fortsætte med næste ord er stop og fortsæt, kun for den, der følger meningen.",
+      "source": "lesson:genoptag"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch03-s001",
+      "rules": [
+        "start",
+        "la-no-end"
+      ],
+      "quran": "2:220",
+      "ar": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۗ وَيَسْـَٔلُونَكَ عَنِ ٱلْيَتَٰمَىٰ ۖ قُلْ إِصْلَاحٌ لَّهُمْ خَيْرٌ ۖ وَإِن تُخَالِطُوهُمْ فَإِخْوَٰنُكُمْ ۚ وَٱللَّهُ يَعْلَمُ ٱلْمُفْسِدَ مِنَ ٱلْمُصْلِحِ ۚ وَلَوْ شَآءَ ٱللَّهُ لَأَعْنَتَكُمْ ۚ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ",
+      "word": "فِى",
+      "prompt": "Verset før dette (2:219) slutter med لا. Må du BEGYNDE din læsning ved det markerede ord?",
+      "options": [
+        {
+          "en": "Nej, meningen fortsætter fra verset før"
+        },
+        {
+          "en": "Ja, hver begyndelse af et vers er et godt sted"
+        },
+        {
+          "en": "Nej, ordet ender på kasrah"
+        },
+        {
+          "en": "Ja, لا forbyder kun at slutte dér, ikke at begynde efter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Begynd aldrig efter et vers, der slutter med لا: vers 220 er midt i sætningen.",
+      "source": "lesson:hvor-du-begynder",
+      "step": 3
+    },
+    {
+      "id": "ch03-s002",
+      "rules": [
+        "start"
+      ],
+      "quran": "14:2",
+      "ar": "ٱللَّهِ ٱلَّذِى لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَوَيْلٌ لِّلْكَٰفِرِينَ مِنْ عَذَابٍ شَدِيدٍ",
+      "word": "ٱللَّهِ",
+      "prompt": "Det markerede ord begynder vers 2. Er det et godt sted at BEGYNDE din læsning?",
+      "options": [
+        {
+          "en": "Nej, ordet ender på kasrah og hænger sammen med vers 1"
+        },
+        {
+          "en": "Ja, hver begyndelse af et vers er et godt sted"
+        },
+        {
+          "en": "Nej, verset før slutter med لا"
+        },
+        {
+          "en": "Ja, man kan altid begynde med Allahs navn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En sætning kan ikke begynde med dette ord; ٱللَّهِ hører grammatisk til vers 1.",
+      "source": "lesson:hvor-du-begynder",
+      "step": 3
+    },
+    {
+      "id": "ch03-s003",
+      "rules": [
+        "stop-and-continue"
+      ],
+      "quran": "2:6",
+      "ar": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+      "word": "ءَأَنذَرْتَهُمْ",
+      "prompt": "Du stoppede ved ordet før det markerede (intet tegn der) og læser videre fra det markerede uden at gentage. Er det godt?",
+      "options": [
+        {
+          "en": "Nej, en forkert begyndelse: hele verset er én sætning"
+        },
+        {
+          "en": "Ja, sætningen før er færdig, så man kan bare læse videre"
+        },
+        {
+          "en": "Ja, man må læse videre efter hvert ord i verset"
+        },
+        {
+          "en": "Nej, ordet har en kasrah til sidst"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det er i orden at stoppe her, men begynd ikke her igen.",
+      "source": "lesson:genoptag",
+      "step": 3
+    },
+    {
+      "id": "ch03-s004",
+      "rules": [
+        "stop-and-repeat"
+      ],
+      "quran": "3:181",
+      "ar": "لَّقَدْ سَمِعَ ٱللَّهُ قَوْلَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ فَقِيرٌ وَنَحْنُ أَغْنِيَآءُ ۘ سَنَكْتُبُ مَا قَالُوا۟ وَقَتْلَهُمُ ٱلْأَنۢبِيَآءَ بِغَيْرِ حَقٍّ وَنَقُولُ ذُوقُوا۟ عَذَابَ ٱلْحَرِيقِ",
+      "word": "إِنَّ",
+      "prompt": "Du stoppede ved فَقِيرٌ og vil gentage nogle ord. Er det markerede ord et godt sted at begynde igen?",
+      "options": [
+        {
+          "en": "Nej, citatet skilles fra: begynd ved qaaluu"
+        },
+        {
+          "en": "Ja, det gentager 2-3 ord, som stop og gentag kræver"
+        },
+        {
+          "en": "Ja, det begynder en færdig sætning"
+        },
+        {
+          "en": "Nej, ordet ender på kasrah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ordene efter قَالُوٓا۟ er et citat; begynder du ved إِنَّ, lyder \"Allah er fattig\" som Allahs egne ord.",
+      "source": "lesson:genoptag",
+      "step": 3
+    },
+    {
+      "id": "ch03-s005",
+      "rules": [
+        "discontinue",
+        "la-no-end"
+      ],
+      "quran": "107:4",
+      "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+      "word": "لِّلْمُصَلِّينَ",
+      "prompt": "Verset slutter med لا. Må du SLUTTE din læsning ved det markerede ord?",
+      "options": [
+        {
+          "en": "Nej, du må holde pause og læse videre, men aldrig slutte her"
+        },
+        {
+          "en": "Ja, hvert versslut er et godt sted at slutte"
+        },
+        {
+          "en": "Nej, du må ikke engang holde pause her"
+        },
+        {
+          "en": "Ja, men kun uden for bønnen"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Slut aldrig ved لا: du ville ende på en trussel mod dem, der beder. Pause og videre er i orden.",
+      "source": "lesson:at-slutte",
+      "step": 3
+    },
+    {
+      "id": "ch03-s006",
+      "rules": [
+        "stop-sukun"
+      ],
+      "quran": "29:18",
+      "ar": "وَإِن تُكَذِّبُوا۟ فَقَدْ كَذَّبَ أُمَمٌ مِّن قَبْلِكُمْ ۖ وَمَا عَلَى ٱلرَّسُولِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
+      "word": "ٱلرَّسُولِ",
+      "prompt": "Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "ar-rasuul"
+        },
+        {
+          "en": "ar-rasuuli"
+        },
+        {
+          "en": "ar-rasuulii"
+        },
+        {
+          "en": "ar-rasuulaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved stop bliver kasrah til en midlertidig sukuun: ٱلرَّسُولْ.",
+      "source": "lesson:stoplyden",
+      "step": 3
+    },
+    {
+      "id": "ch03-s007",
+      "rules": [
+        "stop-sukun"
+      ],
+      "quran": "2:25",
+      "ar": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أَنَّ لَهُمْ جَنَّٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ",
+      "word": "جَنَّٰتٍ",
+      "prompt": "Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "jannaat"
+        },
+        {
+          "en": "jannaatin"
+        },
+        {
+          "en": "jannaataa"
+        },
+        {
+          "en": "jannaah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween kasrah falder væk, og taaʔ får sukuun (ikke ـة og ikke tanween fatḥah).",
+      "source": "lesson:stoplyden",
+      "step": 3
+    },
+    {
+      "id": "ch03-s008",
+      "rules": [
+        "stop-sukun"
+      ],
+      "quran": "2:15",
+      "ar": "ٱللَّهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ يَعْمَهُونَ",
+      "word": "يَسْتَهْزِئُ",
+      "prompt": "Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "yastahziʔ"
+        },
+        {
+          "en": "yastahziʔu"
+        },
+        {
+          "en": "yastahziʔuu"
+        },
+        {
+          "en": "yastahziʔaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved stop bliver ḍammah til sukuun: يَسْتَهْزِئْ.",
+      "source": "lesson:stoplyden",
+      "step": 3
+    },
+    {
+      "id": "ch03-s009",
+      "rules": [
+        "stop-sukun"
+      ],
+      "quran": "2:29",
+      "ar": "هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبْعَ سَمَٰوَٰتٍ ۚ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+      "word": "عَلِيمٌ",
+      "prompt": "Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "ʿaliim"
+        },
+        {
+          "en": "ʿaliimun"
+        },
+        {
+          "en": "ʿaliimu"
+        },
+        {
+          "en": "ʿaliimaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween ḍammah falder væk, og meem får sukuun: عَلِيمْ.",
+      "source": "lesson:stoplyden",
+      "step": 3
+    },
+    {
+      "id": "ch03-s010",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "quran": "40:64",
+      "ar": "ٱللَّهُ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ قَرَارًا وَٱلسَّمَآءَ بِنَآءً وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَٰتِ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ ۖ فَتَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
+      "word": "قَرَارًا",
+      "prompt": "Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "qaraaraa"
+        },
+        {
+          "en": "qaraar"
+        },
+        {
+          "en": "qaraaran"
+        },
+        {
+          "en": "qaraarah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween fatḥah ved stop giver en lang aa (alif), aldrig bare sukuun.",
+      "source": "lesson:stoplyden",
+      "step": 3
+    },
+    {
+      "id": "ch03-s011",
+      "rules": [
+        "stop-sukun"
+      ],
+      "quran": "46:12",
+      "ar": "وَمِن قَبْلِهِۦ كِتَٰبُ مُوسَىٰٓ إِمَامًا وَرَحْمَةً ۚ وَهَٰذَا كِتَٰبٌ مُّصَدِّقٌ لِّسَانًا عَرَبِيًّا لِّيُنذِرَ ٱلَّذِينَ ظَلَمُوا۟ وَبُشْرَىٰ لِلْمُحْسِنِينَ",
+      "word": "قَبْلِهِۦ",
+      "prompt": "Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "qablih"
+        },
+        {
+          "en": "qablihii"
+        },
+        {
+          "en": "qablihi"
+        },
+        {
+          "en": "qablah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved stop bliver kasrah til sukuun: قَبْلِهْ. Læser du videre, siges den normalt.",
+      "source": "lesson:stoplyden",
+      "step": 3
+    },
+    {
+      "id": "ch03-s019",
+      "rules": [
+        "stop-sukun"
+      ],
+      "quran": "112:1",
+      "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "word": "أَحَدٌ",
+      "prompt": "Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "ʔaḥad"
+        },
+        {
+          "en": "ʔaḥadun"
+        },
+        {
+          "en": "ʔaḥadaa"
+        },
+        {
+          "en": "ʔaḥaduu"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween ḍammah falder væk ved stop, og daal får sukuun.",
+      "source": "lesson:stoplyden",
+      "step": 3
+    },
+    {
+      "id": "ch03-s020",
+      "rules": [
+        "stop-sukun"
+      ],
+      "quran": "1:5",
+      "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "word": "نَسْتَعِينُ",
+      "prompt": "Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "nastaʿiin"
+        },
+        {
+          "en": "nastaʿiinu"
+        },
+        {
+          "en": "nastaʿiinaa"
+        },
+        {
+          "en": "nastaʿii"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ḍammah falder væk ved stop; nuun bliver stående.",
+      "source": "lesson:stoplyden",
+      "step": 3
+    },
+    {
+      "id": "ch03-s021",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "quran": "101:1",
+      "ar": "ٱلْقَارِعَةُ",
+      "word": "ٱلْقَارِعَةُ",
+      "prompt": "Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "al-qaariʿah"
+        },
+        {
+          "en": "al-qaariʿatu"
+        },
+        {
+          "en": "al-qaariʿat"
+        },
+        {
+          "en": "al-qaariʿaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ة udtales h ved stop.",
+      "source": "lesson:stoplyden",
+      "step": 3
+    },
+    {
+      "id": "ch03-s022",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "quran": "78:6",
+      "ar": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ مِهَٰدًا",
+      "word": "مِهَٰدًا",
+      "prompt": "Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "mihaadaa"
+        },
+        {
+          "en": "mihaad"
+        },
+        {
+          "en": "mihaadan"
+        },
+        {
+          "en": "mihaadah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween fatḥah bliver til en lang aa ved stop.",
+      "source": "lesson:stoplyden",
+      "step": 3
+    },
+    {
+      "id": "ch03-s012",
+      "rules": [
+        "start"
+      ],
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "غَيْرِ",
+      "prompt": "Mange holder pause ved ordet før det markerede og læser videre fra det markerede. Er det godt?",
+      "options": [
+        {
+          "en": "Ikke den bedste vane: ordet ender på kasrah, så en sætning bør ikke begynde med det"
+        },
+        {
+          "en": "Ja, et rigtigt stop og fortsæt"
+        },
+        {
+          "en": "Ja, der står et stoptegn før det"
+        },
+        {
+          "en": "Nej, ordet før slutter med لا"
+        }
+      ],
+      "correct": 0,
+      "explanation": "غَيْرِ ender på kasrah. Læs hellere verset i ét træk.",
+      "source": "lesson:genoptag",
+      "step": 4
+    },
+    {
+      "id": "ch03-s013",
+      "rules": [
+        "resume"
+      ],
+      "quran": "107:5",
+      "ar": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+      "word": "ٱلَّذِينَ",
+      "prompt": "Du holdt pause ved slutningen af vers 4, som slutter med لا. Må du GENOPTAGE ved det markerede ord?",
+      "options": [
+        {
+          "en": "Ja, næste vers går altid, også efter لا"
+        },
+        {
+          "en": "Nej, begynd aldrig efter et vers med لا"
+        },
+        {
+          "en": "Nej, du må først gentage 2-3 ord"
+        },
+        {
+          "en": "Ja, men kun når du beder"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Man undgår at BEGYNDE efter لا, men efter en pause går næste vers altid.",
+      "source": "lesson:genoptag",
+      "step": 4
+    },
+    {
+      "id": "ch03-s014",
+      "rules": [
+        "stop-and-continue"
+      ],
+      "quran": "3:120",
+      "ar": "إِن تَمْسَسْكُمْ حَسَنَةٌ تَسُؤْهُمْ وَإِن تُصِبْكُمْ سَيِّئَةٌ يَفْرَحُوا۟ بِهَا ۖ وَإِن تَصْبِرُوا۟ وَتَتَّقُوا۟ لَا يَضُرُّكُمْ كَيْدُهُمْ شَيْـًٔا ۗ إِنَّ ٱللَّهَ بِمَا يَعْمَلُونَ مُحِيطٌ",
+      "word": "وَإِن",
+      "prompt": "Du forstår arabisk og stopper ved ordet før det markerede (intet tegn). Kan du læse videre uden at gentage?",
+      "options": [
+        {
+          "en": "Ja, stop og fortsæt: den første sætning er færdig"
+        },
+        {
+          "en": "Nej, uden tegn skal man altid gentage 2-3 ord"
+        },
+        {
+          "en": "Nej, en forkert begyndelse: den deler en sætning"
+        },
+        {
+          "en": "Nej, man må kun genoptage ved begyndelsen af et vers"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stop efter تَسُؤْهُمْ og læs videre fra وَإِن; ingen sætning deles.",
+      "source": "lesson:genoptag",
+      "step": 4
+    },
+    {
+      "id": "ch03-s015",
+      "rules": [
+        "stop-sukun"
+      ],
+      "quran": "29:18",
+      "ar": "وَإِن تُكَذِّبُوا۟ فَقَدْ كَذَّبَ أُمَمٌ مِّن قَبْلِكُمْ ۖ وَمَا عَلَى ٱلرَّسُولِ إِلَّا ٱلْبَلَٰغُ ٱلْمُبِينُ",
+      "word": "ٱلرَّسُولِ",
+      "prompt": "Du læser videre forbi det markerede ord og stopper først ved versets slutning. Hvordan udtales ordet?",
+      "options": [
+        {
+          "en": "ar-rasuuli"
+        },
+        {
+          "en": "ar-rasuul"
+        },
+        {
+          "en": "ar-rasuulii"
+        },
+        {
+          "en": "ar-rasuulaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kun det ord, du stopper ved, mister endelsesvokalen; ٱلرَّسُولِ beholder sin kasrah (ٱلْمُبِينُ bliver til ٱلْمُبِينْ).",
+      "source": "lesson:stoplyden",
+      "step": 4
+    },
+    {
+      "id": "ch03-s016",
+      "rules": [
+        "stop-sukun"
+      ],
+      "quran": "26:136",
+      "ar": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ",
+      "word": "سَوَآءٌ",
+      "prompt": "Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "sawaaʔ"
+        },
+        {
+          "en": "sawaaʔaa"
+        },
+        {
+          "en": "sawaaʔun"
+        },
+        {
+          "en": "sawaah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween ḍammah, ikke fatḥah: ingen alif; hamzah får sukuun.",
+      "source": "lesson:stoplyden",
+      "step": 4
+    },
+    {
+      "id": "ch03-s017",
+      "rules": [
+        "stop-tanwin-fath"
+      ],
+      "quran": "40:64",
+      "ar": "ٱللَّهُ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ قَرَارًا وَٱلسَّمَآءَ بِنَآءً وَصَوَّرَكُمْ فَأَحْسَنَ صُوَرَكُمْ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَٰتِ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ ۖ فَتَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
+      "word": "بِنَآءً",
+      "prompt": "Der står ingen alif til sidst. Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "binaaʔaa"
+        },
+        {
+          "en": "binaaʔ"
+        },
+        {
+          "en": "binaaʔan"
+        },
+        {
+          "en": "binaah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween fatḥah på hamzah giver en lang aa ved stop, selv uden skrevet alif.",
+      "source": "lesson:stoplyden",
+      "step": 4
+    },
+    {
+      "id": "ch03-s018",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "quran": "46:12",
+      "ar": "وَمِن قَبْلِهِۦ كِتَٰبُ مُوسَىٰٓ إِمَامًا وَرَحْمَةً ۚ وَهَٰذَا كِتَٰبٌ مُّصَدِّقٌ لِّسَانًا عَرَبِيًّا لِّيُنذِرَ ٱلَّذِينَ ظَلَمُوا۟ وَبُشْرَىٰ لِلْمُحْسِنِينَ",
+      "word": "وَرَحْمَةً ۚ",
+      "prompt": "Hvordan udtales det markerede ord, hvis du stopper på det?",
+      "options": [
+        {
+          "en": "wa raḥmah"
+        },
+        {
+          "en": "wa raḥmataa"
+        },
+        {
+          "en": "wa raḥmat"
+        },
+        {
+          "en": "wa raḥmatan"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ـة udtales som ـه (h) ved stop, også med tanween fatḥah: ingen alif.",
+      "source": "lesson:stoplyden",
+      "step": 4
+    }
+  ]
+}

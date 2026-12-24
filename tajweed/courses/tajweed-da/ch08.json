@@ -1,0 +1,4384 @@
+{
+  "chapter": 8,
+  "title": "Nuun saakinah og tanween",
+  "rewritten": [],
+  "dropped": [],
+  "added": [],
+  "lesson": {
+    "intro": "Lyden n er med i næsten hvert eneste vers. I dette kapitel lærer du, hvordan den udtales, alt efter hvilket bogstav der kommer efter. Der er fire måder. Til sidst læser du hele vers, hvor du selv finder dem.",
+    "sections": [
+      {
+        "id": "nuun-og-tanween",
+        "heading": "Nuun uden vokal og tanween",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Et **nuun** (ن) lyder som et dansk n: tungespidsen rører den lille kant lige bag de øverste fortænder, og luften går ud gennem næsen."
+          },
+          {
+            "type": "text",
+            "text": "Et bogstav uden vokal kaldes **saakin** (stille), og tegnet for ingen vokal er **sukuun** (ْ). Et **nuun saakinah** er altså et n uden vokal efter, som i ordet \"fra\": مِنْ (min). Det samme gælder **tanween**, det fordoblede vokaltegn sidst i et ord. Tanween giver lyden -an, -un eller -in. Man hører et n, selv om der ikke står noget nuun."
+          },
+          {
+            "type": "text",
+            "text": "N-lyden kan derfor se ud på tre måder:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "NUUN MED SUKUUN",
+                "ar": "وَمِنْ",
+                "quran": "9:101",
+                "translit": "wa min",
+                "caption": "et lille tegn for \"ingen vokal\" på nuun"
+              },
+              {
+                "title": "NUUN UDEN TEGN",
+                "ar": "مَن",
+                "quran": "4:123",
+                "translit": "man",
+                "caption": "nuun har slet intet tegn"
+              },
+              {
+                "title": "TANWEEN",
+                "ar": "خَلْقٍ",
+                "quran": "21:104",
+                "translit": "khalqin",
+                "caption": "n-lyden gemmer sig i det dobbelte tegn"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et nuun med vokal, fx نَ, er ikke saakin. For det gælder ingen af reglerne her."
+          },
+          {
+            "type": "text",
+            "text": "Der er fire regler. **Bogstavet efter** n-lyden afgør, hvilken du skal bruge. Står det i det næste ord, gælder reglen kun, når du **læser videre**."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Regel",
+              "Bogstavet efter",
+              "Kort sagt"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "iẓhaar",
+                "ء ه ع ح غ خ",
+                "et klart n"
+              ],
+              [
+                "idghaam",
+                "ي ر م ل و ن",
+                "n smelter ind i næste bogstav"
+              ],
+              [
+                "iqlaab",
+                "ب",
+                "n bliver til m"
+              ],
+              [
+                "ikhfaaʔ",
+                "de 15 andre",
+                "n skjules, lyden i næsen bliver"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ghunnah",
+        "heading": "Ghunnah: lyden gennem næsen",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Ghunnah** (غُنَّة) er en nynnende lyd, hvor luften går ud gennem næsen. Nuun og meem har altid lidt af den. Når man i tajweed siger ghunnah, mener man den **forlængede** lyd på **to slag**. Et slag er en tælling: cirka den tid, det tager at bøje en finger."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Mærk den",
+                "text": "Sig \"mmm\" og \"nnn\" med en finger let på næsen. Den sitrer."
+              },
+              {
+                "title": "Hold for næsen",
+                "text": "Nyn og klem så næsen sammen. Lyden stopper, fordi den kom ud gennem næsen."
+              },
+              {
+                "title": "Tæl",
+                "text": "Hold lyden, mens du bøjer to fingre efter hinanden. Det er to slag."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et **nuun med shaddah** (نّ) er to n'er: et stille og et med vokal. Her holder du altid ghunnah i to slag, også hvis du stopper på ordet. Reglen hedder idghaam med ghunnah. Et meem med shaddah lyder ligesådan (kapitel 9)."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VI TROEDE",
+                "ar": "ءَامَنَّا",
+                "quran": "2:8",
+                "translit": "ʔaamannaa",
+                "caption": "hold n i to slag, før du siger aa"
+              },
+              {
+                "title": "SANDELIG",
+                "ar": "إِنَّ",
+                "quran": "2:20",
+                "translit": "ʔinna",
+                "caption": "et lille, meget almindeligt ord: hold n i to slag"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "izhaar",
+        "heading": "Iẓhaar: et klart n",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Iẓhaar** (إِظْهَار) betyder at gøre tydelig. Du siger et helt almindeligt, klart n uden at holde det og går straks videre til næste bogstav. Det sker før de seks **halsbogstaver**. De laves nede i halsen, mens n laves helt fremme med tungespidsen. Afstanden er for stor til, at de to kan flyde sammen, så du siger dem hver for sig."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Hvor i halsen",
+              "Bogstaver"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "dybest nede",
+                "ء (fx på alif: أ) og ه"
+              ],
+              [
+                "midt i halsen",
+                "ع og ح"
+              ],
+              [
+                "øverst, tæt på munden",
+                "غ og خ"
+              ]
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FØR HAMZAH",
+                "ar": "وَمِنْ أَهْلِ",
+                "quran": "9:101",
+                "translit": "wa min ʔahli",
+                "caption": "klart n, derefter hakket i halsen"
+              },
+              {
+                "title": "FØR GHAIN",
+                "ar": "مِّنْ غِلٍّ",
+                "quran": "7:43",
+                "translit": "min ghillin",
+                "caption": "i to ord: n, så غ"
+              },
+              {
+                "title": "TANWEEN FØR KHAAʔ",
+                "ar": "مُّؤْمِنٌ خَيْرٌ",
+                "quran": "2:221",
+                "translit": "muʔminun khayrun",
+                "caption": "n-lyden i -un siges klart"
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Se bogstavet",
+                "text": "Står der et halsbogstav efter n-lyden?"
+              },
+              {
+                "title": "Sig et kort n",
+                "text": "Tungespidsen op bag fortænderne. Hold ikke lyden."
+              },
+              {
+                "title": "Gå direkte videre",
+                "text": "Ingen pause og intet hop mellem n og halsbogstavet."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "I teksten står der et **sukuun** på nuun (نْ). Det gælder både inde i et ord og mellem to ord."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At holde n, så det bliver til ghunnah, især før غ og خ: slip tungen straks. Eller at lade n hoppe og få en lille vokal, så أَنْعَمْتَ bliver til \"ʔanaʿamta\": hold n helt stille."
+          }
+        ]
+      },
+      {
+        "id": "idghaam",
+        "heading": "Idghaam: n smelter sammen med næste bogstav",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Idghaam** (إِدْغَام) betyder sammensmeltning. N forsvinder ind i bogstavet efter, som du så holder på, som om det havde en shaddah. Det sker før seks bogstaver: ي ر م ل و ن. Husk dem med ordet **يَرْمَلُونَ** (yarmaluun). Nuun slutter det ene ord, bogstavet begynder det næste, og du læser videre."
+          },
+          {
+            "type": "text",
+            "text": "**Med ghunnah** før ي ن م و (husk ordet **يَنْمُو**, yanmuu). Lav ikke noget n. Gå direkte fra vokalen til næste bogstav, og hold det i to slag med lyd i næsen. Ved م lukker du læberne, ved و runder du dem, ved ي (en j-lyd) løfter du midten af tungen, og ved ن sætter du tungespidsen bag fortænderne."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "FØR YAAʔ",
+                "ar": "مَن يَعْمَلْ",
+                "quran": "4:123",
+                "translit": "may yaʿmal",
+                "caption": "sig \"may\", ikke \"man\""
+              },
+              {
+                "title": "FØR NUUN",
+                "ar": "خَلْقٍ نُّعِيدُهُۥ",
+                "quran": "21:104",
+                "translit": "khalqin nuʿiiduhuu",
+                "caption": "et langt n over to ord"
+              },
+              {
+                "title": "FØR MEEM",
+                "ar": "مِّن مَّغْرَمٍ مُّثْقَلُونَ",
+                "quran": "68:46",
+                "translit": "mim maghramim muthqaluun",
+                "caption": "idghaam to gange i samme vers"
+              },
+              {
+                "title": "FØR WAAW",
+                "ar": "شَىْءٍ وَكِيلٌ",
+                "quran": "39:62",
+                "translit": "shayʔiw wakiil",
+                "caption": "runde læber og lyd i næsen"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Uden ghunnah** før ل og ر. Her forsvinder n helt, uden nogen lyd i næsen. Sig straks et dobbelt l eller r."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FØR RAAʔ",
+                "ar": "مِن رَّبِّكَ",
+                "quran": "22:54",
+                "translit": "mir rabbika",
+                "caption": "ikke \"min rabbika\""
+              },
+              {
+                "title": "FØR LAAM",
+                "ar": "مِن لَّدُنكَ",
+                "quran": "3:38",
+                "translit": "mil ladunka",
+                "caption": "ikke \"min ladunka\""
+              },
+              {
+                "title": "TANWEEN FØR RAAʔ",
+                "ar": "غَفُورٌ رَّحِيمٌ",
+                "quran": "2:173",
+                "translit": "ghafuurur raḥiim",
+                "caption": "-un bliver til -ur"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "I teksten har nuun intet tegn. Før ن م ل ر har bogstavet efter en shaddah; før ي og و har det ikke."
+          },
+          {
+            "type": "text",
+            "text": "**Fire ord beholder et klart n.** Her står ي eller و lige efter nuun **inde i samme ord**: ٱلدُّنْيَا, صِنْوَانٌ, قِنْوَانٌ og بُنْيَٰنٌ. Ingen idghaam: sig n tydeligt. Nuun har sukuun."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "DUNYAA",
+                "ar": "ٱلدُّنْيَا",
+                "quran": "2:85",
+                "translit": "ad-dunyaa",
+                "caption": "denne verden"
+              },
+              {
+                "title": "ṢINWAAN",
+                "ar": "صِنْوَانٌ",
+                "quran": "13:4",
+                "translit": "ṣinwaanun",
+                "caption": "palmer fra samme rod"
+              },
+              {
+                "title": "QINWAAN",
+                "ar": "قِنْوَانٌ",
+                "quran": "6:99",
+                "translit": "qinwaanun",
+                "caption": "klaser af dadler"
+              },
+              {
+                "title": "BUNYAAN",
+                "ar": "بُنْيَٰنٌ",
+                "quran": "61:4",
+                "translit": "bunyaan",
+                "caption": "en bygning"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Der er få andre steder, hvor man ikke smelter sammen. يسٓ i 36:1 er to bogstavnavne, yaa og siin, og siin ender på n. Læser du videre til næste vers, siges n tydeligt i den almindelige læsemåde. Den hedder Ḥafṣ, og de fleste koranudgaver følger den. Det samme gælder نٓ i 68:1. Og i 75:27 står tegnet ۜ i مَنْ ۜ رَاقٍ: et ganske kort ophold uden at trække vejret, så de to ord ikke smelter sammen."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At sige et klart n og så næste bogstav. At skære ghunnah af før to slag. At lægge lyd i næsen før ل eller ر. Test: klem næsen sammen på det dobbelte l eller r; lyden må ikke ændre sig."
+          }
+        ]
+      },
+      {
+        "id": "iqlaab",
+        "heading": "Iqlaab: n bliver til m",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Iqlaab** (إِقْلَاب) betyder omdannelse. Før ét eneste bogstav, ب, siger du ikke n, men **m** med ghunnah i to slag. Det gælder både inde i et ord og mellem to ord."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Se ب",
+                "text": "Kommer der et ب efter n-lyden?"
+              },
+              {
+                "title": "Luk læberne blidt",
+                "text": "Intet n: tungespidsen bliver nede. Læberne mødes uden at presse."
+              },
+              {
+                "title": "Nyn to slag",
+                "text": "Lyden går ud gennem næsen, mens læberne er lukkede."
+              },
+              {
+                "title": "Åbn til ب",
+                "text": "Åbn læberne i et tydeligt b."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "TO ORD",
+                "ar": "مِنۢ بَعْدِ",
+                "quran": "10:3",
+                "translit": "mim baʿdi",
+                "caption": "min bliver til \"mim\""
+              },
+              {
+                "title": "INDE I ORDET",
+                "ar": "أَنۢبِئْهُم",
+                "quran": "2:33",
+                "translit": "ʔambiʔhum",
+                "caption": "n før b i samme ord"
+              },
+              {
+                "title": "TANWEEN",
+                "ar": "رَءُوفٌۢ بِٱلْعِبَادِ",
+                "quran": "2:207",
+                "translit": "raʔuufum bil-ʿibaad",
+                "caption": "-un bliver til -um"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "I teksten står der en **lille meem** ved n-lyden: ved nuun eller ved tanween-tegnet (under ordet ved kasrah). Stoptegnet ۘ ser næsten ud som en lille meem, men det betyder, at du skal stoppe dér, ellers ændres betydningen (kapitel 2)."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At lade et mellemrum mellem læberne. At presse dem hårdt sammen. At sige et n, før læberne lukker. At åbne til b, før de to slag er gået."
+          }
+        ]
+      },
+      {
+        "id": "ikhfaa",
+        "heading": "Ikhfaaʔ: et skjult n",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Ikhfaaʔ** (إِخْفَاء) betyder at skjule. Det gælder de 15 bogstaver, der er tilbage: ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك."
+          },
+          {
+            "type": "text",
+            "text": "Et almindeligt n består af to ting: tungespidsen op bag fortænderne og lyden gennem næsen. Ved ikhfaaʔ **skjuler du det første** og **beholder det andet**: tungespidsen holdes væk fra n-stedet, og du laver ghunnah i to slag. Mens du nynner, stiller du munden til næste bogstavs **makhraj**, det sted, hvor det dannes. Bagefter siger du bogstavet én gang, uden shaddah."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Se bogstavet efter",
+                "text": "Hvor i munden dannes det?"
+              },
+              {
+                "title": "Stil munden klar",
+                "text": "Tungespidsen væk fra n-stedet. Lad et lille mellemrum mellem læberne."
+              },
+              {
+                "title": "Nyn to slag",
+                "text": "Start straks efter vokalen. Stræk ikke vokalen."
+              },
+              {
+                "title": "Sig bogstavet",
+                "text": "Én gang, klart og uden shaddah."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FØR TAAʔ",
+                "ar": "مَن تَابَ",
+                "quran": "25:70",
+                "translit": "man taaba",
+                "caption": "nyn, mens tungen gør sig klar til t"
+              },
+              {
+                "title": "FØR QAAF",
+                "ar": "مِن قَبْلِهِم",
+                "quran": "2:118",
+                "translit": "min qablihim",
+                "caption": "bagtungen gør sig klar til q"
+              },
+              {
+                "title": "TANWEEN FØR ṢAAD",
+                "ar": "نَفَقَةً صَغِيرَةً",
+                "quran": "9:121",
+                "translit": "nafaqatan ṣaghiiratan",
+                "caption": "tung ghunnah"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Let eller tung?** Ghunnah tager farve efter bogstavet, der følger. Før de tunge bogstaver ص ض ط ظ ق, hvor bagtungen løftes, så lyden bliver fyldig, er ghunnah **tung**. Før de andre er den **let**."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LET",
+                "ar": "مَن سَبَقَ",
+                "quran": "11:40",
+                "translit": "man sabaqa",
+                "caption": "før س: tynd og lys lyd"
+              },
+              {
+                "title": "TUNG",
+                "ar": "مِن صَلْصَٰلٍ",
+                "quran": "15:26",
+                "translit": "min ṣalṣaalin",
+                "caption": "før ص: fyldig og mørk lyd"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Før ك og ق** dannes næste bogstav bagest i munden. Lad bagtungen røre ganen dér, uden mellemrum, mens du nynner. Derfor kommer lyden tættere på iẓhaar end ellers, men der er stadig ghunnah."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "FØR KAAF",
+                "ar": "مِنكُمْ",
+                "quran": "2:65",
+                "translit": "minkum",
+                "caption": "bagtungen ligger mod den bløde gane, tungespidsen er fri"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "I teksten har nuun intet tegn, og bogstavet efter har ingen shaddah."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "Tungespidsen bliver oppe (så hører man et klart n med en lang nynnen). Læberne lukkes (så lyder det som iqlaab). Vokalen strækkes, så كُنتُمْ bliver til \"kuuntum\". Man skynder sig, når der kommer flere efter hinanden."
+          }
+        ]
+      },
+      {
+        "id": "saadan-afgoer-du",
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find n-lyden",
+                "text": "Nuun med sukuun, nuun uden tegn, tanween eller nuun med shaddah."
+              },
+              {
+                "title": "Særtilfælde først",
+                "text": "نّ: ghunnah i to slag. Et af de fire ord: klart n."
+              },
+              {
+                "title": "Se bogstavet efter",
+                "text": "Halsbogstav: iẓhaar. ي ر م ل و ن: idghaam. ب: iqlaab. Alt andet: ikhfaaʔ."
+              },
+              {
+                "title": "Udfør",
+                "text": "Ghunnah i to slag, undtagen ved iẓhaar og ved idghaam uden ghunnah."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Teksten hjælper dig. Kig efter disse tegn:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Du ser",
+              "Det betyder"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "sukuun på nuun: نْ eller نۡ",
+                "iẓhaar"
+              ],
+              [
+                "nuun uden tegn",
+                "ikke iẓhaar: se bogstavet efter"
+              ],
+              [
+                "en lille meem ved n-lyden",
+                "iqlaab"
+              ],
+              [
+                "shaddah på bogstavet efter",
+                "idghaam"
+              ],
+              [
+                "tanween lige over hinanden: بً بٌ بٍ",
+                "iẓhaar"
+              ],
+              [
+                "forskudt tanween: بࣰ بࣱ بࣲ",
+                "ikke iẓhaar"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "De to sidste rækker gælder trykte arabiske koranudgaver. Appens tekst viser ikke forskellen. Et meem uden vokal med sukuun (مْ) læses også tydeligt; det hører til meem-reglerne i kapitel 9 og hedder iẓhaar shafawii, \"læbe-iẓhaar\"."
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt. Find først alle n-lydene, og afgør reglen for hver. Læs så igen, og tryk på Lyt for at sammenligne. Facit står i tabellen under versene."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "99:7",
+                "ar": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ",
+                "quran": "99:7",
+                "caption": "Find tre steder."
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "104:4",
+                "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ",
+                "quran": "104:4",
+                "caption": "Find to steder."
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "106:4",
+                "ar": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+                "quran": "106:4",
+                "caption": "Find tre steder, hvor du læser videre inde i verset."
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "112:4",
+                "ar": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+                "quran": "112:4",
+                "caption": "Find to steder inde i verset."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "99:7",
+                "فَمَن يَعْمَلْ: idghaam med ghunnah. ذَرَّةٍ خَيْرًا: iẓhaar. خَيْرًا يَرَهُۥ: idghaam med ghunnah."
+              ],
+              [
+                "104:4",
+                "لَيُنۢبَذَنَّ: iqlaab, og bagefter nuun med shaddah: ghunnah."
+              ],
+              [
+                "106:4",
+                "مِّن جُوعٍ: ikhfaaʔ. جُوعٍ وَءَامَنَهُم: idghaam med ghunnah. مِّنْ خَوْفٍۭ: iẓhaar."
+              ],
+              [
+                "112:4",
+                "يَكُن لَّهُۥ: idghaam uden ghunnah. كُفُوًا أَحَدٌۢ: iẓhaar."
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Sidst i et vers:",
+            "text": "Sidste ord i 106:4 og 112:4 har en lille meem. Den gælder kun, hvis du læser direkte videre til et \"bismillaah\", som begynder med ب. Stopper du ved versets slutning, forsvinder n-lyden."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "N-lyden er nuun med sukuun, nuun uden tegn eller tanween. Bogstavet efter afgør reglen.",
+      "Iẓhaar før ء ه ع ح غ خ: et klart, kort n.",
+      "Idghaam før ي ر م ل و ن: med ghunnah ved ي ن م و, uden ved ل og ر.",
+      "Iqlaab før ب: m med ghunnah.",
+      "Ikhfaaʔ før de 15 andre: skjul tungespidsen, behold ghunnah.",
+      "Ghunnah varer to slag, og nuun med shaddah har altid ghunnah.",
+      "Mellem to ord gælder reglerne kun, når du læser videre.",
+      "Fire ord beholder et klart n: dunyaa, ṣinwaan, qinwaan og bunyaan."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 8",
+    "title": "Nuun på fire måder",
+    "subtitle": "Nuun saakinah og tanween: iẓhaar, idghaam, iqlaab og ikhfaaʔ",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "Se på **bogstavet efter** nuun saakinah eller tanween. Det afgør: **iẓhaar, idghaam, iqlaab** eller **ikhfaaʔ**.",
+    "coreIdeaNote": "Ghunnah er en lyd gennem næsen i **to slag**. N-lyden: نْ, ن uden tegn eller tanween.",
+    "sections": [
+      {
+        "heading": "De fire regler",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "IẒHAAR",
+                "kicker": "halsbogstav",
+                "ar": "مِّنْ غِلٍّ",
+                "quran": "7:43",
+                "translit": "min ghillin",
+                "caption": "klart n, **ingen** ghunnah"
+              },
+              {
+                "title": "IDGHAAM",
+                "kicker": "يَرْمَلُونَ",
+                "caption": "et dobbelt bogstav",
+                "rows": [
+                  {
+                    "label": "med ghunnah (يَنْمُو)",
+                    "ar": "مَن يَعْمَلْ",
+                    "quran": "4:123",
+                    "translit": "may yaʿmal"
+                  },
+                  {
+                    "label": "uden ghunnah (ل ر)",
+                    "ar": "مِن رَّبِّكَ",
+                    "quran": "22:54",
+                    "translit": "mir rabbika"
+                  }
+                ]
+              },
+              {
+                "title": "IQLAAB",
+                "kicker": "kun ب",
+                "ar": "مِنۢ بَعْدِ",
+                "quran": "10:3",
+                "translit": "mim baʿdi",
+                "caption": "n bliver til **m**, ghunnah"
+              },
+              {
+                "title": "IKHFAAʔ",
+                "kicker": "15 andre",
+                "ar": "مَن تَابَ",
+                "quran": "25:70",
+                "translit": "man taaba",
+                "caption": "skjult n, ghunnah"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Bogstaverne",
+        "blocks": [
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Regel",
+              "Bogstaver",
+              "Ghunnah"
+            ],
+            "rows": [
+              [
+                "iẓhaar",
+                "ء ه ع ح غ خ",
+                "nej"
+              ],
+              [
+                "idghaam med ghunnah",
+                "ي ن م و",
+                "ja"
+              ],
+              [
+                "idghaam uden ghunnah",
+                "ل ر",
+                "nej"
+              ],
+              [
+                "iqlaab",
+                "ب",
+                "ja"
+              ],
+              [
+                "ikhfaaʔ",
+                "ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك",
+                "ja"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find n-lyden",
+                "text": "نْ, ن uden tegn, tanween eller نّ (altid ghunnah)."
+              },
+              {
+                "title": "Se bogstavet efter",
+                "text": "Mellem to ord: kun når du læser videre."
+              },
+              {
+                "title": "Udfør",
+                "text": "Klart n, dobbelt bogstav, m eller skjult n."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Pas på",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Fire ord med klart n",
+            "text": "ٱلدُّنْيَا, صِنْوَانٌ, قِنْوَانٌ, بُنْيَٰنٌ: ي eller و i samme ord giver ikke idghaam."
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: nuun saakinah og tanween",
+    "instructions": "Find hver n-lyd i verset (nuun uden vokal, tanween, nuun med shaddah). Sæt streg under, og skriv reglen på linjen. Appen viser facit for ét sted i hvert vers; gennemgå de andre sammen.",
+    "find": [
+      {
+        "spot": "ch08-s003"
+      },
+      {
+        "spot": "ch08-s006"
+      },
+      {
+        "spot": "ch08-s007"
+      },
+      {
+        "spot": "ch08-s013"
+      },
+      {
+        "spot": "ch08-s017"
+      },
+      {
+        "spot": "ch08-s018"
+      },
+      {
+        "spot": "ch08-s019"
+      }
+    ],
+    "read": [
+      {
+        "quran": "99:7",
+        "ar": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ",
+        "look": "To steder med idghaam med ghunnah og ét med iẓhaar."
+      },
+      {
+        "quran": "104:4",
+        "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ",
+        "look": "Iqlaab: læberne mødes blidt. Derefter nuun med shaddah."
+      },
+      {
+        "quran": "106:4",
+        "ar": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+        "look": "Ikhfaaʔ, idghaam og iẓhaar i samme vers. Kan du høre forskellen?"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch08-c001",
+      "step": 1,
+      "front": {
+        "ar": "غُنَّة",
+        "en": "Hvad er **ghunnah** i tajweed?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**En lyd gennem næsen, der holdes i 2 slag** (cirka ét sekund). Den bruges i bestemte tilfælde ved nuun og meem."
+      },
+      "translit": "ghunnah",
+      "tags": [
+        "ghunnah",
+        "definition"
+      ],
+      "source": "lesson:ghunnah"
+    },
+    {
+      "id": "ch08-c002",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke to bogstaver har altid en lyd i næsen, uanset hvor de står?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nuun** ن og **meem** م. Men ghunnah i tajweed betyder den **forlængede** lyd på 2 slag."
+      },
+      "tags": [
+        "ghunnah"
+      ],
+      "source": "lesson:ghunnah"
+    },
+    {
+      "id": "ch08-c003",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke tre former har nuun saakinah i koranen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. **Nuun med sukuun** (نْ). 2. **Nuun uden noget tegn** (ن). 3. **Tanween** sidst i et ord."
+      },
+      "tags": [
+        "nun-sakinah",
+        "definition"
+      ],
+      "source": "lesson:nuun-og-tanween"
+    },
+    {
+      "id": "ch08-c004",
+      "step": 1,
+      "front": {
+        "ar": "تَنْوِين",
+        "en": "Hvorfor gælder nuun-reglerne også for tanween?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Tanween lægger **et n til** sidst i et ord. I lyden er det et nuun saakinah."
+      },
+      "translit": "tanwiin",
+      "tags": [
+        "nun-sakinah",
+        "tanwin"
+      ],
+      "source": "lesson:nuun-og-tanween"
+    },
+    {
+      "id": "ch08-c006",
+      "rules": [
+        "izhar"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "إِظْهَار",
+        "en": "Hvad betyder iẓhaar, og hvordan siges nuun?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**At gøre tydelig.** Nuun lyder, som et n plejer, i sin normale korte længde, uden ghunnah."
+      },
+      "translit": "iẓhaar",
+      "tags": [
+        "izhar",
+        "definition"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c007",
+      "rules": [
+        "izhar"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke seks bogstaver giver iẓhaar?"
+      },
+      "back": {
+        "ar": "",
+        "en": "أ ه ع ح غ خ: **halsbogstaverne**."
+      },
+      "tags": [
+        "izhar",
+        "letters"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c054",
+      "rules": [
+        "izhar"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "نْ",
+        "en": "Et nuun med sukuun på"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: sig et klart n uden ghunnah. Et nuun uden tegn (ن) er aldrig iẓhaar."
+      },
+      "tags": [
+        "symbol",
+        "izhar"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c055",
+      "rules": [
+        "izhar"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "ـً ـٌ ـٍ",
+        "en": "Tanween med de to tegn lige over hinanden"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar** af tanween: klart n, ingen ghunnah. Forskudte tegn er ikke iẓhaar. Forskellen ses kun i trykte arabiske koranudgaver."
+      },
+      "tags": [
+        "symbol",
+        "izhar",
+        "tanwin"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c014",
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "إِدْغَام",
+        "en": "Hvad betyder idghaam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sammensmeltning.** Nuun saakinah smelter ind i bogstavet efter, så de to siges som **ét dobbelt bogstav** (med shaddah)."
+      },
+      "translit": "idghaam",
+      "tags": [
+        "idgham",
+        "definition"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c015",
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke seks bogstaver giver idghaam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ي ر م ل و ن: huskeordet **يَرْمَلُونَ** (yarmaluun)."
+      },
+      "tags": [
+        "idgham",
+        "letters"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c016",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "إِدْغَامٌ بِغُنَّةٍ",
+        "en": "Idghaam **med ghunnah**: hvilke bogstaver, og hvor længe?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ي ن م و: huskeordet **يَنْمُو** (yanmuu). Nuun forsvinder, undtagen lyden i næsen, som holdes i **2 slag**."
+      },
+      "translit": "idghaamun bighunnah",
+      "tags": [
+        "idgham",
+        "ghunnah",
+        "letters"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c017",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "إِدْغَامٌ بِغَيْرِ غُنَّةٍ",
+        "en": "Idghaam **uden ghunnah**: hvilke bogstaver?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun ل og ر. Nuun smelter helt ind i لّ eller رّ, **uden** lyd i næsen."
+      },
+      "translit": "idghaamun bighayri ghunnah",
+      "tags": [
+        "idgham",
+        "letters"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c033",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "إِقْلَاب",
+        "en": "Hvad betyder iqlaab, og hvornår bruges det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Omdannelse.** Nuun saakinah før **ب** bliver til et **meem** med ghunnah (2 slag)."
+      },
+      "translit": "iqlaab",
+      "tags": [
+        "iqlab",
+        "definition"
+      ],
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-c056",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "نۢ",
+        "en": "En lille meem oven på nuun (eller under ordet ved tanween med kasrah)"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iqlaab**: lav nuun om til et rigtigt meem med ghunnah, 2 slag."
+      },
+      "tags": [
+        "symbol",
+        "iqlab"
+      ],
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-c036",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "بِعَذَابٍۭ بَـِٔيسٍۭ بِمَا",
+        "en": "Hvor står iqlaab-tegnet ved tanween med kasrah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Under** ordet, ved siden af tanween-tegnet. Her står begge tanween før ب: iqlaab."
+      },
+      "quran": "7:165",
+      "translit": "bi-ʿadhaabim baʔiisim bimaa",
+      "tags": [
+        "symbol",
+        "iqlab",
+        "symbols",
+        "example"
+      ],
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-c040",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "إِخْفَاء",
+        "en": "Hvad betyder ikhfaaʔ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**At skjule.** Nuun saakinah udtales kun delvist."
+      },
+      "translit": "ikhfaaʔ",
+      "tags": [
+        "ikhfa",
+        "definition"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c041",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke bogstaver giver ikhfaaʔ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "De **15** bogstaver ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك: alle dem, der er tilbage efter de 6 ved iẓhaar, de 6 ved idghaam og det ene ved iqlaab."
+      },
+      "tags": [
+        "ikhfa",
+        "letters"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c049",
+      "step": 1,
+      "front": {
+        "ar": "مَخْرَج",
+        "en": "Hvad er en **makhraj**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Det sted, hvor en lyd dannes.** Ved ikhfaaʔ afhænger ghunnah af, hvor bogstavet efter nuun dannes."
+      },
+      "translit": "makhraj",
+      "tags": [
+        "ikhfa",
+        "definition"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c057",
+      "rules": [
+        "iqlab"
+      ],
+      "front": {
+        "ar": "بٍۭ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lille meem nedenunder (tanween med kasrah)**: iqlaab. Sig **m** i stedet for n, når du læser videre."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "iqlab"
+      ],
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-c005",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad afgør, hvilken af de fire regler der gælder?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Bogstavet efter** nuun saakinah. Hver regel har sine egne bogstaver."
+      },
+      "tags": [
+        "nun-sakinah",
+        "method"
+      ],
+      "source": "lesson:nuun-og-tanween"
+    },
+    {
+      "id": "ch08-c008",
+      "rules": [
+        "izhar"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor kan nuun ikke smelte sammen med iẓhaar-bogstaverne?"
+      },
+      "back": {
+        "ar": "",
+        "en": "De dannes i **halsen**, nuun med **tungespidsen**. De ligger for langt fra hinanden, så nuun må siges tydeligt."
+      },
+      "tags": [
+        "izhar"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c013",
+      "rules": [
+        "izhar"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvordan ser iẓhaar ud i en arabisk koranudgave?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Nuun har **sukuun** (نْ), og de to tanween-tegn står **lige over hinanden**. Et nuun uden tegn (ن) eller **forskudte** tegn er ikke iẓhaar."
+      },
+      "tags": [
+        "izhar",
+        "symbols"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c028",
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvornår sker idghaam mellem to ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun når du **læser videre** og binder de to ord sammen. Stopper du på det første ord, er der intet at smelte sammen."
+      },
+      "tags": [
+        "idgham",
+        "caution"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c023",
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad gør du ved et **nuun med shaddah** (نّ)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Altid **idghaam med ghunnah**, 2 slag: نّ = نْ + نَ, altså nuun saakinah efterfulgt af et nuun (et يَنْمُو-bogstav)."
+      },
+      "tags": [
+        "idgham",
+        "shaddah",
+        "caution"
+      ],
+      "source": "lesson:ghunnah"
+    },
+    {
+      "id": "ch08-c034",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "ٱلْأَنۢبِيَآءَ",
+        "en": "Kan iqlaab ske inde i ét ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ja. Nuun saakinah før ب i samme ord siges som meem med ghunnah. Iqlaab sker også mellem to ord."
+      },
+      "quran": "3:112",
+      "translit": "al-ʔambiyaaʔa",
+      "tags": [
+        "iqlab",
+        "example"
+      ],
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-c039",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvordan skal læberne være til iqlaab-meem?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det er et **rigtigt meem**: læberne **rører** hinanden uden at presses hårdt. Et **mellemrum** er den almindelige fejl."
+      },
+      "tags": [
+        "iqlab",
+        "caution"
+      ],
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-c042",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Et almindeligt n er to handlinger. Hvilken skjuler ikhfaaʔ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Almindeligt n = (1) tungespidsen mod **kanten bag de øverste fortænder** + (2) lyd gennem næsen. Ikhfaaʔ **skjuler 1** og beholder ghunnah, mens munden formes til næste bogstav."
+      },
+      "tags": [
+        "ikhfa",
+        "method"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c044",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad gør læberne under ikhfaaʔ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hold et **lille mellemrum** mellem læberne under de 2 slag. Presses læberne sammen, er det ikke en rigtig ikhfaaʔ."
+      },
+      "tags": [
+        "ikhfa",
+        "caution"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c048",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Er der shaddah i ikhfaaʔ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Nuun og bogstavet efter forbliver **to bogstaver**, ikke ét dobbelt."
+      },
+      "tags": [
+        "ikhfa"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c062",
+      "rules": [
+        "izhar"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Hvor længe skal næselyden vare på nuun før et halsbogstav?",
+        "ar": "مِّنْ خَوْفٍۭ"
+      },
+      "back": {
+        "en": "Kun så længe som i et **almindeligt, kort** n. Gå derefter straks til خ.",
+        "ar": ""
+      },
+      "quran": "106:4",
+      "translit": "min khawfin",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c063",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Hvordan tester du, at din ghunnah virkelig kommer fra næsen?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Klem næsen sammen**, mens du holder lyden: så stopper lyden.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:ghunnah"
+    },
+    {
+      "id": "ch08-c064",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Før ل eller ر: hvad gør din næse?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Ingenting ekstra.** Ingen nynnen: gå direkte fra vokalen til et dobbelt ل eller ر.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c065",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Iqlaab: i hvilken rækkefølge gør du tingene?",
+        "ar": ""
+      },
+      "back": {
+        "en": "Intet n. **Lad læberne mødes blidt**, nyn i 2 slag, og åbn så til ب.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-c066",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Ikhfaaʔ: hvor er tungespidsen, mens du nynner?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Ikke på n-stedet.** Den holdes væk, mens munden formes til næste bogstav.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c009",
+      "rules": [
+        "izhar"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَمِنْ أَهْلِ",
+        "en": "Hvilken regel gælder for nuun saakinah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: nuun saakinah før hamzah (أ): klart n, ingen ghunnah."
+      },
+      "quran": "9:101",
+      "translit": "wa min ʔahli",
+      "tags": [
+        "izhar",
+        "example"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c010",
+      "rules": [
+        "izhar"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مُّؤْمِنٌ خَيْرٌ",
+        "en": "Hvilken regel gælder for tanween her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: tanween før خ: klart n, ingen ghunnah."
+      },
+      "quran": "2:221",
+      "translit": "muʔminun khayrun",
+      "tags": [
+        "izhar",
+        "tanwin",
+        "example"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c011",
+      "rules": [
+        "izhar"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "عَنْ عِبَادِهِۦ",
+        "en": "Hvilken regel gælder for nuun saakinah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: nuun saakinah før ع."
+      },
+      "quran": "9:104",
+      "translit": "ʿan ʿibaadihii",
+      "tags": [
+        "izhar",
+        "example"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c012",
+      "rules": [
+        "izhar"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مِّنْ غِلٍّ",
+        "en": "Hvilken regel gælder for nuun saakinah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: nuun saakinah før غ."
+      },
+      "quran": "7:43",
+      "translit": "min ghillin",
+      "tags": [
+        "izhar",
+        "example"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c018",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مَن يَعْمَلْ",
+        "en": "Hvordan læses dette?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam med ghunnah**: nuun smelter ind i ي: \"may-yaʿmal\", med ghunnah på yaaʔ i 2 slag."
+      },
+      "quran": "4:123",
+      "translit": "may yaʿmal",
+      "tags": [
+        "idgham",
+        "ghunnah",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c019",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَيْلٌ يَوْمَئِذٍ",
+        "en": "Hvilken regel gælder for tanween her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam med ghunnah**: tanween før ي, 2 slag."
+      },
+      "quran": "77:15",
+      "translit": "wayluy yawmaʔidhin",
+      "tags": [
+        "idgham",
+        "tanwin",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c020",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "خَلْقٍ نُّعِيدُهُۥ",
+        "en": "Hvilken regel gælder for tanween her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam med ghunnah**: tanween før ن, 2 slag."
+      },
+      "quran": "21:104",
+      "translit": "khalqin nuʿiiduhuu",
+      "tags": [
+        "idgham",
+        "tanwin",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c021",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مِّن مَّغْرَمٍ مُّثْقَلُونَ",
+        "en": "Hvilken regel gælder for nuun og tanween her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam med ghunnah** to gange: nuun før م og tanween før م, 2 slag hver."
+      },
+      "quran": "68:46",
+      "translit": "mim maghramim muthqaluun",
+      "tags": [
+        "idgham",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c022",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "شَىْءٍ وَكِيلٌ",
+        "en": "Hvilken regel gælder for tanween her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam med ghunnah**: tanween før و: \"shayʔiw-wakiil\", 2 slag."
+      },
+      "quran": "39:62",
+      "translit": "shayʔiw wakiil",
+      "tags": [
+        "idgham",
+        "tanwin",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c024",
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ءَامَنَّا",
+        "en": "Hvordan læses nuun her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam med ghunnah**: nuun med shaddah, ghunnah i 2 slag."
+      },
+      "quran": "2:8",
+      "translit": "ʔaamannaa",
+      "tags": [
+        "idgham",
+        "shaddah",
+        "example"
+      ],
+      "source": "lesson:ghunnah"
+    },
+    {
+      "id": "ch08-c025",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مِن رَّبِّكَ",
+        "en": "Hvilken regel gælder for nuun saakinah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam uden ghunnah**: nuun før ر: \"mir-rabbika\", ingen lyd i næsen."
+      },
+      "quran": "22:54",
+      "translit": "mir rabbika",
+      "tags": [
+        "idgham",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c026",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مِن لَّدُنكَ",
+        "en": "Hvilken regel gælder for nuun saakinah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam uden ghunnah**: nuun før ل: \"mil-ladunka\"."
+      },
+      "quran": "3:38",
+      "translit": "mil ladunka",
+      "tags": [
+        "idgham",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c027",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "لَـَٔايَةً لَّكُمْ",
+        "en": "Hvilken regel gælder for tanween her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam uden ghunnah**: tanween før ل."
+      },
+      "quran": "2:248",
+      "translit": "la-ʔaayatal lakum",
+      "tags": [
+        "idgham",
+        "tanwin",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c035",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مِنۢ بَعْدِ",
+        "en": "Hvilken regel gælder for nuun saakinah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iqlaab**: nuun før ب, lille meem over nuun: \"mim-baʿdi\", ghunnah 2 slag."
+      },
+      "quran": "10:3",
+      "translit": "mim baʿdi",
+      "tags": [
+        "iqlab",
+        "example"
+      ],
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-c037",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "رَءُوفٌۢ بِٱلْعِبَادِ",
+        "en": "Hvilken regel gælder for tanween her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iqlaab**: tanween før ب: \"raʔuufum-bil-ʿibaad\", ghunnah 2 slag."
+      },
+      "quran": "2:207",
+      "translit": "raʔuufum bil-ʿibaad",
+      "tags": [
+        "iqlab",
+        "tanwin",
+        "example"
+      ],
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-c043",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مَن تَابَ",
+        "en": "Hvordan laver du ikhfaaʔ her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. Ghunnah i 2 slag, **mens** munden formes til ت. 2. Sig så ت normalt, som et selvstændigt bogstav."
+      },
+      "quran": "25:70",
+      "translit": "man taaba",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c045",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "أَن تَذْبَحُوا۟",
+        "en": "Hvilken regel gælder for nuun saakinah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfaaʔ**: nuun før ت, ghunnah 2 slag."
+      },
+      "quran": "2:67",
+      "translit": "an tadhbaḥuu",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c046",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مِن قَبْلِهِم",
+        "en": "Hvilken regel gælder for nuun saakinah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfaaʔ**: nuun før ق, ghunnah 2 slag."
+      },
+      "quran": "2:118",
+      "translit": "min qablihim",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c047",
+      "rules": [
+        "izhar",
+        "ikhfa"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مِنْ أَمْوَٰلِهِمْ صَدَقَةً تُطَهِّرُهُمْ",
+        "en": "Hvilke regler gælder for nuun og tanween her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar** på مِنْ (før أ), **ikhfaaʔ** på tanween i صَدَقَةً (før ت)."
+      },
+      "quran": "9:103",
+      "translit": "min ʔamwaalihim ṣadaqatan tuṭahhiruhum",
+      "tags": [
+        "ikhfa",
+        "izhar",
+        "example"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c050",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "مَن سَبَقَ",
+        "en": "Let eller tung ghunnah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let**: س er et let bogstav, så ghunnah ved ikhfaaʔ er let."
+      },
+      "quran": "11:40",
+      "translit": "man sabaqa",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c051",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَلَمَن صَبَرَ",
+        "en": "Let eller tung ghunnah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tung**: ص er et tungt bogstav, så ghunnah ved ikhfaaʔ er tung."
+      },
+      "quran": "42:43",
+      "translit": "wa laman ṣabara",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c058",
+      "rules": [
+        "izhar"
+      ],
+      "front": {
+        "ar": "نۡ",
+        "en": "Nuun saakinah med koranens sukuun-tegn"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: nuun har sukuun: sig n tydeligt."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "nun"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c059",
+      "rules": [
+        "izhar"
+      ],
+      "front": {
+        "ar": "ن",
+        "en": "Nuun saakinah uden noget tegn"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikke iẓhaar**: idghaam eller ikhfaaʔ (en lille meem betyder iqlaab). Se bogstavet efter."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "nun"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch08-c060",
+      "rules": [
+        "izhar"
+      ],
+      "front": {
+        "ar": "بً بٌ بٍ",
+        "en": "Tanween-tegn lige over hinanden"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: sig n i tanween tydeligt."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "tanwin"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-c061",
+      "rules": [
+        "izhar"
+      ],
+      "front": {
+        "ar": "بࣰ بࣱ بࣲ",
+        "en": "Forskudte tanween-tegn"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikke iẓhaar**: idghaam eller ikhfaaʔ (iqlaab viser en lille meem)."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "tanwin"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch08-c029",
+      "rules": [
+        "izhar"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Undtagelse: hvilke fire ord har **iẓhaar**, selv om et يَرْمَلُونَ-bogstav følger efter nuun?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**dunyaa, ṣinwaan, qinwaan, bunyaan.** Ingen idghaam: nuun siges normalt. Alle fire har tegnet نْ (ikke ن uden tegn)."
+      },
+      "tags": [
+        "idgham",
+        "izhar",
+        "exception"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c030",
+      "rules": [
+        "izhar"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "صِنْوَانٌ",
+        "en": "Hvorfor er der ingen idghaam af nuun her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Undtagelse**: et af de fire ord med iẓhaar (sammen med dunyaa, qinwaan og bunyaan). Nuun beholder sit sukuun og siges tydeligt før و."
+      },
+      "quran": "13:4",
+      "translit": "ṣinwaanun",
+      "tags": [
+        "exception",
+        "izhar",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c031",
+      "rules": [
+        "izhar"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "قِنْوَانٌ",
+        "en": "Hvorfor er der ingen idghaam af nuun her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Undtagelse**: et af de fire ord med iẓhaar (sammen med dunyaa, ṣinwaan og bunyaan). Klart nuun før و."
+      },
+      "quran": "6:99",
+      "translit": "qinwaanun",
+      "tags": [
+        "exception",
+        "izhar",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c032",
+      "rules": [
+        "izhar"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "ٱلدُّنْيَا",
+        "en": "Hvorfor er der ingen idghaam af nuun her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Undtagelse**: et af de fire ord (sammen med ṣinwaan, qinwaan og bunyaan), der får iẓhaar. Læg mærke til sukuun på nuun."
+      },
+      "quran": "2:85",
+      "translit": "ad-dunyaa",
+      "tags": [
+        "exception",
+        "izhar",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-c038",
+      "rules": [
+        "iqlab",
+        "waqf-lazim"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Lille meem: hvordan skelner du iqlaab fra stoptegnet, hvor du skal stoppe?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Iqlaab: en **lille meem** (م) ved nuun eller ved tanween-tegnet (under ordet ved to kasrah). Stoptegnet: et **meem-formet tegn** (مـ) over linjen efter et ord. Dér stopper du, ellers ændres betydningen. Bland dem ikke sammen."
+      },
+      "tags": [
+        "iqlab",
+        "symbols",
+        "caution"
+      ],
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-c052",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "مِنكُمْ",
+        "en": "Hvad skal du passe på ved ikhfaaʔ før **ك** og **ق**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Her kommer ikhfaaʔ **tættere på iẓhaar**: lad bagtungen røre den bløde gane, **uden mellemrum**."
+      },
+      "quran": "2:65",
+      "translit": "minkum",
+      "tags": [
+        "ikhfa",
+        "caution"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-c053",
+      "rules": [
+        "idgham-ghunnah",
+        "iqlab",
+        "ikhfa"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Hvilke regler har en ghunnah på 2 slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam med ghunnah, iqlaab, ikhfaaʔ.** Ingen ghunnah: **iẓhaar** og **idghaam uden ghunnah**."
+      },
+      "tags": [
+        "ghunnah",
+        "summary"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch08-c067",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 4,
+      "front": {
+        "en": "En ven siger **kuuntum** i stedet for kuntum. Hvad er der sket?",
+        "ar": "كُنتُمْ"
+      },
+      "back": {
+        "en": "Ḍammah blev trukket ud til et langt uu før nynnen. Hold vokalen kort, og begynd straks på ghunnah.",
+        "ar": ""
+      },
+      "quran": "2:23",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:ikhfaa"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch08-q001",
+      "step": 1,
+      "prompt": {
+        "en": "Hvor længe holdes en ghunnah i tajweed?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "1 slag"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ghunnah i tajweed er lyden gennem næsen holdt i 2 slag (cirka ét sekund).",
+      "source": "lesson:ghunnah"
+    },
+    {
+      "id": "ch08-q002",
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken af disse er IKKE en af de tre former for nuun saakinah?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Nuun med fatḥah (نَ)"
+        },
+        {
+          "en": "Nuun med sukuun (نْ)"
+        },
+        {
+          "en": "Nuun uden noget tegn (ن)"
+        },
+        {
+          "en": "Tanween sidst i et ord"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Saakin betyder uden vokal. Et nuun med fatḥah har en vokal.",
+      "source": "lesson:nuun-og-tanween"
+    },
+    {
+      "id": "ch08-q004",
+      "rules": [
+        "izhar"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken gruppe er iẓhaar-bogstaverne?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "أ ه ع ح غ خ"
+        },
+        {
+          "en": "ي ن م و"
+        },
+        {
+          "en": "ل ر"
+        },
+        {
+          "en": "ت ط ض ظ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Iẓhaar: de seks halsbogstaver. ينمو giver idghaam med ghunnah, ل ر uden; ت ط ض ظ giver ikhfaaʔ.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-q017",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken gruppe er bogstaverne til idghaam UDEN ghunnah?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ل ر"
+        },
+        {
+          "en": "ل ن ع م ر"
+        },
+        {
+          "en": "ي ن م و"
+        },
+        {
+          "en": "ب"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Uden ghunnah: kun ل og ر. I ل ن ع م ر gemmer sig ع, som giver iẓhaar.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q024",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Den lille meem på nuun betyder her...",
+        "ar": "مِّنۢ بَيْنِ"
+      },
+      "quran": "13:11",
+      "options": [
+        {
+          "en": "Iqlaab: lav nuun om til meem med ghunnah"
+        },
+        {
+          "en": "Stoptegn: her skal du stoppe"
+        },
+        {
+          "en": "Iẓhaar: sig nuun tydeligt"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En lille meem på nuun eller ved tanween-tegnet (under ordet ved to kasrah) er iqlaab. Stoptegnet er et andet tegn efter et ord.",
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-q027",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvor mange bogstaver giver ikhfaaʔ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "15"
+        },
+        {
+          "en": "6"
+        },
+        {
+          "en": "13"
+        },
+        {
+          "en": "2"
+        }
+      ],
+      "correct": 0,
+      "explanation": "De 15, der er tilbage efter 6 til iẓhaar, 6 til idghaam og 1 til iqlaab.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-q035",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken gruppe er præcis bogstaverne til idghaam med ghunnah?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ي ن م و"
+        },
+        {
+          "en": "ي ر م ل و ن"
+        },
+        {
+          "en": "ل ر"
+        },
+        {
+          "en": "ل ن ع م ر"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Huskeordet er ينمو. Ordet يرملون samler alle idghaam-bogstaverne, også ل og ر, som er uden ghunnah.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q041",
+      "rules": [
+        "iqlab"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved disse tegn?",
+        "ar": "نۢ  بٍۭ"
+      },
+      "options": [
+        {
+          "en": "Iqlaab: læs nuun eller tanween som meem, når du læser videre"
+        },
+        {
+          "en": "Stoptegn: her skal du stoppe"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En lille meem på nuun eller ved en tanween (under ordet ved to kasrah) er iqlaab-tegnet; stoptegnet står efter et ord.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-q003",
+      "step": 2,
+      "prompt": {
+        "en": "Hvad afgør, hvilken regel der gælder for nuun saakinah?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Bogstavet efter nuun"
+        },
+        {
+          "en": "Bogstavet før nuun"
+        },
+        {
+          "en": "Vokalen på nuun"
+        },
+        {
+          "en": "Om ordet er et navneord eller et udsagnsord"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alle fire regler bestemmes af bogstavet, der kommer efter.",
+      "source": "lesson:nuun-og-tanween"
+    },
+    {
+      "id": "ch08-q008",
+      "rules": [
+        "izhar"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvorfor er iẓhaar det eneste mulige før halsbogstaverne?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "De dannes for langt fra tungespidsen til at smelte sammen med nuun"
+        },
+        {
+          "en": "De er tunge bogstaver"
+        },
+        {
+          "en": "De har altid shaddah"
+        },
+        {
+          "en": "De er bogstaverne i ordet يَنْمُو"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun dannes med tungespidsen, halsbogstaverne i halsen.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-q009",
+      "rules": [
+        "izhar"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvilket tegn i en arabisk koranudgave fortæller, at et nuun får iẓhaar?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Sukuun på nuun (نْ)"
+        },
+        {
+          "en": "Et nuun uden tegn (ن)"
+        },
+        {
+          "en": "En lille meem på nuun"
+        },
+        {
+          "en": "En shaddah på nuun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Iẓhaar vises med نْ. Et nuun uden tegn betyder en anden regel; en lille meem betyder iqlaab.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-q018",
+      "rules": [
+        "idgham-ghunnah",
+        "idgham-no-ghunnah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Idghaam mellem to ord bruges...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "kun når du læser videre og binder ordene sammen"
+        },
+        {
+          "en": "også når du stopper på det første ord"
+        },
+        {
+          "en": "kun inde i ét ord"
+        },
+        {
+          "en": "kun ved tanween"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sammensmeltning kræver, at de to ord læses ud i ét.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q025",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvordan skal læberne være til iqlaab-meem?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Røre hinanden uden at presses hårdt"
+        },
+        {
+          "en": "Have et lille mellemrum"
+        },
+        {
+          "en": "Være presset hårdt sammen"
+        },
+        {
+          "en": "Være rundede og åbne"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det er et rigtigt meem: læberne rører let. Mellemrum eller hårdt pres er fejl.",
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-q028",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvordan udføres ikhfaaʔ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Ghunnah i 2 slag, mens munden tager form til næste bogstav"
+        },
+        {
+          "en": "Klart n med tungespidsen bag fortænderne, uden ghunnah"
+        },
+        {
+          "en": "Nuun smelter ind i næste bogstav med shaddah"
+        },
+        {
+          "en": "Nuun bliver til meem med lukkede læber"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tungespidsens n skjules, lyden i næsen beholdes i 2 slag, og munden formes til næste bogstav.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-q029",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Under ghunnah ved ikhfaaʔ skal læberne...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "have et lille mellemrum"
+        },
+        {
+          "en": "røre let, som til et meem"
+        },
+        {
+          "en": "presses fast sammen"
+        },
+        {
+          "en": "være helt vidt åbne"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lukker læberne, lyder det som iqlaab.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-q005",
+      "rules": [
+        "izhar"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for nuun saakinah her?",
+        "ar": "وَمِنْ أَهْلِ"
+      },
+      "quran": "9:101",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun saakinah før hamzah, et halsbogstav: iẓhaar, klart n.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-q006",
+      "rules": [
+        "izhar"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for tanween her?",
+        "ar": "بَغْتَةً أَوْ"
+      },
+      "quran": "6:47",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween før hamzah (أَوْ): iẓhaar.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-q007",
+      "rules": [
+        "izhar"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for nuun saakinah her?",
+        "ar": "وَمِنْ حَيْثُ"
+      },
+      "quran": "2:150",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun saakinah før ح, et halsbogstav: iẓhaar.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-q010",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for nuun saakinah her?",
+        "ar": "مَن يَعْمَلْ"
+      },
+      "quran": "4:123",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Nuun før ي (et يَنْمُو-bogstav): idghaam med ghunnah, \"may-yaʿmal\", 2 slag.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q011",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for tanween her?",
+        "ar": "وَيْلٌ يَوْمَئِذٍ"
+      },
+      "quran": "77:15",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanween før ي: idghaam med ghunnah, 2 slag.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q012",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Nuun i مِّن smelter her ind i meem. Hvor længe varer ghunnah?",
+        "ar": "مِّن مَّغْرَمٍ مُّثْقَلُونَ"
+      },
+      "quran": "68:46",
+      "options": [
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "Der er ingen ghunnah"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun før م: idghaam med ghunnah, 2 slag.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q013",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for tanween her?",
+        "ar": "شَىْءٍ وَكِيلٌ"
+      },
+      "quran": "39:62",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanween før و: idghaam med ghunnah, 2 slag.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q014",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for nuun saakinah her?",
+        "ar": "مِن رَّبِّكَ"
+      },
+      "quran": "22:54",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Nuun før ر: idghaam uden ghunnah, \"mir-rabbika\".",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q015",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for nuun saakinah her?",
+        "ar": "مِن لَّدُنكَ"
+      },
+      "quran": "3:38",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Nuun før ل: idghaam uden ghunnah, \"mil-ladunka\".",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q016",
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad bruges på nuun med shaddah her?",
+        "ar": "ءَامَنَّا"
+      },
+      "quran": "2:8",
+      "options": [
+        {
+          "en": "Idghaam med ghunnah, 2 slag"
+        },
+        {
+          "en": "Iẓhaar, ingen ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "نّ = nuun saakinah + nuun, og nuun er et يَنْمُو-bogstav.",
+      "source": "lesson:ghunnah"
+    },
+    {
+      "id": "ch08-q021",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for nuun saakinah her?",
+        "ar": "مِنۢ بَعْدِ"
+      },
+      "quran": "10:3",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Nuun før ب: iqlaab. Nuun bliver til meem med ghunnah.",
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-q022",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for tanween her?",
+        "ar": "رَءُوفٌۢ بِٱلْعِبَادِ"
+      },
+      "quran": "2:207",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanween før ب: iqlaab, ghunnah 2 slag.",
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-q023",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for nuun inde i dette ord?",
+        "ar": "ٱلْأَنۢبِيَآءَ"
+      },
+      "quran": "3:112",
+      "options": [
+        {
+          "en": "Iqlaab (inde i ét ord)"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun saakinah før ب i samme ord: iqlaab. Reglen kræver ikke to ord.",
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-q026",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for nuun saakinah her?",
+        "ar": "مَن تَابَ"
+      },
+      "quran": "25:70",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Nuun før ت, et af de 15: ikhfaaʔ, ghunnah 2 slag, munden formet til ت.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-q030",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for nuun saakinah her?",
+        "ar": "مِن ثَمَرِهِۦٓ"
+      },
+      "quran": "6:141",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Nuun før ث: ikhfaaʔ, 2 slag.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-q031",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Let eller tung ghunnah på denne tanween?",
+        "ar": "نَفَقَةً صَغِيرَةً"
+      },
+      "quran": "9:121",
+      "options": [
+        {
+          "en": "Tung, fordi ص er et tungt bogstav"
+        },
+        {
+          "en": "Let, fordi ص er et let bogstav"
+        },
+        {
+          "en": "Ingen ghunnah: iẓhaar"
+        },
+        {
+          "en": "Ingen ghunnah: idghaam uden ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ghunnah ved ikhfaaʔ følger bogstavet efter: før tungt ص er den tung.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-q032",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Let eller tung ghunnah her?",
+        "ar": "مَن سَبَقَ"
+      },
+      "quran": "11:40",
+      "options": [
+        {
+          "en": "Let, fordi س er et let bogstav"
+        },
+        {
+          "en": "Tung, fordi س er et tungt bogstav"
+        },
+        {
+          "en": "Ingen ghunnah: iẓhaar"
+        },
+        {
+          "en": "Ingen ghunnah: nuun smelter sammen"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Før det lette س er ghunnah let.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-q036",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for tanween her?",
+        "ar": "ءَايَةٌ مِّن رَّبِّهِۦ"
+      },
+      "quran": "6:37",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanween i ءَايَةٌ før م: idghaam med ghunnah.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q037",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for nuun i مِّن her?",
+        "ar": "مِّن رَّبِّهِۦ"
+      },
+      "quran": "6:37",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Nuun før ر: idghaam uden ghunnah. Tanween i ءَايَةٌ lige før er en anden sag: den får idghaam med ghunnah.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q038",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for tanween her?",
+        "ar": "لِسَانًا فَأَرْسِلْهُ"
+      },
+      "quran": "28:34",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Tanween før ف: ikhfaaʔ.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-q039",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for tanween her?",
+        "ar": "رِدْءًا يُصَدِّقُنِىٓ"
+      },
+      "quran": "28:34",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanween før ي: idghaam med ghunnah.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q040",
+      "rules": [
+        "ikhfa",
+        "iqlab"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilke regler gælder for أَن og for tanween i أَيْمَٰنٌۢ?",
+        "ar": "أَن تُرَدَّ أَيْمَٰنٌۢ بَعْدَ"
+      },
+      "quran": "5:108",
+      "options": [
+        {
+          "en": "Ikhfaaʔ, derefter iqlaab"
+        },
+        {
+          "en": "Iẓhaar, derefter iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ, derefter ikhfaaʔ"
+        },
+        {
+          "en": "Idghaam med ghunnah, derefter iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "أَن før ت: ikhfaaʔ. Tanween før ب: iqlaab.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-q042",
+      "rules": [
+        "izhar",
+        "izhar-shafawi"
+      ],
+      "prompt": {
+        "en": "Nuun eller meem saakinah med sukuun-tegnet: hvilken regel?",
+        "ar": "نۡ  مۡ"
+      },
+      "options": [
+        {
+          "en": "Iẓhaar (for meem: iẓhaar shafawii)"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tegnet for ingen vokal på nuun eller meem viser, at lyden siges tydeligt.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch08-q043",
+      "rules": [
+        "izhar"
+      ],
+      "prompt": {
+        "en": "Tanween lige over hinanden: hvilken regel?",
+        "ar": "بً بٌ بٍ"
+      },
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam eller ikhfaaʔ"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sådan skrives iẓhaar-tanween i en arabisk koranudgave.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-q044",
+      "rules": [
+        "izhar"
+      ],
+      "prompt": {
+        "en": "Forskudte tanween-tegn: hvilken regel?",
+        "ar": "بࣰ بࣱ بࣲ"
+      },
+      "options": [
+        {
+          "en": "Ikke iẓhaar: idghaam eller ikhfaaʔ"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Iẓhaar har tegnene lige over hinanden; iqlaab har en lille meem.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch08-q045",
+      "rules": [
+        "izhar"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan læses nuun i dette ord?",
+        "ar": "وَٱنْحَرْ"
+      },
+      "quran": "108:2",
+      "options": [
+        {
+          "en": "Nyn i 2 slag, og derefter ḥ fra halsen"
+        },
+        {
+          "en": "Et klart, kort n, derefter ḥ"
+        },
+        {
+          "en": "Slet intet n, kun et dobbelt, kraftigt ḥ"
+        },
+        {
+          "en": "Læberne lukkes på et m og åbnes til ḥ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ح er et halsbogstav: iẓhaar inde i ét ord. Der holdes ingen nynnen.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-q047",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre. Hvad hører man mellem de to ord?",
+        "ar": "خَيْرًا يَرَهُۥ"
+      },
+      "quran": "99:7",
+      "options": [
+        {
+          "en": "Et dobbelt yaaʔ (j-lyd) med nynnen i 2 slag"
+        },
+        {
+          "en": "Et klart, kort n og så et enkelt yaaʔ"
+        },
+        {
+          "en": "Et dobbelt yaaʔ helt uden nynnen"
+        },
+        {
+          "en": "Et m, der nynner i 2 slag, og så yaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween før ي: idghaam med ghunnah, \"khayray-yarah\".",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q049",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan læses de to ord, når du læser videre?",
+        "ar": "غَفُورٌ رَّحِيمٌ"
+      },
+      "quran": "2:173",
+      "options": [
+        {
+          "en": "ghafuurun raḥiim"
+        },
+        {
+          "en": "ghafuurur raḥiim uden nynnen"
+        },
+        {
+          "en": "ghafuurur raḥiim med nynnen i 2 slag"
+        },
+        {
+          "en": "ghafuurum raḥiim"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanween før ر smelter helt ind, uden ghunnah.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q051",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad gør dine læber mellem de to ord?",
+        "ar": "سَمِيعٌۢ بَصِيرٌ"
+      },
+      "quran": "22:61",
+      "options": [
+        {
+          "en": "Forbliver åbne, mens tungespidsen siger n"
+        },
+        {
+          "en": "Presses hårdt, uden lyd gennem næsen"
+        },
+        {
+          "en": "Mødes blidt, du nynner, og så åbnes de"
+        },
+        {
+          "en": "Rundes frem og lukkes så hårdt til b"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanween før ب: et rigtigt meem med ghunnah. Pres ikke læberne.",
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-q053",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Let eller tung nynnen før det næste bogstav her?",
+        "ar": "مِن صَلْصَٰلٍ"
+      },
+      "quran": "15:26",
+      "options": [
+        {
+          "en": "Let, fordi nuun er let"
+        },
+        {
+          "en": "Tung, fordi ṣaad er tungt"
+        },
+        {
+          "en": "Ingen nynnen: nuun er klar"
+        },
+        {
+          "en": "Ingen nynnen: nuun smelter sammen"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ص er tungt, så ghunnah ved ikhfaaʔ er tung.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-q019",
+      "rules": [
+        "izhar"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "I hvilket ord er der iẓhaar, selv om et يَرْمَلُونَ-bogstav følger efter nuun?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ṣinwaan"
+        },
+        {
+          "en": "wayluy yawmaʔidhin"
+        },
+        {
+          "en": "mir rabbika"
+        },
+        {
+          "en": "khalqin nuʿiiduhuu"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ṣinwaan er et af de fire undtagelsesord (dunyaa, ṣinwaan, qinwaan, bunyaan).",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q020",
+      "rules": [
+        "izhar"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilken regel gælder for nuun INDE i بُنْيَٰن, før ي?",
+        "ar": "بُنْيَٰنٌ"
+      },
+      "quran": "61:4",
+      "options": [
+        {
+          "en": "Iẓhaar (undtagelsesord)"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "بُنْيَان er et af de fire ord: iẓhaar, selv om ي følger. Tanween før مَّ er en anden sag: idghaam med ghunnah.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q034",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilken regel har ghunnah i 2 slag, mens næste bogstav siges for sig selv, ikke dobbelt?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Iẓhaar"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ikhfaaʔ: ghunnah ja, dobbelt bogstav nej. Idghaam giver et dobbelt bogstav; iẓhaar har ingen ghunnah.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-q033",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvad skal du huske ved ikhfaaʔ før ك og ق, som her?",
+        "ar": "مِن قَبْلُ"
+      },
+      "quran": "2:25",
+      "options": [
+        {
+          "en": "Udfør den tættere på iẓhaar, uden mellemrum mellem bagtungen og ganen"
+        },
+        {
+          "en": "Lav nuun om til meem"
+        },
+        {
+          "en": "Smelt nuun ind med shaddah"
+        },
+        {
+          "en": "Udelad ghunnah helt"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Bagtungen går hen til næste bogstavs sted, og ghunnah bevares.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch08-q046",
+      "rules": [
+        "izhar"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven læser dette som **ʔanaʿamta**. Hvad gik galt?",
+        "ar": "أَنْعَمْتَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "Nuun smeltede ind i ʿayn"
+        },
+        {
+          "en": "Ghunnah blev holdt alt for længe"
+        },
+        {
+          "en": "Nuun hoppede og fik en vokal"
+        },
+        {
+          "en": "Nuun blev til et meem"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Nuun skal have et helt stille sukuun. Den er tydelig, men den må ikke hoppe.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch08-q048",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du læser videre fra første til andet vers i surah Yaa-Siin, i den almindelige læsning efter Ḥafṣ. Vers 2 begynder med و. Hvad sker der med n til sidst i bogstavnavnet siin?",
+        "ar": "يسٓ"
+      },
+      "quran": "36:1",
+      "options": [
+        {
+          "en": "Det smelter ind i waaw med ghunnah"
+        },
+        {
+          "en": "Det smelter ind i waaw uden ghunnah"
+        },
+        {
+          "en": "Det bliver til et meem"
+        },
+        {
+          "en": "Det siges tydeligt før waaw"
+        }
+      ],
+      "correct": 3,
+      "explanation": "En undtagelse: n siges tydeligt, selv om و følger. Andre læsemåder kan have idghaam.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q050",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du klemmer næsen sammen, og lyden af dit dobbelte laam ændrer sig. Hvad betyder det?",
+        "ar": "مِّن لَّدُنْهُ"
+      },
+      "quran": "18:2",
+      "options": [
+        {
+          "en": "Du har brugt reglen helt rigtigt"
+        },
+        {
+          "en": "Din ghunnah er kortere end 2 slag"
+        },
+        {
+          "en": "Du skulle have sagt et klart n først"
+        },
+        {
+          "en": "Du har lagt en ghunnah til"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Idghaam ind i ل har ingen ghunnah, så næsen skal være uden betydning.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch08-q052",
+      "rules": [
+        "iqlab"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven læser dette ord som **ʔanbiʔhum** med tungespidsen bag fortænderne. Hvilken regel er overset?",
+        "ar": "أَنۢبِئْهُم"
+      },
+      "quran": "2:33",
+      "options": [
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun før ب bliver til meem, også inde i ét ord.",
+      "source": "lesson:iqlaab"
+    },
+    {
+      "id": "ch08-q054",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du hører et klart n med en lang nynnen før shiin. Hvordan retter du det?",
+        "ar": "مِن شَرِّ"
+      },
+      "quran": "113:2",
+      "options": [
+        {
+          "en": "Hold den samme nynnen endnu længere"
+        },
+        {
+          "en": "Fordobl shiin efter nynnen"
+        },
+        {
+          "en": "Hold tungespidsen væk fra n-stedet"
+        },
+        {
+          "en": "Luk læberne fast under nynnen"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Bliver tungespidsen på n-stedet, får man et klart n i stedet for ikhfaaʔ.",
+      "source": "lesson:ikhfaa"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch08-s001",
+      "rules": [
+        "izhar"
+      ],
+      "quran": "9:101",
+      "ar": "وَمِمَّنْ حَوْلَكُم مِّنَ ٱلْأَعْرَابِ مُنَٰفِقُونَ ۖ وَمِنْ أَهْلِ ٱلْمَدِينَةِ ۖ مَرَدُوا۟ عَلَى ٱلنِّفَاقِ لَا تَعْلَمُهُمْ ۖ نَحْنُ نَعْلَمُهُمْ ۚ سَنُعَذِّبُهُم مَّرَّتَيْنِ ثُمَّ يُرَدُّونَ إِلَىٰ عَذَابٍ عَظِيمٍ",
+      "word": "وَمِنْ أَهْلِ",
+      "prompt": "Hvilken regel gælder for nuun saakinah i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun saakinah før hamzah (أ), et halsbogstav: iẓhaar, klart n uden ghunnah.",
+      "source": "lesson:izhaar",
+      "step": 3
+    },
+    {
+      "id": "ch08-s002",
+      "rules": [
+        "izhar"
+      ],
+      "quran": "2:221",
+      "ar": "وَلَا تُنكِحُوا۟ ٱلْمُشْرِكِينَ حَتَّىٰ يُؤْمِنُوا۟ ۚ وَلَعَبْدٌ مُّؤْمِنٌ خَيْرٌ مِّن مُّشْرِكٍ وَلَوْ أَعْجَبَكُمْ",
+      "word": "مُّؤْمِنٌ خَيْرٌ",
+      "prompt": "Hvilken regel gælder for tanween i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween før خ, et halsbogstav: iẓhaar, klart n uden ghunnah.",
+      "source": "lesson:izhaar",
+      "step": 3
+    },
+    {
+      "id": "ch08-s003",
+      "rules": [
+        "izhar"
+      ],
+      "quran": "7:43",
+      "ar": "وَنَزَعْنَا مَا فِى صُدُورِهِم مِّنْ غِلٍّ تَجْرِى مِن تَحْتِهِمُ ٱلْأَنْهَٰرُ",
+      "word": "مِّنْ غِلٍّ",
+      "prompt": "Hvilken regel gælder for nuun saakinah i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun saakinah før غ, et halsbogstav: iẓhaar.",
+      "source": "lesson:izhaar",
+      "step": 3
+    },
+    {
+      "id": "ch08-s004",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "quran": "4:123",
+      "ar": "لَّيْسَ بِأَمَانِيِّكُمْ وَلَآ أَمَانِىِّ أَهْلِ ٱلْكِتَٰبِ ۗ مَن يَعْمَلْ سُوٓءًا يُجْزَ بِهِۦ وَلَا يَجِدْ لَهُۥ مِن دُونِ ٱللَّهِ وَلِيًّا وَلَا نَصِيرًا",
+      "word": "مَن يَعْمَلْ",
+      "prompt": "Hvilken regel gælder for nuun saakinah i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Nuun saakinah før ي (et يَنْمُو-bogstav): idghaam med ghunnah, 2 slag.",
+      "source": "lesson:idghaam",
+      "step": 3
+    },
+    {
+      "id": "ch08-s005",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "quran": "21:104",
+      "ar": "يَوْمَ نَطْوِى ٱلسَّمَآءَ كَطَىِّ ٱلسِّجِلِّ لِلْكُتُبِ ۚ كَمَا بَدَأْنَآ أَوَّلَ خَلْقٍ نُّعِيدُهُۥ ۚ وَعْدًا عَلَيْنَآ ۚ إِنَّا كُنَّا فَٰعِلِينَ",
+      "word": "خَلْقٍ نُّعِيدُهُۥ",
+      "prompt": "Hvilken regel gælder for tanween i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanween før ن (et يَنْمُو-bogstav): idghaam med ghunnah, 2 slag.",
+      "source": "lesson:idghaam",
+      "step": 3
+    },
+    {
+      "id": "ch08-s006",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "quran": "39:62",
+      "ar": "ٱللَّهُ خَٰلِقُ كُلِّ شَىْءٍ ۖ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ وَكِيلٌ",
+      "word": "شَىْءٍ وَكِيلٌ",
+      "prompt": "Hvilken regel gælder for tanween i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tanween før و (et يَنْمُو-bogstav): idghaam med ghunnah, 2 slag.",
+      "source": "lesson:idghaam",
+      "step": 3
+    },
+    {
+      "id": "ch08-s007",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "quran": "22:54",
+      "ar": "وَلِيَعْلَمَ ٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّكَ فَيُؤْمِنُوا۟ بِهِۦ فَتُخْبِتَ لَهُۥ قُلُوبُهُمْ ۗ وَإِنَّ ٱللَّهَ لَهَادِ ٱلَّذِينَ ءَامَنُوٓا۟ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+      "word": "مِن رَّبِّكَ",
+      "prompt": "Hvilken regel gælder for nuun saakinah i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Nuun saakinah før ر smelter ind i رّ: idghaam uden ghunnah, ingen lyd i næsen.",
+      "source": "lesson:idghaam",
+      "step": 3
+    },
+    {
+      "id": "ch08-s008",
+      "rules": [
+        "idgham-no-ghunnah"
+      ],
+      "quran": "2:248",
+      "ar": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ ءَايَةَ مُلْكِهِۦٓ أَن يَأْتِيَكُمُ ٱلتَّابُوتُ فِيهِ سَكِينَةٌ مِّن رَّبِّكُمْ وَبَقِيَّةٌ مِّمَّا تَرَكَ ءَالُ مُوسَىٰ وَءَالُ هَٰرُونَ تَحْمِلُهُ ٱلْمَلَٰٓئِكَةُ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+      "word": "لَـَٔايَةً لَّكُمْ",
+      "prompt": "Hvilken regel gælder for tanween i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanween før ل smelter ind i لّ: idghaam uden ghunnah, ingen lyd i næsen.",
+      "source": "lesson:idghaam",
+      "step": 3
+    },
+    {
+      "id": "ch08-s009",
+      "rules": [
+        "iqlab"
+      ],
+      "quran": "10:3",
+      "ar": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۖ يُدَبِّرُ ٱلْأَمْرَ ۖ مَا مِن شَفِيعٍ إِلَّا مِنۢ بَعْدِ إِذْنِهِۦ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَٱعْبُدُوهُ ۚ أَفَلَا تَذَكَّرُونَ",
+      "word": "مِنۢ بَعْدِ",
+      "prompt": "Hvilken regel gælder for nuun saakinah i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Nuun saakinah før ب: iqlaab, et rigtigt meem med ghunnah i 2 slag.",
+      "source": "lesson:iqlaab",
+      "step": 3
+    },
+    {
+      "id": "ch08-s010",
+      "rules": [
+        "iqlab"
+      ],
+      "quran": "2:207",
+      "ar": "وَمِنَ ٱلنَّاسِ مَن يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ ۗ وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ",
+      "word": "رَءُوفٌۢ بِٱلْعِبَادِ",
+      "prompt": "Hvilken regel gælder for tanween i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tanween før ب: iqlaab, et rigtigt meem med ghunnah i 2 slag.",
+      "source": "lesson:iqlaab",
+      "step": 3
+    },
+    {
+      "id": "ch08-s011",
+      "rules": [
+        "ikhfa"
+      ],
+      "quran": "2:67",
+      "ar": "وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِۦٓ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا۟ بَقَرَةً ۖ قَالُوٓا۟ أَتَتَّخِذُنَا هُزُوًا ۖ قَالَ أَعُوذُ بِٱللَّهِ أَنْ أَكُونَ مِنَ ٱلْجَٰهِلِينَ",
+      "word": "أَن تَذْبَحُوا۟",
+      "prompt": "Hvilken regel gælder for nuun saakinah i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Nuun saakinah før ت, et af de 15: ikhfaaʔ, ghunnah 2 slag.",
+      "source": "lesson:ikhfaa",
+      "step": 3
+    },
+    {
+      "id": "ch08-s012",
+      "rules": [
+        "ikhfa"
+      ],
+      "quran": "9:121",
+      "ar": "وَلَا يُنفِقُونَ نَفَقَةً صَغِيرَةً وَلَا كَبِيرَةً وَلَا يَقْطَعُونَ وَادِيًا إِلَّا كُتِبَ لَهُمْ لِيَجْزِيَهُمُ ٱللَّهُ أَحْسَنَ مَا كَانُوا۟ يَعْمَلُونَ",
+      "word": "نَفَقَةً صَغِيرَةً",
+      "prompt": "Hvordan læses tanween i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ med tung ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ med let ghunnah"
+        },
+        {
+          "en": "Iẓhaar, uden ghunnah"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween før ص: ikhfaaʔ. ص er tungt, så ghunnah er tung.",
+      "source": "lesson:ikhfaa",
+      "step": 3
+    },
+    {
+      "id": "ch08-s013",
+      "rules": [
+        "idgham-ghunnah",
+        "ghunnah-mushaddad"
+      ],
+      "quran": "2:8",
+      "ar": "وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْـَٔاخِرِ وَمَا هُم بِمُؤْمِنِينَ",
+      "word": "ءَامَنَّا",
+      "prompt": "Hvad bruges på nuun med shaddah i det markerede ord?",
+      "options": [
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iẓhaar, uden ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "نّ = nuun saakinah + nuun, og ن er et يَنْمُو-bogstav: altid ghunnah i 2 slag.",
+      "source": "lesson:ghunnah",
+      "step": 4
+    },
+    {
+      "id": "ch08-s014",
+      "rules": [
+        "izhar"
+      ],
+      "quran": "13:4",
+      "ar": "وَفِى ٱلْأَرْضِ قِطَعٌ مُّتَجَٰوِرَٰتٌ وَجَنَّٰتٌ مِّنْ أَعْنَٰبٍ وَزَرْعٌ وَنَخِيلٌ صِنْوَانٌ وَغَيْرُ صِنْوَانٍ يُسْقَىٰ بِمَآءٍ وَٰحِدٍ وَنُفَضِّلُ بَعْضَهَا عَلَىٰ بَعْضٍ فِى ٱلْأُكُلِ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَٰتٍ لِّقَوْمٍ يَعْقِلُونَ",
+      "word": "صِنْوَانٌ",
+      "prompt": "Hvilken regel gælder for nuun saakinah inde i det markerede ord (nuun før و, ikke tanween)?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "صِنْوَان er et af de fire ord: iẓhaar, selv om و følger. Nuun har sukuun.",
+      "source": "lesson:idghaam",
+      "step": 4
+    },
+    {
+      "id": "ch08-s015",
+      "rules": [
+        "izhar"
+      ],
+      "quran": "61:4",
+      "ar": "إِنَّ ٱللَّهَ يُحِبُّ ٱلَّذِينَ يُقَٰتِلُونَ فِى سَبِيلِهِۦ صَفًّا كَأَنَّهُم بُنْيَٰنٌ مَّرْصُوصٌ",
+      "word": "بُنْيَٰنٌ",
+      "prompt": "Hvilken regel gælder for nuun saakinah inde i det markerede ord (nuun før ي, ikke tanween)?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "بُنْيَان er et af de fire ord: iẓhaar, selv om ي følger.",
+      "source": "lesson:idghaam",
+      "step": 4
+    },
+    {
+      "id": "ch08-s016",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "quran": "61:4",
+      "ar": "إِنَّ ٱللَّهَ يُحِبُّ ٱلَّذِينَ يُقَٰتِلُونَ فِى سَبِيلِهِۦ صَفًّا كَأَنَّهُم بُنْيَٰنٌ مَّرْصُوصٌ",
+      "word": "بُنْيَٰنٌ مَّرْصُوصٌ",
+      "prompt": "Hvilken regel gælder for tanween sidst i det første markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Undtagelsen gælder kun nuun inde i بُنْيَان. Tanween før م får idghaam med ghunnah.",
+      "source": "lesson:idghaam",
+      "step": 4
+    },
+    {
+      "id": "ch08-s017",
+      "rules": [
+        "izhar"
+      ],
+      "quran": "2:85",
+      "ar": "فَمَا جَزَآءُ مَن يَفْعَلُ ذَٰلِكَ مِنكُمْ إِلَّا خِزْىٌ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا ۖ",
+      "word": "ٱلدُّنْيَا",
+      "prompt": "Hvilken regel gælder for nuun saakinah inde i det markerede ord?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "دُنْيَا er et af de fire ord: iẓhaar, selv om ي følger.",
+      "source": "lesson:idghaam",
+      "step": 4
+    },
+    {
+      "id": "ch08-s018",
+      "rules": [
+        "iqlab"
+      ],
+      "quran": "3:112",
+      "ar": "ذَٰلِكَ بِأَنَّهُمْ كَانُوا۟ يَكْفُرُونَ بِـَٔايَٰتِ ٱللَّهِ وَيَقْتُلُونَ ٱلْأَنۢبِيَآءَ بِغَيْرِ حَقٍّ",
+      "word": "ٱلْأَنۢبِيَآءَ",
+      "prompt": "Hvilken regel gælder for nuun saakinah inde i det markerede ord?",
+      "options": [
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun saakinah før ب i samme ord: iqlaab.",
+      "source": "lesson:iqlaab",
+      "step": 4
+    },
+    {
+      "id": "ch08-s019",
+      "rules": [
+        "ikhfa"
+      ],
+      "quran": "2:65",
+      "ar": "وَلَقَدْ عَلِمْتُمُ ٱلَّذِينَ ٱعْتَدَوْا۟ مِنكُمْ فِى ٱلسَّبْتِ فَقُلْنَا لَهُمْ كُونُوا۟ قِرَدَةً خَٰسِـِٔينَ",
+      "word": "مِنكُمْ",
+      "prompt": "Hvilken regel gælder for nuun saakinah (før ك) i det markerede ord?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun før ك: ikhfaaʔ, tættere på iẓhaar (intet mellemrum), stadig med ghunnah.",
+      "source": "lesson:ikhfaa",
+      "step": 4
+    }
+  ]
+}

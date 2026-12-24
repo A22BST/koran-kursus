@@ -1,0 +1,2749 @@
+{
+  "chapter": 15,
+  "title": "Bogstaver, der ligner hinanden",
+  "rewritten": [],
+  "dropped": [],
+  "added": [],
+  "lesson": {
+    "intro": "Nogle tegn ligner hinanden, men læses forskelligt. I dette kapitel skiller du hamzah fra alif, slutningerne haaʔ ـه, taaʔ marbuuṭah ة og taaʔ ت fra hinanden og de forskellige slags ى sidst i et ord. Til sidst læser du hele vers.",
+    "sections": [
+      {
+        "id": "hamzah-og-alif",
+        "heading": "Hamzah er ikke alif",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Hamzah** (ء) er en rigtig konsonant: et stemmeridsestop. Den dannes dybest nede i halsen. Stemmebåndene lukker, luften stopper et øjeblik, og så slipper du. Det er det lille knæk før anden del i \"be-arbejde\"."
+          },
+          {
+            "type": "text",
+            "text": "**Alif** (ا) er noget andet. Det er en lang vokal, et **madd-bogstav** (madd betyder forlængelse). Munden er åben, tungen ligger lavt, og lyden aa flyder uden stop."
+          },
+          {
+            "type": "text",
+            "text": "Det første bogstav i alfabetet (أ) kalder mange \"alif\". Det er egentlig hamzah. \"Alif\" er et løst navn, som gør det lettere for begyndere. I tajweed holdes de ude fra hinanden som to bogstaver: hamzah lukkes i halsen, alif klinger frit, og de har hver sine regler."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Spørgsmål",
+              "Hamzah",
+              "Alif"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "Lyd",
+                "stop i halsen",
+                "lang aa"
+              ],
+              [
+                "Former",
+                "أ إ ؤ ئ ء og ٱ",
+                "ا ـا آ og dolk-alif ـٰ"
+              ],
+              [
+                "Plads i ordet",
+                "først, midt i eller sidst",
+                "midt i eller sidst, aldrig først"
+              ],
+              [
+                "Tegn",
+                "fatḥah, ḍammah, kasrah, sukuun og tanween",
+                "ingen (dens sukuun skrives ikke)"
+              ],
+              [
+                "Længde",
+                "forlænges aldrig",
+                "2 slag, op til 6 efter sammenhængen"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Sukuun** er tegnet for ingen vokal. **Tanween** er det dobbelte vokaltegn sidst i et ord (an, un, in). **Dolk-alif** (ـٰ) er en lille lodret alif. Et **slag** er en tælling, cirka så lang tid det tager at bøje en finger. Tegnet ٱ hedder **hamzat al-waṣl**: en hamzah, du kun siger, når du begynder ved ordet."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "HAMZAH UNDER ALIF",
+                "ar": "إِرَمَ",
+                "quran": "89:7",
+                "translit": "ʔirama",
+                "caption": "alif er kun en stol for hamzah"
+              },
+              {
+                "title": "HAMZAH PÅ WAAW",
+                "ar": "يُؤْمِنُونَ",
+                "quran": "2:3",
+                "translit": "yuʔminuuna",
+                "caption": "waaw er kun en stol"
+              },
+              {
+                "title": "DOLK-ALIF",
+                "ar": "سَجَىٰ",
+                "quran": "93:2",
+                "translit": "sajaa",
+                "caption": "en form af alif: lang aa"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At forlænge hamzah eller springe stoppet over. Hamzah er kort og tydelig. Det er vokalen i alif, der kan holdes."
+          }
+        ]
+      },
+      {
+        "id": "tre-slutbogstaver",
+        "heading": "Tre slutninger: haaʔ og to slags taaʔ",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Haaʔ** (ـه) har ingen prikker. Den siges altid **h**, et blødt pust fra bunden af halsen."
+          },
+          {
+            "type": "text",
+            "text": "**Taaʔ marbuuṭah** (ة) er den runde taaʔ med to prikker. Den er ikke et selvstændigt bogstav i alfabetet og står kun sidst i et ord. Lyden afhænger af, hvad du gør: **stopper** du på ordet, er den et **h**. **Læser du videre**, er den et **t**."
+          },
+          {
+            "type": "text",
+            "text": "**Åben taaʔ** (ت) er altid **t**, med tungespidsen mod roden af de øverste fortænder. At stoppe betyder kun, at vokalen falder væk."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "HAAʔ ـه",
+                "kicker": "ingen prikker",
+                "ar": "وَفَوَٰكِهَ",
+                "quran": "77:42",
+                "translit": "wa fawaakiha",
+                "caption": "ingen prikker: altid **h**"
+              },
+              {
+                "title": "TAAʔ MARBUUṬAH ة",
+                "kicker": "to prikker",
+                "ar": "ٱلصَّلَوٰةَ",
+                "quran": "2:3",
+                "translit": "aṣ-ṣalaata",
+                "caption": "stop: **h**. Videre: **t**"
+              },
+              {
+                "title": "ÅBEN TAAʔ ت",
+                "kicker": "også to prikker",
+                "ar": "لَيْسَتِ",
+                "quran": "2:113",
+                "translit": "laysati",
+                "caption": "altid **t**"
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "HAAʔ",
+                "ar": "فِيهِ",
+                "quran": "2:2",
+                "translit": "fiihi",
+                "caption": "h både ved stop og videre"
+              },
+              {
+                "title": "TAAʔ MARBUUṬAH",
+                "ar": "ٱلْقَارِعَةُ",
+                "quran": "101:1",
+                "translit": "al-qaariʿatu",
+                "caption": "ved stop: al-qaariʿah"
+              },
+              {
+                "title": "ÅBEN TAAʔ",
+                "ar": "رَحْمَتِ",
+                "quran": "19:2",
+                "translit": "raḥmati",
+                "caption": "ved stop: raḥmat"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At læse ـه som t. At sige h fra midten af halsen (ḥ) i stedet. At sætte en lille vokal efter t, når du stopper."
+          }
+        ]
+      },
+      {
+        "id": "samme-ord-to-stavemaader",
+        "heading": "Samme ord, to stavemåder",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nogle ord står ét sted i Koranen med ة og et andet sted med ت. Læser du videre, hører man ingen forskel: begge er t. **Stopper** du, bestemmer det, der står: ة giver **h**, ت giver **t**. Det gælder i hele Koranen."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "MED ة",
+                "ar": "ٱمْرَأَةٌ",
+                "quran": "4:128",
+                "translit": "imraʔatun",
+                "caption": "stop: imraʔah (kvinde)"
+              },
+              {
+                "title": "MED ت",
+                "ar": "ٱمْرَأَتُ",
+                "quran": "3:35",
+                "translit": "imraʔatu",
+                "caption": "stop: imraʔat"
+              },
+              {
+                "title": "MED ة",
+                "ar": "نِعْمَةَ",
+                "quran": "5:7",
+                "translit": "niʿmata",
+                "caption": "stop: niʿmah (velsignelse)"
+              },
+              {
+                "title": "MED ت",
+                "ar": "نِعْمَتَ",
+                "quran": "5:11",
+                "translit": "niʿmata",
+                "caption": "stop: niʿmat"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Får ordet en **endelse**, fx \"hans\" eller \"min\", skrives ة altid som ت. Så gælder reglen for ت: altid t."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "HANS VELSIGNELSE",
+                "ar": "نِعْمَتَهُۥ",
+                "quran": "12:6",
+                "translit": "niʿmatahuu",
+                "caption": "ة er blevet til ت"
+              },
+              {
+                "title": "MIN HUSTRU",
+                "ar": "ٱمْرَأَتِى",
+                "quran": "19:5",
+                "translit": "imraʔatii",
+                "caption": "ة er blevet til ت"
+              },
+              {
+                "title": "HANS BARMHJERTIGHED",
+                "ar": "رَحْمَتِهِۦٓ",
+                "quran": "9:99",
+                "translit": "raḥmatihii",
+                "caption": "ة er blevet til ت"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Stop ikke tilfældigt:",
+            "text": "Stop ikke midt i en sætning bare for at vise h eller t. Stop dér, hvor meningen og stoptegnene giver grund til det (kapitel 3)."
+          }
+        ]
+      },
+      {
+        "id": "yaa-med-tegn",
+        "heading": "ى med et tegn",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Sidst i et ord har ى ingen prikker i koranskriften. Du kan derfor ikke nøjes med formen. Se efter **tegnene** på den og lige over den."
+          },
+          {
+            "type": "text",
+            "text": "**Dolk-alif på ى** (ىٰ) hedder **alif maqṣuurah**. Den læses altid **aa**, både ved stop og videre. Tungen bliver nede: ى er kun stolen."
+          },
+          {
+            "type": "text",
+            "text": "**Vokal, shaddah (dobbelt bogstav) eller tanween på ى**: så er det en almindelig **yaaʔ**. Midten af tungen løftes mod ganen, og du siger y, altid."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "DOLK-ALIF",
+                "ar": "إِلَىٰ",
+                "quran": "22:67",
+                "translit": "ʔilaa",
+                "caption": "altid **aa**"
+              },
+              {
+                "title": "DOLK-ALIF",
+                "ar": "سُكَٰرَىٰ",
+                "quran": "22:2",
+                "translit": "sukaaraa",
+                "caption": "altid **aa**"
+              },
+              {
+                "title": "FATḤAH PÅ ى",
+                "ar": "عَصَاىَ",
+                "quran": "20:18",
+                "translit": "ʿaṣaaya",
+                "caption": "en rigtig **y**"
+              },
+              {
+                "title": "SHADDAH OG TANWEEN",
+                "ar": "لَقَوِىٌّ",
+                "quran": "22:40",
+                "translit": "laqawiyyun",
+                "caption": "en rigtig **y**"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Alif maqṣuurah er et madd-bogstav. Den holdes mindst **2 slag** (naturlig madd) og længere, hvis en **sekundær madd** kræver det, altså en ekstra forlængelse ved hamzah eller sukuun. Et eksempel er فَتَرْضَىٰٓ med bølgetegnet, der gælder, når du læser videre til næste vers (kapitel 5)."
+          },
+          {
+            "type": "text",
+            "text": "Står der tanween fatḥah på bogstavet **før** ى, som i هُدًى, er ى stum, og ved stop siger du lang aa: hudaa (kapitel 3)."
+          }
+        ]
+      },
+      {
+        "id": "yaa-uden-tegn",
+        "heading": "En ى uden noget tegn",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Har ى slet intet tegn, skal du spørge: **stopper jeg, eller læser jeg videre?**"
+          },
+          {
+            "type": "text",
+            "text": "**Stopper du**, bestemmer vokalen **før** ى: efter **fatḥah** siger du **aa** (det er også alif maqṣuurah), efter **kasrah** siger du **ii**."
+          },
+          {
+            "type": "text",
+            "text": "**Læser du videre** til et ord med ٱ, falder hamzah væk, og der kommer et stille bogstav (et bogstav uden vokal). Så siges ى **ikke**, og vokalen før bliver kort. Det hedder **iltiqaaʔ as-saakinayn**, \"de to stilles møde\" (kapitel 13)."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "FATḤAH FØR ى",
+                "ar": "وَتَرَى ٱلنَّاسَ",
+                "quran": "22:2",
+                "translit": "wa tara n-naasa",
+                "caption": "videre: ى falder væk. Stop på første ord: wa taraa"
+              },
+              {
+                "title": "FATḤAH FØR ى",
+                "ar": "فَتَعَٰلَى ٱللَّهُ",
+                "quran": "20:114",
+                "translit": "fa-taʿaala llaahu",
+                "caption": "videre: falder væk. Stop: fa-taʿaalaa"
+              },
+              {
+                "title": "KASRAH FØR ى",
+                "ar": "نَجْزِى ٱلْمُحْسِنِينَ",
+                "quran": "6:84",
+                "translit": "najzi l-muḥsiniina",
+                "caption": "videre: falder væk. Stop: najzii"
+              },
+              {
+                "title": "FØR EN VOKAL",
+                "ar": "بِـَٔايَٰتِى ثَمَنًا",
+                "quran": "2:41",
+                "translit": "biʔaayaatii thamanan",
+                "caption": "intet stille følger: **ii** i 2 slag"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At holde aa eller ii, mens man læser videre ind i ٱ. Sig wa tara n-naasa, ikke wa taraa n-naasa."
+          }
+        ]
+      },
+      {
+        "id": "saadan-afgoer-du",
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Hamzah eller alif?",
+                "text": "ء eller et ء på en stol er et stop. Alif uden tegn midt i eller sidst i ordet er lang aa."
+              },
+              {
+                "title": "Prikker på slutningen?",
+                "text": "ـه uden prikker: h. ة: h ved stop, t videre. ت: altid t."
+              },
+              {
+                "title": "Tegn på ى?",
+                "text": "Dolk-alif: aa. Vokal, shaddah eller tanween: y."
+              },
+              {
+                "title": "Ingen tegn?",
+                "text": "Stop: se vokalen før. Videre ind i ٱ: den siges ikke."
+              },
+              {
+                "title": "Lyt bagefter",
+                "text": "Sig ordet videre og med stop, og sammenlign med optagelsen."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt, og stop ved versets slutning. Find slutningerne med haaʔ, taaʔ og ى, før du læser. Tryk så på Lyt. Facit står i tabellen under versene."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "19:2",
+                "ar": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُۥ زَكَرِيَّآ",
+                "quran": "19:2",
+                "caption": "Find den åbne ت og haaʔ."
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "101:3",
+                "ar": "وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ",
+                "quran": "101:3",
+                "caption": "Stop til sidst: hvad hører man?"
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "79:40",
+                "ar": "وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِۦ وَنَهَى ٱلنَّفْسَ عَنِ ٱلْهَوَىٰ",
+                "quran": "79:40",
+                "caption": "To slags ى."
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "92:18",
+                "ar": "ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ",
+                "quran": "92:18",
+                "caption": "To slags ى igen."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "19:2",
+                "رَحْمَتِ har åben ت: raḥmati. عَبْدَهُۥ har haaʔ: h."
+              ],
+              [
+                "101:3",
+                "ٱلْقَارِعَةُ ender på ة: ved stop al-qaariʿah."
+              ],
+              [
+                "79:40",
+                "وَنَهَى ٱلنَّفْسَ: ى uden tegn falder væk: wa nahan-nafsa. ٱلْهَوَىٰ har dolk-alif: aa."
+              ],
+              [
+                "92:18",
+                "يُؤْتِى: ى uden tegn før en vokal: ii. يَتَزَكَّىٰ har dolk-alif: aa."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Hamzah er et stop og kan stå overalt i ordet. Alif er lang aa og står aldrig først.",
+      "ـه uden prikker er altid h, og åben ت er altid t.",
+      "ة er h ved stop og t, når du læser videre.",
+      "Med en endelse skrives ة som ت.",
+      "ى med dolk-alif er aa. ى med vokal, shaddah eller tanween er en yaaʔ.",
+      "ى uden tegn: ved stop bestemmer vokalen før. Videre ind i ٱ siges den ikke."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 15",
+    "title": "Bogstaver, der ligner hinanden",
+    "subtitle": "Hamzah og alif · haaʔ og taaʔ til sidst · ى sidst i et ord",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "Læs **tegnet**, der står, og spørg: **stopper jeg, eller læser jeg videre?** Haaʔ ـه er altid h, åben ت altid t, og den runde ة er h ved stop og t videre.",
+    "coreIdeaNote": "En ى med dolk-alif eller vokal siges altid. En ى uden tegn falder væk foran ٱ, når du læser videre.",
+    "sections": [
+      {
+        "heading": "Hamzah eller alif",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Spørgsmål",
+              "Hamzah",
+              "Alif"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "Lyd",
+                "stop i halsen",
+                "lang aa"
+              ],
+              [
+                "Plads",
+                "overalt i ordet",
+                "aldrig først"
+              ],
+              [
+                "Tegn",
+                "vokaler, sukuun, tanween",
+                "ingen"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Haaʔ og to slags taaʔ",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "HAAʔ ـه",
+                "kicker": "ingen prikker",
+                "ar": "وَفَوَٰكِهَ",
+                "quran": "77:42",
+                "translit": "wa fawaakiha",
+                "caption": "ingen prikker: altid **h**"
+              },
+              {
+                "title": "TAAʔ MARBUUṬAH ة",
+                "kicker": "to prikker",
+                "ar": "ٱلصَّلَوٰةَ",
+                "quran": "2:3",
+                "translit": "aṣ-ṣalaata",
+                "caption": "stop: **h**. Videre: **t**"
+              },
+              {
+                "title": "ÅBEN TAAʔ ت",
+                "kicker": "også to prikker",
+                "ar": "لَيْسَتِ",
+                "quran": "2:113",
+                "translit": "laysati",
+                "caption": "altid **t**"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "ى sidst i et ord",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "DOLK-ALIF",
+                "ar": "إِلَىٰ",
+                "quran": "22:67",
+                "translit": "ʔilaa",
+                "caption": "altid **aa**"
+              },
+              {
+                "title": "MED VOKAL",
+                "ar": "عَصَاىَ",
+                "quran": "20:18",
+                "translit": "ʿaṣaaya",
+                "caption": "altid **y**"
+              },
+              {
+                "title": "INTET TEGN, FATḤAH",
+                "ar": "وَتَرَى ٱلنَّاسَ",
+                "quran": "22:2",
+                "translit": "wa tara n-naasa",
+                "caption": "videre: væk. Stop på første ord: **aa**"
+              },
+              {
+                "title": "INTET TEGN, KASRAH",
+                "ar": "نَجْزِى ٱلْمُحْسِنِينَ",
+                "quran": "6:84",
+                "translit": "najzi l-muḥsiniina",
+                "caption": "videre: væk. Stop på første ord: **ii**"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Husk",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Endelser:",
+            "text": "Får et ord med ة en endelse, skrives den som ت og siges altid t."
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: slutningerne",
+    "instructions": "Find i hvert vers en slutning, der er værd at lægge mærke til: haaʔ, taaʔ marbuuṭah, åben taaʔ eller ى. Sæt streg under, og skriv, hvordan den læses. Appen viser facit for ét sted i hvert vers.",
+    "find": [
+      {
+        "spot": "ch15-s002"
+      },
+      {
+        "spot": "ch15-s003"
+      },
+      {
+        "spot": "ch15-s005"
+      },
+      {
+        "spot": "ch15-s014"
+      },
+      {
+        "spot": "ch15-s009"
+      },
+      {
+        "spot": "ch15-s011"
+      }
+    ],
+    "read": [
+      {
+        "quran": "79:40",
+        "ar": "وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِۦ وَنَهَى ٱلنَّفْسَ عَنِ ٱلْهَوَىٰ",
+        "look": "En ى uden tegn foran ٱ og en med dolk-alif."
+      },
+      {
+        "quran": "92:18",
+        "ar": "ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ",
+        "look": "En ى uden tegn foran en vokal: hold ii."
+      },
+      {
+        "quran": "19:2",
+        "ar": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُۥ زَكَرِيَّآ",
+        "look": "Den åbne ت er t, også hvis du stopper dér."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch15-c001",
+      "front": {
+        "ar": "",
+        "en": "Er hamzah og alif det samme bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej**, efter den mest udbredte opfattelse: hamzah er et stop i halsen, alif en fri, lang lyd, og de skrives forskelligt. Flere regler i tajweed bygger på, at du kan skelne dem."
+      },
+      "tags": [
+        "hamzah-alif"
+      ],
+      "step": 1,
+      "source": "lesson:hamzah-og-alif"
+    },
+    {
+      "id": "ch15-c002",
+      "front": {
+        "ar": "",
+        "en": "Hamzah: hvilken lyd, og hvor står den i alfabetet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Stemmeridsestoppet** (et stop i halsen). Den er det første bogstav i det arabiske alfabet."
+      },
+      "tags": [
+        "hamzah-alif"
+      ],
+      "step": 1,
+      "source": "lesson:hamzah-og-alif"
+    },
+    {
+      "id": "ch15-c003",
+      "front": {
+        "ar": "إِرَمَ",
+        "en": "Hvilke former kan hamzah have?"
+      },
+      "back": {
+        "ar": "",
+        "en": "أ  إ  ؤ  ئ  ء  og ٱ. Formen afhænger af ordet og dets endelse. Eksemplet viser hamzah under alif."
+      },
+      "tags": [
+        "hamzah-alif"
+      ],
+      "step": 1,
+      "source": "lesson:hamzah-og-alif",
+      "quran": "89:7"
+    },
+    {
+      "id": "ch15-c004",
+      "front": {
+        "ar": "سَجَىٰ",
+        "en": "Hvilke former har alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ét bogstav med forskellige former efter pladsen: ا, ـا, آ og dolk-alif ـٰ. Eksemplet ender på en dolk-alif."
+      },
+      "tags": [
+        "hamzah-alif"
+      ],
+      "step": 1,
+      "source": "lesson:hamzah-og-alif",
+      "quran": "93:2"
+    },
+    {
+      "id": "ch15-c005",
+      "front": {
+        "ar": "",
+        "en": "Hvor i et ord kan hamzah og alif stå?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hamzah: **overalt** (først, midt i, sidst). Alif: **aldrig først**, kun midt i eller sidst."
+      },
+      "tags": [
+        "hamzah-alif"
+      ],
+      "step": 1,
+      "source": "lesson:hamzah-og-alif"
+    },
+    {
+      "id": "ch15-c006",
+      "front": {
+        "ar": "",
+        "en": "Hvilke tegn kan hamzah og alif bære?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hamzah: **alle**: fatḥah, ḍammah, kasrah, sukuun og også tanween. Alif: **ingen**; den har en sukuun, men den skrives aldrig."
+      },
+      "tags": [
+        "hamzah-alif"
+      ],
+      "step": 1,
+      "source": "lesson:hamzah-og-alif"
+    },
+    {
+      "id": "ch15-c035",
+      "rules": [
+        "final-ha"
+      ],
+      "front": {
+        "ar": "ـه",
+        "en": "Sidste bogstav uden prikker over"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Haaʔ**: altid **h**, både når du stopper på ordet, og når du læser videre."
+      },
+      "tags": [
+        "symbol",
+        "ha-ta"
+      ],
+      "step": 1,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-c010",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvad er taaʔ marbuuṭah (ة / ـة), og hvor står den?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et \"bogstav\", der ikke er et selvstændigt bogstav i alfabetet. Den står **kun sidst** i et ord og har altid **to prikker** over."
+      },
+      "tags": [
+        "ha-ta"
+      ],
+      "step": 1,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-c036",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "front": {
+        "ar": "ـة",
+        "en": "Sidste bogstav med to prikker over"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Taaʔ marbuuṭah**: **h**, når du stopper på ordet, **t**, når du læser videre."
+      },
+      "tags": [
+        "symbol",
+        "ha-ta"
+      ],
+      "step": 1,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-c023",
+      "rules": [
+        "alif-maqsurah-dagger"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvad er alif maqṣuurah (ىٰ)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "En form af **madd-alif**, som kun bruges sidst i et ord. **Dolk-alif** ovenpå viser, at den siges som en almindelig alif."
+      },
+      "tags": [
+        "alif-maqsurah",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:yaa-med-tegn"
+    },
+    {
+      "id": "ch15-c037",
+      "rules": [
+        "ya-with-haraka"
+      ],
+      "front": {
+        "ar": "ىَ",
+        "en": "En sidste ى med et vokaltegn (fx fatḥah)"
+      },
+      "back": {
+        "ar": "",
+        "en": "En **almindelig yaaʔ**: den siges altid, både ved stop og videre."
+      },
+      "tags": [
+        "symbol",
+        "ya"
+      ],
+      "step": 1,
+      "source": "lesson:yaa-med-tegn"
+    },
+    {
+      "id": "ch15-c038",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "front": {
+        "ar": "ـى",
+        "en": "En sidste ى uden tegn over eller under"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Læser du videre** ind i et stille bogstav, siges den ikke (iltiqaaʔ as-saakinayn). **Stopper du**, bestemmer bogstavet før: fatḥah giver **alif maqṣuurah** (aa), kasrah giver **yaaʔ** (ii)."
+      },
+      "tags": [
+        "symbol",
+        "ya",
+        "alif-maqsurah"
+      ],
+      "step": 1,
+      "source": "lesson:yaa-uden-tegn"
+    },
+    {
+      "id": "ch15-c007",
+      "front": {
+        "ar": "",
+        "en": "Kan hamzah eller alif forlænges?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hamzah er en **konsonant** og forlænges aldrig. Alif er en **vokal** med naturlig madd på 2 slag, som kan blive op til 6 efter sammenhængen."
+      },
+      "tags": [
+        "hamzah-alif",
+        "madd"
+      ],
+      "step": 2,
+      "source": "lesson:hamzah-og-alif"
+    },
+    {
+      "id": "ch15-c034",
+      "rules": [
+        "final-ta"
+      ],
+      "front": {
+        "ar": "رَحْمَتِهِۦٓ",
+        "en": "Hvad sker der med taaʔ marbuuṭah, når ordet får en endelse?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Den bliver til en åben ت, som siges t, både videre og ved stop. Her betyder endelsen \"Hans\"."
+      },
+      "quran": "9:99",
+      "translit": "raḥmatihii",
+      "tags": [
+        "ha-ta",
+        "suffix"
+      ],
+      "step": 2,
+      "source": "lesson:samme-ord-to-stavemaader"
+    },
+    {
+      "id": "ch15-c027",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "front": {
+        "ar": "",
+        "en": "En sidste ى uden tegn følges af et stille bogstav, når ordene bindes sammen. Hvad sker der videre og ved stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iltiqaaʔ as-saakinayn**: det lange bogstav falder væk, når du binder til det stille. Ved stop giver fatḥah foran aa, og kasrah foran giver ii. Før et bogstav med vokal bliver en madd-yaaʔ ved med at blive sagt."
+      },
+      "tags": [
+        "alif-maqsurah",
+        "ya",
+        "iltiqa"
+      ],
+      "step": 2,
+      "source": "lesson:yaa-uden-tegn"
+    },
+    {
+      "id": "ch15-c033",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvor lang er en alif maqṣuurah eller madd-yaaʔ, der siges?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Mindst **2 slag** (naturlig madd), længere ved **sekundær madd**."
+      },
+      "tags": [
+        "madd"
+      ],
+      "step": 2,
+      "source": "lesson:yaa-med-tegn"
+    },
+    {
+      "id": "ch15-c039",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Før du stopper på en sidste ى uden tegn: hvilket tegn skal du tjekke?",
+        "ar": ""
+      },
+      "back": {
+        "en": "Vokalen **før** den: fatḥah giver aa, kasrah giver ii.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:yaa-uden-tegn"
+    },
+    {
+      "id": "ch15-c009",
+      "rules": [
+        "final-ha"
+      ],
+      "front": {
+        "ar": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+        "en": "Hvordan læses sidste bogstav i det første ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**h**: det er haaʔ ـه (ingen prikker). Det bliver ved med at være h, både ved stop og videre."
+      },
+      "quran": "77:42",
+      "translit": "wa-fawaakiha mimmaa yashtahuun",
+      "tags": [
+        "ha-ta"
+      ],
+      "step": 3,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-c011",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "front": {
+        "ar": "وَيُقِيمُونَ ٱلصَّلَوٰةَ",
+        "en": "Hvordan ender ٱلصَّلَوٰةَ ved stop, og når du læser videre?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Stop: **h** (aṣ-ṣalaah). Videre: **t** (aṣ-ṣalaata). Taaʔ marbuuṭah ligner ـه på én måde og ت på en anden."
+      },
+      "quran": "2:3",
+      "translit": "wa-yuqiimuuna ṣ-ṣalaata",
+      "tags": [
+        "ha-ta"
+      ],
+      "step": 3,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-c013",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "front": {
+        "ar": "ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ",
+        "en": "Hvilket bogstav ender ٱلضَّلَٰلَةَ på, og hvordan læses det her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Taaʔ marbuuṭah** (to prikker). Læser du videre ind i بِٱلْهُدَىٰ, er den **t**."
+      },
+      "quran": "2:16",
+      "translit": "ishtarawu ḍ-ḍalaalata bil-hudaa",
+      "tags": [
+        "ha-ta"
+      ],
+      "step": 3,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-c012",
+      "rules": [
+        "final-ta"
+      ],
+      "front": {
+        "ar": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ",
+        "en": "Hvordan læses ت her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Altid **t**, på alle pladser, både ved stop og videre."
+      },
+      "quran": "2:113",
+      "translit": "wa-qaalati l-yahuudu laysati",
+      "tags": [
+        "ha-ta"
+      ],
+      "step": 3,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-c015",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "front": {
+        "ar": "وَإِنِ ٱمْرَأَةٌ خَافَتْ",
+        "en": "Stopper du på ٱمْرَأَةٌ, hvordan ender det så?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Med **h** (imraʔah): det er skrevet med ة. Læser du videre, er det t (imraʔatun)."
+      },
+      "quran": "4:128",
+      "translit": "wa-ʔini mraʔatun khaafat",
+      "tags": [
+        "ha-ta",
+        "stop"
+      ],
+      "step": 3,
+      "source": "lesson:samme-ord-to-stavemaader"
+    },
+    {
+      "id": "ch15-c021",
+      "rules": [
+        "final-ta"
+      ],
+      "front": {
+        "ar": "وَيُتِمُّ نِعْمَتَهُۥ عَلَيْكَ",
+        "en": "Hvorfor skrives og læses نِعْمَتَهُۥ med ت?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Der er sat en **endelse** (ـهُۥ) på: taaʔ marbuuṭah bliver til ت, og reglen for ت gælder: altid t."
+      },
+      "quran": "12:6",
+      "translit": "wa-yutimmu niʿmatahuu ʿalayka",
+      "tags": [
+        "ha-ta",
+        "suffix"
+      ],
+      "step": 3,
+      "source": "lesson:samme-ord-to-stavemaader"
+    },
+    {
+      "id": "ch15-c022",
+      "rules": [
+        "final-ta"
+      ],
+      "front": {
+        "ar": "وَكَانَتِ ٱمْرَأَتِى عَاقِرًا",
+        "en": "Hvad er der sket med taaʔ marbuuṭah i ٱمْرَأَة her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Med endelsen ـى (min) er den blevet til **ت**: ٱمْرَأَتِى, som læses med t."
+      },
+      "quran": "19:5",
+      "translit": "wa-kaanati mraʔatii ʿaaqiraa",
+      "tags": [
+        "ha-ta",
+        "suffix"
+      ],
+      "step": 3,
+      "source": "lesson:samme-ord-to-stavemaader"
+    },
+    {
+      "id": "ch15-c026",
+      "rules": [
+        "ya-with-haraka"
+      ],
+      "front": {
+        "ar": "قَالَ هِىَ عَصَاىَ",
+        "en": "Hvordan læses ى i هِىَ og عَصَاىَ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Som en **almindelig yaaʔ**: den bærer en vokal, så den siges altid."
+      },
+      "quran": "20:18",
+      "translit": "qaala hiya ʿaṣaaya",
+      "tags": [
+        "ya"
+      ],
+      "step": 3,
+      "source": "lesson:yaa-med-tegn"
+    },
+    {
+      "id": "ch15-c028",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "front": {
+        "ar": "فَتَعَٰلَى ٱللَّهُ",
+        "en": "En ى uden tegn efter fatḥah: læs den videre og derefter med stop."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: den falder væk (fa-taʿaala llaah). Stop på فَتَعَٰلَى: **alif maqṣuurah**, aa."
+      },
+      "quran": "20:114",
+      "translit": "fa-taʿaala llaahu",
+      "tags": [
+        "alif-maqsurah",
+        "iltiqa"
+      ],
+      "step": 3,
+      "source": "lesson:yaa-uden-tegn"
+    },
+    {
+      "id": "ch15-c029",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "front": {
+        "ar": "وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+        "en": "En ى uden tegn efter kasrah: læs den videre og derefter med stop."
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: den falder væk (najzi l-muḥsiniin). Stop på نَجْزِى: **yaaʔ**, ii."
+      },
+      "quran": "6:84",
+      "translit": "wa-kadhaalika najzi l-muḥsiniin",
+      "tags": [
+        "ya",
+        "iltiqa"
+      ],
+      "step": 3,
+      "source": "lesson:yaa-uden-tegn"
+    },
+    {
+      "id": "ch15-c025",
+      "rules": [
+        "alif-maqsurah-dagger"
+      ],
+      "front": {
+        "ar": "وَٱدْعُ إِلَىٰ رَبِّكَ",
+        "en": "Siges alif maqṣuurah i إِلَىٰ, når du læser videre?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ja**: den har en dolk-alif, så den læses altid som alif (aa), både ved stop og videre."
+      },
+      "quran": "22:67",
+      "translit": "wadʿu ʔilaa rabbika",
+      "tags": [
+        "alif-maqsurah"
+      ],
+      "step": 3,
+      "source": "lesson:yaa-med-tegn"
+    },
+    {
+      "id": "ch15-c030",
+      "rules": [
+        "ya-with-haraka"
+      ],
+      "front": {
+        "ar": "إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+        "en": "Kan yaaʔ i لَقَوِىٌّ nogensinde falde væk?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Aldrig**: den har shaddah og tanween, så den siges, både når du stopper, og når du læser videre."
+      },
+      "quran": "22:40",
+      "translit": "ʔinna llaaha laqawiyyun ʿaziiz",
+      "tags": [
+        "ya"
+      ],
+      "step": 3,
+      "source": "lesson:yaa-med-tegn"
+    },
+    {
+      "id": "ch15-c031",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "front": {
+        "ar": "إِنَّ ٱللَّهَ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّٰلِمِينَ",
+        "en": "Hvad sker der med ى i يَهْدِى, når du læser videre?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Den **siges ikke** (yahdi l-qawma): en yaaʔ uden tegn foran et stille bogstav. Kun hvis du stopper på يَهْدِى, læses den ii."
+      },
+      "quran": "6:144",
+      "translit": "ʔinna llaaha laa yahdi l-qawma ẓ-ẓaalimiin",
+      "tags": [
+        "ya",
+        "iltiqa"
+      ],
+      "step": 3,
+      "source": "lesson:yaa-uden-tegn"
+    },
+    {
+      "id": "ch15-c040",
+      "rules": [
+        "final-ha"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du stopper her. Hvor dannes den sidste lyd, og hvordan føles det?",
+        "ar": "فِيهِ"
+      },
+      "back": {
+        "en": "**Dybest i halsen**, med luft, der strømmer: et blødt h.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:tre-slutbogstaver",
+      "quran": "2:2"
+    },
+    {
+      "id": "ch15-c041",
+      "rules": [
+        "final-ta"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du stopper på رَحْمَتِ. Hvad er den sidste lyd?",
+        "ar": "رَحْمَتِ"
+      },
+      "back": {
+        "en": "**t**, sluppet med et lille pust og uden vokal: raḥmat.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:tre-slutbogstaver",
+      "quran": "19:2"
+    },
+    {
+      "id": "ch15-c042",
+      "rules": [
+        "ya-with-haraka"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Høres den sidste yaaʔ? Hvordan kan du se det?",
+        "ar": "وَمَحْيَاىَ"
+      },
+      "back": {
+        "en": "**Ja**: den har en fatḥah, så det er en rigtig yaaʔ: wa maḥyaaya.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:yaa-med-tegn",
+      "quran": "6:162"
+    },
+    {
+      "id": "ch15-c043",
+      "rules": [
+        "alif-maqsurah-dagger"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du stopper på det sidste ord. Hvad gør tungen?",
+        "ar": "فَتَرْضَىٰٓ"
+      },
+      "back": {
+        "en": "Den bliver nede til en lang **aa** (fatarḍaa); den løftes ikke til en yaaʔ.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:yaa-med-tegn",
+      "quran": "93:5"
+    },
+    {
+      "id": "ch15-c008",
+      "front": {
+        "ar": "",
+        "en": "Hvorfor siger man \"alif\" om alfabetets første bogstav أ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det er egentlig **hamzah**; \"alif\" er et løst navn, der bruges, fordi det er lettere, især for begyndere."
+      },
+      "tags": [
+        "hamzah-alif"
+      ],
+      "step": 4,
+      "source": "lesson:hamzah-og-alif"
+    },
+    {
+      "id": "ch15-c014",
+      "rules": [
+        "final-ha",
+        "ta-marbutah"
+      ],
+      "front": {
+        "ar": "بَعُوضَةً فَمَا فَوْقَهَا",
+        "en": "Sammenlign slutningen af بَعُوضَةً med ـه i فَوْقَهَا."
+      },
+      "back": {
+        "ar": "",
+        "en": "بَعُوضَةً ender på **ة** (to prikker): t, når du læser videre, h ved stop. ـه i فَوْقَهَا har **ingen prikker**: altid h."
+      },
+      "quran": "2:26",
+      "translit": "baʿuuḍatan famaa fawqahaa",
+      "tags": [
+        "ha-ta"
+      ],
+      "step": 4,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-c016",
+      "rules": [
+        "final-ta"
+      ],
+      "front": {
+        "ar": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ",
+        "en": "Stopper du på ٱمْرَأَتُ, hvordan ender det så?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Med **t** (imraʔat): her er det samme ord skrevet med en åben ت."
+      },
+      "quran": "3:35",
+      "translit": "ʔidh qaalati mraʔatu ʿimraana",
+      "tags": [
+        "ha-ta",
+        "stop"
+      ],
+      "step": 4,
+      "source": "lesson:samme-ord-to-stavemaader"
+    },
+    {
+      "id": "ch15-c017",
+      "rules": [
+        "ta-marbutah",
+        "final-ta"
+      ],
+      "front": {
+        "ar": "ٱمْرَأَةٌ",
+        "en": "Sammenlign imraʔatun (4:128) og imraʔatu (3:35): hvornår ender de med samme lyd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Når du **læser videre**: begge ender på t. De skiller sig kun ved **stop**: ة giver h, ت giver t. Reglen om stavemåden gælder i hele Koranen."
+      },
+      "tags": [
+        "ha-ta",
+        "stop"
+      ],
+      "step": 4,
+      "source": "lesson:samme-ord-to-stavemaader",
+      "quran": "4:128"
+    },
+    {
+      "id": "ch15-c018",
+      "rules": [
+        "final-ta"
+      ],
+      "front": {
+        "ar": "ٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ",
+        "en": "Her er نِعْمَتَ skrevet med ت (5:11). Hvordan ender det ved stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**t** (niʿmat). I 5:7 er niʿmata llaahi skrevet med ة, så ved stop på niʿmah siger man h."
+      },
+      "quran": "5:11",
+      "translit": "udhkuruu niʿmata llaahi",
+      "tags": [
+        "ha-ta",
+        "stop"
+      ],
+      "step": 4,
+      "source": "lesson:samme-ord-to-stavemaader"
+    },
+    {
+      "id": "ch15-c019",
+      "rules": [
+        "final-ta"
+      ],
+      "front": {
+        "ar": "إِنَّ رَحْمَتَ ٱللَّهِ قَرِيبٌ",
+        "en": "Hvordan ender رَحْمَتَ ved stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**t**: det er skrevet med ت. Sammenlign raḥmatan min baʿdi ḍarraaʔa (10:21), skrevet med ة: ved stop på raḥmah siger man h."
+      },
+      "quran": "7:56",
+      "translit": "ʔinna raḥmata llaahi qariib",
+      "tags": [
+        "ha-ta",
+        "stop"
+      ],
+      "step": 4,
+      "source": "lesson:samme-ord-to-stavemaader"
+    },
+    {
+      "id": "ch15-c020",
+      "front": {
+        "ar": "",
+        "en": "Må man stoppe hvor som helst for at vise h eller t?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Stop ikke tilfældigt på et ord; der skal være en god grund til at stoppe."
+      },
+      "tags": [
+        "stop",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:samme-ord-to-stavemaader"
+    },
+    {
+      "id": "ch15-c024",
+      "rules": [
+        "alif-maqsurah-dagger",
+        "bare-final-ya"
+      ],
+      "front": {
+        "ar": "وَتَرَى ٱلنَّاسَ سُكَٰرَىٰ",
+        "en": "Sammenlign de to sidste ى her."
+      },
+      "back": {
+        "ar": "",
+        "en": "سُكَٰرَىٰ har en **dolk-alif**: altid aa. تَرَى er **uden tegn**: den falder væk, når du læser videre (wa tara n-naasa), og er kun aa, hvis du stopper."
+      },
+      "quran": "22:2",
+      "translit": "wa-tara n-naasa sukaaraa",
+      "tags": [
+        "alif-maqsurah"
+      ],
+      "step": 4,
+      "source": "lesson:yaa-uden-tegn"
+    },
+    {
+      "id": "ch15-c032",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "front": {
+        "ar": "وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًا قَلِيلًا",
+        "en": "ى i بِـَٔايَٰتِى er uden tegn. Falder den væk?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej**: der følger intet stille bogstav, og en yaaʔ efter kasrah er et **madd-bogstav**: hold den 2 slag (biʔaayaatii)."
+      },
+      "quran": "2:41",
+      "translit": "wa-laa tashtaruu biʔaayaatii thamanan qaliilaa",
+      "tags": [
+        "ya",
+        "madd"
+      ],
+      "step": 4,
+      "source": "lesson:yaa-uden-tegn"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch15-q001",
+      "prompt": {
+        "en": "Hvilket udsagn passer på alif?"
+      },
+      "options": [
+        {
+          "en": "Den står aldrig først i et ord"
+        },
+        {
+          "en": "Den kan bære tanween"
+        },
+        {
+          "en": "Den siges som et stop i halsen"
+        },
+        {
+          "en": "Den kan aldrig forlænges"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif står kun midt i eller sidst i et ord. Tanween, stoppet i halsen og \"forlænges aldrig\" hører til hamzah.",
+      "step": 1,
+      "source": "lesson:hamzah-og-alif"
+    },
+    {
+      "id": "ch15-q002",
+      "prompt": {
+        "en": "Hvilket udsagn passer på hamzah?"
+      },
+      "options": [
+        {
+          "en": "Den er en konsonant og kan ikke forlænges"
+        },
+        {
+          "en": "Den har naturlig madd på 2 slag"
+        },
+        {
+          "en": "Den står kun midt i eller sidst i et ord"
+        },
+        {
+          "en": "Den kan ikke bære nogen tegn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzah er en konsonant uden forlængelse. Madd, \"kun midt i eller sidst\" og \"ingen tegn\" hører alt sammen til alif.",
+      "step": 1,
+      "source": "lesson:hamzah-og-alif"
+    },
+    {
+      "id": "ch15-q003",
+      "prompt": {
+        "en": "Hvilke tegn kan alif bære?"
+      },
+      "options": [
+        {
+          "en": "Ingen: heller ikke dens sukuun skrives"
+        },
+        {
+          "en": "Kun fatḥah"
+        },
+        {
+          "en": "Alle korte vokaler, men ikke tanween"
+        },
+        {
+          "en": "Alle korte vokaler og tanween"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif tager ingen tegn. Den har en sukuun, men den vises aldrig. Hamzah tager alle vokaler og tanween.",
+      "step": 1,
+      "source": "lesson:hamzah-og-alif"
+    },
+    {
+      "id": "ch15-q005",
+      "prompt": {
+        "en": "Hvilken af disse er en form af alif og ikke af hamzah?"
+      },
+      "options": [
+        {
+          "en": "dolk-alif",
+          "ar": "ـٰ"
+        },
+        {
+          "en": "hamzah på waaw",
+          "ar": "ؤ"
+        },
+        {
+          "en": "hamzah på en yaaʔ-stol",
+          "ar": "ئ"
+        },
+        {
+          "en": "hamzah under alif",
+          "ar": "إ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Dolk-alif (som i sajaa, 93:2) er en af alifs former. ؤ, ئ og إ er hamzah på en stol.",
+      "step": 1,
+      "source": "lesson:hamzah-og-alif"
+    },
+    {
+      "id": "ch15-q010",
+      "rules": [
+        "ta-marbutah",
+        "final-ha"
+      ],
+      "prompt": {
+        "en": "Hvordan skelner man i skrift taaʔ marbuuṭah fra en sidste haaʔ?"
+      },
+      "options": [
+        {
+          "en": "Taaʔ marbuuṭah har to prikker over; sidste ـه har ingen"
+        },
+        {
+          "en": "Sidste ـه har to prikker over; taaʔ marbuuṭah har ingen"
+        },
+        {
+          "en": "Taaʔ marbuuṭah kan stå først i et ord; ـه kan ikke"
+        },
+        {
+          "en": "De ser ens ud; kun betydningen viser det"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ة / ـة har altid to prikker; ـه har ingen. Taaʔ marbuuṭah står kun sidst i et ord.",
+      "step": 1,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-q016",
+      "rules": [
+        "alif-maqsurah-dagger"
+      ],
+      "prompt": {
+        "en": "Hvad fortæller dolk-alif over en sidste ى dig?"
+      },
+      "options": [
+        {
+          "en": "Læs den som alif (aa), både ved stop og videre"
+        },
+        {
+          "en": "Læs den som yaaʔ (ii)"
+        },
+        {
+          "en": "Sig den kun, når du stopper"
+        },
+        {
+          "en": "Sig den slet ikke"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif maqṣuurah med dolk-alif siges altid som alif. \"Kun ved stop\" passer på en ى uden tegn.",
+      "step": 1,
+      "source": "lesson:yaa-med-tegn",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch15-q006",
+      "rules": [
+        "final-ha"
+      ],
+      "prompt": {
+        "en": "Hvordan læses sidste bogstav i وَفَوَٰكِهَ?",
+        "ar": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ"
+      },
+      "quran": "77:42",
+      "options": [
+        {
+          "en": "Altid h"
+        },
+        {
+          "en": "t, når man læser videre, h ved stop"
+        },
+        {
+          "en": "Kun h, når man stopper"
+        },
+        {
+          "en": "Altid t"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det er haaʔ ـه uden prikker, så det er h, både ved stop og videre. Skiftet mellem t og h hører til taaʔ marbuuṭah.",
+      "step": 3,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-q007",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "prompt": {
+        "en": "Du stopper på ٱلصَّلَوٰةَ. Hvordan ender det?",
+        "ar": "وَيُقِيمُونَ ٱلصَّلَوٰةَ"
+      },
+      "quran": "2:3",
+      "options": [
+        {
+          "en": "h"
+        },
+        {
+          "en": "t"
+        },
+        {
+          "en": "tah"
+        },
+        {
+          "en": "ta"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Taaʔ marbuuṭah (to prikker) siges h, når du stopper på den.",
+      "step": 3,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-q008",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "prompt": {
+        "en": "Læser du videre fra ٱلضَّلَٰلَةَ til næste ord, lyder sidste bogstav ...",
+        "ar": "ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ"
+      },
+      "quran": "2:16",
+      "options": [
+        {
+          "en": "t"
+        },
+        {
+          "en": "h"
+        },
+        {
+          "en": "stumt"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Taaʔ marbuuṭah læses t, når du læser videre (aḍ-ḍalaalata bil-hudaa).",
+      "step": 3,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-q009",
+      "rules": [
+        "final-ta"
+      ],
+      "prompt": {
+        "en": "Stoppede du på لَيْسَتِ, ville det ende på ...",
+        "ar": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ"
+      },
+      "quran": "2:113",
+      "options": [
+        {
+          "en": "t"
+        },
+        {
+          "en": "h"
+        },
+        {
+          "en": "ti, hvor kasrah beholdes"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Åben ت er t på alle pladser; stoppet fjerner kun kasrah.",
+      "step": 3,
+      "source": "lesson:tre-slutbogstaver"
+    },
+    {
+      "id": "ch15-q011",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "prompt": {
+        "en": "Du stopper på ٱمْرَأَةٌ. Hvordan ender det?",
+        "ar": "وَإِنِ ٱمْرَأَةٌ خَافَتْ"
+      },
+      "quran": "4:128",
+      "options": [
+        {
+          "en": "h: imraʔah"
+        },
+        {
+          "en": "t: imraʔat"
+        },
+        {
+          "en": "tun: imraʔatun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Her er ordet skrevet med ة, så ved stop er det h. I 3:35 er det samme ord skrevet ٱمْرَأَتُ og stoppes med t.",
+      "step": 3,
+      "source": "lesson:samme-ord-to-stavemaader"
+    },
+    {
+      "id": "ch15-q014",
+      "rules": [
+        "final-ta"
+      ],
+      "prompt": {
+        "en": "Hvorfor har نِعْمَتَهُۥ en ت i stedet for ة?",
+        "ar": "وَيُتِمُّ نِعْمَتَهُۥ عَلَيْكَ"
+      },
+      "quran": "12:6",
+      "options": [
+        {
+          "en": "Der er sat en endelse på, så taaʔ marbuuṭah bliver til ت"
+        },
+        {
+          "en": "Fordi du læser videre og ikke stopper"
+        },
+        {
+          "en": "Det er en undtagelse i stavningen, der læses h"
+        },
+        {
+          "en": "Fordi ه følger efter og får lyden til at smelte sammen"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Får et ord med taaʔ marbuuṭah en endelse, skrives det med ت, og reglen for ت gælder (altid t).",
+      "step": 3,
+      "source": "lesson:samme-ord-to-stavemaader"
+    },
+    {
+      "id": "ch15-q015",
+      "rules": [
+        "final-ta"
+      ],
+      "prompt": {
+        "en": "Hvordan læser du ت i رَحْمَتِهِۦٓ?",
+        "ar": "سَيُدْخِلُهُمُ ٱللَّهُ فِى رَحْمَتِهِۦٓ"
+      },
+      "quran": "9:99",
+      "options": [
+        {
+          "en": "Altid t"
+        },
+        {
+          "en": "h ved stop, t når du læser videre"
+        },
+        {
+          "en": "Altid h"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Med endelsen ـهِۦ er taaʔ marbuuṭah blevet til ت, så den er t i alle tilfælde.",
+      "step": 3,
+      "source": "lesson:samme-ord-to-stavemaader"
+    },
+    {
+      "id": "ch15-q019",
+      "rules": [
+        "ya-with-haraka"
+      ],
+      "prompt": {
+        "en": "Falder ى i عَصَاىَ nogensinde væk?",
+        "ar": "قَالَ هِىَ عَصَاىَ"
+      },
+      "quran": "20:18",
+      "options": [
+        {
+          "en": "Nej: den har en vokal, så den er en almindelig yaaʔ, der altid siges"
+        },
+        {
+          "en": "Ja, når du læser videre"
+        },
+        {
+          "en": "Ja, når du stopper"
+        },
+        {
+          "en": "Den læses som alif maqṣuurah (aa)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et vokaltegn på den sidste ى gør den til en almindelig yaaʔ, som siges i alle tilfælde.",
+      "step": 3,
+      "source": "lesson:yaa-med-tegn"
+    },
+    {
+      "id": "ch15-q022",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "prompt": {
+        "en": "Du stopper på فَتَعَٰلَى. Hvordan ender det?",
+        "ar": "فَتَعَٰلَى ٱللَّهُ"
+      },
+      "quran": "20:114",
+      "options": [
+        {
+          "en": "aa: alif maqṣuurah, fordi bogstavet før har fatḥah"
+        },
+        {
+          "en": "ii: yaaʔ"
+        },
+        {
+          "en": "Den falder væk: fa-taʿaala"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En ى uden tegn efter fatḥah er alif maqṣuurah: aa ved stop. Den falder kun væk, når du læser videre.",
+      "step": 3,
+      "source": "lesson:yaa-uden-tegn"
+    },
+    {
+      "id": "ch15-q021",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "prompt": {
+        "en": "Du stopper på نَجْزِى. Hvordan ender det?",
+        "ar": "وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ"
+      },
+      "quran": "6:84",
+      "options": [
+        {
+          "en": "ii: yaaʔ, fordi bogstavet før har kasrah"
+        },
+        {
+          "en": "aa: alif maqṣuurah"
+        },
+        {
+          "en": "Den falder væk: najzi"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved stop følger en sidste ى uden tegn bogstavet før: kasrah giver yaaʔ (ii), fatḥah giver alif maqṣuurah (aa).",
+      "step": 3,
+      "source": "lesson:yaa-uden-tegn"
+    },
+    {
+      "id": "ch15-q017",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "prompt": {
+        "en": "Du læser videre uden stop. Hvad sker der med ى i تَرَى?",
+        "ar": "وَتَرَى ٱلنَّاسَ"
+      },
+      "quran": "22:2",
+      "options": [
+        {
+          "en": "Den falder væk (wa tara n-naasa)"
+        },
+        {
+          "en": "Den læses aa i 2 slag"
+        },
+        {
+          "en": "Den læses som yaaʔ (ii)"
+        },
+        {
+          "en": "Den læses aa i 4 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den har intet tegn, og der følger et stille bogstav (iltiqaaʔ as-saakinayn), så den siges ikke. Kun ved stop på تَرَى siger du aa.",
+      "step": 3,
+      "source": "lesson:yaa-uden-tegn"
+    },
+    {
+      "id": "ch15-q018",
+      "rules": [
+        "alif-maqsurah-dagger"
+      ],
+      "prompt": {
+        "en": "Hvordan læses sidste bogstav i سُكَٰرَىٰ, når du læser videre?",
+        "ar": "وَمَا هُم بِسُكَٰرَىٰ"
+      },
+      "quran": "22:2",
+      "options": [
+        {
+          "en": "Som alif (aa)"
+        },
+        {
+          "en": "Det falder væk"
+        },
+        {
+          "en": "Som yaaʔ (ii)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det har en dolk-alif, så det siges altid som alif, i modsætning til ى uden tegn i تَرَى i samme vers.",
+      "step": 3,
+      "source": "lesson:yaa-med-tegn"
+    },
+    {
+      "id": "ch15-q020",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "prompt": {
+        "en": "Hvordan læses يَهْدِى ٱلْقَوْمَ, når du læser videre?",
+        "ar": "لَا يَهْدِى ٱلْقَوْمَ"
+      },
+      "quran": "6:144",
+      "options": [
+        {
+          "en": "yahdi l-qawma: ى falder væk"
+        },
+        {
+          "en": "yahdii l-qawma: ii i 2 slag"
+        },
+        {
+          "en": "yahdiya l-qawma: yaaʔ med fatḥah"
+        },
+        {
+          "en": "yahdaa l-qawma: læst som alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En yaaʔ uden tegn foran et stille bogstav siges ikke, når du læser videre (iltiqaaʔ as-saakinayn).",
+      "step": 3,
+      "source": "lesson:yaa-uden-tegn"
+    },
+    {
+      "id": "ch15-q024",
+      "rules": [
+        "final-ta"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på det andet ord. Hvordan ender det?",
+        "ar": "ذِكْرُ رَحْمَتِ"
+      },
+      "options": [
+        {
+          "en": "t uden vokal"
+        },
+        {
+          "en": "h, som ved taaʔ marbuuṭah"
+        },
+        {
+          "en": "ti, hvor kasrah beholdes"
+        },
+        {
+          "en": "aa, med en ekstra alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det er skrevet med en åben ت, så t bliver, selv om ordet andre steder har ة.",
+      "source": "lesson:samme-ord-to-stavemaader",
+      "quran": "19:2"
+    },
+    {
+      "id": "ch15-q004",
+      "prompt": {
+        "en": "Det første bogstav i alfabetet, أ, er strengt taget ..."
+      },
+      "options": [
+        {
+          "en": "hamzah"
+        },
+        {
+          "en": "alif"
+        },
+        {
+          "en": "alif maqṣuurah"
+        },
+        {
+          "en": "hamzat al-waṣl"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det er hamzah. Det kaldes kun \"alif\" i daglig tale, fordi det er lettere for begyndere.",
+      "step": 4,
+      "source": "lesson:hamzah-og-alif"
+    },
+    {
+      "id": "ch15-q012",
+      "rules": [
+        "final-ta"
+      ],
+      "prompt": {
+        "en": "Du stopper på ٱمْرَأَتُ. Hvordan ender det?",
+        "ar": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ"
+      },
+      "quran": "3:35",
+      "options": [
+        {
+          "en": "t: imraʔat"
+        },
+        {
+          "en": "h: imraʔah"
+        },
+        {
+          "en": "tu: imraʔatu"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det er skrevet med en åben ت, så det beholder t ved stop, i modsætning til imraʔatun i 4:128.",
+      "step": 4,
+      "source": "lesson:samme-ord-to-stavemaader"
+    },
+    {
+      "id": "ch15-q013",
+      "rules": [
+        "ta-marbutah",
+        "final-ta"
+      ],
+      "prompt": {
+        "en": "Sammenlign imraʔatun (4:128) og imraʔatu (3:35): hvornår ender de med samme lyd?",
+        "ar": "ٱمْرَأَةٌ"
+      },
+      "options": [
+        {
+          "en": "Når du læser videre (begge t)"
+        },
+        {
+          "en": "Når du stopper (begge h)"
+        },
+        {
+          "en": "Altid: stavemåden betyder intet"
+        },
+        {
+          "en": "Aldrig"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Læser du videre, er begge t. Ved stop bestemmer stavemåden: ة giver h, ت giver t.",
+      "step": 4,
+      "source": "lesson:samme-ord-to-stavemaader",
+      "quran": "4:128"
+    },
+    {
+      "id": "ch15-q023",
+      "rules": [
+        "bare-final-ya",
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "ى i بِـَٔايَٰتِى har intet tegn. Hvordan læses den her?",
+        "ar": "بِـَٔايَٰتِى ثَمَنًا قَلِيلًا"
+      },
+      "quran": "2:41",
+      "options": [
+        {
+          "en": "Madd-yaaʔ, 2 slag"
+        },
+        {
+          "en": "Den falder væk, som ved iltiqaaʔ as-saakinayn"
+        },
+        {
+          "en": "Som alif maqṣuurah (aa)"
+        },
+        {
+          "en": "Madd-yaaʔ, 6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Der følger intet stille bogstav, og en yaaʔ efter kasrah er et madd-bogstav: forlæng den 2 slag.",
+      "step": 4,
+      "source": "lesson:yaa-uden-tegn"
+    },
+    {
+      "id": "ch15-q025",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven stopper her og siger al-qaariʿat. Hvilken slutning er den rigtige?",
+        "ar": "ٱلْقَارِعَةُ"
+      },
+      "options": [
+        {
+          "en": "Et blødt h"
+        },
+        {
+          "en": "Et let t med pust"
+        },
+        {
+          "en": "Et langt aa"
+        },
+        {
+          "en": "Et bart ʿayn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "To prikker på en sidste taaʔ marbuuṭah: h ved stop, t kun når man binder videre.",
+      "source": "lesson:tre-slutbogstaver",
+      "quran": "101:1"
+    },
+    {
+      "id": "ch15-q026",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Ordene bindes sammen: hvad kommer mellem raaʔ og nuun?",
+        "ar": "وَتَرَى ٱلنَّاسَ"
+      },
+      "options": [
+        {
+          "en": "Et kort a og derefter et nuun, der er smeltet sammen"
+        },
+        {
+          "en": "Et langt aa og derefter en hamzah før laam"
+        },
+        {
+          "en": "En yaaʔ med sukuun og derefter et tydeligt laam"
+        },
+        {
+          "en": "Et langt ii og derefter et dobbelt nuun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ى uden tegn falder væk foran det stille bogstav, og laam i al- smelter ind i nuun: wa tara n-naasa.",
+      "source": "lesson:yaa-uden-tegn",
+      "quran": "22:2"
+    },
+    {
+      "id": "ch15-q027",
+      "rules": [
+        "ya-with-haraka"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilket tjek viser dig, at en sidste ى er en rigtig yaaʔ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Den bærer en vokal, shaddah eller tanween"
+        },
+        {
+          "en": "Den har slet intet tegn"
+        },
+        {
+          "en": "Den har en lille lodret alif over sig"
+        },
+        {
+          "en": "Bogstavet før den har fatḥah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et vokaltegn gør den til en almindelig yaaʔ. Dolk-alif giver aa, og en ى uden tegn kan falde væk.",
+      "source": "lesson:yaa-med-tegn"
+    },
+    {
+      "id": "ch15-q028",
+      "rules": [
+        "alif-maqsurah-dagger"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven læser det sidste ord som ʔilii med en lang yaaʔ. Hvad har vennen overset?",
+        "ar": "إِلَىٰ"
+      },
+      "options": [
+        {
+          "en": "Dolk-alif, som betyder aa"
+        },
+        {
+          "en": "De to prikker, som betyder t"
+        },
+        {
+          "en": "Et lille rundt nul på yaaʔ"
+        },
+        {
+          "en": "En shaddah på laam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Med dolk-alif er ى kun stolen for et langt aa. Den har ingen prikker.",
+      "source": "lesson:yaa-med-tegn",
+      "quran": "22:67"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch15-s001",
+      "rules": [
+        "hamzat-qat"
+      ],
+      "quran": "89:7",
+      "ar": "إِرَمَ ذَاتِ ٱلْعِمَادِ",
+      "word": "إِرَمَ",
+      "prompt": "Hvilket bogstav er det første i det markerede ord?",
+      "options": [
+        {
+          "en": "Hamzah med kasrah (formen إ)"
+        },
+        {
+          "en": "Alif, der bærer en kasrah"
+        },
+        {
+          "en": "Alif, et madd-bogstav på 2 slag"
+        },
+        {
+          "en": "Hamzat al-waṣl, der falder væk, når man læser videre"
+        }
+      ],
+      "correct": 0,
+      "explanation": "إِ er hamzah, en konsonant med kasrah; alif står aldrig først i et ord og bærer aldrig en vokal.",
+      "source": "lesson:hamzah-og-alif",
+      "step": 3
+    },
+    {
+      "id": "ch15-s002",
+      "rules": [
+        "final-ha"
+      ],
+      "quran": "77:42",
+      "ar": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+      "word": "وَفَوَٰكِهَ",
+      "prompt": "Du læser videre uden at stoppe. Hvordan siges sidste bogstav i det markerede ord?",
+      "options": [
+        {
+          "en": "h uden sin fatḥah: fawaakih"
+        },
+        {
+          "en": "t med fatḥah: fawaakita"
+        },
+        {
+          "en": "h med sin fatḥah: fawaakiha"
+        },
+        {
+          "en": "Det siges ikke: fawaaki"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ـه uden prikker er haaʔ: altid h. Læser du videre til مِمَّا, beholder den sin fatḥah.",
+      "source": "lesson:tre-slutbogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch15-s003",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "quran": "2:3",
+      "ar": "ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
+      "word": "ٱلصَّلَوٰةَ",
+      "prompt": "Du stopper på det markerede ord. Hvordan siges sidste bogstav?",
+      "options": [
+        {
+          "en": "h: aṣ-ṣalaah"
+        },
+        {
+          "en": "t: aṣ-ṣalaat"
+        },
+        {
+          "en": "t med fatḥah: aṣ-ṣalaata"
+        },
+        {
+          "en": "Det siges ikke: aṣ-ṣalaa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "To prikker = taaʔ marbuuṭah: ved stop siges den h.",
+      "source": "lesson:tre-slutbogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch15-s004",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "quran": "2:16",
+      "ar": "أُو۟لَٰٓئِكَ ٱلَّذِينَ ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ فَمَا رَبِحَت تِّجَٰرَتُهُمْ وَمَا كَانُوا۟ مُهْتَدِينَ",
+      "word": "ٱلضَّلَٰلَةَ",
+      "prompt": "Du læser videre uden at stoppe. Hvordan siges sidste bogstav i det markerede ord?",
+      "options": [
+        {
+          "en": "h med fatḥah: aḍ-ḍalaalaha"
+        },
+        {
+          "en": "t med fatḥah: aḍ-ḍalaalata"
+        },
+        {
+          "en": "h: aḍ-ḍalaalah"
+        },
+        {
+          "en": "Det siges ikke: aḍ-ḍalaala"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Taaʔ marbuuṭah (to prikker) læses t, når du læser videre: aḍ-ḍalaalata bil-hudaa.",
+      "source": "lesson:tre-slutbogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch15-s005",
+      "rules": [
+        "final-ta"
+      ],
+      "quran": "2:113",
+      "ar": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ ٱلنَّصَٰرَىٰ عَلَىٰ شَىْءٍ وَقَالَتِ ٱلنَّصَٰرَىٰ لَيْسَتِ ٱلْيَهُودُ عَلَىٰ شَىْءٍ",
+      "word": "لَيْسَتِ",
+      "prompt": "Du stopper på det markerede ord. Hvordan siges sidste bogstav?",
+      "options": [
+        {
+          "en": "h: laysah"
+        },
+        {
+          "en": "t med kasrah: laysati"
+        },
+        {
+          "en": "Det siges ikke: laysa"
+        },
+        {
+          "en": "t: laysat"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Åben ت er t på alle pladser; stoppet fjerner kun dens kasrah.",
+      "source": "lesson:tre-slutbogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch15-s006",
+      "rules": [
+        "ta-marbutah"
+      ],
+      "quran": "4:128",
+      "ar": "وَإِنِ ٱمْرَأَةٌ خَافَتْ مِنۢ بَعْلِهَا نُشُوزًا أَوْ إِعْرَاضًا فَلَا جُنَاحَ عَلَيْهِمَآ أَن يُصْلِحَا بَيْنَهُمَا صُلْحًا ۚ وَٱلصُّلْحُ خَيْرٌ ۗ وَأُحْضِرَتِ ٱلْأَنفُسُ ٱلشُّحَّ ۚ وَإِن تُحْسِنُوا۟ وَتَتَّقُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا",
+      "word": "ٱمْرَأَةٌ",
+      "prompt": "Du stopper på det markerede ord. Hvordan siges sidste bogstav?",
+      "options": [
+        {
+          "en": "t: imraʔat"
+        },
+        {
+          "en": "t med tanween: imraʔatun"
+        },
+        {
+          "en": "h: imraʔah"
+        },
+        {
+          "en": "Det siges ikke: imraʔa"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Her er ordet skrevet med ة (taaʔ marbuuṭah), så ved stop er det h.",
+      "source": "lesson:samme-ord-to-stavemaader",
+      "step": 3
+    },
+    {
+      "id": "ch15-s007",
+      "rules": [
+        "ya-with-haraka"
+      ],
+      "quran": "20:18",
+      "ar": "قَالَ هِىَ عَصَاىَ أَتَوَكَّؤُا۟ عَلَيْهَا وَأَهُشُّ بِهَا عَلَىٰ غَنَمِى وَلِىَ فِيهَا مَـَٔارِبُ أُخْرَىٰ",
+      "word": "عَصَاىَ",
+      "prompt": "Du læser videre uden at stoppe. Hvordan siges den sidste ى i det markerede ord?",
+      "options": [
+        {
+          "en": "Som en almindelig yaaʔ med sin fatḥah: ʿaṣaaya"
+        },
+        {
+          "en": "Den siges ikke (iltiqaaʔ as-saakinayn)"
+        },
+        {
+          "en": "Som en madd-yaaʔ, ii i 2 slag"
+        },
+        {
+          "en": "Som alif maqṣuurah, aa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den sidste ى bærer et tegn (fatḥah), så den er en almindelig yaaʔ, der siges, både ved stop og videre.",
+      "source": "lesson:yaa-med-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch15-s008",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "quran": "20:114",
+      "ar": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+      "word": "فَتَعَٰلَى",
+      "prompt": "Du stopper på det markerede ord. Hvordan siges sidste bogstav?",
+      "options": [
+        {
+          "en": "ii: yaaʔ: fa-taʿaalii"
+        },
+        {
+          "en": "aa: alif maqṣuurah: fa-taʿaalaa"
+        },
+        {
+          "en": "Det siges ikke: fa-taʿaala"
+        },
+        {
+          "en": "ya: almindelig yaaʔ med fatḥah: fa-taʿaalaya"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ى uden tegn: ved stop bestemmer bogstavet før; لَ har fatḥah, så det er alif maqṣuurah, aa.",
+      "source": "lesson:yaa-uden-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch15-s009",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "quran": "20:124",
+      "ar": "وَمَنْ أَعْرَضَ عَن ذِكْرِى فَإِنَّ لَهُۥ مَعِيشَةً ضَنكًا وَنَحْشُرُهُۥ يَوْمَ ٱلْقِيَٰمَةِ أَعْمَىٰ",
+      "word": "ذِكْرِى",
+      "prompt": "Du stopper på det markerede ord. Hvordan siges sidste bogstav?",
+      "options": [
+        {
+          "en": "aa: alif maqṣuurah: dhikraa"
+        },
+        {
+          "en": "Det siges ikke: dhikri"
+        },
+        {
+          "en": "ya: almindelig yaaʔ med fatḥah: dhikriya"
+        },
+        {
+          "en": "ii: yaaʔ: dhikrii"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ى uden tegn: ved stop bestemmer bogstavet før; رِ har kasrah, så det er yaaʔ, ii.",
+      "source": "lesson:yaa-uden-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch15-s010",
+      "rules": [
+        "alif-maqsurah-dagger"
+      ],
+      "quran": "22:67",
+      "ar": "لِّكُلِّ أُمَّةٍ جَعَلْنَا مَنسَكًا هُمْ نَاسِكُوهُ ۖ فَلَا يُنَٰزِعُنَّكَ فِى ٱلْأَمْرِ ۚ وَٱدْعُ إِلَىٰ رَبِّكَ ۖ إِنَّكَ لَعَلَىٰ هُدًى مُّسْتَقِيمٍ",
+      "word": "إِلَىٰ",
+      "prompt": "Du læser videre uden at stoppe. Hvordan siges sidste bogstav i det markerede ord?",
+      "options": [
+        {
+          "en": "aa: alif (dolk-alif): ilaa rabbika"
+        },
+        {
+          "en": "Det siges ikke: ila rabbika"
+        },
+        {
+          "en": "ii: yaaʔ: ilii rabbika"
+        },
+        {
+          "en": "ya: almindelig yaaʔ med fatḥah: ilaya rabbika"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif maqṣuurah med dolk-alif siges altid som alif, aa, både ved stop og videre.",
+      "source": "lesson:yaa-med-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch15-s011",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "quran": "6:144",
+      "ar": "لِّيُضِلَّ ٱلنَّاسَ بِغَيْرِ عِلْمٍ ۗ إِنَّ ٱللَّهَ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّٰلِمِينَ",
+      "word": "يَهْدِى",
+      "prompt": "Du læser videre uden at stoppe. Hvordan siges sidste bogstav i det markerede ord?",
+      "options": [
+        {
+          "en": "ii i 2 slag: yahdii l-qawma"
+        },
+        {
+          "en": "aa: alif maqṣuurah: yahdaa l-qawma"
+        },
+        {
+          "en": "Det siges ikke: yahdi l-qawma"
+        },
+        {
+          "en": "ya: almindelig yaaʔ med fatḥah: yahdiya l-qawma"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Yaaʔ uden tegn foran det stille laam i ٱلْقَوْمَ: den falder væk, når du læser videre; ii kun ved stop.",
+      "source": "lesson:yaa-uden-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch15-s012",
+      "rules": [
+        "final-ta"
+      ],
+      "quran": "3:35",
+      "ar": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+      "word": "ٱمْرَأَتُ",
+      "prompt": "Du stopper på det markerede ord. Hvordan siges sidste bogstav?",
+      "options": [
+        {
+          "en": "h: imraʔah"
+        },
+        {
+          "en": "t: imraʔat"
+        },
+        {
+          "en": "t med ḍammah: imraʔatu"
+        },
+        {
+          "en": "Det siges ikke: imraʔa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Her er ordet skrevet med åben ت, så det beholder t ved stop; ٱمْرَأَةٌ (4:128), skrevet med ة, stoppes med h.",
+      "source": "lesson:samme-ord-to-stavemaader",
+      "step": 4
+    },
+    {
+      "id": "ch15-s013",
+      "rules": [
+        "final-ta"
+      ],
+      "quran": "12:6",
+      "ar": "وَكَذَٰلِكَ يَجْتَبِيكَ رَبُّكَ وَيُعَلِّمُكَ مِن تَأْوِيلِ ٱلْأَحَادِيثِ وَيُتِمُّ نِعْمَتَهُۥ عَلَيْكَ وَعَلَىٰٓ ءَالِ يَعْقُوبَ كَمَآ أَتَمَّهَا عَلَىٰٓ أَبَوَيْكَ مِن قَبْلُ إِبْرَٰهِيمَ وَإِسْحَٰقَ ۚ إِنَّ رَبَّكَ عَلِيمٌ حَكِيمٌ",
+      "word": "نِعْمَتَهُۥ",
+      "prompt": "Hvordan siges ت i det markerede ord, både når du stopper på ordet, og når du læser videre?",
+      "options": [
+        {
+          "en": "Altid t: en endelse har gjort taaʔ marbuuṭah til ت"
+        },
+        {
+          "en": "Altid h: det er egentlig taaʔ marbuuṭah"
+        },
+        {
+          "en": "h ved stop, t når man læser videre"
+        },
+        {
+          "en": "t ved stop på ordet, h når man læser videre"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Med endelsen ـهُۥ er taaʔ marbuuṭah blevet til ت, og reglen for ت gælder: t i alle tilfælde.",
+      "source": "lesson:samme-ord-to-stavemaader",
+      "step": 4
+    },
+    {
+      "id": "ch15-s014",
+      "rules": [
+        "ya-with-haraka"
+      ],
+      "quran": "20:111",
+      "ar": "۞ وَعَنَتِ ٱلْوُجُوهُ لِلْحَىِّ ٱلْقَيُّومِ ۖ وَقَدْ خَابَ مَنْ حَمَلَ ظُلْمًا",
+      "word": "لِلْحَىِّ",
+      "prompt": "Du læser videre uden at stoppe. Hvad sker der med den sidste ى i det markerede ord?",
+      "options": [
+        {
+          "en": "Den siges ikke, fordi der følger et stille bogstav"
+        },
+        {
+          "en": "Den forlænges som madd-yaaʔ, ii i 2 slag"
+        },
+        {
+          "en": "Den læses som alif maqṣuurah, aa"
+        },
+        {
+          "en": "Den siges: yaaʔ med shaddah og kasrah (lil-ḥayyi l-qayyuum)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ى bærer tegn (shaddah, kasrah), så den er en almindelig yaaʔ, der siges, også foran det stille laam.",
+      "source": "lesson:yaa-med-tegn",
+      "step": 4
+    },
+    {
+      "id": "ch15-s015",
+      "rules": [
+        "bare-final-ya"
+      ],
+      "quran": "22:2",
+      "ar": "يَوْمَ تَرَوْنَهَا تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّآ أَرْضَعَتْ وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا وَتَرَى ٱلنَّاسَ سُكَٰرَىٰ وَمَا هُم بِسُكَٰرَىٰ وَلَٰكِنَّ عَذَابَ ٱللَّهِ شَدِيدٌ",
+      "word": "وَتَرَى",
+      "prompt": "Du læser videre uden at stoppe. Hvordan siges sidste bogstav i det markerede ord?",
+      "options": [
+        {
+          "en": "aa: alif maqṣuurah: wa taraa n-naasa"
+        },
+        {
+          "en": "Det siges ikke: wa tara n-naasa"
+        },
+        {
+          "en": "ii: yaaʔ: wa tarii n-naasa"
+        },
+        {
+          "en": "ya: almindelig yaaʔ med fatḥah: wa taraya n-naasa"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ى uden tegn og uden dolk-alif foran det stille bogstav i ٱلنَّاسَ: den falder væk, når du læser videre, i modsætning til سُكَٰرَىٰ (dolk-alif), som altid er aa.",
+      "source": "lesson:yaa-uden-tegn",
+      "step": 4
+    },
+    {
+      "id": "ch15-s016",
+      "rules": [
+        "bare-final-ya",
+        "madd-natural"
+      ],
+      "quran": "2:41",
+      "ar": "وَءَامِنُوا۟ بِمَآ أَنزَلْتُ مُصَدِّقًا لِّمَا مَعَكُمْ وَلَا تَكُونُوٓا۟ أَوَّلَ كَافِرٍۭ بِهِۦ ۖ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًا قَلِيلًا وَإِيَّٰىَ فَٱتَّقُونِ",
+      "word": "بِـَٔايَٰتِى",
+      "prompt": "Du læser videre uden at stoppe. Hvordan siges sidste bogstav i det markerede ord?",
+      "options": [
+        {
+          "en": "Det siges ikke: biʔaayaati thamanan"
+        },
+        {
+          "en": "aa: alif maqṣuurah: biʔaayaataa thamanan"
+        },
+        {
+          "en": "ii i 2 slag, madd-yaaʔ: biʔaayaatii thamanan"
+        },
+        {
+          "en": "ya: almindelig yaaʔ med fatḥah: biʔaayaatiya thamanan"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Yaaʔ uden tegn efter kasrah, men ثَ er ikke stille: intet får den til at falde væk; den er en madd-yaaʔ, 2 slag.",
+      "source": "lesson:yaa-uden-tegn",
+      "step": 4
+    }
+  ]
+}

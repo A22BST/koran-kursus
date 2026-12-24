@@ -1,0 +1,3425 @@
+{
+  "chapter": 4,
+  "title": "Madd 1: forlængelse",
+  "rewritten": [
+    "ch04-q021"
+  ],
+  "dropped": [],
+  "added": [],
+  "lesson": {
+    "intro": "Nogle lyde i Koranen trækkes ud. Det hedder madd. I dette kapitel lærer du den grundlæggende madd: hvornår den gælder, hvor længe den varer, og hvornår و og ي ikke skal forlænges.",
+    "sections": [
+      {
+        "id": "hvad-er-madd",
+        "heading": "Hvad er madd?",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Madd** (مَدّ) betyder at forlænge. I tajweed holder du en lyd længere end en kort vokal. Det sker kun ved tre bogstaver, **alif** (ا), **waaw** (و) og **yaaʔ** (ي), og kun når bestemte betingelser er opfyldt."
+          },
+          {
+            "type": "text",
+            "text": "Husk tre ord fra læsningen. De **korte vokaler** er fatḥah (a), ḍammah (u) og kasrah (i). **Sukuun** betyder ingen vokal. **Shaddah** betyder, at bogstavet er dobbelt."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "AA MED ALIF",
+                "ar": "مَا",
+                "quran": "2:17",
+                "translit": "maa",
+                "caption": "Åbn munden: en lang a-lyd."
+              },
+              {
+                "title": "UU MED WAAW",
+                "ar": "مُوسَىٰ",
+                "quran": "2:54",
+                "translit": "muusaa",
+                "caption": "Rund læberne: en lang u-lyd, som i \"du\"."
+              },
+              {
+                "title": "II MED YAAʔ",
+                "ar": "عِيسَىٰ",
+                "quran": "3:52",
+                "translit": "ʿiisaa",
+                "caption": "Sænk underkæben: en lang i-lyd, som i \"vi\"."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Lydene aa, uu og ii er de **lange vokaler**. De går ud gennem **munden**, ikke gennem næsen."
+          }
+        ]
+      },
+      {
+        "id": "madd-bogstaver",
+        "heading": "Madd-bogstaver: to betingelser",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Et **madd-bogstav** er alif, waaw eller yaaʔ, der forlænger vokalen foran. To ting skal passe:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Ingen egen vokal",
+                "text": "Bogstavet har hverken fatḥah, ḍammah, kasrah eller shaddah."
+              },
+              {
+                "title": "Den rigtige vokal foran",
+                "text": "Fatḥah før alif, ḍammah før waaw, kasrah før yaaʔ."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et madd-bogstav har altså sukuun, men der står **intet sukuun-tegn** på det."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "HUSKEORDET",
+                "ar": "نُوحِيهَآ",
+                "quran": "11:49",
+                "translit": "nuuḥiihaa",
+                "caption": "nuu: ḍammah og waaw. ḥii: kasrah og yaaʔ. haa: fatḥah og alif."
+              },
+              {
+                "title": "TO MADD",
+                "ar": "عَذَابٌ عَظِيمٌ",
+                "quran": "2:7",
+                "translit": "ʿadhaabun ʿaẓiimun",
+                "caption": "alif efter fatḥah, yaaʔ efter kasrah"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "I huskeordet har det sidste alif et bølgetegn (ـٓ). Det viser en længere madd, som kommer i kapitel 5."
+          },
+          {
+            "type": "text",
+            "text": "Et langt alif er altid et madd-bogstav. Et alif med hamzah (أ, إ), tegnet ٱ og et alif med en lille rund ring over forlænger derimod ikke. Et ord kan aldrig **begynde** med et madd-bogstav: det skal have en vokal foran sig."
+          }
+        ]
+      },
+      {
+        "id": "smaa-tegn",
+        "heading": "De små madd-tegn",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Uthmanisk stil** er den gamle stavemåde i koranudgaverne. Den har tre små tegn, der også er madd-bogstaver. De er små, men de får fuld længde."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "LILLE ALIF",
+                "ar": "مَٰلِكِ",
+                "quran": "1:4",
+                "translit": "maaliki",
+                "caption": "står over miim: aa"
+              },
+              {
+                "title": "LILLE WAAW",
+                "ar": "يَلْوُۥنَ",
+                "quran": "3:78",
+                "translit": "yalwuuna",
+                "caption": "står efter det store waaw: uu"
+              },
+              {
+                "title": "LILLE YAAʔ",
+                "ar": "إِۦلَٰفِهِمْ",
+                "quran": "106:2",
+                "translit": "ʔiilaafihim",
+                "caption": "står efter hamzah: ii. Lille alif over laam: aa"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Det lille alif står over sit bogstav. Lille waaw og lille yaaʔ står efter bogstavet. I Allahs navn, ٱللَّهِ, siger du også et langt aa efter det dobbelte laam, selv om der ikke vises et lille alif her."
+          }
+        ]
+      },
+      {
+        "id": "naturlig-madd",
+        "heading": "Naturlig madd: 2 slag",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Der er to slags madd: **naturlig madd** (الْمَدُّ الطَّبِيعِيُّ, al-madd aṭ-ṭabiiʿii) og **sekundær madd** (al-madd al-farʿii), den længere madd, som kommer i kapitel 5. Den naturlige kaldes også grundmadd (al-madd al-aṣlii): uden den bliver bogstavet ikke udtalt rigtigt. Den varer **2 slag**, hverken mere eller mindre."
+          },
+          {
+            "type": "text",
+            "text": "Et **slag** (ḥarakah, i flertal ḥarakaat) er tiden til ét bogstav med kort vokal, fx بَ. Det er cirka et halvt sekund, men slaget følger dit tempo: læser du hurtigere, bliver det kortere. بَا varer lige så længe som بَ بَ."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Form munden",
+                "text": "Alif: åben mund. Waaw: runde læber. Yaaʔ: sænket underkæbe."
+              },
+              {
+                "title": "Lyd gennem munden",
+                "text": "Klem næsen sammen. Lyden må ikke ændre sig."
+              },
+              {
+                "title": "Tæl 2",
+                "text": "Bøj én finger for hvert slag. Hold formen, til tiden er gået."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Fingrene hjælper, men folk bøjer dem i forskelligt tempo. Bedst er det at **lytte** til en god reciter eller din lærer. Tryk på Lyt, og efterlign."
+          },
+          {
+            "type": "text",
+            "text": "Naturlig madd kan ikke springes over eller forkortes: så kan ordet ændre betydning. Det er en **laḥn jalii**, en tydelig fejl."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "FOR KORT",
+                "ar": "أَخَذْنَآ",
+                "quran": "9:50",
+                "translit": "ʔakhadhnaa",
+                "caption": "\"vi tog\" kommer til at lyde som أَخَذْنَ, \"de (kvinderne) tog\". Bølgetegnet viser endda en længere madd."
+              },
+              {
+                "title": "FOR LANG",
+                "ar": "صِرَٰطَ",
+                "quran": "1:7",
+                "translit": "ṣiraaṭa",
+                "caption": "2 slag, ikke mere. Betydningen er den samme, men det er en fejl."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "liin",
+        "heading": "Liin-bogstaver: ingen madd",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Liin** betyder blødhed. Et **liin-bogstav** er waaw eller yaaʔ uden egen vokal med **fatḥah** foran. Alif kan aldrig være liin."
+          },
+          {
+            "type": "text",
+            "text": "Sig en kort fatḥah, og glid direkte over i w- eller j-lyden: aw som i \"hav\", ay som i \"haj\". Der er ingen tælling, og det må ikke blive én lang, flad vokal."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "AY",
+                "ar": "قُرَيْشٍ",
+                "quran": "106:1",
+                "translit": "qurayshin",
+                "caption": "yaaʔ efter fatḥah"
+              },
+              {
+                "title": "AW",
+                "ar": "ٱلْمَوْتَ",
+                "quran": "2:94",
+                "translit": "al-mawta",
+                "caption": "waaw efter fatḥah"
+              },
+              {
+                "title": "AY",
+                "ar": "كَيْفَ",
+                "quran": "105:1",
+                "translit": "kayfa",
+                "caption": "kort og blødt, når du læser videre"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "I koranteksten har et liin-bogstav et sukuun-tegn. Der findes ingen små liin-tegn. Liin får ingen madd, bortset fra ét tilfælde, når du stopper (kapitel 5)."
+          }
+        ]
+      },
+      {
+        "id": "almindelige-bogstaver",
+        "heading": "Når و og ي er almindelige bogstaver",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Har waaw eller yaaʔ **egen vokal** eller **shaddah**, er det en almindelig konsonant: en w- eller j-lyd. Så er det hverken madd eller liin, uanset hvad der står foran. Det gælder også først i et ord."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "VOKAL",
+                "ar": "فَعَمِيَتْ",
+                "quran": "28:66",
+                "translit": "faʿamiyat",
+                "caption": "yaaʔ har fatḥah"
+              },
+              {
+                "title": "SHADDAH",
+                "ar": "قُوَّةٍ",
+                "quran": "8:60",
+                "translit": "quwwatin",
+                "caption": "waaw er dobbelt"
+              },
+              {
+                "title": "SHADDAH",
+                "ar": "ٱلْغَىِّ",
+                "quran": "2:256",
+                "translit": "al-ghayyi",
+                "caption": "yaaʔ er dobbelt"
+              },
+              {
+                "title": "FØRST I ORDET",
+                "ar": "يَوْمَئِذٍ",
+                "quran": "28:66",
+                "translit": "yawmaʔidhin",
+                "caption": "yaaʔ er en j-lyd. Waaw bagefter er liin"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**At stoppe** er at holde pause og trække vejret. Så mister ordets sidste bogstav sin vokal. Ender ordet på waaw efter ḍammah eller yaaʔ efter kasrah, og har bogstavet fatḥah, bliver det til et madd-bogstav, når du stopper:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Ord",
+              "Du læser videre",
+              "Du stopper"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "هُوَ",
+                "huwa: ingen madd",
+                "huu: 2 slag"
+              ],
+              [
+                "مَعِىَ",
+                "maʿiya: ingen madd",
+                "maʿii: 2 slag"
+              ],
+              [
+                "لِيَجْزِىَ",
+                "liyajziya: ingen madd",
+                "liyajzii: 2 slag"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et langt alif har derimod sin madd, både når du stopper og læser videre. Stopper du midt i et vers på مَعِىَ eller لِيَجْزِىَ, er det et **nødstop**: kun hvis du løber tør for luft (kapitel 3)."
+          }
+        ]
+      },
+      {
+        "id": "saadan-afgoer-du",
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find bogstavet",
+                "text": "Se efter ا, و, ي (også ى) og de små tegn."
+              },
+              {
+                "title": "Har det vokal eller shaddah?",
+                "text": "Så er det en almindelig konsonant. Ved stop sidst i ordet: se ovenfor."
+              },
+              {
+                "title": "Hvilken vokal står foran?",
+                "text": "Den rigtige: madd. Fatḥah før waaw eller yaaʔ: liin."
+              },
+              {
+                "title": "Hvad står efter?",
+                "text": "Hamzah, sukuun eller bølgetegnet ـٓ kan give en længere madd (kapitel 5). Ellers 2 slag."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At skære madd ned til en kort vokal. At trække den til 4 slag. At runde læberne under et langt aa. At lade et langt uu summe gennem næsen. At gøre aw til et langt å eller ay til et langt æ."
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt. Find alle madd- og liin-bogstaver, og giv madd 2 slag. Tryk på Lyt for at sammenligne. Stopper du ved versets slutning, må den sidste madd gerne blive længere; det lærer du i kapitel 5."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "1:4",
+                "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+                "quran": "1:4",
+                "caption": "Find tre steder."
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "105:1",
+                "ar": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَٰبِ ٱلْفِيلِ",
+                "quran": "105:1",
+                "caption": "Find tre steder."
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "107:2",
+                "ar": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+                "quran": "107:2",
+                "caption": "Find tre steder med madd."
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "107:5",
+                "ar": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+                "quran": "107:5",
+                "caption": "Find fire steder med madd."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "1:4",
+                "مَٰلِكِ: madd (lille alif). يَوْمِ: liin. ٱلدِّينِ: madd."
+              ],
+              [
+                "105:1",
+                "كَيْفَ: liin. بِأَصْحَٰبِ: madd (lille alif). ٱلْفِيلِ: madd."
+              ],
+              [
+                "107:2",
+                "فَذَٰلِكَ, ٱلَّذِى og ٱلْيَتِيمَ: madd. I det sidste ord er første yaaʔ en konsonant."
+              ],
+              [
+                "107:5",
+                "ٱلَّذِينَ: madd. صَلَاتِهِمْ: madd. سَاهُونَ: to madd."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Madd er forlængelse af alif, waaw og yaaʔ.",
+      "Madd-bogstav: ingen egen vokal og den rigtige vokal foran. De små tegn tæller med.",
+      "Naturlig madd varer 2 slag, i dit eget tempo.",
+      "Liin: waaw eller yaaʔ uden vokal efter fatḥah. Ingen madd.",
+      "Waaw eller yaaʔ med vokal eller shaddah er en konsonant.",
+      "Stopper du på waaw eller yaaʔ med fatḥah efter den rigtige vokal, bliver det madd."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 4",
+    "title": "Madd 1: forlængelse",
+    "subtitle": "Madd-bogstaver, liin-bogstaver og naturlig madd",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "Et **madd-bogstav** er ا, و eller ي **uden egen vokal** efter den rigtige vokal (fatḥah-alif, ḍammah-waaw, kasrah-yaaʔ). Naturlig madd varer **2 slag**.",
+    "coreIdeaNote": "Waaw eller yaaʔ uden vokal efter fatḥah er **liin**: ingen madd.",
+    "sections": [
+      {
+        "heading": "Madd eller liin?",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "ALIF",
+                "kicker": "efter fatḥah",
+                "ar": "مَا",
+                "quran": "2:17",
+                "translit": "maa",
+                "caption": "altid **madd**"
+              },
+              {
+                "title": "WAAW",
+                "kicker": "efter ḍammah",
+                "ar": "مُوسَىٰ",
+                "quran": "2:54",
+                "translit": "muusaa",
+                "caption": "**madd**: uu"
+              },
+              {
+                "title": "YAAʔ",
+                "kicker": "efter kasrah",
+                "ar": "عِيسَىٰ",
+                "quran": "3:52",
+                "translit": "ʿiisaa",
+                "caption": "**madd**: ii"
+              },
+              {
+                "title": "LIIN",
+                "kicker": "w/j efter fatḥah",
+                "ar": "قُرَيْشٍ",
+                "quran": "106:1",
+                "translit": "qurayshin",
+                "caption": "**ingen** naturlig madd"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "De små tegn (2 slag)",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "LILLE ALIF",
+                "ar": "مَٰلِكِ",
+                "quran": "1:4",
+                "translit": "maaliki",
+                "caption": "aa, står over bogstavet"
+              },
+              {
+                "title": "LILLE WAAW",
+                "ar": "يَلْوُۥنَ",
+                "quran": "3:78",
+                "translit": "yalwuuna",
+                "caption": "uu, står efter bogstavet"
+              },
+              {
+                "title": "LILLE YAAʔ",
+                "ar": "إِۦلَٰفِهِمْ",
+                "quran": "106:2",
+                "translit": "ʔiilaafihim",
+                "caption": "ii, står efter bogstavet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Vokal eller shaddah på و eller ي?",
+                "text": "Ja: almindelig konsonant, ingen madd."
+              },
+              {
+                "title": "Vokalen foran",
+                "text": "Den rigtige: madd. Fatḥah før waaw/yaaʔ: liin."
+              },
+              {
+                "title": "Tæl 2 slag",
+                "text": "Lyd gennem munden. Hverken kortere eller længere."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Husk ved stop",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "waaw eller yaaʔ med fatḥah sidst i ordet",
+            "text": "هُوَ: læser du videre, huwa uden madd. Stopper du, huu med 2 slag."
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: madd og liin",
+    "instructions": "Sæt streg under alif, waaw, yaaʔ og de små tegn i verset. Skriv på linjen: madd, liin eller konsonant. Appen viser facit for ét sted i hvert vers; gennemgå de andre sammen. Et alif med bølgetegn over er også madd; længden lærer du i kapitel 5.",
+    "find": [
+      {
+        "spot": "ch04-s001"
+      },
+      {
+        "spot": "ch04-s004"
+      },
+      {
+        "spot": "ch04-s008"
+      },
+      {
+        "spot": "ch04-s010"
+      },
+      {
+        "spot": "ch04-s011"
+      },
+      {
+        "spot": "ch04-s012"
+      },
+      {
+        "spot": "ch04-s019"
+      }
+    ],
+    "read": [
+      {
+        "quran": "105:2",
+        "ar": "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِى تَضْلِيلٍ",
+        "look": "Kayd: liin. Find derefter to steder med langt ii."
+      },
+      {
+        "quran": "105:1",
+        "ar": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَٰبِ ٱلْفِيلِ",
+        "look": "Kayfa: glid blødt over i j-lyden, uden slag."
+      },
+      {
+        "quran": "107:5",
+        "ar": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+        "look": "Fire madd. Er de lige lange, når du læser videre?"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch04-c001",
+      "front": {
+        "ar": "مَدٌّ",
+        "en": "Hvad betyder ordet **madd**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Forlænge.** I tajweed: at forlænge tre bogstaver (alif, waaw, yaaʔ), kun under bestemte betingelser."
+      },
+      "translit": "madd",
+      "tags": [
+        "madd",
+        "term"
+      ],
+      "step": 1,
+      "source": "lesson:hvad-er-madd"
+    },
+    {
+      "id": "ch04-c002",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvilke tre bogstaver kan være madd-bogstaver?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Alif (ا), waaw (و) og yaaʔ (ي).** Alif er kun madd-bogstav. Waaw og yaaʔ uden vokal er madd-bogstaver efter den rigtige korte vokal, men liin-bogstaver efter fatḥah."
+      },
+      "tags": [
+        "madd-letters"
+      ],
+      "step": 1,
+      "source": "lesson:hvad-er-madd"
+    },
+    {
+      "id": "ch04-c003",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "حَرْفُ مَدٍّ",
+        "en": "Madd-bogstav: hvilke to betingelser?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1) Bogstavet har **ingen vokal**. 2) Bogstavet foran har **den rigtige korte vokal** (fatḥah-alif, ḍammah-waaw, kasrah-yaaʔ)."
+      },
+      "translit": "ḥarfu madd",
+      "tags": [
+        "madd-letters",
+        "conditions"
+      ],
+      "step": 1,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c004",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "حَرْفُ لِينٍ",
+        "en": "Liin-bogstav: hvilke bogstaver og betingelser?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Waaw eller yaaʔ** uden vokal med **fatḥah** foran (fx qurayshin, mawt)."
+      },
+      "translit": "ḥarfu liin",
+      "tags": [
+        "lin",
+        "conditions"
+      ],
+      "step": 1,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c010",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "مَٰلِكِ",
+        "en": "Hvad er det lille opretstående tegn over miim?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lille alif** (dolk-alif): tegnet for et alif-madd-bogstav. Naturlig madd, 2 slag (maaliki)."
+      },
+      "quran": "1:4",
+      "translit": "maaliki",
+      "tags": [
+        "symbols",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch04-c011",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "يَلْوُۥنَ",
+        "en": "Hvad er det lille tegn efter ḍammah på waaw?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lille waaw**: et madd-tegn i den uthmaniske stil. Forlæng uu i 2 slag (yalwuuna)."
+      },
+      "quran": "3:78",
+      "translit": "yalwuuna",
+      "tags": [
+        "symbols",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch04-c012",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "إِۦلَٰفِهِمْ",
+        "en": "Hvad er det lille tegn efter hamzah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lille yaaʔ**: et madd-tegn i den uthmaniske stil. Langt ii, 2 slag (ʔiilaafihim). Det lille alif over laam er også et madd-bogstav."
+      },
+      "quran": "106:2",
+      "translit": "ʔiilaafihim",
+      "tags": [
+        "symbols",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch04-c006",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "نُوحِيهَآ",
+        "en": "Hvorfor er dette ord godt at huske?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det har alle tre madd-bogstaver med deres betingelser: waaw efter ḍammah (nuu), yaaʔ efter kasrah (ḥii), alif efter fatḥah (haa)."
+      },
+      "quran": "11:49",
+      "translit": "nuuḥiihaa",
+      "tags": [
+        "madd-letters",
+        "mnemonic"
+      ],
+      "step": 1,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c007",
+      "front": {
+        "ar": "",
+        "en": "Hvad svarer madd-bogstaverne til blandt de arabiske vokaler?"
+      },
+      "back": {
+        "ar": "",
+        "en": "De **lange vokaler**: de lange udgaver af de korte (fatḥah → aa, ḍammah → uu, kasrah → ii)."
+      },
+      "tags": [
+        "madd-letters"
+      ],
+      "step": 1,
+      "source": "lesson:hvad-er-madd"
+    },
+    {
+      "id": "ch04-c015",
+      "front": {
+        "ar": "",
+        "en": "Hvilke to hovedslags madd er der?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Naturlig madd** (al-madd aṭ-ṭabiiʿii) og **sekundær madd** (al-madd al-farʿii). Dette kapitel: naturlig madd; kapitel 5: sekundær madd."
+      },
+      "tags": [
+        "types"
+      ],
+      "step": 1,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c016",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "الْمَدُّ الطَّبِيعِيُّ",
+        "en": "Hvad hedder den også, og hvorfor?"
+      },
+      "back": {
+        "ar": "الْمَدُّ الْأَصْلِيُّ",
+        "en": "**Grundmadd** (al-madd al-aṣlii): navnet betyder \"den oprindelige madd\". Den hører med til bogstavet: uden de 2 slag har du ikke sagt madd-bogstavet."
+      },
+      "tags": [
+        "natural-madd",
+        "term"
+      ],
+      "step": 1,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c018",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "لَحْنٌ جَلِيٌّ",
+        "en": "Hvad er det, og hvad har det med naturlig madd at gøre?"
+      },
+      "back": {
+        "ar": "",
+        "en": "En **tydelig fejl**, der ændrer ordet og dermed betydningen. Naturlig madd kan ikke springes over: ordet kan ændre betydning."
+      },
+      "translit": "laḥnun jaliyyun",
+      "tags": [
+        "natural-madd",
+        "term"
+      ],
+      "step": 1,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c019",
+      "front": {
+        "ar": "حَرَكَةٌ",
+        "en": "Hvad er ét slag (ḥarakah)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Tiden til at udtale **ét bogstav med kort vokal**, fx بَ: cirka et halvt sekund. I flertal: ḥarakaat (حَرَكَات)."
+      },
+      "translit": "ḥarakah",
+      "tags": [
+        "counts"
+      ],
+      "step": 1,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c061",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 1,
+      "front": {
+        "en": "Hvad gør munden ved de tre lange vokaler?",
+        "ar": "ا و ي",
+        "plain": true
+      },
+      "back": {
+        "en": "**Alif:** åben mund. **Waaw:** runde læber. **Yaaʔ:** sænket underkæbe. Hold formen i begge slag.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c014",
+      "rules": [
+        "madd-natural",
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Kan madd-bogstaver og liin-bogstaver få madd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd-bogstaver og deres små tegn **kan**. Liin-bogstaver **kan ikke**, undtagen i ét tilfælde, som du lærer i kapitel 5."
+      },
+      "tags": [
+        "lin",
+        "madd-letters"
+      ],
+      "step": 2,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c017",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Kan man vælge naturlig madd fra?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Den kan ikke springes over eller forkortes: ordet kan ændre betydning."
+      },
+      "tags": [
+        "natural-madd"
+      ],
+      "step": 2,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c020",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "بَا",
+        "en": "Hvor længe varer naturlig madd?"
+      },
+      "back": {
+        "ar": "بَ + بَ",
+        "en": "**2 slag**, cirka ét sekund: det tager lige så lang tid at sige بَا som بَ + بَ."
+      },
+      "translit": "baa",
+      "tags": [
+        "counts",
+        "natural-madd"
+      ],
+      "step": 2,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c021",
+      "front": {
+        "ar": "",
+        "en": "Hvor lang tid er 4 slag?"
+      },
+      "back": {
+        "ar": "بَ + بَ + بَ + بَ",
+        "en": "Fire bogstaver med kort vokal, cirka **2 sekunder**. (Sekunder er kun et skøn.)"
+      },
+      "tags": [
+        "counts"
+      ],
+      "step": 2,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c023",
+      "front": {
+        "ar": "",
+        "en": "Fingre eller lytte: hvordan lærer du længden bedst?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det hjælper at bøje en finger for hvert slag, men det er **mindre sikkert** (vi bøjer dem forskelligt). Bedst er at **lytte til en god reciter eller din lærer**."
+      },
+      "tags": [
+        "counts"
+      ],
+      "step": 2,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c045",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Kan man nogle gange springe naturlig madd over på et madd-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Er det et madd-bogstav, forlænges det **mindst 2 slag**."
+      },
+      "tags": [
+        "natural-madd",
+        "caution"
+      ],
+      "step": 2,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c063",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Hvordan kommer du gennem dette liin-bogstav, når du læser videre?",
+        "ar": "كَيْفَ"
+      },
+      "back": {
+        "en": "Kort fatḥah, og glid så blødt over i yaaʔ. Ingen slag og ikke et fladt, langt æ.",
+        "ar": ""
+      },
+      "translit": "kayfa",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:liin",
+      "quran": "105:1"
+    },
+    {
+      "id": "ch04-c064",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Hvad gør læberne på waaw her?",
+        "ar": "كُفُوًا"
+      },
+      "back": {
+        "en": "De runder og går over i fatḥah: en **w**-konsonant (kufu-wan). Ingen forlængelse, selv om der er ḍammah foran.",
+        "ar": ""
+      },
+      "translit": "kufuwan",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:almindelige-bogstaver",
+      "quran": "112:4"
+    },
+    {
+      "id": "ch04-c038",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "قُرَيْشٍ",
+        "en": "Hvad er yaaʔ her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et **liin-bogstav**: yaaʔ uden vokal efter fatḥah (ikke kasrah). Ingen naturlig madd."
+      },
+      "quran": "106:1",
+      "translit": "qurayshin",
+      "tags": [
+        "lin",
+        "example"
+      ],
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c039",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "ٱلْمَوْتَ",
+        "en": "Hvad er waaw her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et **liin-bogstav**: waaw uden vokal efter fatḥah. Ingen naturlig madd."
+      },
+      "quran": "2:94",
+      "translit": "al-mawta",
+      "tags": [
+        "lin",
+        "example"
+      ],
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c026",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "وَلَهُمْ عَذَابٌ عَظِيمٌ",
+        "en": "Hvor er der naturlig madd her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Alif i عَذَابٌ (dhaa) og yaaʔ i عَظِيمٌ (ẓii): uden egen vokal, efter den rigtige vokal. **2 slag hver.**"
+      },
+      "quran": "2:7",
+      "translit": "wa lahum ʿadhaabun ʿaẓiimun",
+      "tags": [
+        "natural-madd",
+        "example"
+      ],
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c027",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "يَقُولُ",
+        "en": "Hvilken regel gælder for waaw?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Naturlig madd, 2 slag**: waaw har ingen vokal, og qaaf foran har ḍammah."
+      },
+      "quran": "2:8",
+      "translit": "yaquulu",
+      "tags": [
+        "natural-madd",
+        "example"
+      ],
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c028",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "وَمَا هُم بِمُؤْمِنِينَ",
+        "en": "Hvor er der naturlig madd her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Alif i وَمَا (efter fatḥah) og yaaʔ i بِمُؤْمِنِينَ (efter kasrah): **2 slag hver**."
+      },
+      "quran": "2:8",
+      "translit": "wa maa hum bimuʔminiina",
+      "tags": [
+        "natural-madd",
+        "example"
+      ],
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c030",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "عَلَيْهِمُ",
+        "en": "Er yaaʔ et madd-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej, det er et liin-bogstav**: yaaʔ har sukuun, men laam foran har fatḥah, ikke kasrah. Ingen naturlig madd."
+      },
+      "quran": "28:66",
+      "translit": "ʿalayhimu",
+      "tags": [
+        "lin",
+        "example"
+      ],
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c057",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "أَرَءَيْتَ",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Liin**: yaaʔ uden vokal efter fatḥah."
+      },
+      "quran": "107:1",
+      "translit": "ʔaraʔayta",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c060",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "front": {
+        "ar": "يُكَذِّبُ",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ingen af delene: der er hverken madd- eller liin-bogstav."
+      },
+      "quran": "107:1",
+      "translit": "yukadhdhibu",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch04-c058",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "ٱلْيَتِيمَ",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd: yaaʔ efter kasrah."
+      },
+      "quran": "107:2",
+      "translit": "al-yatiima",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c041",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "فَوَيْلٌ",
+        "en": "Madd-bogstav eller liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Liin**: waaw har en vokal (fatḥah), og yaaʔ uden vokal står efter fatḥah. Et af de to liin-steder i al-Maaʿuun (det andet er أَرَءَيْتَ)."
+      },
+      "quran": "107:4",
+      "translit": "fawaylun",
+      "tags": [
+        "lin",
+        "exercise"
+      ],
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c059",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "سَاهُونَ",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd: alif og waaw efter de rigtige vokaler."
+      },
+      "quran": "107:5",
+      "translit": "saahuuna",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c040",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "وَيَمْنَعُونَ ٱلْمَاعُونَ",
+        "en": "Hvor mange naturlige madd er der?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tre**: uu i وَيَمْنَعُونَ samt maa og ʿuu i ٱلْمَاعُونَ. 2 slag hver."
+      },
+      "quran": "107:7",
+      "translit": "wa yamnaʿuuna l-maaʿuuna",
+      "tags": [
+        "natural-madd",
+        "exercise"
+      ],
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c046",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "جُوعٍ",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd: waaw efter ḍammah."
+      },
+      "quran": "106:4",
+      "translit": "juuʿin",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c047",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "لَيْلَةِ",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Liin**: yaaʔ uden vokal efter fatḥah."
+      },
+      "quran": "97:1",
+      "translit": "laylati",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c048",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "فَكَيْفَ",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Liin**: yaaʔ uden vokal efter fatḥah."
+      },
+      "quran": "73:17",
+      "translit": "fakayfa",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c049",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "ٱلْقَوْمَ",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Liin**: waaw uden vokal efter fatḥah."
+      },
+      "quran": "2:258",
+      "translit": "al-qawma",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c050",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "قَالُوا۟",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd: alif og waaw efter de rigtige vokaler."
+      },
+      "quran": "2:32",
+      "translit": "qaaluu",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c051",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "شَىْءٍ",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Liin**: yaaʔ uden vokal efter fatḥah."
+      },
+      "quran": "7:145",
+      "translit": "shayʔin",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c052",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "يُؤْمِنُوا۟",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd: waaw efter ḍammah."
+      },
+      "quran": "2:75",
+      "translit": "yuʔminuu",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c053",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "يَٰمُوسَىٰ",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd: alif (to gange) og waaw efter de rigtige vokaler."
+      },
+      "quran": "20:17",
+      "translit": "yaa muusaa",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c054",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "غَضْبَٰنَ",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd: alif efter fatḥah."
+      },
+      "quran": "7:150",
+      "translit": "ghaḍbaana",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c055",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "سَأُو۟رِيكُمْ",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Madd: yaaʔ efter kasrah."
+      },
+      "quran": "7:145",
+      "translit": "saʔuriikum",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c056",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "مَّوْعِظَةً",
+        "en": "Har dette ord et madd-bogstav eller et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Liin**: waaw uden vokal efter fatḥah."
+      },
+      "quran": "7:145",
+      "translit": "mawʿiẓatan",
+      "tags": [
+        "exercise",
+        "letter-identification"
+      ],
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c005",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Kan alif være et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Alif kan kun være madd-bogstav; kun waaw og yaaʔ kan være både madd- og liin-bogstaver."
+      },
+      "tags": [
+        "lin",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c013",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Har liin-bogstaver særlige små tegn i den uthmaniske stil?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Kun madd-bogstaver har små tegn (lille alif, lille waaw, lille yaaʔ)."
+      },
+      "tags": [
+        "lin",
+        "symbols"
+      ],
+      "step": 4,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-c008",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Kan et ord begynde med et madd-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Et madd-bogstav skal stå efter den rigtige korte vokal og har sukuun; arabiske ord begynder aldrig med sukuun."
+      },
+      "tags": [
+        "madd-letters",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c009",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Står der et sukuun-tegn på et madd-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Det har sukuun (ingen kort vokal), men **intet tegn**. \"Ingen vokal\" gør det ikke til en konsonant."
+      },
+      "tags": [
+        "madd-letters",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c022",
+      "front": {
+        "ar": "",
+        "en": "Varer et slag altid lige længe?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Det afhænger af, hvor hurtigt du læser, og så følger madd med. Sekunder er kun et skøn."
+      },
+      "tags": [
+        "counts",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c024",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "يَقُولُوا۟ قَدْ أَخَذْنَآ أَمْرَنَا مِن قَبْلُ",
+        "en": "Hvad sker der, hvis alif i أَخَذْنَآ forkortes?"
+      },
+      "back": {
+        "ar": "",
+        "en": "\"**Vi** tog\" bliver til أَخَذْنَ \"**kvinderne** tog\": betydningen ændres. Alif skal have sin fulde madd."
+      },
+      "quran": "9:50",
+      "translit": "yaquuluu qad ʔakhadhnaa ʔamranaa min qablu",
+      "tags": [
+        "natural-madd",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c025",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "صِرَٰطَ",
+        "en": "Er det et problem at forlænge denne madd for meget?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ja: naturlig madd er **kun 2 slag**. Gør du den længere, ændres betydningen ikke, men det er stadig en fejl (almindelig i al-Faatiḥah)."
+      },
+      "quran": "1:7",
+      "translit": "ṣiraaṭa",
+      "tags": [
+        "natural-madd",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-c029",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "front": {
+        "ar": "فَعَمِيَتْ",
+        "en": "Er yaaʔ et madd-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Miim foran har kasrah, men yaaʔ har selv fatḥah, så det kan ikke forlænges."
+      },
+      "quran": "28:66",
+      "translit": "faʿamiyat",
+      "tags": [
+        "not-madd",
+        "example"
+      ],
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-c031",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "front": {
+        "ar": "يَوْمَئِذٍ",
+        "en": "Er det første yaaʔ et madd-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Et madd-bogstav kan aldrig begynde et ord, og dette yaaʔ har fatḥah."
+      },
+      "quran": "28:66",
+      "translit": "yawmaʔidhin",
+      "tags": [
+        "not-madd",
+        "example"
+      ],
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-c032",
+      "rules": [
+        "madd-natural",
+        "not-madd-letter"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Et ord ender på waaw efter ḍammah eller yaaʔ efter kasrah, og bogstavet har fatḥah. Naturlig madd?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Læser du videre: nej** (bogstavet har vokal). **Stopper du: ja**: fatḥah bliver til sukuun, så forlæng 2 slag."
+      },
+      "tags": [
+        "stopping",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-c033",
+      "rules": [
+        "madd-natural",
+        "not-madd-letter"
+      ],
+      "front": {
+        "ar": "لَّآ إِلَٰهَ إِلَّا هُوَ",
+        "en": "Hvordan læses هُوَ, hvis du læser videre, og hvis du stopper?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: **huwa**, ingen madd. Stop: **huu**, naturlig madd, 2 slag."
+      },
+      "quran": "9:31",
+      "translit": "huwa / huu",
+      "tags": [
+        "stopping",
+        "example"
+      ],
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-c034",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "فَقُل لَّن تَخْرُجُوا۟ مَعِىَ أَبَدًا",
+        "en": "Du stopper på مَعِىَ. Hvordan læses det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**maʿii**, naturlig madd, 2 slag (fatḥah → sukuun). Et stop her er kun et nødstop (kapitel 3)."
+      },
+      "quran": "9:83",
+      "translit": "maʿiya / maʿii",
+      "tags": [
+        "stopping",
+        "example"
+      ],
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-c035",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "لِيَجْزِىَ ٱلَّذِينَ",
+        "en": "Forlænges det sidste yaaʔ i لِيَجْزِىَ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun **hvis du stopper** på ordet (et nødstop): **liyajzii**, 2 slag. Læser du videre: liyajziya, ingen madd."
+      },
+      "quran": "10:4",
+      "translit": "liyajziya / liyajzii",
+      "tags": [
+        "stopping",
+        "example"
+      ],
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-c036",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Gælder undtagelsen med fatḥah til sidst også for alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Alif kan kun være madd-bogstav. Et langt alif har sin madd, både når du stopper og læser videre."
+      },
+      "tags": [
+        "stopping",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-c042",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "front": {
+        "ar": "قُوَّةٍ",
+        "en": "Har dette ord et madd-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Waaw har shaddah (og en vokal), så det er en almindelig konsonant."
+      },
+      "quran": "8:60",
+      "translit": "quwwatin",
+      "tags": [
+        "not-madd",
+        "exercise"
+      ],
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-c043",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "front": {
+        "ar": "ٱلْغَىِّ",
+        "en": "Har dette ord et liin-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Yaaʔ har shaddah og kasrah, så det er hverken liin eller madd."
+      },
+      "quran": "2:256",
+      "translit": "al-ghayyi",
+      "tags": [
+        "not-lin",
+        "exercise"
+      ],
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-c037",
+      "rules": [
+        "madd-natural"
+      ],
+      "front": {
+        "ar": "يَهْدِى",
+        "en": "Kan et ord ende på et madd-bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ja.** يَهْدِى ender på et yaaʔ-madd-bogstav (efter kasrah): forlæng 2 slag."
+      },
+      "quran": "2:142",
+      "translit": "yahdii",
+      "tags": [
+        "madd-letters"
+      ],
+      "step": 4,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-c062",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Hvordan tæller du denne lange vokal?",
+        "ar": "قِيلَ"
+      },
+      "back": {
+        "en": "**2 slag** på yaaʔ: to fingerbøjninger, dobbelt så længe som det korte a efter laam.",
+        "ar": ""
+      },
+      "translit": "qiila",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:naturlig-madd",
+      "quran": "2:11"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch04-q001",
+      "prompt": {
+        "en": "Hvad betyder ordet **madd**?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Forlænge"
+        },
+        {
+          "en": "Smelte sammen"
+        },
+        {
+          "en": "Skjule"
+        },
+        {
+          "en": "Stoppe"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Madd (مَدّ) betyder \"forlænge\"; i tajweed forlænges alif, waaw og yaaʔ under bestemte betingelser.",
+      "step": 1,
+      "source": "lesson:hvad-er-madd"
+    },
+    {
+      "id": "ch04-q003",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "prompt": {
+        "en": "Et waaw eller yaaʔ uden vokal er et liin-bogstav, når bogstavet foran har...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "fatḥah"
+        },
+        {
+          "en": "ḍammah"
+        },
+        {
+          "en": "kasrah"
+        },
+        {
+          "en": "sukuun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Liin = waaw eller yaaʔ uden vokal efter fatḥah. Den rigtige ḍammah eller kasrah gør det til et madd-bogstav.",
+      "step": 1,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-q015",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Hvad står det lille opretstående tegn over miim for?",
+        "ar": "مَٰلِكِ"
+      },
+      "quran": "1:4",
+      "options": [
+        {
+          "en": "Lille alif: et madd-bogstav, 2 slag"
+        },
+        {
+          "en": "En fatḥah skrevet lodret: kort a"
+        },
+        {
+          "en": "Et sukuun"
+        },
+        {
+          "en": "Et liin-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det lille alif (dolk-alif) er tegnet for et alif-madd-bogstav: maaliki, 2 slag.",
+      "tags": [
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch04-q016",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Hvad fortæller den lille waaw efter ḍammah dig?",
+        "ar": "يَلْوُۥنَ"
+      },
+      "quran": "3:78",
+      "options": [
+        {
+          "en": "Det er et waaw-madd-bogstav: forlæng uu i 2 slag"
+        },
+        {
+          "en": "Det er et stumt waaw: forlæng ikke"
+        },
+        {
+          "en": "Det er et liin-bogstav"
+        },
+        {
+          "en": "Det er en ḍammah på en hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den lille waaw er et af de tre små madd-tegn: yalwuuna med naturlig madd.",
+      "tags": [
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch04-q026",
+      "prompt": {
+        "en": "Hvilke to hovedslags madd er der?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Naturlig madd og sekundær madd"
+        },
+        {
+          "en": "Naturlig madd og liin-madd"
+        },
+        {
+          "en": "Grundmadd og naturlig madd"
+        },
+        {
+          "en": "Kort madd og lang madd"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Naturlig madd (al-madd aṭ-ṭabiiʿii) og sekundær madd (al-madd al-farʿii). \"Grundmadd\" er bare et andet navn for naturlig madd.",
+      "step": 1,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-q009",
+      "prompt": {
+        "en": "Et slag (ḥarakah) er den tid, det tager at...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "udtale ét bogstav med kort vokal (cirka et halvt sekund)"
+        },
+        {
+          "en": "udtale ét madd-bogstav (cirka ét sekund)"
+        },
+        {
+          "en": "trække vejret én gang"
+        },
+        {
+          "en": "tælle ét sekund på et ur"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et slag = ét bogstav med kort vokal, fx بَ, cirka et halvt sekund (sekunder er kun et skøn).",
+      "step": 1,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-q033",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "En ven læser dette som **keefa** med én lang, flad vokal. Hvad skal han gøre?",
+        "ar": "كَيْفَ"
+      },
+      "options": [
+        {
+          "en": "Beholde den flade vokal, men give den 4 slag"
+        },
+        {
+          "en": "Sige en kort fatḥah og derefter yaaʔ"
+        },
+        {
+          "en": "Trække fatḥah ud i 2 slag før yaaʔ"
+        },
+        {
+          "en": "Gøre yaaʔ tungt"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Liin er en glidelyd: a og så j. Tællinger eller en udstrakt fatḥah får det til at lyde endnu mere som madd.",
+      "source": "lesson:liin",
+      "quran": "105:1"
+    },
+    {
+      "id": "ch04-q034",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilket waaw i dette ordpar strækkes, når du læser videre?",
+        "ar": "لَّهُۥ كُفُوًا"
+      },
+      "options": [
+        {
+          "en": "Waaw inde i det andet ord"
+        },
+        {
+          "en": "Dem begge"
+        },
+        {
+          "en": "Ingen af dem, begge er konsonanter"
+        },
+        {
+          "en": "Den lille waaw i det første ord"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Den lille waaw efter haaʔ er et madd-tegn (2 slag). Waaw i kufuwan har fatḥah, så det er en konsonant.",
+      "source": "lesson:almindelige-bogstaver",
+      "quran": "112:4"
+    },
+    {
+      "id": "ch04-q027",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Hvad sker der, hvis naturlig madd springes over eller forkortes?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "En tydelig fejl: ordet kan ændre betydning"
+        },
+        {
+          "en": "En lille fejl, der aldrig ændrer betydningen"
+        },
+        {
+          "en": "En tilladt forkortelse, når man læser hurtigt"
+        },
+        {
+          "en": "Et nødstop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Naturlig madd kan ikke springes over: ordet kan ændre betydning (laḥn jalii).",
+      "step": 2,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-q008",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Hvor mange slag varer naturlig madd?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "2"
+        },
+        {
+          "en": "1"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "2, 4 eller 6"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Naturlig madd varer 2 slag: بَا tager lige så lang tid som بَ + بَ.",
+      "step": 2,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-q028",
+      "prompt": {
+        "en": "Hvad er den bedste måde at lære længden af madd på?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "At lytte til en god reciter eller din lærer"
+        },
+        {
+          "en": "At tælle med fingrene"
+        },
+        {
+          "en": "At måle den i sekunder"
+        },
+        {
+          "en": "At læse de små madd-tegn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Fingrene hjælper, men tempoet er forskelligt fra person til person, og sekunder er kun et skøn. Bedst er at lytte.",
+      "step": 2,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-q031",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Du klemmer næsen sammen, mens du holder et langt uu, og lyden ændrer sig. Hvad gik galt?",
+        "ar": "بُو"
+      },
+      "options": [
+        {
+          "en": "Vokalen blev talt for kort"
+        },
+        {
+          "en": "Lyden gik gennem næsen"
+        },
+        {
+          "en": "Læberne var rundet alt for stramt"
+        },
+        {
+          "en": "Den skulle have haft 4 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Et madd-bogstav går ud gennem munden. Er det rigtigt, ændrer det intet at klemme næsen; længden kan ikke testes på den måde.",
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-q004",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "prompt": {
+        "en": "Hvad er yaaʔ i dette ord?",
+        "ar": "قُرَيْشٍ"
+      },
+      "quran": "106:1",
+      "options": [
+        {
+          "en": "Liin-bogstav"
+        },
+        {
+          "en": "Madd-bogstav, 2 slag"
+        },
+        {
+          "en": "Lille yaaʔ"
+        },
+        {
+          "en": "Madd-bogstav, men kun når du stopper"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Yaaʔ har ingen vokal, og raaʔ foran har fatḥah: liin, ingen naturlig madd.",
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-q005",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Hvilken regel gælder for waaw?",
+        "ar": "يَقُولُ"
+      },
+      "quran": "2:8",
+      "options": [
+        {
+          "en": "Naturlig madd, 2 slag"
+        },
+        {
+          "en": "Liin-bogstav, ingen madd"
+        },
+        {
+          "en": "Ingen madd: waaw står først i ordet"
+        },
+        {
+          "en": "Naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Waaw har ingen vokal, og qaaf foran har ḍammah: naturlig madd, 2 slag.",
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-q024",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Hvor mange naturlige madd er der i dette udtryk?",
+        "ar": "وَلَهُمْ عَذَابٌ عَظِيمٌ"
+      },
+      "quran": "2:7",
+      "options": [
+        {
+          "en": "2"
+        },
+        {
+          "en": "1"
+        },
+        {
+          "en": "3"
+        },
+        {
+          "en": "4"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif i عَذَابٌ og yaaʔ i عَظِيمٌ. Waaw i وَلَهُمْ har fatḥah, så det er ikke et madd-bogstav.",
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-q007",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "prompt": {
+        "en": "Hvad er yaaʔ i dette ord?",
+        "ar": "عَلَيْهِمُ"
+      },
+      "quran": "28:66",
+      "options": [
+        {
+          "en": "Liin-bogstav (fatḥah foran)"
+        },
+        {
+          "en": "Madd-bogstav (det har sukuun)"
+        },
+        {
+          "en": "Ingen af delene: det har en vokal"
+        },
+        {
+          "en": "Madd-bogstav, lille yaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Yaaʔ har sukuun, men laam foran har fatḥah, ikke kasrah: liin, ingen naturlig madd.",
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-q022",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Hvor mange naturlige madd er der i dette ord?",
+        "ar": "ٱلْمَاعُونَ"
+      },
+      "quran": "107:7",
+      "options": [
+        {
+          "en": "2"
+        },
+        {
+          "en": "1"
+        },
+        {
+          "en": "3"
+        },
+        {
+          "en": "0: der er et liin-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif efter fatḥah (maa) og waaw efter ḍammah (ʿuu): to naturlige madd.",
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-q023",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "prompt": {
+        "en": "Hvilket ord fra surah al-Maaʿuun har et liin-bogstav?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ʔaraʔayta"
+        },
+        {
+          "en": "al-yatiima"
+        },
+        {
+          "en": "saahuuna"
+        },
+        {
+          "en": "yukadhdhibu"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ʔaraʔayta: yaaʔ uden vokal efter fatḥah (det andet liin-ord er fawaylun). al-yatiima og saahuuna har madd-bogstaver.",
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-q017",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Hvilket ord har et madd-bogstav?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "juuʿin"
+        },
+        {
+          "en": "quwwatin"
+        },
+        {
+          "en": "laylati"
+        },
+        {
+          "en": "fakayfa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "juuʿin: waaw uden vokal efter ḍammah. Waaw i quwwatin har shaddah; laylati og fakayfa har liin-bogstaver.",
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-q018",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Hvilket ord har et madd-bogstav?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "al-qawma"
+        },
+        {
+          "en": "quwwatin"
+        },
+        {
+          "en": "ʔiilaafihim"
+        },
+        {
+          "en": "fakayfa"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ʔiilaafihim har lille yaaʔ og lille alif (madd-tegn). al-qawma og fakayfa har liin; i quwwatin har waaw shaddah.",
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch04-q019",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "prompt": {
+        "en": "Hvilket ord har et liin-bogstav?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "qaaluu"
+        },
+        {
+          "en": "shayʔin"
+        },
+        {
+          "en": "al-ghayyi"
+        },
+        {
+          "en": "yuʔminuu"
+        }
+      ],
+      "correct": 1,
+      "explanation": "shayʔin: yaaʔ uden vokal efter fatḥah. I al-ghayyi har yaaʔ shaddah; qaaluu og yuʔminuu har madd-bogstaver.",
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-q020",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "prompt": {
+        "en": "Hvilket ord har et liin-bogstav?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "yaa muusaa"
+        },
+        {
+          "en": "ghaḍbaana"
+        },
+        {
+          "en": "saʔuriikum"
+        },
+        {
+          "en": "mawʿiẓatan"
+        }
+      ],
+      "correct": 3,
+      "explanation": "mawʿiẓatan: waaw uden vokal efter fatḥah. De andre har madd-bogstaver (uu, aa, ii), ikke liin.",
+      "step": 3,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-q021",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Hvor mange naturlige madd er der i basmalah (بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ), når du læser videre?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "3"
+        },
+        {
+          "en": "2"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "5"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tre: det lange aa i Allahs navn (uden skrevet tegn), det lille alif i ar-Raḥmaan og ii i ar-Raḥiim.",
+      "step": 3,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-q002",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "prompt": {
+        "en": "Hvilket bogstav kan ALDRIG være et liin-bogstav?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Alif"
+        },
+        {
+          "en": "Waaw"
+        },
+        {
+          "en": "Yaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kun waaw og yaaʔ kan være liin-bogstaver; alif er altid madd-bogstav, når det står som lang vokal.",
+      "step": 4,
+      "source": "lesson:liin"
+    },
+    {
+      "id": "ch04-q010",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Alif til sidst i det midterste ord, ʔakhadhnaa (\"vi tog\"), forkortes til et kort a. Hvad sker der?",
+        "ar": "قَدْ أَخَذْنَآ أَمْرَنَا"
+      },
+      "quran": "9:50",
+      "options": [
+        {
+          "en": "Betydningen bliver \"kvinderne tog\" (en tydelig fejl)"
+        },
+        {
+          "en": "Intet alvorligt: betydningen er den samme, men det bør undgås"
+        },
+        {
+          "en": "Det er tilladt, når man læser hurtigt"
+        },
+        {
+          "en": "Det bliver til et liin-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "أَخَذْنَا \"vi tog\" forkortet lyder som أَخَذْنَ \"kvinderne tog\": laḥn jalii, betydningen ændres.",
+      "step": 4,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-q011",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Hvis den naturlige madd i dette ord bliver længere end 2 slag...",
+        "ar": "صِرَٰطَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "ændres betydningen ikke, men det bør stadig undgås"
+        },
+        {
+          "en": "ændres verset betydning"
+        },
+        {
+          "en": "er det anbefalet i al-Faatiḥah"
+        },
+        {
+          "en": "er det rigtigt, fordi alif er et lille tegn"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Naturlig madd er kun 2 slag. At gøre den længere er en (almindelig) fejl i al-Faatiḥah, selv om betydningen ikke ændres.",
+      "step": 4,
+      "source": "lesson:naturlig-madd"
+    },
+    {
+      "id": "ch04-q006",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "prompt": {
+        "en": "Hvorfor er der ingen naturlig madd på yaaʔ?",
+        "ar": "فَعَمِيَتْ"
+      },
+      "quran": "28:66",
+      "options": [
+        {
+          "en": "Yaaʔ har selv en fatḥah"
+        },
+        {
+          "en": "Bogstavet foran har fatḥah"
+        },
+        {
+          "en": "Det er et liin-bogstav"
+        },
+        {
+          "en": "Der er naturlig madd: der står kasrah foran yaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Miim har kasrah, men yaaʔ har selv en fatḥah. Et madd-bogstav må ikke have en vokal.",
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-q025",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "prompt": {
+        "en": "Hvorfor kan et ord aldrig begynde med et madd-bogstav?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Det skal stå efter den rigtige korte vokal og har sukuun"
+        },
+        {
+          "en": "Madd-bogstaver skrives altid som små tegn"
+        },
+        {
+          "en": "Madd-bogstaver står kun sidst i ord"
+        },
+        {
+          "en": "Det kan det: يَوْمَئِذٍ begynder med et madd-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et madd-bogstav kræver en kort vokal af samme slags foran og har sukuun; arabiske ord begynder aldrig med sukuun.",
+      "step": 4,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-q012",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "prompt": {
+        "en": "Du læser videre uden at stoppe. Får waaw i هُوَ naturlig madd?",
+        "ar": "لَّآ إِلَٰهَ إِلَّا هُوَ"
+      },
+      "quran": "9:31",
+      "options": [
+        {
+          "en": "Nej: waaw har fatḥah"
+        },
+        {
+          "en": "Ja, 2 slag"
+        },
+        {
+          "en": "Ja, fordi det er et liin-bogstav"
+        },
+        {
+          "en": "Nej: haaʔ har ḍammah, så waaw er et liin-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Når du læser videre, beholder waaw sin fatḥah (huwa), så det er ikke et madd-bogstav.",
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-q013",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Du stopper på det sidste ord. Hvordan læses det?",
+        "ar": "لَّآ إِلَٰهَ إِلَّا هُوَ"
+      },
+      "quran": "9:31",
+      "options": [
+        {
+          "en": "huu: naturlig madd, 2 slag"
+        },
+        {
+          "en": "huw: waaw med sukuun, ingen madd"
+        },
+        {
+          "en": "huwa: fatḥah bliver stående"
+        },
+        {
+          "en": "huu: 4 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved stop bliver fatḥah til sukuun, så waaw bliver et madd-bogstav efter ḍammah: 2 slag.",
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-q014",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Gælder undtagelsen om fatḥah til sidst (ingen madd, før du stopper) også for alif?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Nej: et langt alif har altid madd"
+        },
+        {
+          "en": "Ja: alif med fatḥah til sidst forlænges ikke"
+        },
+        {
+          "en": "Kun når alif er et lille tegn"
+        },
+        {
+          "en": "Kun når alif står først i et ord"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif kan kun være madd-bogstav, så et langt alif har altid sin madd.",
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-q029",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "prompt": {
+        "en": "Hvorfor er dette ikke et madd-bogstav?",
+        "ar": "قُوَّةٍ"
+      },
+      "quran": "8:60",
+      "options": [
+        {
+          "en": "Waaw har shaddah og en vokal"
+        },
+        {
+          "en": "Det er et liin-bogstav"
+        },
+        {
+          "en": "Waaw efter ḍammah er aldrig et madd-bogstav"
+        },
+        {
+          "en": "Det er et madd-bogstav, 2 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et madd-bogstav må ikke have en vokal. Her er waaw dobbelt (shaddah) med fatḥah, altså en konsonant.",
+      "step": 4,
+      "source": "lesson:almindelige-bogstaver"
+    },
+    {
+      "id": "ch04-q030",
+      "rules": [
+        "madd-natural"
+      ],
+      "prompt": {
+        "en": "Hvilket udsagn er rigtigt?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Madd-bogstaver har sukuun, men intet sukuun-tegn"
+        },
+        {
+          "en": "Madd-bogstaver skal have et sukuun-tegn"
+        },
+        {
+          "en": "Liin-bogstaver forlænges aldrig"
+        },
+        {
+          "en": "Et ord kan aldrig ende på et madd-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Madd-bogstaver har sukuun uden tegn. Liin kan forlænges i ét tilfælde (kapitel 5), og ord som يَهْدِى ender på et madd-bogstav.",
+      "step": 4,
+      "source": "lesson:madd-bogstaver"
+    },
+    {
+      "id": "ch04-q032",
+      "rules": [
+        "madd-natural"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du går fra langsom til hurtigere læsning. Hvad sker der med den naturlige madd?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Den varer stadig præcis ét sekund"
+        },
+        {
+          "en": "Den bliver til 1 slag"
+        },
+        {
+          "en": "Den bliver kortere i sekunder, men er stadig 2 slag"
+        },
+        {
+          "en": "Den bliver ved med at være lang, mens de korte vokaler går hurtigere"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Et slag er lige så langt som din egen korte vokal, så det følger dit tempo. Sekunder er kun et skøn.",
+      "source": "lesson:naturlig-madd"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch04-s001",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "1:4",
+      "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+      "word": "مَٰلِكِ",
+      "prompt": "Hvad er det lille alif over miim i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Ingen madd: en lodret fatḥah, læses kort"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det lille alif er tegnet for et alif-madd-bogstav efter fatḥah: naturlig madd, 2 slag (maaliki).",
+      "source": "lesson:smaa-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch04-s002",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "quran": "1:4",
+      "ar": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+      "word": "يَوْمِ",
+      "prompt": "Hvad er waaw i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Ingen af delene: waaw har en vokal"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Waaw uden vokal efter fatḥah (yaw-): liin, ikke naturlig madd.",
+      "source": "lesson:liin",
+      "step": 3
+    },
+    {
+      "id": "ch04-s003",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "3:78",
+      "ar": "وَإِنَّ مِنْهُمْ لَفَرِيقًا يَلْوُۥنَ أَلْسِنَتَهُم بِٱلْكِتَٰبِ لِتَحْسَبُوهُ مِنَ ٱلْكِتَٰبِ وَمَا هُوَ مِنَ ٱلْكِتَٰبِ وَيَقُولُونَ هُوَ مِنْ عِندِ ٱللَّهِ وَمَا هُوَ مِنْ عِندِ ٱللَّهِ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ",
+      "word": "يَلْوُۥنَ",
+      "prompt": "Hvad er den lille waaw i det markerede ord?",
+      "options": [
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Ingen af delene: den lille waaw udtales ikke"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Den lille waaw efter ḍammah er et madd-tegn: naturlig madd, 2 slag (yalwuuna).",
+      "source": "lesson:smaa-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch04-s004",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "106:2",
+      "ar": "إِۦلَٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ",
+      "word": "إِۦلَٰفِهِمْ",
+      "prompt": "Hvad er den lille yaaʔ efter hamzah i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Ingen af delene: det er kun en kasrah, læses kort"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den lille yaaʔ efter kasrah er et madd-tegn: naturlig madd, 2 slag (ʔiilaafihim).",
+      "source": "lesson:smaa-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch04-s005",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "quran": "2:94",
+      "ar": "قُلْ إِن كَانَتْ لَكُمُ ٱلدَّارُ ٱلْـَٔاخِرَةُ عِندَ ٱللَّهِ خَالِصَةً مِّن دُونِ ٱلنَّاسِ فَتَمَنَّوُا۟ ٱلْمَوْتَ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "ٱلْمَوْتَ",
+      "prompt": "Hvad er waaw i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Ingen af delene: waaw har en vokal"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Waaw uden vokal efter fatḥah (maw-): liin, ikke naturlig madd.",
+      "source": "lesson:liin",
+      "step": 3
+    },
+    {
+      "id": "ch04-s006",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "صِرَٰطَ",
+      "prompt": "Hvad er det lille alif over raaʔ i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Ingen madd: en lodret fatḥah, læses kort"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Lille alif efter fatḥah: naturlig madd på kun 2 slag (ṣiraaṭa).",
+      "source": "lesson:smaa-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch04-s007",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "2:7",
+      "ar": "خَتَمَ ٱللَّهُ عَلَىٰ قُلُوبِهِمْ وَعَلَىٰ سَمْعِهِمْ ۖ وَعَلَىٰٓ أَبْصَٰرِهِمْ غِشَٰوَةٌ ۖ وَلَهُمْ عَذَابٌ عَظِيمٌ",
+      "word": "عَذَابٌ",
+      "prompt": "Hvad er alif i det markerede ord?",
+      "options": [
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Madd-bogstav, men kun når du stopper på ordet"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Alif efter fatḥah (dhaa) uden egen vokal: naturlig madd, 2 slag. Alif kan kun være madd-bogstav.",
+      "source": "lesson:madd-bogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch04-s008",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "2:8",
+      "ar": "وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْـَٔاخِرِ وَمَا هُم بِمُؤْمِنِينَ",
+      "word": "يَقُولُ",
+      "prompt": "Hvad er waaw i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Ingen af delene: waaw har en vokal"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Waaw uden vokal efter ḍammah på qaaf: naturlig madd, 2 slag (yaquulu).",
+      "source": "lesson:madd-bogstaver",
+      "step": 3
+    },
+    {
+      "id": "ch04-s009",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "quran": "28:66",
+      "ar": "فَعَمِيَتْ عَلَيْهِمُ ٱلْأَنۢبَآءُ يَوْمَئِذٍ فَهُمْ لَا يَتَسَآءَلُونَ",
+      "word": "عَلَيْهِمُ",
+      "prompt": "Hvad er yaaʔ i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: det har sukuun, 2 slag"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Ingen af delene: yaaʔ har en vokal"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Yaaʔ har sukuun, men laam foran har fatḥah, ikke kasrah: liin, ingen naturlig madd.",
+      "source": "lesson:liin",
+      "step": 3
+    },
+    {
+      "id": "ch04-s010",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "quran": "107:1",
+      "ar": "أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ",
+      "word": "أَرَءَيْتَ",
+      "prompt": "Hvad er yaaʔ i det markerede ord?",
+      "options": [
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Ingen af delene: yaaʔ har en vokal"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Yaaʔ uden vokal efter fatḥah på hamzah (-ʔay-): liin (et af de to i al-Maaʿuun).",
+      "source": "lesson:liin",
+      "step": 3
+    },
+    {
+      "id": "ch04-s011",
+      "rules": [
+        "lin-no-madd"
+      ],
+      "quran": "107:4",
+      "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+      "word": "فَوَيْلٌ",
+      "prompt": "Hvad er yaaʔ i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Ingen af delene: yaaʔ har en vokal"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Waaw har fatḥah, og yaaʔ efter det er uden vokal: liin (fawaylun).",
+      "source": "lesson:liin",
+      "step": 3
+    },
+    {
+      "id": "ch04-s012",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "quran": "28:66",
+      "ar": "فَعَمِيَتْ عَلَيْهِمُ ٱلْأَنۢبَآءُ يَوْمَئِذٍ فَهُمْ لَا يَتَسَآءَلُونَ",
+      "word": "فَعَمِيَتْ",
+      "prompt": "Hvad er yaaʔ i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: kasrah foran, 2 slag"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Ingen af delene: yaaʔ har selv en fatḥah"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Miim har kasrah, men yaaʔ har fatḥah, så det kan ikke forlænges (faʿamiyat).",
+      "source": "lesson:almindelige-bogstaver",
+      "step": 4
+    },
+    {
+      "id": "ch04-s013",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "quran": "28:66",
+      "ar": "فَعَمِيَتْ عَلَيْهِمُ ٱلْأَنۢبَآءُ يَوْمَئِذٍ فَهُمْ لَا يَتَسَآءَلُونَ",
+      "word": "يَوْمَئِذٍ",
+      "prompt": "Hvad er yaaʔ først i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Ingen af delene: det har en fatḥah"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Et madd-bogstav kan aldrig begynde et ord, og dette yaaʔ har fatḥah: ingen madd (waaw efter det er liin).",
+      "source": "lesson:almindelige-bogstaver",
+      "step": 4
+    },
+    {
+      "id": "ch04-s014",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "quran": "8:60",
+      "ar": "وَأَعِدُّوا۟ لَهُم مَّا ٱسْتَطَعْتُم مِّن قُوَّةٍ وَمِن رِّبَاطِ ٱلْخَيْلِ تُرْهِبُونَ",
+      "word": "قُوَّةٍ",
+      "prompt": "Hvad er waaw i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: ḍammah foran, 2 slag"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        },
+        {
+          "en": "Ingen af delene: waaw har shaddah og en vokal"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Waaw er dobbelt (shaddah) med fatḥah, så det har en vokal: hverken madd- eller liin-bogstav (quwwatin).",
+      "source": "lesson:almindelige-bogstaver",
+      "step": 4
+    },
+    {
+      "id": "ch04-s015",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "quran": "2:256",
+      "ar": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+      "word": "ٱلْغَىِّ",
+      "prompt": "Hvad er yaaʔ (med shaddah) i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Liin-bogstav: fatḥah foran"
+        },
+        {
+          "en": "Ingen af delene: yaaʔ har shaddah og en vokal"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Yaaʔ har shaddah og kasrah, så det er hverken liin- eller madd-bogstav.",
+      "source": "lesson:almindelige-bogstaver",
+      "step": 4
+    },
+    {
+      "id": "ch04-s016",
+      "rules": [
+        "not-madd-letter"
+      ],
+      "quran": "9:31",
+      "ar": "ٱتَّخَذُوٓا۟ أَحْبَارَهُمْ وَرُهْبَٰنَهُمْ أَرْبَابًا مِّن دُونِ ٱللَّهِ وَٱلْمَسِيحَ ٱبْنَ مَرْيَمَ وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوٓا۟ إِلَٰهًا وَٰحِدًا ۖ لَّآ إِلَٰهَ إِلَّا هُوَ ۚ سُبْحَٰنَهُۥ عَمَّا يُشْرِكُونَ",
+      "word": "هُوَ",
+      "prompt": "Du læser videre uden at stoppe: hvad er waaw i det markerede ord?",
+      "options": [
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Ingen madd: waaw har en fatḥah"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Når du læser videre, beholder waaw sin fatḥah (huwa), så det er ikke et madd-bogstav.",
+      "source": "lesson:almindelige-bogstaver",
+      "step": 4
+    },
+    {
+      "id": "ch04-s017",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "9:31",
+      "ar": "ٱتَّخَذُوٓا۟ أَحْبَارَهُمْ وَرُهْبَٰنَهُمْ أَرْبَابًا مِّن دُونِ ٱللَّهِ وَٱلْمَسِيحَ ٱبْنَ مَرْيَمَ وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوٓا۟ إِلَٰهًا وَٰحِدًا ۖ لَّآ إِلَٰهَ إِلَّا هُوَ ۚ سُبْحَٰنَهُۥ عَمَّا يُشْرِكُونَ",
+      "word": "هُوَ",
+      "prompt": "Hvis du stopper på det markerede ord, hvad sker der så med dets waaw?",
+      "options": [
+        {
+          "en": "Ingen madd: waaw beholder sin fatḥah"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Stoppet gør fatḥah til sukuun, så waaw efter ḍammah bliver et madd-bogstav: huu, 2 slag.",
+      "source": "lesson:almindelige-bogstaver",
+      "step": 4
+    },
+    {
+      "id": "ch04-s018",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "9:83",
+      "ar": "فَإِن رَّجَعَكَ ٱللَّهُ إِلَىٰ طَآئِفَةٍ مِّنْهُمْ فَٱسْتَـْٔذَنُوكَ لِلْخُرُوجِ فَقُل لَّن تَخْرُجُوا۟ مَعِىَ أَبَدًا وَلَن تُقَٰتِلُوا۟ مَعِىَ عَدُوًّا ۖ إِنَّكُمْ رَضِيتُم بِٱلْقُعُودِ أَوَّلَ مَرَّةٍ فَٱقْعُدُوا۟ مَعَ ٱلْخَٰلِفِينَ",
+      "word": "مَعِىَ",
+      "occurrence": 1,
+      "prompt": "Hvis du stopper på det markerede ord (et nødstop), hvad sker der så med det sidste yaaʔ?",
+      "options": [
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 4 slag"
+        },
+        {
+          "en": "Ingen madd: yaaʔ beholder sin fatḥah"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Stoppet gør fatḥah til sukuun, så yaaʔ efter kasrah bliver et madd-bogstav: maʿii, 2 slag.",
+      "source": "lesson:almindelige-bogstaver",
+      "step": 4
+    },
+    {
+      "id": "ch04-s019",
+      "rules": [
+        "madd-natural"
+      ],
+      "quran": "107:2",
+      "ar": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+      "word": "ٱلَّذِى",
+      "prompt": "Hvad er det sidste yaaʔ i det markerede ord?",
+      "options": [
+        {
+          "en": "Ingen madd: et ord kan ikke ende på et madd-bogstav"
+        },
+        {
+          "en": "Madd-bogstav: naturlig madd, 2 slag"
+        },
+        {
+          "en": "Liin-bogstav: ingen naturlig madd"
+        },
+        {
+          "en": "Madd-bogstav kun, når du stopper på ordet"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Yaaʔ uden vokal efter kasrah sidst i ordet: naturlig madd, 2 slag, både når du læser videre og stopper.",
+      "source": "lesson:madd-bogstaver",
+      "step": 4
+    }
+  ]
+}

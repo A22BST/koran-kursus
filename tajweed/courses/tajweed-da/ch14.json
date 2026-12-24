@@ -1,0 +1,3173 @@
+{
+  "chapter": 14,
+  "title": "Bogstaverne først i surah'en",
+  "rewritten": [],
+  "dropped": [],
+  "added": [],
+  "lesson": {
+    "intro": "Nogle surah'er begynder med bogstaver, der ikke danner et ord, fx طه og يسٓ. I dette kapitel lærer du at sige dem: hvilket navn hvert bogstav har, hvor længe du holder lyden, og hvad der sker, hvor navnene mødes.",
+    "sections": [
+      {
+        "id": "bogstaver-ved-starten",
+        "heading": "Bogstaver ved starten af en surah",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**29 surah'er** begynder med ét eller flere løsrevne bogstaver. De står kun dér, i begyndelsen. På arabisk hedder de **al-ḥuruuf al-muqaṭṭaʿah** (الْحُرُوفُ الْمُقَطَّعَةُ), \"de adskilte bogstaver\". De kaldes også **fawaatiḥ** (فَوَاتِحُ), \"åbnere\"."
+          },
+          {
+            "type": "text",
+            "text": "Du læser dem ikke som et ord. Du siger **navnet** på hvert bogstav, det ene efter det andet. طه er altså to navne: ṭaa og haa."
+          },
+          {
+            "type": "text",
+            "text": "Hvad bogstaverne betyder, ved Allah bedst. Mange ser dem som en påmindelse: Koranen er sat sammen af ganske almindelige arabiske bogstaver, og dog har ingen kunnet frembringe noget som den."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "ṬAA HAA",
+                "ar": "طه",
+                "quran": "20:1",
+                "translit": "ṭaa haa",
+                "caption": "surah 20",
+                "plain": true
+              },
+              {
+                "title": "YAA SIIN",
+                "ar": "يسٓ",
+                "quran": "36:1",
+                "translit": "yaa siin",
+                "caption": "surah 36"
+              },
+              {
+                "title": "ṢAAD",
+                "ar": "صٓ",
+                "quran": "38:1",
+                "translit": "ṣaad",
+                "caption": "surah 38",
+                "plain": true
+              },
+              {
+                "title": "QAAF",
+                "ar": "قٓ",
+                "quran": "50:1",
+                "translit": "qaaf",
+                "caption": "surah 50",
+                "plain": true
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "De fire surah'er ovenfor har navn efter deres bogstaver. De mest almindelige begyndelser er Ḥaa Miim, Alif Laam Raa og Alif Laam Miim."
+          }
+        ]
+      },
+      {
+        "id": "tre-grupper",
+        "heading": "Tre grupper efter længde",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "En **madd** er en forlænget vokallyd. Den tælles i **slag**: et slag er cirka den tid, det tager at bøje en finger. Bogstavnavnene deles i tre grupper efter, hvor mange slag de får."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Gruppe",
+              "Bogstaver",
+              "Slag"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "**حَيٌّ طَهُرَ** (ḥayyun ṭahura)",
+                "ح ى ط ه ر",
+                "2"
+              ],
+              [
+                "**نَقَصَ عَسَلُكُمْ** (naqaṣa ʿasalukum)",
+                "ن ق ص ع س ل ك م",
+                "6"
+              ],
+              [
+                "**alif**",
+                "ا",
+                "ingen madd"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "De to arabiske udtryk er huskeord: hvert bogstav i dem hører til gruppen. Kan du de to udtryk, kan du altid finde længden. Ingen af dem indeholder alif, som står for sig selv."
+          }
+        ]
+      },
+      {
+        "id": "to-slag",
+        "heading": "Fem navne på 2 slag",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Bogstaverne ح ى ط ه ر siges **ḥaa, yaa, ṭaa, haa, raa**. Navnet ender på et langt aa, og der kommer intet efter. Så er det en **naturlig madd**: 2 slag."
+          },
+          {
+            "type": "text",
+            "text": "Læg mærke til forskellen fra alfabetet. Dér siger man ofte ḥaaʔ og yaaʔ med en **hamzah** til sidst, det lille hak i halsen. Her er der **ingen hamzah**. Slut blødt på den lange vokal, og gå videre til næste navn."
+          },
+          {
+            "type": "text",
+            "text": "I teksten har disse fem intet bølgetegn over sig."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ṬAA HAA",
+                "ar": "طه",
+                "quran": "20:1",
+                "translit": "ṭaa haa",
+                "caption": "begge navne har 2 slag",
+                "plain": true
+              },
+              {
+                "title": "ḤAA",
+                "ar": "حمٓ",
+                "quran": "40:1",
+                "translit": "ḥaa miim",
+                "caption": "ḥaa 2 slag, miim 6 slag"
+              },
+              {
+                "title": "RAA",
+                "ar": "الٓر",
+                "quran": "10:1",
+                "translit": "alif laam raa",
+                "caption": "raa til sidst: 2 slag"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At sige ḥaaʔ eller yaaʔ med et hak til sidst. At holde navnet lige så længe som naboen på 6 slag. At blande ḥaa (ح, en kraftig, hæs h-lyd midt i halsen) sammen med haa (ه, et blødt h)."
+          }
+        ]
+      },
+      {
+        "id": "seks-slag",
+        "heading": "Otte navne på 6 slag",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Bogstaverne ن ق ص ع س ل ك م siges **nuun, qaaf, ṣaad, ʿayn, siin, laam, kaaf, miim**. Hvert navn har tre dele: en begyndelse, en lang lyd (ا, و eller ي) og til sidst et bogstav med **sukuun**, tegnet for ingen vokal."
+          },
+          {
+            "type": "text",
+            "text": "Et madd-bogstav med sukuun lige efter giver **madd laazim**, den bindende madd: **6 slag**. Hold den lange lyd i 6 slag, og luk først derefter på navnets sidste bogstav."
+          },
+          {
+            "type": "text",
+            "text": "Teksten hjælper dig: over bogstavet står et bølget tegn, **maddah** (ـٓ)."
+          },
+          {
+            "type": "text",
+            "text": "Sukuun til sidst i navnet er **oprindelig**: den hører til navnet. Derfor får du 6 slag, hvad enten du stopper eller læser videre. Der er én undtagelse, som du møder længere nede."
+          },
+          {
+            "type": "text",
+            "text": "**ʿAyn** har en ay-lyd i stedet for en lang vokal. Nogle tillader 2 eller 4 slag på den; her lærer du 6, ligesom resten af gruppen."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "QAAF",
+                "ar": "قٓ",
+                "quran": "50:1",
+                "translit": "qaaf",
+                "caption": "aa i 6 slag, så f",
+                "plain": true
+              },
+              {
+                "title": "YAA SIIN",
+                "ar": "يسٓ",
+                "quran": "36:1",
+                "translit": "yaa siin",
+                "caption": "yaa 2 slag, siin 6 slag"
+              },
+              {
+                "title": "FEM NAVNE",
+                "ar": "كٓهيعٓصٓ",
+                "quran": "19:1",
+                "translit": "kaaf haa yaa ʿayn ṣaad",
+                "caption": "6, 2, 2, 6 og 6 slag"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At korte madden af for at nå hurtigt til næste navn. At lukke på det sidste bogstav, før du har talt til 6. At give ḥaa, yaa, ṭaa, haa eller raa 6 slag."
+          }
+        ]
+      },
+      {
+        "id": "alif",
+        "heading": "Alif: ingen madd",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Navnet **alif** (أَلِفْ) består af أ ل ف: en hamzah med fatḥah, et l med kasrah og et f. Der er intet madd-bogstav i navnet. Sig det kort og almindeligt, og gå straks videre."
+          },
+          {
+            "type": "text",
+            "text": "Alif og hamzah er ikke det samme. Hamzah er hakket i halsen. Intet arabisk ord kan begynde med selve alif, og derfor begynder navnet med en hamzah. Alle andre bogstavnavne begynder med bogstavet selv, fx بَاءْ og حَاءْ."
+          },
+          {
+            "type": "text",
+            "text": "Står alif i sådan en række bogstaver, står den altid **først**, aldrig i midten eller til sidst."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ALIF LAAM MIIM",
+                "ar": "الٓمٓ",
+                "quran": "2:1",
+                "translit": "alif laammiim",
+                "caption": "alif kort, laam og miim 6 slag"
+              },
+              {
+                "title": "ALIF LAAM RAA",
+                "ar": "الٓر",
+                "quran": "10:1",
+                "translit": "alif laam raa",
+                "caption": "0, 6 og 2 slag"
+              },
+              {
+                "title": "ALIF LAAM MIIM RAA",
+                "ar": "الٓمٓر",
+                "quran": "13:1",
+                "translit": "alif laammiim raa",
+                "caption": "0, 6, 6 og 2 slag"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mellem-navnene",
+        "heading": "Hvor navnene mødes",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Hvert navn er et lille ord. Derfor gælder de regler, du allerede kender, også inde i navnene og mellem dem. **Ghunnah** er den nynnende lyd gennem næsen, her i 2 slag. Et n eller m uden vokal kaldes **nuun saakinah** og **meem saakinah**."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Sted",
+              "Hvad sker der?"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "الٓمٓ: laam slutter på m, og miim begynder med m",
+                "**idghaam** (sammensmeltning): ét langt meem med ghunnah"
+              ],
+              [
+                "طسٓمٓ: siin slutter på n, og miim følger",
+                "**idghaam**: n bliver væk i m, med ghunnah"
+              ],
+              [
+                "عٓسٓقٓ: ʿayn slutter på n, og siin følger",
+                "**ikhfaaʔ**: skjul n, og behold ghunnah"
+              ],
+              [
+                "كٓهيعٓصٓ: ʿayn slutter på n, og ṣaad følger",
+                "**ikhfaaʔ** med tung ghunnah"
+              ],
+              [
+                "الٓمٓصٓ: miim slutter på m, og ṣaad følger",
+                "**iẓhaar shafawii**: et klart m"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Qalqalah** er det lille smæld, når et bogstav som د står uden vokal. Navnet ṣaad ender på et د med oprindelig sukuun, så smældet skal altid med. Stopper du dér, er det **stor** qalqalah; læser du videre, er det **lille** qalqalah."
+          },
+          {
+            "type": "text",
+            "text": "Tunge bogstaver er stadig tunge: ṭaa, ṣaad, qaaf og raa siges med løftet bagtunge og en mørk, fyldig lyd. Siin, miim og laam er lette."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At sige et klart n foran miim i طسٓمٓ. At holde en lille pause mellem navnene. At glemme smældet på d i ṣaad."
+          }
+        ]
+      },
+      {
+        "id": "naar-du-laeser-videre",
+        "heading": "Når du læser videre",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Versets slutning er det tryggeste sted at stoppe. Du må gerne læse videre, også efter bogstaverne. Så skal du passe på tre ting."
+          },
+          {
+            "type": "text",
+            "text": "**1. Aal ʿImraan (surah 3).** Læser du الٓمٓ sammen med næste vers, ٱللَّهُ, falder **hamzat al-waṣl** (ٱ, hjælpe-hamzah'en) væk. Så mødes to stille bogstaver: m i miim og det første l i Allah. Derfor får m en **fatḥah**, og miim får kun **2 slag**: alif laammiimallaah. Stopper du efter bogstaverne, får miim sine 6 slag."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "STOP HER",
+                "ar": "الٓمٓ",
+                "quran": "3:1",
+                "translit": "alif laammiim",
+                "caption": "miim får 6 slag"
+              },
+              {
+                "title": "BUNDET SAMMEN",
+                "ar": "الٓمٓ ٱللَّهُ",
+                "quran": "3:1-2",
+                "translit": "alif laammiimallaah",
+                "caption": "miim får fatḥah og 2 slag"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**2. Yaa Siin og Nuun.** يسٓ og نٓ ender på et n. Binder du dem sammen med det næste ord, der begynder med و, siger du i den almindelige læsning efter Ḥafṣ et klart n, **iẓhaar**. Ḥafṣ er den læsemåde, de fleste koranudgaver følger. Idghaam ind i و findes efter en anden **ṭariiq** (overleveringsvej)."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "YAA SIIN",
+                "ar": "يسٓ وَٱلْقُرْءَانِ",
+                "quran": "36:1-2",
+                "translit": "yaa siin wal-qurʔaan",
+                "caption": "klart n før waaw"
+              },
+              {
+                "title": "NUUN",
+                "ar": "نٓ ۚ وَٱلْقَلَمِ",
+                "quran": "68:1",
+                "translit": "nuun wal-qalam",
+                "caption": "klart n før waaw"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**3. De almindelige regler gælder videre.** I طسٓ ender siin på n, og det næste ord begynder med ت. Læser du videre, bliver det ikhfaaʔ."
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Del op",
+                "text": "Sig navnet på hvert bogstav for sig."
+              },
+              {
+                "title": "Tæl",
+                "text": "Alif: ingen madd. ḥayyun ṭahura: 2. naqaṣa ʿasalukum: 6."
+              },
+              {
+                "title": "Bind",
+                "text": "Se, hvor navnene mødes, og brug reglen dér."
+              },
+              {
+                "title": "Stop eller videre?",
+                "text": "Læser du videre, så se på det næste ord."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt. Sig først bogstavnavnene langsomt, og læs så hele verset. Tryk på Lyt, og sammenlign. Facit står i tabellen under versene."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "10:1",
+                "ar": "الٓر ۚ تِلْكَ ءَايَٰتُ ٱلْكِتَٰبِ ٱلْحَكِيمِ",
+                "quran": "10:1",
+                "translit": "",
+                "caption": "Hvor mange slag får hvert navn?"
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "27:1",
+                "ar": "طسٓ ۚ تِلْكَ ءَايَٰتُ ٱلْقُرْءَانِ وَكِتَابٍ مُّبِينٍ",
+                "quran": "27:1",
+                "translit": "",
+                "caption": "Hvad sker der efter siin?"
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "38:1",
+                "ar": "صٓ ۚ وَٱلْقُرْءَانِ ذِى ٱلذِّكْرِ",
+                "quran": "38:1",
+                "translit": "",
+                "caption": "Hvad hører du til sidst i ṣaad?"
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "68:1",
+                "ar": "نٓ ۚ وَٱلْقَلَمِ وَمَا يَسْطُرُونَ",
+                "quran": "68:1",
+                "translit": "",
+                "caption": "Hvordan lyder n før waaw?"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "10:1",
+                "الٓر: alif ingen madd, laam 6, raa 2."
+              ],
+              [
+                "27:1",
+                "طسٓ: ṭaa 2, siin 6. Ikhfaaʔ før ت."
+              ],
+              [
+                "38:1",
+                "صٓ: 6 slag, tung lyd og lille qalqalah, når du læser videre."
+              ],
+              [
+                "68:1",
+                "نٓ: 6 slag. Klart n før waaw: nuun wal-qalam."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "29 surah'er begynder med adskilte bogstaver, som du siger ved navn.",
+      "حَيٌّ طَهُرَ: ḥaa, yaa, ṭaa, haa, raa får 2 slag og ingen hamzah til sidst.",
+      "نَقَصَ عَسَلُكُمْ: de otte navne får 6 slag og har maddah over sig.",
+      "Alif får ingen madd og står altid først.",
+      "Mellem navnene gælder idghaam, ikhfaaʔ, iẓhaar, qalqalah og tunge bogstaver.",
+      "Aal ʿImraan bundet sammen med næste vers: miim får fatḥah og 2 slag.",
+      "Yaa Siin og Nuun før waaw: almindeligvis et klart n."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 14",
+    "title": "Bogstaverne først i surah'en",
+    "subtitle": "al-ḥuruuf al-muqaṭṭaʿah: ét navn ad gangen, tre længder",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "Sig **navnet** på hvert bogstav uden hamzah til sidst. حَيٌّ طَهُرَ: **2 slag**. نَقَصَ عَسَلُكُمْ: **6 slag**. Alif: **ingen madd**.",
+    "coreIdeaNote": "De 6 slag bliver, hvad enten du stopper eller læser videre. Undtagelse: miim i Aal ʿImraan bundet til næste vers.",
+    "sections": [
+      {
+        "heading": "Tre grupper efter længde",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "2 SLAG",
+                "kicker": "حَيٌّ طَهُرَ · ح ى ط ه ر",
+                "ar": "حَا يَا طَا هَا رَا",
+                "translit": "ḥaa yaa ṭaa haa raa",
+                "caption": "naturlig madd, **intet bølgetegn**"
+              },
+              {
+                "title": "6 SLAG",
+                "kicker": "نَقَصَ عَسَلُكُمْ · ن ق ص ع س ل ك م",
+                "ar": "عٓسٓقٓ",
+                "quran": "42:2",
+                "translit": "ʿayn siin qaaf",
+                "caption": "madd laazim, **bølgetegn** over"
+              },
+              {
+                "title": "INGEN MADD",
+                "kicker": "أَلِفْ",
+                "ar": "الٓمٓ",
+                "quran": "2:1",
+                "translit": "alif laammiim",
+                "caption": "**alif** er kort og står altid først"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Hvor navnene mødes",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "IDGHAAM",
+                "ar": "طسٓمٓ",
+                "quran": "26:1",
+                "translit": "ṭaa siim-miim",
+                "caption": "n i siin smelter ind i m, med **ghunnah**"
+              },
+              {
+                "title": "IKHFAAʔ",
+                "ar": "عٓسٓقٓ",
+                "quran": "42:2",
+                "translit": "ʿayn siin qaaf",
+                "caption": "n i ʿayn **skjules** foran س"
+              },
+              {
+                "title": "QALQALAH",
+                "ar": "كٓهيعٓصٓ",
+                "quran": "19:1",
+                "translit": "kaaf haa yaa ʿayn ṣaad",
+                "caption": "smæld på **d** i ṣaad"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Når du læser videre",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "AAL ʿIMRAAN",
+                "ar": "الٓمٓ ٱللَّهُ",
+                "quran": "3:1-2",
+                "translit": "alif laammiimallaah",
+                "caption": "miim får fatḥah: **2 slag**"
+              },
+              {
+                "title": "YAA SIIN",
+                "ar": "يسٓ وَٱلْقُرْءَانِ",
+                "quran": "36:1-2",
+                "translit": "yaa siin wal-qurʔaan",
+                "caption": "**klart n** før waaw"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: bogstaverne ved starten",
+    "instructions": "Skriv navnet på hvert bogstav i begyndelsen af verset, og skriv antal slag under. Skriv også, hvad der sker, hvor navnene mødes, eller hvor du læser videre (ved 3:1 ind i næste vers). Appen viser facit for ét sted i hvert vers.",
+    "find": [
+      {
+        "spot": "ch14-s005"
+      },
+      {
+        "spot": "ch14-s009"
+      },
+      {
+        "spot": "ch14-s011"
+      },
+      {
+        "spot": "ch14-s010"
+      },
+      {
+        "spot": "ch14-s015"
+      },
+      {
+        "spot": "ch14-s019"
+      },
+      {
+        "spot": "ch14-s020"
+      }
+    ],
+    "read": [
+      {
+        "quran": "38:1",
+        "ar": "صٓ ۚ وَٱلْقُرْءَانِ ذِى ٱلذِّكْرِ",
+        "look": "Tæl til 6 på ṣaad, og lav lille qalqalah, når du læser videre."
+      },
+      {
+        "quran": "50:1",
+        "ar": "قٓ ۚ وَٱلْقُرْءَانِ ٱلْمَجِيدِ",
+        "look": "Qaaf: tung lyd og 6 slag, før du lukker på f."
+      },
+      {
+        "quran": "27:1",
+        "ar": "طسٓ ۚ تِلْكَ ءَايَٰتُ ٱلْقُرْءَانِ وَكِتَابٍ مُّبِينٍ",
+        "look": "Ṭaa 2 slag, siin 6 slag, og ikhfaaʔ, når du læser videre."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch14-c001",
+      "step": 1,
+      "front": {
+        "ar": "الْحُرُوفُ الْمُقَطَّعَةُ",
+        "en": "Hvad er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Adskilte bogstaver**: arabiske bogstaver, der kun står i begyndelsen af 29 surah'er og siges ved navn."
+      },
+      "translit": "al-ḥuruuf al-muqaṭṭaʿah",
+      "tags": [
+        "definition"
+      ],
+      "source": "lesson:bogstaver-ved-starten"
+    },
+    {
+      "id": "ch14-c002",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvor mange surah'er begynder med adskilte bogstaver?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**29** surah'er. Bogstaverne står kun i begyndelsen."
+      },
+      "tags": [
+        "definition"
+      ],
+      "source": "lesson:bogstaver-ved-starten"
+    },
+    {
+      "id": "ch14-c003",
+      "step": 1,
+      "front": {
+        "ar": "فَوَاتِحُ",
+        "en": "Hvad kaldes de adskilte bogstaver også?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Fawaatiḥ, \"åbnere\"**: de åbner de surah'er, de står i."
+      },
+      "translit": "fawaatiḥ",
+      "tags": [
+        "definition"
+      ],
+      "source": "lesson:bogstaver-ved-starten"
+    },
+    {
+      "id": "ch14-c004",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad er en udbredt forklaring på, hvad de adskilte bogstaver betyder?"
+      },
+      "back": {
+        "ar": "",
+        "en": "De minder om, hvor **enestående Koranen** er: bogstaverne er helt almindelige, men ingen har kunnet frembringe noget som den. Allah ved bedst."
+      },
+      "tags": [
+        "definition"
+      ],
+      "source": "lesson:bogstaver-ved-starten"
+    },
+    {
+      "id": "ch14-c005",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke begyndelser med adskilte bogstaver er de mest almindelige?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ḥaa Miim, Alif Laam Raa og Alif Laam Miim."
+      },
+      "tags": [
+        "definition"
+      ],
+      "source": "lesson:bogstaver-ved-starten"
+    },
+    {
+      "id": "ch14-c006",
+      "rules": [
+        "disjointed-two",
+        "disjointed-six",
+        "disjointed-alif"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvor mange grupper deles de adskilte bogstaver i, og efter hvad?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tre**, efter længden: naturlig madd (حَيٌّ طَهُرَ, 2 slag), madd laazim (نَقَصَ عَسَلُكُمْ, 6 slag) og ingen madd (alif)."
+      },
+      "tags": [
+        "groups"
+      ],
+      "source": "lesson:tre-grupper"
+    },
+    {
+      "id": "ch14-c007",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "حَيٌّ طَهُرَ",
+        "en": "Hvilke bogstaver, og hvor lange?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ح ى ط ه ر: **naturlig madd**. Det lange aa i hvert navn holdes i **2 slag**."
+      },
+      "translit": "ḥayyun ṭahura",
+      "tags": [
+        "natural-madd"
+      ],
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-c009",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "I listen over gruppen skrives ى alene. Hvordan ser det ud?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Uden de to prikker** under. Det er bogstavet yaaʔ, sagt yaa. I يسٓ hænger det sammen med næste bogstav og har prikker."
+      },
+      "tags": [
+        "natural-madd"
+      ],
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-c011",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilken surah er den eneste, der begynder med to bogstaver fra gruppen حَيٌّ طَهُرَ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Surah Ṭaa Haa** (20)."
+      },
+      "tags": [
+        "natural-madd"
+      ],
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-c012",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "نَقَصَ عَسَلُكُمْ",
+        "en": "Hvilke bogstaver, og hvor lange?"
+      },
+      "back": {
+        "ar": "",
+        "en": "ن ق ص ع س ل ك م: **madd laazim**, **6 slag**."
+      },
+      "translit": "naqaṣa ʿasalukum",
+      "tags": [
+        "madd-lazim"
+      ],
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-c043",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "ـٓ",
+        "en": "Bølgetegn over et adskilt bogstav (fx نٓ)"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd laazim**: bogstavet forlænges i **6 slag** (bogstaverne i نَقَصَ عَسَلُكُمْ)."
+      },
+      "tags": [
+        "symbol",
+        "madd-lazim"
+      ],
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-c038",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke fire surah'er har navn efter deres adskilte bogstaver?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ṭaa Haa, Yaa Siin, Ṣaad og Qaaf**."
+      },
+      "tags": [
+        "definition"
+      ],
+      "source": "lesson:bogstaver-ved-starten"
+    },
+    {
+      "id": "ch14-c008",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "حَا يَا طَا هَا رَا",
+        "en": "Hvordan siges ح ى ط ه ر som adskilte bogstaver?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ḥaa yaa ṭaa haa raa**, uden hamzah til sidst (ikke ḥaaʔ, yaaʔ, ṭaaʔ, haaʔ, raaʔ som i alfabetet)."
+      },
+      "translit": "ḥaa yaa ṭaa haa raa",
+      "tags": [
+        "natural-madd",
+        "caution"
+      ],
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-c042",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor får gruppen med naturlig madd kun 2 slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hvert navn (ḥaa, yaa, ṭaa, haa, raa) er et ord for sig, der ender på en lang vokal **uden sukuun efter**. Det er naturlig madd: 2 slag."
+      },
+      "tags": [
+        "natural-madd"
+      ],
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-c013",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor forlænges bogstaverne i نَقَصَ عَسَلُكُمْ i 6 slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hvert navn har en lang lyd (و ا ى) eller en ay-lyd fulgt af et bogstav med **sukuun**: **madd laazim** (kapitel 5), 6 slag."
+      },
+      "tags": [
+        "madd-lazim"
+      ],
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-c014",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvilket tegn viser i Muṣḥaf'en, at et adskilt bogstav får 6 slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd-tegnet** (maddah), en bølget streg over bogstavet."
+      },
+      "tags": [
+        "madd-lazim",
+        "symbol"
+      ],
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-c015",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "نُونْ قَافْ صَادْ عَيْنْ سِينْ لَامْ كَافْ مِيمْ",
+        "en": "Læs navnene på ن ق ص ع س ل ك م."
+      },
+      "back": {
+        "ar": "",
+        "en": "**nuun, qaaf, ṣaad, ʿayn, siin, laam, kaaf, miim**: hvert navn er et ord, 6 slag."
+      },
+      "translit": "nuun qaaf ṣaad ʿayn siin laam kaaf miim",
+      "tags": [
+        "madd-lazim"
+      ],
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-c018",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Husk: hvilken slags sukuun er der i bogstaverne på 6 slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "En **oprindelig sukuun**: den bliver, hvad enten du stopper eller læser videre, og du giver stadig 6 slag. Undtagelse: binder du miim i Aal ʿImraan til Allah, får det fatḥah og 2 slag."
+      },
+      "tags": [
+        "madd-lazim",
+        "caution"
+      ],
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-c019",
+      "rules": [
+        "disjointed-alif"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "أَلِفْ",
+        "en": "Hvor lang er alif som adskilt bogstav, og hvorfor?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ingen madd**: navnet består af أ ل ف, uden madd-bogstav, så du siger bare \"alif\"."
+      },
+      "translit": "alif",
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif"
+    },
+    {
+      "id": "ch14-c020",
+      "rules": [
+        "disjointed-alif"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvor kan alif stå i en række af adskilte bogstaver?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kun først**, aldrig i midten eller til sidst."
+      },
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif"
+    },
+    {
+      "id": "ch14-c026",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "De adskilte bogstaver siges som ord. Hvad skal du så også bruge?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Alle de **tajweed-regler, du har lært**: ikhfaaʔ, idghaam, qalqalah, tunge og lette bogstaver, både inde i navnene og mellem dem."
+      },
+      "tags": [
+        "rules"
+      ],
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-c030",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Gælder reglerne om tunge og lette bogstaver også for adskilte bogstaver?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ja.** Hvert bogstav er stadig tungt eller let; ṣaad, ṭaa og qaaf er fx tunge."
+      },
+      "tags": [
+        "heavy-light"
+      ],
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-c032",
+      "rules": [
+        "disjointed-alimran-mim",
+        "disjointed-nun-waw"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Må du binde de adskilte bogstaver sammen med det, der følger?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ja**, både inde i et vers og ind i næste vers. Pas på ved Aal ʿImraan og ved Yaa Siin og Nuun."
+      },
+      "tags": [
+        "linking"
+      ],
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-c034",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Husk: stoppe eller læse videre ved slutningen af et vers?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Versets slutning er **det tryggeste sted at stoppe**. Du må gerne læse videre."
+      },
+      "tags": [
+        "linking"
+      ],
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-c039",
+      "rules": [
+        "disjointed-two",
+        "disjointed-six"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "يسٓ",
+        "en": "Hvordan udtales det, og hvor mange slag får hvert bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**yaa siin**: yaa 2 slag (naturlig madd), siin 6 slag (madd laazim)."
+      },
+      "quran": "36:1",
+      "translit": "yaa siin",
+      "tags": [
+        "natural-madd",
+        "madd-lazim",
+        "quran"
+      ],
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-c040",
+      "rules": [
+        "disjointed-alif",
+        "disjointed-six",
+        "disjointed-two"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "الٓر",
+        "en": "Hvordan udtales det, og hvor mange slag får hvert bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**alif laam raa**: 0 · 6 · 2."
+      },
+      "quran": "10:1",
+      "translit": "alif laam raa",
+      "tags": [
+        "alif",
+        "quran"
+      ],
+      "source": "lesson:alif"
+    },
+    {
+      "id": "ch14-c010",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "طه",
+        "en": "Hvordan udtales det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ṭaa haa**: to bogstaver med naturlig madd, hvert et ord for sig i **2 slag**."
+      },
+      "quran": "20:1",
+      "plain": true,
+      "translit": "ṭaa haa",
+      "tags": [
+        "natural-madd",
+        "quran"
+      ],
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-c041",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قٓ",
+        "en": "Hvordan udtales det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**qaaf**, 6 slag (madd laazim), tungt bogstav."
+      },
+      "quran": "50:1",
+      "translit": "qaaf",
+      "tags": [
+        "madd-lazim",
+        "quran"
+      ],
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-c017",
+      "rules": [
+        "disjointed-six",
+        "disjointed-two"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "كٓهيعٓصٓ",
+        "en": "Hvordan udtales det, og hvor mange slag får hvert bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**kaaf haa yaa ʿayn ṣaad**: 6 · 2 · 2 · 6 · 6 (haa og yaa har naturlig madd)."
+      },
+      "quran": "19:1",
+      "translit": "kaaf haa yaa ʿayn ṣaad",
+      "tags": [
+        "madd-lazim",
+        "natural-madd",
+        "quran"
+      ],
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-c027",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor er der qalqalah til sidst i Kaaf Haa Yaa ʿAyn Ṣaad (19:1)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Navnet **ṣaad** ender på د med sukuun, et qalqalah-bogstav: lav **qalqalah** på d."
+      },
+      "tags": [
+        "qalqalah"
+      ],
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-c028",
+      "rules": [
+        "qalqalah-major",
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "",
+        "en": "Hvilken grad af qalqalah har d i ṣaad i Kaaf Haa Yaa ʿAyn Ṣaad (19:1)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Stor**, når du stopper dér ved versets slutning. **Lille**, hvis du binder sammen med næste ord."
+      },
+      "tags": [
+        "qalqalah"
+      ],
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-c021",
+      "rules": [
+        "disjointed-alif",
+        "disjointed-six",
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "الٓمٓ",
+        "en": "Hvordan udtales det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Skrevet alif laam miim, sagt **alif laammiim**: alif 0, laam 6, miim 6 slag; de to meem smelter sammen (idghaam) med ghunnah."
+      },
+      "quran": "2:1",
+      "translit": "alif laammiim",
+      "tags": [
+        "alif",
+        "idgham",
+        "quran"
+      ],
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-c029",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor hører man ét meem med ghunnah i Alif Laam Miim (2:1)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam af meem**: laam ender på meem saakinah, og meem følger. De bliver til ét meem med ghunnah i **2 slag**."
+      },
+      "tags": [
+        "idgham"
+      ],
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-c022",
+      "rules": [
+        "disjointed-two",
+        "disjointed-six"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "حمٓ",
+        "en": "Hvordan udtales det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ḥaa miim**: ḥaa 2 slag (naturlig madd), miim 6 slag (madd laazim)."
+      },
+      "quran": "40:1",
+      "translit": "ḥaa miim",
+      "tags": [
+        "natural-madd",
+        "madd-lazim",
+        "quran"
+      ],
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-c023",
+      "rules": [
+        "disjointed-six",
+        "ikhfa"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "عٓسٓقٓ",
+        "en": "Hvordan udtales det, og hvilken regel gemmer sig indeni?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**ʿayn siin qaaf**, alle 6 slag. N sidst i ʿayn møder س: **ikhfaaʔ**."
+      },
+      "quran": "42:2",
+      "translit": "ʿayn siin qaaf",
+      "tags": [
+        "madd-lazim",
+        "ikhfa",
+        "quran"
+      ],
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-c024",
+      "rules": [
+        "disjointed-alif",
+        "disjointed-six",
+        "disjointed-two"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "الٓمٓر",
+        "en": "Hvordan udtales det, og hvor mange slag får hvert bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**alif laammiim raa**: 0 · 6 · 6 · 2."
+      },
+      "quran": "13:1",
+      "translit": "alif laammiim raa",
+      "tags": [
+        "alif",
+        "quran"
+      ],
+      "source": "lesson:alif"
+    },
+    {
+      "id": "ch14-c025",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "طسٓمٓ",
+        "en": "Skrevet og udtalt: hvad er forskellen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Skrevet ṭaa siin miim, udtalt **ṭaa siim-miim**: n i siin smelter ind i meem med ghunnah. ṭaa 2, siin 6, miim 6 slag."
+      },
+      "quran": "26:1",
+      "translit": "ṭaa siimmiim",
+      "tags": [
+        "idgham",
+        "quran"
+      ],
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-c044",
+      "rules": [
+        "disjointed-six"
+      ],
+      "front": {
+        "ar": "مٓ",
+        "en": "Madd-tegn på et adskilt bogstav (først i en surah)"
+      },
+      "back": {
+        "ar": "",
+        "en": "**6 slag**: madd-tegnet på et adskilt bogstav viser, at det hører til gruppen på 6."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "madd"
+      ],
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-c045",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Hvor ligger de 6 slag, når du siger dette bogstav?",
+        "ar": "قٓ"
+      },
+      "back": {
+        "en": "På **aa** i qaaf; først derefter lukker du på f.",
+        "ar": ""
+      },
+      "translit": "qaaf",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:seks-slag",
+      "quran": "50:1"
+    },
+    {
+      "id": "ch14-c046",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Tæl de to navne.",
+        "ar": "طه",
+        "plain": true
+      },
+      "back": {
+        "en": "**ṭaa** 2 slag, **haa** 2 slag. Ingen hamzah til sidst i nogen af dem.",
+        "ar": ""
+      },
+      "translit": "ṭaa haa",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:to-slag",
+      "quran": "20:1"
+    },
+    {
+      "id": "ch14-c047",
+      "rules": [
+        "disjointed-alif"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Hvad gør underlæben til sidst i det første navn?",
+        "ar": "الٓمٓ"
+      },
+      "back": {
+        "en": "Den rører de øverste tænder til **f** i alif, og du går straks videre: intet stræk.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:alif",
+      "quran": "31:1"
+    },
+    {
+      "id": "ch14-c016",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Pas på: får ʿayn altid 6 slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Nogle tillader også **2 eller 4** slag på ʿayn. Her i kurset lærer du **6**, ligesom resten af gruppen, så reglen er enkel."
+      },
+      "tags": [
+        "madd-lazim",
+        "caution"
+      ],
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-c031",
+      "rules": [
+        "disjointed-alif"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Vidste du: hvilket bogstav har et navn, der ikke begynder med bogstavet selv?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Alif**: navnet begynder med en hamzah (أَلِفْ), fordi intet ord kan begynde med alif. Alle andre navne begynder med deres eget bogstav (بَاءْ، حَاءْ ...)."
+      },
+      "tags": [
+        "alif"
+      ],
+      "source": "lesson:alif"
+    },
+    {
+      "id": "ch14-c033",
+      "rules": [
+        "disjointed-alimran-mim"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "الٓمٓ ٱللَّهُ",
+        "en": "Bundet sammen: hvor mange slag får miim?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**2 slag**: meem saakinah møder det stille laam i Allah (**to stille bogstaver**), så meem får fatḥah: alif laammiimallaah."
+      },
+      "quran": "3:1-2",
+      "translit": "alif laammiimallaah",
+      "tags": [
+        "linking",
+        "exception",
+        "quran"
+      ],
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-c035",
+      "rules": [
+        "disjointed-nun-waw",
+        "izhar"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "يسٓ وَٱلْقُرْءَانِ",
+        "en": "Bundet sammen: hvad sker der med n i siin?"
+      },
+      "back": {
+        "ar": "",
+        "en": "N uden vokal før و: **iẓhaar** (den almindelige) eller idghaam (yaa siiw-wal-qurʔaan)."
+      },
+      "quran": "36:1-2",
+      "translit": "yaa siin wal-qurʔaan",
+      "tags": [
+        "linking",
+        "quran"
+      ],
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-c036",
+      "rules": [
+        "disjointed-nun-waw",
+        "izhar"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "نٓ ۚ وَٱلْقَلَمِ",
+        "en": "Bundet sammen: hvilke to læsninger er tilladt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar** (nuun wal-qalam, den almindelige) eller **idghaam** (nuuw-wal-qalam)."
+      },
+      "quran": "68:1",
+      "translit": "nuun wal-qalam",
+      "tags": [
+        "linking",
+        "quran"
+      ],
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-c037",
+      "rules": [
+        "disjointed-nun-waw"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor kan Yaa Siin og Nuun læses med enten iẓhaar eller idghaam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det afhænger af den **ṭariiq** (overleveringsvej), man læser efter. Iẓhaar er den almindelige."
+      },
+      "tags": [
+        "linking"
+      ],
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-c048",
+      "rules": [
+        "disjointed-alimran-mim"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Tillader andre lærere også 6 slag på det sammenbundne miim i Aal ʿImraan?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Ja**: mange tillader 6 eller 2, når man binder sammen, og foretrækker 6. Her i kurset lærer du 2.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-c049",
+      "rules": [
+        "disjointed-nun-waw"
+      ],
+      "step": 4,
+      "front": {
+        "en": "I den almindelige læsning efter Ḥafṣ: hvordan bindes n i يسٓ til waaw?",
+        "ar": ""
+      },
+      "back": {
+        "en": "Med **iẓhaar**, et klart n. Idghaam hører til en anden overleveringsvej.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:naar-du-laeser-videre"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch14-q001",
+      "step": 1,
+      "prompt": {
+        "en": "Hvor mange surah'er begynder med adskilte bogstaver?"
+      },
+      "options": [
+        {
+          "en": "28"
+        },
+        {
+          "en": "29"
+        },
+        {
+          "en": "14"
+        },
+        {
+          "en": "30"
+        }
+      ],
+      "correct": 1,
+      "explanation": "De åbner 29 surah'er og står ingen andre steder.",
+      "source": "lesson:bogstaver-ved-starten"
+    },
+    {
+      "id": "ch14-q002",
+      "step": 1,
+      "prompt": {
+        "en": "Hvad kaldes de adskilte bogstaver også?"
+      },
+      "options": [
+        {
+          "en": "Fawaatiḥ (\"åbnere\")"
+        },
+        {
+          "en": "Fawaaṣil (versenes slutninger)"
+        },
+        {
+          "en": "Rumuuz (tegnene i Muṣḥaf'en)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "De kaldes fawaatiḥ, fordi de åbner de surah'er, de står i.",
+      "source": "lesson:bogstaver-ved-starten"
+    },
+    {
+      "id": "ch14-q031",
+      "step": 1,
+      "prompt": {
+        "en": "Hvad peger de adskilte bogstaver på ifølge en udbredt forklaring?"
+      },
+      "options": [
+        {
+          "en": "Koranens enestående natur: lavet af hverdagens bogstaver og dog uden sidestykke"
+        },
+        {
+          "en": "De steder, hvor oplæseren skal stoppe"
+        },
+        {
+          "en": "Den læsemåde, surah'en læses efter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Allah ved bedst. Forklaringen er, at de viser, hvor enestående Koranen er, selv om den består af de bogstaver, folk taler med.",
+      "source": "lesson:bogstaver-ved-starten"
+    },
+    {
+      "id": "ch14-q003",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken gruppe hører ط til?"
+      },
+      "options": [
+        {
+          "en": "Naturlig madd (2 slag)"
+        },
+        {
+          "en": "Madd laazim (6 slag)"
+        },
+        {
+          "en": "Ingen madd"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ط er med i حَيٌّ طَهُرَ: sagt ṭaa, 2 slag.",
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-q005",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken gruppe hører ر til?"
+      },
+      "options": [
+        {
+          "en": "Naturlig madd (2 slag)"
+        },
+        {
+          "en": "Madd laazim (6 slag)"
+        },
+        {
+          "en": "Ingen madd"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ر er med i حَيٌّ طَهُرَ: sagt raa, 2 slag.",
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-q004",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken gruppe hører ع til?"
+      },
+      "options": [
+        {
+          "en": "Naturlig madd (2 slag)"
+        },
+        {
+          "en": "Madd laazim (6 slag)"
+        },
+        {
+          "en": "Ingen madd"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ع er med i نَقَصَ عَسَلُكُمْ: navnet ʿayn har en ay-lyd og så et stille nuun: 6 slag.",
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-q006",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken gruppe hører ك til?"
+      },
+      "options": [
+        {
+          "en": "Naturlig madd (2 slag)"
+        },
+        {
+          "en": "Madd laazim (6 slag)"
+        },
+        {
+          "en": "Ingen madd"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ك er med i نَقَصَ عَسَلُكُمْ: navnet kaaf har alif og så et stille f: 6 slag.",
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-q025",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken surah er den eneste, der begynder med to bogstaver fra gruppen حَيٌّ طَهُرَ?"
+      },
+      "options": [
+        {
+          "en": "Ṭaa Haa"
+        },
+        {
+          "en": "Yaa Siin"
+        },
+        {
+          "en": "Maryam"
+        },
+        {
+          "en": "Ṣaad"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ṭaa Haa er ṭaa og haa, begge fra حَيٌّ طَهُرَ. Yaa Siin blander yaa med siin, som får 6 slag.",
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-q026",
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken af disse surah'er har IKKE navn efter sine adskilte bogstaver?"
+      },
+      "options": [
+        {
+          "en": "Ṭaa Haa"
+        },
+        {
+          "en": "Ṣaad"
+        },
+        {
+          "en": "Qaaf"
+        },
+        {
+          "en": "Al-Baqarah"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Fire surah'er har navn efter bogstaverne: Ṭaa Haa, Yaa Siin, Ṣaad og Qaaf. Al-Baqarah begynder med Alif Laam Miim, men hedder noget andet.",
+      "source": "lesson:bogstaver-ved-starten"
+    },
+    {
+      "id": "ch14-q009",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvordan siges ى som adskilt bogstav?"
+      },
+      "options": [
+        {
+          "en": "yaa: 2 slag, uden hamzah"
+        },
+        {
+          "en": "yaaʔ: med hamzah til sidst"
+        },
+        {
+          "en": "yaa: 6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Bogstaverne med naturlig madd siges uden alfabetets hamzah til sidst: yaa, 2 slag.",
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-q030",
+      "rules": [
+        "disjointed-two",
+        "disjointed-six",
+        "disjointed-alif"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvordan udtales de adskilte bogstaver?"
+      },
+      "options": [
+        {
+          "en": "Med deres navne, hvert som et ord for sig"
+        },
+        {
+          "en": "Med deres lyde, bundet sammen til ét ord"
+        },
+        {
+          "en": "Med deres navne og en hamzah til sidst i hvert"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hvert bogstav siges ved navn. De fem navne med naturlig madd får 2 slag uden hamzah til sidst, gruppen på 6 får madd laazim, og alif får ingen madd.",
+      "source": "lesson:tre-grupper"
+    },
+    {
+      "id": "ch14-q024",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Bortset fra det sammenbundne miim i Aal ʿImraan er sukuun i navnene på 6 slag ..."
+      },
+      "options": [
+        {
+          "en": "oprindelig: du giver 6 slag, hvad enten du stopper eller læser videre"
+        },
+        {
+          "en": "midlertidig: den forsvinder, når du læser videre"
+        },
+        {
+          "en": "oprindelig: men madden bliver til 2 slag, når du læser videre"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sukuun er oprindelig, så de 6 slag bliver. Den ene undtagelse er miim bundet til Allah i 3:1-2: fatḥah og 2 slag.",
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-q027",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvilket tegn i Muṣḥaf'en markerer et adskilt bogstav på 6 slag?"
+      },
+      "options": [
+        {
+          "en": "Det bølgede madd-tegn over bogstavet"
+        },
+        {
+          "en": "Sukuun over bogstavet"
+        },
+        {
+          "en": "Shaddah over bogstavet"
+        },
+        {
+          "en": "Den lille dolk-alif"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Bogstaverne i نَقَصَ عَسَلُكُمْ har madd-tegnet: de skal forlænges i 6 slag.",
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-q012",
+      "rules": [
+        "disjointed-alif"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvorfor får alif ingen madd som adskilt bogstav?"
+      },
+      "options": [
+        {
+          "en": "Navnet أ ل ف har intet madd-bogstav"
+        },
+        {
+          "en": "Det har altid sukuun"
+        },
+        {
+          "en": "Der følger altid en hamzah efter det"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Uden madd-bogstav i navnet er der ingen madd. Du siger bare \"alif\".",
+      "source": "lesson:alif"
+    },
+    {
+      "id": "ch14-q013",
+      "rules": [
+        "disjointed-alif"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvor kan alif stå i en række af adskilte bogstaver?"
+      },
+      "options": [
+        {
+          "en": "Kun først"
+        },
+        {
+          "en": "Kun sidst"
+        },
+        {
+          "en": "Alle steder i rækken"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif står kun først i rækken, aldrig i midten eller til sidst.",
+      "source": "lesson:alif"
+    },
+    {
+      "id": "ch14-q033",
+      "step": 2,
+      "prompt": {
+        "en": "Du er nået til slutningen af et vers, fx Yaa Siin (36:1). Hvad er det tryggeste?"
+      },
+      "options": [
+        {
+          "en": "At stoppe dér"
+        },
+        {
+          "en": "Altid at læse videre til næste vers"
+        },
+        {
+          "en": "Kun at stoppe, hvis bogstaverne har 2 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Versets slutning er det tryggeste sted at stoppe. Man må gerne læse videre.",
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-q007",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor mange slag får ḥaa her?",
+        "ar": "حمٓ"
+      },
+      "quran": "40:1",
+      "options": [
+        {
+          "en": "0"
+        },
+        {
+          "en": "2"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "6"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ح er med i حَيٌّ طَهُرَ: naturlig madd, 2 slag.",
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-q008",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor mange slag får miim her?",
+        "ar": "حمٓ"
+      },
+      "quran": "42:1",
+      "options": [
+        {
+          "en": "0"
+        },
+        {
+          "en": "2"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "6"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Miim har en lang lyd og så et stille meem: madd laazim, 6 slag, med madd-tegnet over.",
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-q010",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan udtales dette?",
+        "ar": "طه"
+      },
+      "quran": "20:1",
+      "plain": true,
+      "options": [
+        {
+          "en": "ṭaa haa: 2 slag hver"
+        },
+        {
+          "en": "ṭaaʔ haaʔ: med hamzah"
+        },
+        {
+          "en": "ṭaa haa: 6 slag hver"
+        },
+        {
+          "en": "ṭaha: korte vokaler"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Begge har naturlig madd: hvert navn for sig med lang vokal, 2 slag og ingen hamzah.",
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-q014",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilke bogstaver her får kun 2 slag?",
+        "ar": "كٓهيعٓصٓ"
+      },
+      "quran": "19:1",
+      "options": [
+        {
+          "en": "haa og yaa"
+        },
+        {
+          "en": "kaaf og ʿayn"
+        },
+        {
+          "en": "ʿayn og ṣaad"
+        },
+        {
+          "en": "Ingen: alle får 6"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ه og ى har naturlig madd og intet madd-tegn. Kaaf, ʿayn og ṣaad har madd laazim, 6 slag.",
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-q028",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Sådan som du lærer det her: hvor mange slag får ʿayn?",
+        "ar": "عٓسٓقٓ"
+      },
+      "quran": "42:2",
+      "options": [
+        {
+          "en": "2"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "6"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ʿAyn følger resten af نَقَصَ عَسَلُكُمْ: 6 slag. Nogle tillader også 2 eller 4.",
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-q011",
+      "rules": [
+        "disjointed-alif"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor mange slag får alif her?",
+        "ar": "الٓمٓ"
+      },
+      "quran": "2:1",
+      "options": [
+        {
+          "en": "0"
+        },
+        {
+          "en": "2"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "6"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Navnet أَلِفْ (أ ل ف) har intet madd-bogstav, så alif får ingen madd.",
+      "source": "lesson:alif"
+    },
+    {
+      "id": "ch14-q015",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder mellem ʿayn og siin her?",
+        "ar": "عٓسٓقٓ"
+      },
+      "quran": "42:2",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ʿAyn ender på nuun saakinah, og siin begynder med س: ikhfaaʔ.",
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-q016",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder helt til sidst i denne række?",
+        "ar": "كٓهيعٓصٓ"
+      },
+      "quran": "19:1",
+      "options": [
+        {
+          "en": "Qalqalah på d"
+        },
+        {
+          "en": "Ingen qalqalah, medmindre d har en midlertidig sukuun"
+        },
+        {
+          "en": "Idghaam af d"
+        },
+        {
+          "en": "Ingen regel: ṣaad er kun en madd"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Navnet ṣaad ender på د saakinah, et qalqalah-bogstav: qalqalah.",
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-q017",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper ved slutningen af dette vers. Hvilken grad af qalqalah får det sidste d?",
+        "ar": "كٓهيعٓصٓ"
+      },
+      "quran": "19:1",
+      "options": [
+        {
+          "en": "Stor qalqalah"
+        },
+        {
+          "en": "Lille qalqalah"
+        },
+        {
+          "en": "Ingen qalqalah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et qalqalah-bogstav med sukuun til sidst, hvor du stopper: stor qalqalah. Læser du videre, er den lille.",
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-q018",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad sker der mellem laam og miim her?",
+        "ar": "الٓمٓ"
+      },
+      "quran": "29:1",
+      "options": [
+        {
+          "en": "Idghaam: ét meem med ghunnah (2 slag)"
+        },
+        {
+          "en": "Ikhfaaʔ af meem"
+        },
+        {
+          "en": "Iẓhaar: begge meem siges klart"
+        },
+        {
+          "en": "Iqlaab til et baaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Laam ender på meem saakinah, og det næste navn begynder med meem: idghaam, alif laammiim.",
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-q029",
+      "rules": [
+        "disjointed-alif",
+        "disjointed-six",
+        "disjointed-two"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor mange slag får hvert bogstav her?",
+        "ar": "الٓمٓر"
+      },
+      "quran": "13:1",
+      "options": [
+        {
+          "en": "0 · 6 · 6 · 2"
+        },
+        {
+          "en": "2 · 6 · 6 · 2"
+        },
+        {
+          "en": "0 · 6 · 6 · 6"
+        },
+        {
+          "en": "0 · 2 · 2 · 2"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Alif ingen madd, laam og miim madd laazim (6), raa naturlig madd (2).",
+      "source": "lesson:alif"
+    },
+    {
+      "id": "ch14-q032",
+      "rules": [
+        "heavy-letters"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilket bogstav her udtales tungt?",
+        "ar": "طسٓمٓ"
+      },
+      "quran": "26:1",
+      "options": [
+        {
+          "en": "ṭaa"
+        },
+        {
+          "en": "siin"
+        },
+        {
+          "en": "miim"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Adskilte bogstaver er stadig tunge eller lette: ط er tungt, siin og miim er lette.",
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-q019",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan udtales dette?",
+        "ar": "طسٓمٓ"
+      },
+      "quran": "28:1",
+      "options": [
+        {
+          "en": "ṭaa siim-miim"
+        },
+        {
+          "en": "ṭaa siin miim med et klart n"
+        },
+        {
+          "en": "ṭaaʔ siin miim"
+        },
+        {
+          "en": "ṭaa siim-miim med siin i 2 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "N i siin smelter ind i meem med ghunnah; ṭaa 2, siin 6, miim 6 slag.",
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-q034",
+      "rules": [
+        "disjointed-six"
+      ],
+      "prompt": {
+        "en": "Madd-tegn på et adskilt bogstav først i en surah: hvor langt?",
+        "ar": "مٓ"
+      },
+      "options": [
+        {
+          "en": "6 slag"
+        },
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "4 eller 5 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Adskilte bogstaver med madd-tegnet har madd laazim: 6 slag. Uden tegnet får de 2 slag, og alif slet ingen madd.",
+      "step": 3,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-q035",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilket bogstavnavn her får kun 2 slag?",
+        "ar": "الٓمٓر"
+      },
+      "options": [
+        {
+          "en": "raa"
+        },
+        {
+          "en": "alif"
+        },
+        {
+          "en": "laam"
+        },
+        {
+          "en": "miim"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Raa er i gruppen med naturlig madd. Laam og miim får 6, og alif får slet ingen madd.",
+      "source": "lesson:alif",
+      "quran": "13:1"
+    },
+    {
+      "id": "ch14-q036",
+      "rules": [
+        "disjointed-alimran-mim"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du binder de to sammen. Hvad hører du mellem miim og laam i Allah?",
+        "ar": "الٓمٓ ٱللَّهُ"
+      },
+      "options": [
+        {
+          "en": "En fatḥah på miim og ingen hamzah"
+        },
+        {
+          "en": "En sukuun på miim og så en hamzah"
+        },
+        {
+          "en": "En ghunnah i 2 slag på et sammensmeltet laam"
+        },
+        {
+          "en": "En kort pause uden vejrtrækning"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Miim får fatḥah, og hjælpe-hamzah'en falder væk. Siger du hamzah, har du ikke bundet sammen.",
+      "source": "lesson:naar-du-laeser-videre",
+      "quran": "3:1-2"
+    },
+    {
+      "id": "ch14-q020",
+      "rules": [
+        "disjointed-alimran-mim"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Bundet sammen sådan: hvor mange slag får miim?",
+        "ar": "الٓمٓ ٱللَّهُ"
+      },
+      "quran": "3:1-2",
+      "options": [
+        {
+          "en": "0"
+        },
+        {
+          "en": "2"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "6"
+        }
+      ],
+      "correct": 1,
+      "explanation": "To stille bogstaver mødes: miim mister sin sukuun, får fatḥah og har kun naturlig madd (2 slag).",
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-q021",
+      "rules": [
+        "disjointed-alimran-mim"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvorfor får miim i Alif Laam Miim kun 2 slag, når det bindes til Allah i Aal ʿImraan?"
+      },
+      "options": [
+        {
+          "en": "To stille bogstaver mødes, så meem får fatḥah"
+        },
+        {
+          "en": "Et stop gør dets sukuun midlertidig"
+        },
+        {
+          "en": "Det sidste meem falder væk før hamzat al-waṣl"
+        }
+      ],
+      "correct": 0,
+      "explanation": "M i miim er stille og møder det stille l i Allah. Meem får fatḥah, så madd laazim på 6 slag bliver til naturlig madd på 2.",
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-q022",
+      "rules": [
+        "disjointed-nun-waw",
+        "izhar"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du binder disse sammen. Hvad er den almindelige læsning af n i siin?",
+        "ar": "يسٓ وَٱلْقُرْءَانِ"
+      },
+      "quran": "36:1-2",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "I den almindelige læsning efter Ḥafṣ siges n klart (iẓhaar). Idghaam hører til en anden overleveringsvej.",
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-q023",
+      "rules": [
+        "disjointed-nun-waw"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du binder disse sammen. Hvilke læsninger af n er tilladt?",
+        "ar": "نٓ ۚ وَٱلْقَلَمِ"
+      },
+      "quran": "68:1",
+      "options": [
+        {
+          "en": "Iẓhaar eller idghaam"
+        },
+        {
+          "en": "Ikhfaaʔ eller iqlaab"
+        },
+        {
+          "en": "Kun idghaam"
+        },
+        {
+          "en": "Kun iẓhaar"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun saakinah før و her: iẓhaar (den almindelige) eller idghaam, alt efter overleveringsvejen (ṭariiq).",
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-q037",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven siger ḥaaʔ miim og lukker halsen hårdt efter ḥaa. Hvad skal rettes?",
+        "ar": "حمٓ"
+      },
+      "options": [
+        {
+          "en": "Slut ḥaa på den lange vokal, uden hamzah"
+        },
+        {
+          "en": "Forlæng ḥaa til 6 slag"
+        },
+        {
+          "en": "Byt ḥ i ḥaa ud med et blødt h"
+        },
+        {
+          "en": "Lad ḥaa smelte ind i miim med ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Som adskilt bogstav hedder det ḥaa, ikke alfabetets ḥaaʔ. Længden er stadig 2 slag.",
+      "source": "lesson:to-slag",
+      "quran": "44:1"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch14-s001",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 3,
+      "quran": "41:1",
+      "ar": "حمٓ",
+      "word": "حمٓ",
+      "prompt": "Hvor mange slag får bogstavnavnet ḥaa i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Ingen madd (0 slag)"
+        },
+        {
+          "en": "2 slag (naturlig madd)"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag (madd laazim)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ح er med i حَيٌّ طَهُرَ: sagt ḥaa, lang vokal uden noget efter: 2 slag.",
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-s002",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 3,
+      "quran": "13:1",
+      "ar": "الٓمٓر ۚ تِلْكَ ءَايَٰتُ ٱلْكِتَٰبِ ۗ وَٱلَّذِىٓ أُنزِلَ إِلَيْكَ مِن رَّبِّكَ ٱلْحَقُّ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يُؤْمِنُونَ",
+      "word": "الٓمٓر",
+      "prompt": "Hvor mange slag får bogstavnavnet raa (det sidste) i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Ingen madd (0 slag)"
+        },
+        {
+          "en": "2 slag (naturlig madd)"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag (madd laazim)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ر er med i حَيٌّ طَهُرَ: sagt raa uden hamzah: 2 slag.",
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-s003",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 3,
+      "quran": "28:1",
+      "ar": "طسٓمٓ",
+      "word": "طسٓمٓ",
+      "prompt": "Hvor mange slag får bogstavnavnet ṭaa i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Ingen madd (0 slag)"
+        },
+        {
+          "en": "2 slag (naturlig madd)"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag (madd laazim)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ط er med i حَيٌّ طَهُرَ: sagt ṭaa, 2 slag (intet madd-tegn).",
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-s004",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 3,
+      "quran": "45:1",
+      "ar": "حمٓ",
+      "word": "حمٓ",
+      "prompt": "Hvor mange slag får bogstavnavnet miim i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Ingen madd (0 slag)"
+        },
+        {
+          "en": "2 slag (naturlig madd)"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag (madd laazim)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "م er med i نَقَصَ عَسَلُكُمْ: lang ii-lyd (ى) og så et stille meem: 6 slag, med madd-tegnet over.",
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-s005",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 3,
+      "quran": "10:1",
+      "ar": "الٓر ۚ تِلْكَ ءَايَٰتُ ٱلْكِتَٰبِ ٱلْحَكِيمِ",
+      "word": "الٓر",
+      "prompt": "Hvor mange slag får bogstavnavnet laam i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Ingen madd (0 slag)"
+        },
+        {
+          "en": "2 slag (naturlig madd)"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag (madd laazim)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ل er med i نَقَصَ عَسَلُكُمْ: laam har alif og så et stille meem: 6 slag.",
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-s006",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 3,
+      "quran": "7:1",
+      "ar": "الٓمٓصٓ",
+      "word": "الٓمٓصٓ",
+      "prompt": "Hvor mange slag får bogstavnavnet ṣaad (det sidste) i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Ingen madd (0 slag)"
+        },
+        {
+          "en": "2 slag (naturlig madd)"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag (madd laazim)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ص er med i نَقَصَ عَسَلُكُمْ: ṣaad har alif og så et stille daal: 6 slag.",
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-s007",
+      "rules": [
+        "disjointed-alif"
+      ],
+      "step": 3,
+      "quran": "2:1",
+      "ar": "الٓمٓ",
+      "word": "الٓمٓ",
+      "prompt": "Hvor mange slag får bogstavnavnet alif i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Ingen madd (0 slag)"
+        },
+        {
+          "en": "2 slag (naturlig madd)"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag (madd laazim)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Navnet alif (أ ل ف) har intet madd-bogstav, så du siger \"alif\" uden forlængelse.",
+      "source": "lesson:alif"
+    },
+    {
+      "id": "ch14-s008",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "quran": "30:1",
+      "ar": "الٓمٓ",
+      "word": "الٓمٓ",
+      "prompt": "Hvilken regel gælder mellem bogstavnavnene laam og miim i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Iẓhaar: et klart m"
+        },
+        {
+          "en": "Idghaam: ét meem med ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Laam ender på meem saakinah, og næste navn begynder med meem: idghaam, alif laammiim, ghunnah i 2 slag.",
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-s009",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 3,
+      "quran": "42:2",
+      "ar": "عٓسٓقٓ",
+      "word": "عٓسٓقٓ",
+      "prompt": "Hvilken regel gælder for nuun saakinah sidst i bogstavnavnet ʿayn, før siin, i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ʿAyn ender på nuun saakinah, og siin begynder med س, et ikhfaaʔ-bogstav.",
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-s010",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "quran": "19:1",
+      "ar": "كٓهيعٓصٓ",
+      "word": "كٓهيعٓصٓ",
+      "prompt": "Du stopper på den markerede begyndelse (versets slutning). Hvilken grad af qalqalah får daal sidst i bogstavnavnet ṣaad?",
+      "options": [
+        {
+          "en": "Stor qalqalah"
+        },
+        {
+          "en": "Lille qalqalah"
+        },
+        {
+          "en": "Ingen qalqalah: sukuun er kun midlertidig"
+        },
+        {
+          "en": "Ingen qalqalah: ṣaad er kun en madd"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ṣaad ender på دْ med oprindelig sukuun, og du stopper dér: stor qalqalah.",
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-s011",
+      "rules": [
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "quran": "26:1",
+      "ar": "طسٓمٓ",
+      "word": "طسٓمٓ",
+      "prompt": "Hvilken regel gælder for nuun saakinah sidst i bogstavnavnet siin, før miim, i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Idghaam uden ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Nuun saakinah i siin før م: idghaam med ghunnah. Sagt ṭaa siim-miim.",
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-s012",
+      "rules": [
+        "disjointed-two"
+      ],
+      "step": 4,
+      "quran": "36:1",
+      "ar": "يسٓ",
+      "word": "يسٓ",
+      "prompt": "Hvordan udtales bogstavnavnet yaa i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "yaa: 2 slag, uden hamzah til sidst"
+        },
+        {
+          "en": "yaaʔ: med hamzah til sidst, som i alfabetet"
+        },
+        {
+          "en": "yaa: 6 slag, ligesom siin"
+        },
+        {
+          "en": "ya: kort vokal uden madd"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ى er med i حَيٌّ طَهُرَ: sagt yaa uden alfabetets hamzah, naturlig madd, 2 slag.",
+      "source": "lesson:to-slag"
+    },
+    {
+      "id": "ch14-s013",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 4,
+      "quran": "42:2",
+      "ar": "عٓسٓقٓ",
+      "word": "عٓسٓقٓ",
+      "prompt": "Hvad lærer du her om længden på bogstavnavnet ʿayn i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "6 slag; nogle tillader også 2 eller 4, men her lærer du 6"
+        },
+        {
+          "en": "Kun 2 slag, ligesom gruppen med naturlig madd"
+        },
+        {
+          "en": "Ingen madd, ligesom alif"
+        },
+        {
+          "en": "Kun 6 slag; enhver anden længde er en fejl"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ʿAyn følger resten af نَقَصَ عَسَلُكُمْ: 6 slag. Nogle tillader også 2 eller 4.",
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-s014",
+      "rules": [
+        "disjointed-six"
+      ],
+      "step": 4,
+      "quran": "50:1",
+      "ar": "قٓ ۚ وَٱلْقُرْءَانِ ٱلْمَجِيدِ",
+      "word": "قٓ",
+      "prompt": "Du læser videre uden at stoppe (ind i wal-qurʔaan). Hvor mange slag får bogstavnavnet qaaf?",
+      "options": [
+        {
+          "en": "Ingen madd (0 slag)"
+        },
+        {
+          "en": "2 slag (naturlig madd)"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag (madd laazim)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "F sidst i navnet qaaf har oprindelig sukuun: stop eller videre, madden er 6 slag.",
+      "source": "lesson:seks-slag"
+    },
+    {
+      "id": "ch14-s015",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 4,
+      "quran": "7:1",
+      "ar": "الٓمٓصٓ",
+      "word": "الٓمٓصٓ",
+      "prompt": "Hvilken regel gælder mellem bogstavnavnene miim og ṣaad i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Iẓhaar: et klart m"
+        },
+        {
+          "en": "Idghaam: ét meem med ghunnah"
+        },
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Miim ender på meem saakinah, og ص er hverken م eller ب: iẓhaar, et klart m.",
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-s016",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 4,
+      "quran": "19:1",
+      "ar": "كٓهيعٓصٓ",
+      "word": "كٓهيعٓصٓ",
+      "prompt": "Hvilken regel gælder for nuun saakinah sidst i bogstavnavnet ʿayn, før ṣaad, i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ʿAyn ender på nuun saakinah, og ṣaad begynder med ص, et ikhfaaʔ-bogstav.",
+      "source": "lesson:mellem-navnene"
+    },
+    {
+      "id": "ch14-s017",
+      "rules": [
+        "ikhfa"
+      ],
+      "step": 4,
+      "quran": "27:1",
+      "ar": "طسٓ ۚ تِلْكَ ءَايَٰتُ ٱلْقُرْءَانِ وَكِتَابٍ مُّبِينٍ",
+      "word": "طسٓ",
+      "prompt": "Du læser videre uden at stoppe (ind i tilka). Hvilken regel gælder for nuun saakinah sidst i bogstavnavnet siin i den markerede begyndelse?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Navnene er ord: siin ender på nuun saakinah, og næste ord begynder med ت: ikhfaaʔ.",
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-s018",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 4,
+      "quran": "38:1",
+      "ar": "صٓ ۚ وَٱلْقُرْءَانِ ذِى ٱلذِّكْرِ",
+      "word": "صٓ",
+      "prompt": "Du læser videre uden at stoppe (ind i wal-qurʔaan). Hvilken grad af qalqalah får daal sidst i bogstavnavnet ṣaad?",
+      "options": [
+        {
+          "en": "Stor qalqalah"
+        },
+        {
+          "en": "Lille qalqalah"
+        },
+        {
+          "en": "Ingen qalqalah: sukuun er kun midlertidig"
+        },
+        {
+          "en": "Ingen qalqalah: ṣaad er kun en madd"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Daal i ṣaad har oprindelig sukuun, så qalqalah bliver. Du læser videre, så den er lille.",
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-s019",
+      "rules": [
+        "disjointed-alimran-mim"
+      ],
+      "step": 4,
+      "quran": "3:1",
+      "ar": "الٓمٓ",
+      "word": "الٓمٓ",
+      "prompt": "Du binder den markerede begyndelse til næste vers (Allaahu laa ilaaha ...). Hvor mange slag får bogstavnavnet miim, sådan som du lærer det her?",
+      "options": [
+        {
+          "en": "Ingen madd (0 slag)"
+        },
+        {
+          "en": "2 slag (naturlig madd)"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag (madd laazim)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "To stille bogstaver mødes (m i miim og l i Allah), så meem får fatḥah: naturlig madd, 2 slag.",
+      "source": "lesson:naar-du-laeser-videre"
+    },
+    {
+      "id": "ch14-s020",
+      "rules": [
+        "disjointed-nun-waw",
+        "izhar"
+      ],
+      "step": 4,
+      "quran": "68:1",
+      "ar": "نٓ ۚ وَٱلْقَلَمِ وَمَا يَسْطُرُونَ",
+      "word": "نٓ",
+      "prompt": "Du læser videre uden at stoppe (ind i wal-qalam). Hvad er den almindelige læsning af nuun saakinah sidst i det markerede bogstavnavn?",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam med ghunnah"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun saakinah før و her: idghaam er tilladt efter en anden overleveringsvej, men iẓhaar (klart n) er det almindelige.",
+      "source": "lesson:naar-du-laeser-videre"
+    }
+  ]
+}

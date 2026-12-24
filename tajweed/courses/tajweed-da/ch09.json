@@ -1,0 +1,3487 @@
+{
+  "chapter": 9,
+  "title": "Meem saakinah",
+  "rewritten": [],
+  "dropped": [],
+  "added": [],
+  "lesson": {
+    "intro": "Bogstavet meem uden vokal står overalt i koranen. I dette kapitel lærer du de tre måder, det kan læses på. Det er bogstavet lige efter, der afgør det. Til sidst læser du hele vers, hvor du selv finder dem.",
+    "sections": [
+      {
+        "id": "meem-uden-vokal",
+        "heading": "Meem uden vokal",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Et **meem** (م) lyder som et dansk m: læberne lukker, og lyden går ud gennem næsen. Et **meem saakinah** er et meem uden vokal, altså et m uden a, i eller u efter. Et ord begynder aldrig med et bogstav uden vokal, så du møder det kun inde i et ord eller sidst i et ord."
+          },
+          {
+            "type": "text",
+            "text": "I teksten ser du det på to måder:"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "MED SUKUUN",
+                "ar": "كُنتُمْ صَٰدِقِينَ",
+                "quran": "7:194",
+                "translit": "kuntum ṣaadiqiin",
+                "caption": "det lille tegn for \"ingen vokal\" står på meem"
+              },
+              {
+                "title": "UDEN TEGN",
+                "ar": "تَرْمِيهِم بِحِجَارَةٍ",
+                "quran": "105:4",
+                "translit": "tarmiihim biḥijaaratin",
+                "caption": "meem i det første ord har intet tegn"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Tegnet hjælper dig. Står der **sukuun** på meem (مْ), siger du et klart meem. Står meem **uden tegn** før et nyt bogstav, skal der ske noget særligt. Der er tre regler:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Regel",
+              "Bogstavet efter",
+              "Kort sagt"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "ikhfaaʔ shafawii",
+                "ب",
+                "meem skjules let, lyd i næsen"
+              ],
+              [
+                "idghaam",
+                "م",
+                "to meem bliver til ét dobbelt"
+              ],
+              [
+                "iẓhaar",
+                "alle andre",
+                "et klart, kort meem"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Shafawii** betyder \"med læberne\". Står bogstavet efter i det næste ord, gælder ikhfaaʔ og idghaam kun, når du **læser videre**. Stopper du på ordet, siger du bare et klart meem."
+          },
+          {
+            "type": "text",
+            "text": "Husk fra kapitel 8: **ghunnah** er lyden gennem næsen, holdt i **to slag**. Et slag er cirka den tid, det tager at bøje en finger. Iqlaab, ikhfaaʔ og idghaam kender du fra nuun. Meem har ingen iqlaab, kun de tre regler her."
+          }
+        ]
+      },
+      {
+        "id": "ikhfaa",
+        "heading": "Ikhfaaʔ shafawii: meem før ب",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Ikhfaaʔ** (إِخْفَاء) betyder at skjule. Kommer der et ب efter meem saakinah, lader du læberne mødes ganske let, nynner i to slag og åbner så til b. Læberne lukker altså **én gang** og åbner én gang. Det sker kun mellem to ord, aldrig inde i ét ord."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Se ب",
+                "text": "Ender ordet på meem uden tegn, og begynder det næste med ب?"
+              },
+              {
+                "title": "Luk blidt",
+                "text": "Læberne rører hinanden uden at presse. Intet mellemrum."
+              },
+              {
+                "title": "Nyn to slag",
+                "text": "Lyden går ud gennem næsen, mens læberne bliver, hvor de er."
+              },
+              {
+                "title": "Åbn til ب",
+                "text": "Læberne åbner i et tydeligt b."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "VI GAV JER",
+                "ar": "ءَاتَيْنَٰكُم بِقُوَّةٍ",
+                "quran": "2:93",
+                "translit": "aataynaakum biquwwatin",
+                "caption": "nyn i to slag, før b åbner"
+              },
+              {
+                "title": "MED STEN",
+                "ar": "تَرْمِيهِم بِحِجَارَةٍ",
+                "quran": "105:4",
+                "translit": "tarmiihim biḥijaaratin",
+                "caption": "meem sidst i ét ord, b først i det næste"
+              },
+              {
+                "title": "JERES LEDSAGER",
+                "ar": "صَاحِبُكُم بِمَجْنُونٍ",
+                "quran": "81:22",
+                "translit": "ṣaaḥibukum bimajnuun",
+                "caption": "ét blødt læbemøde for begge lyde"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Hvorfor netop før ب? Begge lyde laves med læberne: de har samme **makhraj**, det sted hvor lyden dannes, og de minder meget om hinanden. Læberne kan derfor blive samlet hele vejen fra meem til b, og det er nemmere end at sige et helt m og så et b. Lyden er næsten den samme som ved iqlaab i kapitel 8."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At presse læberne hårdt sammen. At lade dem stå åbne med et mellemrum. At sige et hurtigt meem uden nynnen. At åbne og lukke igen mellem meem og b."
+          }
+        ]
+      },
+      {
+        "id": "idghaam",
+        "heading": "Idghaam: meem før meem",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Idghaam** (إِدْغَام) betyder sammensmeltning. Kommer der et meem efter meem saakinah, smelter de sammen til **ét dobbelt meem**. Luk læberne én gang, hold dem lukkede i to slag med lyd i næsen, og åbn til vokalen efter det andet meem."
+          },
+          {
+            "type": "text",
+            "text": "I teksten står det første meem uden tegn, og det næste har en **shaddah** (ّ), tegnet for et dobbelt bogstav."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "FOR DEM",
+                "ar": "لَهُم مَّشَوْا۟",
+                "quran": "2:20",
+                "translit": "lahum mashaw",
+                "caption": "læberne lukker kun én gang"
+              },
+              {
+                "title": "GAV DEM MAD",
+                "ar": "أَطْعَمَهُم مِّن",
+                "quran": "106:4",
+                "translit": "ʔaṭʿamahum min",
+                "caption": "ét langt m over to ord"
+              },
+              {
+                "title": "OG TIL DEM",
+                "ar": "وَلَهُم مَّا",
+                "quran": "16:57",
+                "translit": "wa lahum maa",
+                "caption": "hold nynnen i to slag"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Det kan også ske **inde i ét ord**. Så skrives de to meem som ét med shaddah, som her:"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ENDNU IKKE",
+                "ar": "وَلَمَّا",
+                "quran": "49:14",
+                "translit": "wa lammaa",
+                "caption": "dobbelt meem midt i ordet"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At åbne læberne mellem de to meem, så man hører to små m-lyde. At skære nynnen af før to slag."
+          }
+        ]
+      },
+      {
+        "id": "shaddah",
+        "heading": "Meem med shaddah",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Et **meem med shaddah** (مّ) er i virkeligheden to: et meem saakinah og et meem med vokal. Derfor læses det altid med idghaam og ghunnah i to slag. Det kender du fra **nuun med shaddah** (نّ). Disse to har den tydeligste ghunnah."
+          },
+          {
+            "type": "text",
+            "text": "Ghunnah bliver, **også når du stopper** på ordet. Så udelader du kun vokalen til sidst."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "OM HVAD",
+                "ar": "عَمَّ",
+                "quran": "78:1",
+                "translit": "ʿamma",
+                "caption": "nyn i to slag"
+              },
+              {
+                "title": "DÉR",
+                "ar": "فَثَمَّ",
+                "quran": "2:115",
+                "translit": "fathamma",
+                "caption": "dobbelt meem med lyd i næsen"
+              },
+              {
+                "title": "HAVET",
+                "ar": "ٱلْيَمِّ",
+                "quran": "20:39",
+                "translit": "l-yammi",
+                "caption": "stopper du her, bliver nynnen"
+              },
+              {
+                "title": "DJINN",
+                "ar": "جَآنٌّ",
+                "quran": "55:39",
+                "translit": "jaann",
+                "caption": "nuun med shaddah: samme princip"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "izhaar",
+        "heading": "Iẓhaar: et klart meem",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Iẓhaar** (إِظْهَار) betyder at gøre tydelig. Før alle andre bogstaver end ب og م siger du et helt almindeligt, kort meem og går straks videre. Du holder ikke lyden. Det gælder både inde i et ord og mellem to ord. I teksten står der sukuun på meem (مْ)."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "LOVPRISNINGEN",
+                "ar": "ٱلْحَمْدُ",
+                "quran": "1:2",
+                "translit": "al-ḥamdu",
+                "caption": "før د, inde i ordet"
+              },
+              {
+                "title": "HAR DU IKKE SET",
+                "ar": "أَلَمْ تَرَ",
+                "quran": "105:1",
+                "translit": "ʔalam tara",
+                "caption": "klart m, så t"
+              },
+              {
+                "title": "OVER DEM, OG IKKE",
+                "ar": "عَلَيْهِمْ وَلَا",
+                "quran": "1:7",
+                "translit": "ʿalayhim wa laa",
+                "caption": "før و: luk helt"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Vær ekstra opmærksom før **و** og **ف**. De laves også med læberne: و med runde læber, ف med underlæben mod de øverste tænder. Derfor glemmer man let at lukke læberne helt til meem. Luk dem helt, sig et kort m, og gå så videre."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "FØR FAAʔ",
+                "ar": "وَيَمُدُّهُمْ فِى",
+                "quran": "2:15",
+                "translit": "wa yamudduhum fii",
+                "caption": "luk læberne, før tænderne rører"
+              },
+              {
+                "title": "KUN DET NÆSTE TÆLLER",
+                "ar": "يَمْشِى بِهِۦ",
+                "quran": "6:122",
+                "translit": "yamshii bihii",
+                "caption": "efter meem står ش, ikke ب"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Se kun på bogstavet **lige efter** meem. I det sidste eksempel kommer der et b lidt senere, men det tæller ikke."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At nynne på meem, fordi man tror, nuun-reglerne også gælder her. At lade læberne stå halvt åbne før و og ف, så meem forsvinder."
+          }
+        ]
+      },
+      {
+        "id": "saadan-afgoer-du",
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find meem",
+                "text": "Meem med sukuun, meem uden tegn eller meem med shaddah."
+              },
+              {
+                "title": "Shaddah først",
+                "text": "مّ: ghunnah i to slag, også hvis du stopper."
+              },
+              {
+                "title": "Se bogstavet efter",
+                "text": "ب: ikhfaaʔ. م: idghaam. Alt andet: iẓhaar."
+              },
+              {
+                "title": "Udfør",
+                "text": "Ghunnah i to slag ved ikhfaaʔ og idghaam. Ingen ghunnah ved iẓhaar."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et meem med en vokal (مَ مِ مُ) er ikke saakin. For det gælder ingen af de tre regler."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Du ser",
+              "Det betyder"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "meem med sukuun (مْ)",
+                "iẓhaar"
+              ],
+              [
+                "meem uden tegn, næste bogstav ب",
+                "ikhfaaʔ"
+              ],
+              [
+                "meem uden tegn, næste meem med shaddah",
+                "idghaam"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt. Find først alle meem uden vokal og meem med shaddah, og afgør reglen. Læs så igen, og tryk på Lyt for at sammenligne. Facit står i tabellen under versene."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "109:6",
+                "ar": "لَكُمْ دِينُكُمْ وَلِىَ دِينِ",
+                "quran": "109:6",
+                "caption": "Find to steder."
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "105:2",
+                "ar": "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِى تَضْلِيلٍ",
+                "quran": "105:2",
+                "caption": "Find to steder."
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "104:8",
+                "ar": "إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌ",
+                "quran": "104:8",
+                "caption": "Find to steder med nynnen: ét meem og ét nuun."
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "91:14",
+                "ar": "فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمْدَمَ عَلَيْهِمْ رَبُّهُم بِذَنۢبِهِمْ فَسَوَّىٰهَا",
+                "quran": "91:14",
+                "caption": "Find fire steder med meem saakinah."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "109:6",
+                "لَكُمْ دِينُكُمْ: iẓhaar. دِينُكُمْ وَلِىَ: iẓhaar, pas på før و."
+              ],
+              [
+                "105:2",
+                "أَلَمْ يَجْعَلْ: iẓhaar. كَيْدَهُمْ فِى: iẓhaar, pas på før ف."
+              ],
+              [
+                "104:8",
+                "إِنَّهَا: nuun med shaddah, ghunnah. عَلَيْهِم مُّؤْصَدَةٌ: idghaam."
+              ],
+              [
+                "91:14",
+                "فَدَمْدَمَ: iẓhaar. عَلَيْهِمْ رَبُّهُم: iẓhaar. رَبُّهُم بِذَنۢبِهِمْ: ikhfaaʔ. بِذَنۢبِهِمْ فَسَوَّىٰهَا: iẓhaar."
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Gensyn med nuun:",
+            "text": "I بِذَنۢبِهِمْ er der også en iqlaab fra kapitel 8."
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Meem saakinah er et meem uden vokal. Bogstavet lige efter afgør reglen.",
+      "Ikhfaaʔ shafawii før ب: læberne mødes blidt, ghunnah i to slag.",
+      "Idghaam før م: ét dobbelt meem, ghunnah i to slag.",
+      "Iẓhaar før alle andre bogstaver: et klart, kort meem.",
+      "Pas særligt på før و og ف: luk læberne helt.",
+      "Meem og nuun med shaddah har altid ghunnah, også når du stopper.",
+      "Mellem to ord gælder ikhfaaʔ og idghaam kun, når du læser videre."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 9",
+    "title": "Meem på tre måder",
+    "subtitle": "Meem saakinah: ikhfaaʔ shafawii, idghaam og iẓhaar",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "Se på **bogstavet efter** meem saakinah: ب giver **ikhfaaʔ**, م giver **idghaam**, alt andet giver **iẓhaar**.",
+    "coreIdeaNote": "Ghunnah er lyden gennem næsen i **to slag**. Den bruges ved ikhfaaʔ og idghaam, ikke ved iẓhaar.",
+    "sections": [
+      {
+        "heading": "De tre regler",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "IKHFAAʔ SHAFAWII",
+                "kicker": "kun ب",
+                "ar": "تَرْمِيهِم بِحِجَارَةٍ",
+                "quran": "105:4",
+                "translit": "tarmiihim biḥijaaratin",
+                "caption": "læberne mødes blidt, **ghunnah**"
+              },
+              {
+                "title": "IDGHAAM",
+                "kicker": "kun م",
+                "ar": "فِى قُلُوبِهِم مَّرَضٌ",
+                "quran": "2:10",
+                "translit": "fii quluubihim maraḍun",
+                "caption": "ét dobbelt meem, **ghunnah**"
+              },
+              {
+                "title": "IẒHAAR",
+                "kicker": "alle andre",
+                "ar": "إِن كُنتُمْ صَٰدِقِينَ",
+                "quran": "7:194",
+                "translit": "ʔin kuntum ṣaadiqiin",
+                "caption": "klart meem, **ingen** ghunnah"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sådan ser det ud",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": [
+              "Regel",
+              "Bogstavet efter",
+              "Meem i teksten",
+              "Ghunnah"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "ikhfaaʔ shafawii",
+                "ب",
+                "uden tegn",
+                "ja, 2 slag"
+              ],
+              [
+                "idghaam",
+                "م",
+                "uden tegn, næste har shaddah",
+                "ja, 2 slag"
+              ],
+              [
+                "iẓhaar",
+                "alle andre",
+                "sukuun (مْ)",
+                "nej"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Pas på",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Før و og ف",
+            "text": "Luk læberne helt, og sig et kort, klart meem. Skjul det ikke."
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Shaddah",
+            "text": "مّ og نّ har altid ghunnah i to slag, også når du stopper på ordet."
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: meem saakinah",
+    "instructions": "Find hvert meem uden vokal og hvert meem med shaddah i verset. Sæt streg under, og skriv reglen på linjen. Appen viser facit for ét sted i hvert vers; gennemgå de andre sammen.",
+    "find": [
+      {
+        "spot": "ch09-s002"
+      },
+      {
+        "spot": "ch09-s005"
+      },
+      {
+        "spot": "ch09-s007"
+      },
+      {
+        "spot": "ch09-s009"
+      },
+      {
+        "spot": "ch09-s012"
+      },
+      {
+        "spot": "ch09-s013"
+      },
+      {
+        "spot": "ch09-s017"
+      }
+    ],
+    "read": [
+      {
+        "quran": "106:4",
+        "ar": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+        "look": "To steder med idghaam: læberne lukker én gang hvert sted."
+      },
+      {
+        "quran": "100:11",
+        "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ",
+        "look": "Først ikhfaaʔ, lige efter iẓhaar. Kan du høre forskellen?"
+      },
+      {
+        "quran": "81:22",
+        "ar": "وَمَا صَاحِبُكُم بِمَجْنُونٍ",
+        "look": "Ikhfaaʔ: blødt læbemøde og nynnen, før b åbner."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch09-c001",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad er **meem saakinah**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et **meem uden vokal**, altså et m uden a, i eller u efter."
+      },
+      "tags": [
+        "definition"
+      ],
+      "source": "lesson:meem-uden-vokal"
+    },
+    {
+      "id": "ch09-c002",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke to måder kan meem saakinah være skrevet på i koranen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1. **Med sukuun** (مْ), tegnet for ingen vokal. 2. **Helt uden tegn** (م)."
+      },
+      "tags": [
+        "definition",
+        "symbol"
+      ],
+      "source": "lesson:meem-uden-vokal"
+    },
+    {
+      "id": "ch09-c003",
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi",
+        "izhar-shafawi"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke tre regler gælder for meem saakinah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfaaʔ shafawii, idghaam og iẓhaar.**"
+      },
+      "tags": [
+        "overview"
+      ],
+      "source": "lesson:meem-uden-vokal"
+    },
+    {
+      "id": "ch09-c004",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad har meem saakinah og nuun saakinah til fælles?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Begge lyder gennem **næsen**, og begge kan få **ghunnah**. Reglen afhænger begge steder af bogstavet efter."
+      },
+      "tags": [
+        "overview"
+      ],
+      "source": "lesson:meem-uden-vokal"
+    },
+    {
+      "id": "ch09-c005",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad betyder navnet **ikhfaaʔ shafawii**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Skjul med læberne.** Meem skjules let, og det sker kun ved læberne."
+      },
+      "tags": [
+        "ikhfa",
+        "definition"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c006",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilket bogstav giver ikhfaaʔ shafawii?"
+      },
+      "back": {
+        "ar": "ب",
+        "en": "Kun ét bogstav: **baaʔ**."
+      },
+      "tags": [
+        "ikhfa",
+        "letters"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c017",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilket bogstav giver idghaam af meem saakinah?"
+      },
+      "back": {
+        "ar": "م",
+        "en": "Kun ét bogstav: **meem**."
+      },
+      "tags": [
+        "idgham",
+        "letters"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-c021",
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad består et meem med shaddah (مّ) af?"
+      },
+      "back": {
+        "ar": "مْ + مَ = مَّ",
+        "en": "Et **meem saakinah og et meem med vokal**. Derfor læses det med idghaam og ghunnah."
+      },
+      "tags": [
+        "idgham",
+        "shaddah",
+        "symbol"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-c051",
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "مَّ",
+        "en": "Meem med shaddah"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam**: meem saakinah + meem, ét dobbelt meem med **ghunnah** i 2 slag, også når du stopper på det."
+      },
+      "tags": [
+        "symbol",
+        "idgham",
+        "shaddah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-c028",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad betyder iẓhaar ved meem saakinah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**At gøre tydelig**: meem saakinah siges klart."
+      },
+      "tags": [
+        "izhar",
+        "definition"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-c029",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvilke bogstaver giver iẓhaar ved meem saakinah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Alle andre bogstaver** end ب (ikhfaaʔ) og م (idghaam)."
+      },
+      "tags": [
+        "izhar",
+        "letters"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-c049",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "مْ",
+        "en": "Meem med et sukuun-tegn over"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: sig meem tydeligt, uden forlænget ghunnah."
+      },
+      "tags": [
+        "symbol",
+        "izhar"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-c050",
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "م",
+        "en": "Meem saakinah skrevet helt uden tegn"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfaaʔ shafawii** (før ب) eller **idghaam** (før م): ghunnah i 2 slag, når du læser videre."
+      },
+      "tags": [
+        "symbol",
+        "ikhfa",
+        "idgham"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch09-c043",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Kan meem saakinah stå først i et ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Et ord begynder aldrig med et bogstav uden vokal. Meem saakinah står inde i eller sidst i et ord."
+      },
+      "tags": [
+        "definition",
+        "discussion"
+      ],
+      "source": "lesson:meem-uden-vokal"
+    },
+    {
+      "id": "ch09-c007",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvordan udtales ikhfaaʔ shafawii?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Lad læberne **mødes let** til meem, nyn i 2 slag, og **åbn så til ب**. De to lyde dannes samme sted."
+      },
+      "tags": [
+        "ikhfa",
+        "method"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c008",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Er der ghunnah ved ikhfaaʔ shafawii?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ja: ghunnah i **2 slag**."
+      },
+      "tags": [
+        "ikhfa",
+        "ghunnah"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c009",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvor kan ikhfaaʔ shafawii forekomme?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun **mellem to ord** (meem sidst i det ene, ب først i det næste), aldrig inde i ét ord."
+      },
+      "tags": [
+        "ikhfa",
+        "caution"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c011",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor skjules meem før baaʔ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Begge laves med læberne (**samme makhraj**) og minder meget om hinanden, så læberne kan blive samlet fra meem til b."
+      },
+      "tags": [
+        "ikhfa",
+        "did-you-know"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c012",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Læberne ved meem i ikhfaaʔ: pressede, let samlede eller med mellemrum?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Let samlede**: de rører hinanden uden hårdt pres, og der er **intet mellemrum**."
+      },
+      "tags": [
+        "ikhfa",
+        "caution"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c018",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad sker der ved idghaam af meem saakinah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det første meem **smelter ind** i det andet: **ét dobbelt meem** med ghunnah i **2 slag**."
+      },
+      "tags": [
+        "idgham",
+        "method"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-c024",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Du stopper på et ord, der ender på meem eller nuun med shaddah. Hvad sker der med ghunnah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Du **holder stadig ghunnah** i fuld længde, fordi bogstavet har shaddah. Det samme, når du læser videre."
+      },
+      "tags": [
+        "shaddah",
+        "ghunnah",
+        "caution"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-c025",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvilken ghunnah er den tydeligste?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ghunnah på **meem eller nuun med shaddah**."
+      },
+      "tags": [
+        "shaddah",
+        "ghunnah"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-c030",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvordan udføres iẓhaar ved meem saakinah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Sig meem **helt almindeligt**, som et dansk m: **ingen forlænget ghunnah**, ingen forlængelse."
+      },
+      "tags": [
+        "izhar",
+        "method"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-c036",
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi",
+        "izhar-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvilke meem-regler har ghunnah, og hvilke har shaddah på næste bogstav?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ikhfaaʔ: ghunnah **ja**, shaddah nej. Idghaam: ghunnah **ja**, shaddah **ja**. Iẓhaar: ingen af delene."
+      },
+      "tags": [
+        "overview",
+        "poster"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch09-c041",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Bliver ghunnah ved meem saakinah længere eller kortere alt efter, hvor den står i sætningen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Hvor der er ghunnah, er den **2 slag**, uanset placeringen."
+      },
+      "tags": [
+        "ghunnah",
+        "discussion"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch09-c042",
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi",
+        "izhar-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Skal ghunnah forlænges ved hvert meem saakinah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Kun ikhfaaʔ og idghaam har ghunnah i 2 slag. Iẓhaar er et almindeligt meem."
+      },
+      "tags": [
+        "ghunnah",
+        "discussion"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch09-c053",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Du stopper på et ord, der ender på مّ eller نّ. Hvad bliver, og hvad falder væk?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Ghunnah i 2 slag bliver**. Kun den sidste vokal falder væk.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-c054",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Ikhfaaʔ shafawii: hvor mange gange lukker læberne?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Én gang.** Luk blidt til meem, nyn i 2 slag, og åbn til ب.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c055",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 2,
+      "front": {
+        "en": "To meem mødes. Hvad gør læberne og næsen?",
+        "ar": ""
+      },
+      "back": {
+        "en": "Læberne lukker **én gang** og bliver lukkede, mens nynnen varer 2 slag.",
+        "ar": ""
+      },
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-c013",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ءَاتَيْنَٰكُم بِقُوَّةٍ",
+        "en": "Hvilken regel gælder for meem?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfaaʔ shafawii**: meem uden tegn før ب, ghunnah 2 slag."
+      },
+      "quran": "2:93",
+      "translit": "aataynaakum biquwwatin",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c014",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "تَرْمِيهِم بِحِجَارَةٍ",
+        "en": "Hvilken regel gælder for meem?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfaaʔ shafawii**: meem sidst i ét ord, ب først i det næste."
+      },
+      "quran": "105:4",
+      "translit": "tarmiihim biḥijaaratin",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c015",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "إِنَّ رَبَّهُم بِهِمْ",
+        "en": "Hvilken regel gælder for meem i det andet ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfaaʔ shafawii**: efter رَبَّهُم følger ب, og meem står uden sukuun."
+      },
+      "quran": "100:11",
+      "translit": "inna rabbahum bihim",
+      "tags": [
+        "ikhfa",
+        "example"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c016",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "بِهِمْ يَوْمَئِذٍ",
+        "en": "Og meem i بِهِمْ her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: der følger ي, så meem har sukuun og siges tydeligt."
+      },
+      "quran": "100:11",
+      "translit": "bihim yawmaʔidhin",
+      "tags": [
+        "izhar",
+        "example"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-c019",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فِى قُلُوبِهِم مَّرَضٌ",
+        "en": "Hvilken regel gælder for meem?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam**: meem saakinah før مَّ: ét dobbelt meem, ghunnah 2 slag."
+      },
+      "quran": "2:10",
+      "translit": "fii quluubihim maraḍun",
+      "tags": [
+        "idgham",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-c020",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "كُلَّمَآ أَضَآءَ لَهُم مَّشَوْا۟",
+        "en": "Hvilken regel gælder for meem i لَهُم?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam**: næste ord begynder med meem (med shaddah)."
+      },
+      "quran": "2:20",
+      "translit": "kullamaa aḍaaʔa lahum mashaw",
+      "tags": [
+        "idgham",
+        "example"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-c022",
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "عَمَّا تَعْمَلُونَ",
+        "en": "Hvordan læses meem med shaddah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Med **idghaam**: dobbelt meem og ghunnah i 2 slag. Shaddah dækker over meem saakinah + meem."
+      },
+      "quran": "2:74",
+      "translit": "ʿammaa taʿmaluun",
+      "tags": [
+        "idgham",
+        "shaddah",
+        "example"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-c023",
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فَثَمَّ وَجْهُ ٱللَّهِ",
+        "en": "Hvordan læses meem i فَثَمَّ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Dobbelt meem med **ghunnah i 2 slag** (idghaam: meem med shaddah)."
+      },
+      "quran": "2:115",
+      "translit": "fathamma wajhu-llaah",
+      "tags": [
+        "idgham",
+        "shaddah",
+        "example"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-c026",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "إِنسٌ وَلَا جَآنٌّ",
+        "en": "Du stopper på det sidste ord. Hvad bevarer du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hele **ghunnah på nuun med shaddah**. Et stop fjerner den ikke."
+      },
+      "quran": "55:39",
+      "translit": "insuw wa laa jaann",
+      "tags": [
+        "shaddah",
+        "ghunnah",
+        "example"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-c027",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فِى ٱلْيَمِّ فَلْيُلْقِهِ ٱلْيَمُّ",
+        "en": "Meem med shaddah: hvad gør du, når du stopper, og når du læser videre?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Holder **ghunnah** i begge tilfælde: det er ens, om du stopper på ٱلْيَمِّ eller læser videre."
+      },
+      "quran": "20:39",
+      "translit": "fi-l-yammi falyulqihi-l-yammu",
+      "tags": [
+        "shaddah",
+        "ghunnah",
+        "example"
+      ],
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-c031",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْحَمْدُ لِلَّهِ",
+        "en": "Hvilken regel gælder for meem?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: meem saakinah før د inde i ét ord: klart meem, ingen forlænget ghunnah."
+      },
+      "quran": "1:2",
+      "translit": "al-ḥamdu lillaah",
+      "tags": [
+        "izhar",
+        "example"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-c032",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "إِن كُنتُمْ صَٰدِقِينَ",
+        "en": "Hvilken regel gælder for meem?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: meem saakinah før ص. Sukuun-tegnet er skrevet."
+      },
+      "quran": "7:194",
+      "translit": "in kuntum ṣaadiqiin",
+      "tags": [
+        "izhar",
+        "example"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-c034",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "نُورًا يَمْشِى بِهِۦ",
+        "en": "Hvilken regel gælder for meem i يَمْشِى?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: bogstavet lige efter meem er ش (ب kommer senere). Meem har sukuun."
+      },
+      "quran": "6:122",
+      "translit": "nuuray yamshii bihii",
+      "tags": [
+        "izhar",
+        "example",
+        "caution"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-c035",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَهُوَ وَلِيُّهُم بِمَا",
+        "en": "Hvilken regel gælder for meem?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfaaʔ shafawii**: meem uden tegn før ب."
+      },
+      "quran": "6:127",
+      "translit": "wa huwa waliyyuhum bimaa",
+      "tags": [
+        "ikhfa",
+        "example",
+        "symbol"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c037",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ",
+        "en": "Hvor mange steder med ikhfaaʔ shafawii, og hvorfor?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**To**: det sidste meem i أَمْوَٰلَكُم og i بَيْنَكُم, begge før ب. (Det مْ, der står inde i أَمْوَٰلَكُم, er før و: iẓhaar.)"
+      },
+      "quran": "2:188",
+      "translit": "amwaalakum baynakum bil-baaṭil",
+      "tags": [
+        "ikhfa",
+        "example",
+        "poster"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c038",
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَلَمَّا يَدْخُلِ",
+        "en": "Hvorfor er meem i وَلَمَّا dobbelt med ghunnah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam inde i ét ord**: meem med shaddah = meem saakinah + meem, ghunnah 2 slag."
+      },
+      "quran": "49:14",
+      "translit": "wa lammaa yadkhuli",
+      "tags": [
+        "idgham",
+        "shaddah",
+        "poster"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-c039",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَلَهُم مَّا يَشْتَهُونَ",
+        "en": "Hvilken regel gælder for meem i وَلَهُم?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam over to ord**: meem saakinah + det næste ords meem, ét dobbelt meem med ghunnah i 2 slag."
+      },
+      "quran": "16:57",
+      "translit": "wa lahum maa yashtahuun",
+      "tags": [
+        "idgham",
+        "example",
+        "poster"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-c044",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ",
+        "en": "Hvilken meem-regel er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar**: مْ før hamzah (إِنْ) og før ع (عَذَابُ)."
+      },
+      "quran": "6:40",
+      "translit": "qul araʔaytakum in ataakum ʿadhaabu-llaah",
+      "tags": [
+        "izhar",
+        "discussion"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-c045",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَمَآ أَنتُم بِمُعْجِزِينَ",
+        "en": "Hvilken meem-regel er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfaaʔ shafawii**: meem uden tegn før ب."
+      },
+      "quran": "6:134",
+      "translit": "wa maa antum bimuʿjiziin",
+      "tags": [
+        "ikhfa",
+        "discussion"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c046",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَكُفْرِهِم بِـَٔايَٰتِ ٱللَّهِ وَقَتْلِهِمُ ٱلْأَنۢبِيَآءَ",
+        "en": "Hvilken meem-regel er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ikhfaaʔ shafawii** i وَكُفْرِهِم بِـَٔايَٰتِ. Meem i وَقَتْلِهِمُ har ḍammah, så det er ikke saakin."
+      },
+      "quran": "4:155",
+      "translit": "wa kufrihim biʔaayaati-llaahi wa qatlihimu-l-ʔambiyaaʔa",
+      "tags": [
+        "ikhfa",
+        "discussion",
+        "caution"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c047",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ",
+        "en": "Hvilken meem-regel er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Idghaam**: meem uden tegn før مِّ: ét dobbelt meem, ghunnah 2 slag."
+      },
+      "quran": "11:61",
+      "translit": "huwa anshaʔakum mina-l-ʔarḍ",
+      "tags": [
+        "idgham",
+        "discussion"
+      ],
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-c048",
+      "rules": [
+        "ghunnah-mushaddad",
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ",
+        "en": "Udfordring: hvor mange meem-lyde siger du (et dobbelt meem tæller én gang)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Fem**: to enkelte meem og derefter tre dobbelte med ghunnah."
+      },
+      "quran": "11:48",
+      "translit": "wa ʿalaa umamim mimmam maʿak",
+      "tags": [
+        "idgham",
+        "challenge"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch09-c052",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "front": {
+        "ar": "مۡ",
+        "en": "Meem saakinah med sukuun-tegnet"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iẓhaar shafawii** (\"læbe-iẓhaar\"): sig meem tydeligt."
+      },
+      "step": 3,
+      "tags": [
+        "symbol",
+        "later",
+        "mim"
+      ],
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-c010",
+      "rules": [
+        "ikhfa-shafawi",
+        "iqlab"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Hvilken nuun-regel minder ikhfaaʔ shafawii mest om?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Iqlaab**: nuun bliver til meem før ب og skjules med ghunnah. Samme læber, samme nynnen."
+      },
+      "tags": [
+        "ikhfa",
+        "comparison"
+      ],
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-c033",
+      "rules": [
+        "izhar-shafawi",
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Tegnet på meem: hvordan skiller iẓhaar sig fra ikhfaaʔ og idghaam?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Iẓhaar: meem **med sukuun** (مْ). Ikhfaaʔ og idghaam: **meem uden tegn** (م)."
+      },
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch09-c040",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Kan iqlaab bruges på meem saakinah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Iqlaab hører til nuun saakinah og tanween. Meem saakinah har kun ikhfaaʔ, idghaam og iẓhaar."
+      },
+      "tags": [
+        "caution",
+        "discussion"
+      ],
+      "source": "lesson:meem-uden-vokal"
+    },
+    {
+      "id": "ch09-c056",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Meem saakinah før و eller ف: hvad er risikoen, og hvad gør du?",
+        "ar": "وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ"
+      },
+      "back": {
+        "en": "Læberne lukker måske kun halvt, så meem forsvinder. **Luk dem helt**, sig et kort, klart m, og gå videre.",
+        "ar": ""
+      },
+      "quran": "2:15",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:izhaar"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch09-q008",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvad betyder **ikhfaaʔ shafawii**?"
+      },
+      "options": [
+        {
+          "en": "Skjul med læberne"
+        },
+        {
+          "en": "Sammensmeltning i næsen"
+        },
+        {
+          "en": "At gøre tydelig"
+        },
+        {
+          "en": "Omdannelse"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Shafawii betyder \"med læberne\": meem skjules, og det sker kun ved læberne.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q005",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilket bogstav giver ikhfaaʔ shafawii?"
+      },
+      "options": [
+        {
+          "ar": "ب"
+        },
+        {
+          "ar": "م"
+        },
+        {
+          "ar": "ن"
+        },
+        {
+          "ar": "و"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ikhfaaʔ af meem saakinah har ét eneste bogstav: baaʔ.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q006",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilket bogstav giver idghaam af meem saakinah?"
+      },
+      "options": [
+        {
+          "ar": "ب"
+        },
+        {
+          "ar": "م"
+        },
+        {
+          "ar": "ن"
+        },
+        {
+          "ar": "و"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Idghaam af meem saakinah har ét bogstav: meem. (Nuun og waaw giver idghaam efter nuun saakinah, kapitel 8.)",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-q012",
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Et meem med shaddah (مَّ) er egentlig:"
+      },
+      "options": [
+        {
+          "en": "Meem saakinah + meem"
+        },
+        {
+          "en": "Nuun saakinah + baaʔ"
+        },
+        {
+          "en": "To meem med hver sin vokal"
+        },
+        {
+          "en": "Meem saakinah + baaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Meem saakinah + meem med vokal bliver til meem med shaddah og læses med idghaam og ghunnah.",
+      "source": "lesson:shaddah",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch09-q023",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilke bogstaver giver iẓhaar ved meem saakinah?"
+      },
+      "options": [
+        {
+          "en": "Kun halsbogstaverne"
+        },
+        {
+          "en": "Alle bogstaver undtagen ب og م"
+        },
+        {
+          "en": "Kun و og ف"
+        },
+        {
+          "en": "Alle bogstaver undtagen ب, م og ن"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ب giver ikhfaaʔ og م giver idghaam. Alle andre giver iẓhaar. (Halsbogstaverne hører til iẓhaar ved nuun.)",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-q010",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Et meem skrevet med sukuun (مْ) betyder:"
+      },
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved iẓhaar har meem sukuun. Ved ikhfaaʔ og idghaam står det uden tegn.",
+      "source": "lesson:izhaar",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch09-q011",
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Et meem saakinah helt uden tegn fortæller, at reglen er:"
+      },
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ eller idghaam"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Madd"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Intet sukuun på meem: ikhfaaʔ (før ب) eller idghaam (før م).",
+      "source": "lesson:saadan-afgoer-du",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch09-q027",
+      "step": 1,
+      "prompt": {
+        "en": "Kan meem saakinah stå først i et ord?"
+      },
+      "options": [
+        {
+          "en": "Nej, aldrig"
+        },
+        {
+          "en": "Ja, når ordet står først i verset"
+        },
+        {
+          "en": "Ja, når næste bogstav er baaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et ord begynder aldrig med et bogstav uden vokal.",
+      "source": "lesson:meem-uden-vokal"
+    },
+    {
+      "id": "ch09-q037",
+      "step": 2,
+      "prompt": {
+        "en": "Hvad skal du se på først for at finde reglen for et meem saakinah?"
+      },
+      "options": [
+        {
+          "en": "Bogstavet efter"
+        },
+        {
+          "en": "Vokalen før"
+        },
+        {
+          "en": "Om du stopper"
+        },
+        {
+          "en": "Om det står midt i ordet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det næste bogstav afgør: ب ikhfaaʔ, م idghaam, alt andet iẓhaar.",
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch09-q007",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvor lang er ghunnah ved ikhfaaʔ shafawii?"
+      },
+      "options": [
+        {
+          "en": "Ingen ghunnah"
+        },
+        {
+          "en": "2 slag"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ikhfaaʔ af meem saakinah har ghunnah i to slag.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q015",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvor forekommer ikhfaaʔ shafawii?"
+      },
+      "options": [
+        {
+          "en": "Kun inde i ét ord"
+        },
+        {
+          "en": "Kun mellem to ord"
+        },
+        {
+          "en": "Både inde i og mellem ord"
+        },
+        {
+          "en": "Kun ved et stop"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ikhfaaʔ af meem saakinah sker kun mellem to ord.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q021",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvorfor skjules meem saakinah før baaʔ?"
+      },
+      "options": [
+        {
+          "en": "Baaʔ giver idghaam af meem"
+        },
+        {
+          "en": "Baaʔ og meem har samme makhraj og de fleste egenskaber til fælles"
+        },
+        {
+          "en": "Baaʔ er et halsbogstav"
+        },
+        {
+          "en": "Baaʔ har altid shaddah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "De to lyde ligger så tæt, at læberne kan blive samlet fra den ene til den anden.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q009",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvad skal læberne gøre ved meem i ikhfaaʔ shafawii?"
+      },
+      "options": [
+        {
+          "en": "Presses hårdt sammen"
+        },
+        {
+          "en": "Røre hinanden uden pres og uden mellemrum"
+        },
+        {
+          "en": "Stå lidt åbne med et mellemrum"
+        },
+        {
+          "en": "Runde sig frem som til waaw"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Både hårdt pres og mellemrum er forkert. Læberne rører hinanden let.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q014",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvilken ghunnah er den tydeligste?"
+      },
+      "options": [
+        {
+          "en": "Meem eller nuun med shaddah"
+        },
+        {
+          "en": "Meem saakinah ved iẓhaar"
+        },
+        {
+          "en": "Nuun saakinah ved iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ shafawii"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ghunnah på meem eller nuun med shaddah er den tydeligste.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-q017",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvordan udtales meem saakinah ved iẓhaar?"
+      },
+      "options": [
+        {
+          "en": "Almindeligt, som et dansk m, uden forlænget ghunnah"
+        },
+        {
+          "en": "Med ghunnah i 2 slag"
+        },
+        {
+          "en": "Smeltet ind i næste bogstav"
+        },
+        {
+          "en": "Skjult med halvt åbne læber"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Iẓhaar: intet hold og ingen forlængelse, bare et almindeligt meem.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-q022",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvilken meem-regel har både ghunnah og shaddah på det næste bogstav?"
+      },
+      "options": [
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Idghaam har ghunnah og shaddah. Ikhfaaʔ har kun ghunnah. Iẓhaar har ingen af delene.",
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch09-q024",
+      "rules": [
+        "ikhfa-shafawi",
+        "idgham-shafawi"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Sandt eller falsk: ghunnah skal altid forlænges ved meem saakinah."
+      },
+      "options": [
+        {
+          "en": "Sandt"
+        },
+        {
+          "en": "Falsk: kun ikhfaaʔ og idghaam har ghunnah i 2 slag"
+        },
+        {
+          "en": "Sandt, men kun når man stopper"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Det er falsk. Iẓhaar har ingen forlænget ghunnah.",
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch09-q026",
+      "step": 2,
+      "prompt": {
+        "en": "Afhænger længden af ghunnah ved meem saakinah af, hvor den står i sætningen?"
+      },
+      "options": [
+        {
+          "en": "Ja, længere sidst i et vers"
+        },
+        {
+          "en": "Nej, den er 2 slag uanset placeringen"
+        },
+        {
+          "en": "Ja, længere midt i et ord"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ghunnah ved meem saakinah er to slag, hvor den end står.",
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch09-q001",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for meem saakinah her?",
+        "ar": "تَرْمِيهِم بِحِجَارَةٍ"
+      },
+      "quran": "105:4",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Meem saakinah før ب: ikhfaaʔ shafawii. Iqlaab er en regel for nuun saakinah.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q002",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for meem saakinah her?",
+        "ar": "فِى قُلُوبِهِم مَّرَضٌ"
+      },
+      "quran": "2:10",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Meem saakinah før م: idghaam, ét dobbelt meem med ghunnah i 2 slag.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-q020",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for meem i لَهُم?",
+        "ar": "كُلَّمَآ أَضَآءَ لَهُم مَّشَوْا۟"
+      },
+      "quran": "2:20",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Næste ord begynder med meem (med shaddah): idghaam med ghunnah i 2 slag.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-q036",
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan læses meem i فَثَمَّ?",
+        "ar": "فَثَمَّ وَجْهُ ٱللَّهِ"
+      },
+      "quran": "2:115",
+      "options": [
+        {
+          "en": "Dobbelt meem med ghunnah i 2 slag"
+        },
+        {
+          "en": "Et enkelt klart meem uden ghunnah"
+        },
+        {
+          "en": "Meem skjult ind i baaʔ"
+        },
+        {
+          "en": "Dobbelt meem uden ghunnah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Meem med shaddah = meem saakinah + meem: idghaam med ghunnah i 2 slag.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-q013",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på det sidste ord. Hvad sker der med ghunnah på nuun med shaddah?",
+        "ar": "إِنسٌ وَلَا جَآنٌّ"
+      },
+      "quran": "55:39",
+      "options": [
+        {
+          "en": "Den falder væk, når man stopper"
+        },
+        {
+          "en": "Den holdes stadig fuldt ud"
+        },
+        {
+          "en": "Den forkortes til ét slag"
+        },
+        {
+          "en": "Den bliver til en madd på 6 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Meem og nuun med shaddah beholder ghunnah, også ved et stop.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-q003",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for meem her?",
+        "ar": "ٱلْحَمْدُ لِلَّهِ"
+      },
+      "quran": "1:2",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Meem saakinah før د (hverken ب eller م): iẓhaar. Sukuun-tegnet er skrevet.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-q004",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for meem i كُنتُمْ?",
+        "ar": "إِن كُنتُمْ صَٰدِقِينَ"
+      },
+      "quran": "7:194",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Næste bogstav er ص: iẓhaar, et klart meem uden forlænget ghunnah.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-q019",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for meem i يَمْشِى?",
+        "ar": "نُورًا يَمْشِى بِهِۦ"
+      },
+      "quran": "6:122",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Bogstavet lige efter meem er ش, altså iẓhaar. Det senere ب tæller ikke.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-q018",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for meem i وَلِيُّهُم?",
+        "ar": "وَهُوَ وَلِيُّهُم بِمَا"
+      },
+      "quran": "6:127",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Meem uden tegn efterfulgt af ب: ikhfaaʔ shafawii.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q034",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for meem i بَيْنَكُم?",
+        "ar": "أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ"
+      },
+      "quran": "2:188",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Efter بَيْنَكُم følger ب: ikhfaaʔ. Du begynder på meem og slutter på b.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q035",
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvorfor er meem i وَلَمَّا dobbelt med ghunnah?",
+        "ar": "وَلَمَّا يَدْخُلِ"
+      },
+      "quran": "49:14",
+      "options": [
+        {
+          "en": "Idghaam: meem saakinah + meem i ét ord"
+        },
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Meem med shaddah = meem saakinah + meem: idghaam inde i ét ord, med ghunnah.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-q028",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Vælg den rigtige regel for meem saakinah.",
+        "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ"
+      },
+      "quran": "6:40",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Idghaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Begge meem saakinah står før hamzah og ع: iẓhaar.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-q029",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Vælg den rigtige regel for meem saakinah.",
+        "ar": "وَمَآ أَنتُم بِمُعْجِزِينَ"
+      },
+      "quran": "6:134",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Meem uden tegn før ب: ikhfaaʔ.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q030",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Vælg den rigtige regel for meem saakinah.",
+        "ar": "وَكُفْرِهِم بِـَٔايَٰتِ ٱللَّهِ وَقَتْلِهِمُ ٱلْأَنۢبِيَآءَ"
+      },
+      "quran": "4:155",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "وَكُفْرِهِم står før ب: ikhfaaʔ. Meem i وَقَتْلِهِمُ har ḍammah, så det er ikke saakin.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q031",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Vælg den rigtige regel for meem saakinah.",
+        "ar": "هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ"
+      },
+      "quran": "11:61",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Idghaam"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Meem saakinah før مِّ: idghaam.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-q032",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken regel gælder for meem i رَبَّهُم?",
+        "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ"
+      },
+      "quran": "100:11",
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Idghaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "رَبَّهُم står før ب: ikhfaaʔ. Meem i بِهِمْ står før ي: iẓhaar.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q033",
+      "rules": [
+        "ghunnah-mushaddad",
+        "idgham-ghunnah"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Udfordring: hvor mange meem-lyde skal du sige (et dobbelt meem tæller én gang)?",
+        "ar": "وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ"
+      },
+      "quran": "11:48",
+      "options": [
+        {
+          "en": "3"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "5"
+        },
+        {
+          "en": "6"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Fem: to enkelte meem i ʔumami og derefter tre dobbelte meem, hvor tanween og to nuun er smeltet ind i meem.",
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch09-q038",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad gør du på det første ord?",
+        "ar": "عَمَّ"
+      },
+      "quran": "78:1",
+      "options": [
+        {
+          "en": "Lukker læberne og nynner i 2 slag"
+        },
+        {
+          "en": "Siger et kort m og går videre"
+        },
+        {
+          "en": "Sætter tungen mod gummen og nynner i 2 slag"
+        },
+        {
+          "en": "Åbner læberne lidt og siger et w"
+        }
+      ],
+      "correct": 0,
+      "explanation": "مّ får en fuld ghunnah ved læberne.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-q040",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad gør du mellem de to ord?",
+        "ar": "صَاحِبُكُم بِمَجْنُونٍ"
+      },
+      "quran": "81:22",
+      "options": [
+        {
+          "en": "Siger et klart m, åbner og lukker igen til b"
+        },
+        {
+          "en": "Lader læberne mødes blødt, nynner og åbner til b"
+        },
+        {
+          "en": "Sætter tungen mod gummen og nynner i 2 slag"
+        },
+        {
+          "en": "Smelter til et dobbelt b uden nynnen"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Meem uden tegn før ب: ikhfaaʔ shafawii.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q041",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan siger du de to meem mellem disse ord?",
+        "ar": "أَطْعَمَهُم مِّن"
+      },
+      "quran": "106:4",
+      "options": [
+        {
+          "en": "To adskilte lukninger helt uden nynnen"
+        },
+        {
+          "en": "Læberne lidt adskilt med nynnen i 2 slag"
+        },
+        {
+          "en": "Én lukning, der straks slippes uden nynnen"
+        },
+        {
+          "en": "Én lukning med nynnen i 2 slag"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Meem saakinah før م: ét dobbelt meem med ghunnah.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-q043",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvordan siges meem i det første ord?",
+        "ar": "أَلَمْ تَرَ"
+      },
+      "quran": "105:1",
+      "options": [
+        {
+          "en": "Klart og kort, med lukkede læber"
+        },
+        {
+          "en": "Skjult, med nynnen i 2 slag før t"
+        },
+        {
+          "en": "Smeltet helt ind i et dobbelt, kraftigt t"
+        },
+        {
+          "en": "Holdt i 2 slag med lukkede læber"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ت er hverken ب eller م: iẓhaar, uden forlænget ghunnah.",
+      "source": "lesson:izhaar"
+    },
+    {
+      "id": "ch09-q016",
+      "rules": [
+        "ikhfa-shafawi",
+        "iqlab"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvilken nuun-regel minder ikhfaaʔ shafawii mest om?"
+      },
+      "options": [
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Ved iqlaab bliver nuun før ب til et meem, der skjules med ghunnah. Det lyder som ikhfaaʔ shafawii.",
+      "source": "lesson:ikhfaa"
+    },
+    {
+      "id": "ch09-q025",
+      "step": 4,
+      "prompt": {
+        "en": "Kan iqlaab bruges på meem saakinah?"
+      },
+      "options": [
+        {
+          "en": "Ja, før ب"
+        },
+        {
+          "en": "Ja, før م"
+        },
+        {
+          "en": "Nej, iqlaab hører til nuun saakinah og tanween"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Meem saakinah har kun tre regler: ikhfaaʔ, idghaam og iẓhaar.",
+      "source": "lesson:meem-uden-vokal"
+    },
+    {
+      "id": "ch09-q039",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En elev nynner på إِنَّ i cirka fem slag. Hvad skal ændres?",
+        "ar": "إِنَّ"
+      },
+      "quran": "108:3",
+      "options": [
+        {
+          "en": "Fjern ghunnah helt og sig bare n"
+        },
+        {
+          "en": "Brug den ekstra tid på et langt aa bagefter"
+        },
+        {
+          "en": "Intet: længere ghunnah er altid bedre"
+        },
+        {
+          "en": "Hold den til dens faste længde"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Ghunnah har en fast længde, 2 slag. Det er en fejl at trække den ud.",
+      "source": "lesson:shaddah"
+    },
+    {
+      "id": "ch09-q042",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven åbner læberne mellem de to meem. Hvad gik galt?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii blev brugt på de to"
+        },
+        {
+          "en": "Intet: det er samme regel, bare hurtigere"
+        },
+        {
+          "en": "Det blev til to adskilte meem"
+        },
+        {
+          "en": "Det andet meem kom til at hoppe med en lille vokal"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Idghaam betyder én lukning for begge meem, med ghunnah.",
+      "source": "lesson:idghaam"
+    },
+    {
+      "id": "ch09-q044",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "I spejlet mødes dine læber aldrig helt på meem før faaʔ. Hvad er galt?",
+        "ar": "وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ"
+      },
+      "quran": "2:15",
+      "options": [
+        {
+          "en": "Meem bliver fordoblet"
+        },
+        {
+          "en": "Meem bliver skjult"
+        },
+        {
+          "en": "Ghunnah er for kort"
+        },
+        {
+          "en": "Intet: det er rigtigt"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Før ف og و skal meem være tydeligt: luk læberne helt.",
+      "source": "lesson:izhaar"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch09-s001",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "quran": "2:93",
+      "ar": "وَإِذْ أَخَذْنَا مِيثَٰقَكُمْ وَرَفَعْنَا فَوْقَكُمُ ٱلطُّورَ خُذُوا۟ مَآ ءَاتَيْنَٰكُم بِقُوَّةٍ وَٱسْمَعُوا۟ ۖ قَالُوا۟ سَمِعْنَا وَعَصَيْنَا وَأُشْرِبُوا۟ فِى قُلُوبِهِمُ ٱلْعِجْلَ بِكُفْرِهِمْ ۚ قُلْ بِئْسَمَا يَأْمُرُكُم بِهِۦٓ إِيمَٰنُكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+      "word": "ءَاتَيْنَٰكُم",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Meem uden tegn sidst i ءَاتَيْنَٰكُم, og næste ord begynder med ب: ikhfaaʔ shafawii, ghunnah 2 slag.",
+      "source": "lesson:ikhfaa",
+      "step": 3
+    },
+    {
+      "id": "ch09-s002",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "quran": "105:4",
+      "ar": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ",
+      "word": "تَرْمِيهِم",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Meem saakinah sidst i ordet, og ب begynder det næste: ikhfaaʔ shafawii, ghunnah 2 slag.",
+      "source": "lesson:ikhfaa",
+      "step": 3
+    },
+    {
+      "id": "ch09-s003",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "quran": "100:11",
+      "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ",
+      "word": "رَبَّهُم",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Meem uden tegn i رَبَّهُم før ب i بِهِمْ: ikhfaaʔ shafawii, læberne mødes let, ghunnah 2 slag.",
+      "source": "lesson:ikhfaa",
+      "step": 3
+    },
+    {
+      "id": "ch09-s004",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "quran": "11:61",
+      "ar": "۞ وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَٰلِحًا ۚ قَالَ يَٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥ ۖ هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَٱسْتَعْمَرَكُمْ فِيهَا فَٱسْتَغْفِرُوهُ ثُمَّ تُوبُوٓا۟ إِلَيْهِ ۚ إِنَّ رَبِّى قَرِيبٌ مُّجِيبٌ",
+      "word": "أَنشَأَكُم",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Meem saakinah før meem i مِّنَ: idghaam, ét dobbelt meem med ghunnah i 2 slag.",
+      "source": "lesson:idghaam",
+      "step": 3
+    },
+    {
+      "id": "ch09-s005",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "quran": "2:10",
+      "ar": "فِى قُلُوبِهِم مَّرَضٌ فَزَادَهُمُ ٱللَّهُ مَرَضًا ۖ وَلَهُمْ عَذَابٌ أَلِيمٌۢ بِمَا كَانُوا۟ يَكْذِبُونَ",
+      "word": "قُلُوبِهِم",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Meem saakinah før meem i مَّرَضٌ (med shaddah): idghaam, ét dobbelt meem, ghunnah 2 slag.",
+      "source": "lesson:idghaam",
+      "step": 3
+    },
+    {
+      "id": "ch09-s006",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "quran": "2:20",
+      "ar": "يَكَادُ ٱلْبَرْقُ يَخْطَفُ أَبْصَٰرَهُمْ ۖ كُلَّمَآ أَضَآءَ لَهُم مَّشَوْا۟ فِيهِ وَإِذَآ أَظْلَمَ عَلَيْهِمْ قَامُوا۟ ۚ وَلَوْ شَآءَ ٱللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَٰرِهِمْ ۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+      "word": "لَهُم",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Meem saakinah i لَهُم før meem i مَّشَوْا۟: idghaam, ghunnah 2 slag.",
+      "source": "lesson:idghaam",
+      "step": 3
+    },
+    {
+      "id": "ch09-s007",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "quran": "1:2",
+      "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "word": "ٱلْحَمْدُ",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Meem saakinah før د (hverken ب eller م): iẓhaar. Klart meem med sukuun og ingen forlænget ghunnah.",
+      "source": "lesson:izhaar",
+      "step": 3
+    },
+    {
+      "id": "ch09-s008",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "quran": "7:194",
+      "ar": "إِنَّ ٱلَّذِينَ تَدْعُونَ مِن دُونِ ٱللَّهِ عِبَادٌ أَمْثَالُكُمْ ۖ فَٱدْعُوهُمْ فَلْيَسْتَجِيبُوا۟ لَكُمْ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "كُنتُمْ",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Meem saakinah før ص: iẓhaar. Sig meem helt almindeligt; sukuun er skrevet.",
+      "source": "lesson:izhaar",
+      "step": 3
+    },
+    {
+      "id": "ch09-s009",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "quran": "6:127",
+      "ar": "۞ لَهُمْ دَارُ ٱلسَّلَٰمِ عِندَ رَبِّهِمْ ۖ وَهُوَ وَلِيُّهُم بِمَا كَانُوا۟ يَعْمَلُونَ",
+      "word": "وَلِيُّهُم",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Meem uden tegn før ب i بِمَا: ikhfaaʔ shafawii, ghunnah 2 slag.",
+      "source": "lesson:ikhfaa",
+      "step": 3
+    },
+    {
+      "id": "ch09-s010",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "quran": "6:40",
+      "ar": "قُلْ أَرَءَيْتَكُمْ إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ أَوْ أَتَتْكُمُ ٱلسَّاعَةُ أَغَيْرَ ٱللَّهِ تَدْعُونَ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "أَتَىٰكُمْ",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Meem saakinah før ع i عَذَابُ: iẓhaar, klart meem uden forlænget ghunnah.",
+      "source": "lesson:izhaar",
+      "step": 3
+    },
+    {
+      "id": "ch09-s011",
+      "rules": [
+        "ikhfa-shafawi"
+      ],
+      "quran": "2:188",
+      "ar": "وَلَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ وَتُدْلُوا۟ بِهَآ إِلَى ٱلْحُكَّامِ لِتَأْكُلُوا۟ فَرِيقًا مِّنْ أَمْوَٰلِ ٱلنَّاسِ بِٱلْإِثْمِ وَأَنتُمْ تَعْلَمُونَ",
+      "word": "بَيْنَكُم",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Meem uden tegn i بَيْنَكُم før ب i بِٱلْبَٰطِلِ: ikhfaaʔ. Begynd på meem, og slut på b.",
+      "source": "lesson:ikhfaa",
+      "step": 3
+    },
+    {
+      "id": "ch09-s012",
+      "rules": [
+        "idgham-shafawi"
+      ],
+      "quran": "16:57",
+      "ar": "وَيَجْعَلُونَ لِلَّهِ ٱلْبَنَٰتِ سُبْحَٰنَهُۥ ۙ وَلَهُم مَّا يَشْتَهُونَ",
+      "word": "وَلَهُم",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Meem saakinah før meem i مَّا (to ord): idghaam med ghunnah, og næste bogstav har shaddah.",
+      "source": "lesson:idghaam",
+      "step": 3
+    },
+    {
+      "id": "ch09-s013",
+      "rules": [
+        "idgham-shafawi",
+        "ghunnah-mushaddad"
+      ],
+      "quran": "2:115",
+      "ar": "وَلِلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا۟ فَثَمَّ وَجْهُ ٱللَّهِ ۚ إِنَّ ٱللَّهَ وَٰسِعٌ عَلِيمٌ",
+      "word": "فَثَمَّ",
+      "prompt": "Det markerede ord har et meem med shaddah. Hvilken meem-regel er det?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Meem med shaddah = meem saakinah + meem: idghaam, dobbelt meem med ghunnah i 2 slag.",
+      "source": "lesson:shaddah",
+      "step": 4
+    },
+    {
+      "id": "ch09-s014",
+      "rules": [
+        "ghunnah-mushaddad"
+      ],
+      "quran": "55:39",
+      "ar": "فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٌ وَلَا جَآنٌّ",
+      "word": "جَآنٌّ",
+      "prompt": "Du stopper på det markerede ord. Hvad sker der med ghunnah på nuun med shaddah?",
+      "options": [
+        {
+          "en": "Ghunnah holdes fuldt ud (2 slag)"
+        },
+        {
+          "en": "Ghunnah falder væk, fordi du stopper"
+        },
+        {
+          "en": "Ghunnah forkortes til 1 slag"
+        },
+        {
+          "en": "Ghunnah forlænges til 4 slag ved stoppet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nuun og meem med shaddah beholder hele ghunnah, også når du stopper på dem.",
+      "source": "lesson:shaddah",
+      "step": 4
+    },
+    {
+      "id": "ch09-s015",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "quran": "6:122",
+      "ar": "أَوَمَن كَانَ مَيْتًا فَأَحْيَيْنَٰهُ وَجَعَلْنَا لَهُۥ نُورًا يَمْشِى بِهِۦ فِى ٱلنَّاسِ كَمَن مَّثَلُهُۥ فِى ٱلظُّلُمَٰتِ لَيْسَ بِخَارِجٍ مِّنْهَا ۚ كَذَٰلِكَ زُيِّنَ لِلْكَٰفِرِينَ مَا كَانُوا۟ يَعْمَلُونَ",
+      "word": "يَمْشِى",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Bogstavet lige efter meem saakinah er ش: iẓhaar (sukuun er skrevet). Det senere ب i بِهِۦ tæller ikke.",
+      "source": "lesson:izhaar",
+      "step": 4
+    },
+    {
+      "id": "ch09-s016",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "quran": "100:11",
+      "ar": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ",
+      "word": "بِهِمْ",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 2,
+      "explanation": "I modsætning til رَبَّهُم lige før følges meem i بِهِمْ af ي: iẓhaar med sukuun.",
+      "source": "lesson:izhaar",
+      "step": 4
+    },
+    {
+      "id": "ch09-s017",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "quran": "1:7",
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "word": "عَلَيْهِمْ",
+      "occurrence": 2,
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord (det før وَلَا), når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Meem saakinah før و: iẓhaar. Ved meem giver kun م idghaam (و giver idghaam efter nuun saakinah). Hold meem tydeligt.",
+      "source": "lesson:izhaar",
+      "step": 4
+    },
+    {
+      "id": "ch09-s018",
+      "rules": [
+        "izhar-shafawi"
+      ],
+      "quran": "2:39",
+      "ar": "وَٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَٰتِنَآ أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَٰلِدُونَ",
+      "word": "هُمْ",
+      "prompt": "Hvilken regel gælder for meem saakinah i det markerede ord, når du læser videre?",
+      "options": [
+        {
+          "en": "Ikhfaaʔ shafawii"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Iqlaab"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Meem saakinah før ف: iẓhaar. ف giver ikhfaaʔ efter nuun saakinah, ikke efter meem. Hold meem tydeligt.",
+      "source": "lesson:izhaar",
+      "step": 4
+    }
+  ]
+}

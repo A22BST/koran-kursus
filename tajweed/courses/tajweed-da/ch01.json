@@ -1,0 +1,2049 @@
+{
+  "chapter": 1,
+  "title": "Grundbegreber og regler",
+  "rewritten": [
+    "ch01-c001",
+    "ch01-c005",
+    "ch01-c008",
+    "ch01-c009",
+    "ch01-c013",
+    "ch01-c014",
+    "ch01-c016",
+    "ch01-c023",
+    "ch01-c024",
+    "ch01-c025",
+    "ch01-c027",
+    "ch01-c029",
+    "ch01-c034",
+    "ch01-q001",
+    "ch01-q004",
+    "ch01-q005",
+    "ch01-q007",
+    "ch01-q010",
+    "ch01-q014",
+    "ch01-q016",
+    "ch01-q017",
+    "ch01-q018",
+    "ch01-q020",
+    "ch01-q021"
+  ],
+  "dropped": [
+    "ch01-c003",
+    "ch01-c004",
+    "ch01-c015",
+    "ch01-c019",
+    "ch01-c022",
+    "ch01-q002",
+    "ch01-q003",
+    "ch01-q009",
+    "ch01-q012",
+    "ch01-q015",
+    "ch01-q023"
+  ],
+  "added": [
+    "ch01-c035",
+    "ch01-c036",
+    "ch01-c037",
+    "ch01-c038",
+    "ch01-c039",
+    "ch01-c040",
+    "ch01-c041",
+    "ch01-c042",
+    "ch01-c043",
+    "ch01-c045",
+    "ch01-c044",
+    "ch01-q024",
+    "ch01-q025",
+    "ch01-q026",
+    "ch01-q027",
+    "ch01-q028",
+    "ch01-q029",
+    "ch01-q030",
+    "ch01-q031"
+  ],
+  "lesson": {
+    "intro": "Her får du de ord, du skal bruge i kurset: hvad tajweed er, hvilke fejl man kan lave, og hvordan man går til læsningen. Du får også reglerne for at røre og læse koranen, også i bønnen.",
+    "sections": [
+      {
+        "id": "hvad-er-tajweed",
+        "heading": "Hvad tajweed er",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Ordet **tajweed** (تَجْوِيد) betyder at gøre noget smukt, at pynte det eller at gøre det så godt som muligt. Om koranen betyder det at udtale hvert bogstav rigtigt og smukt, så godt man kan. Forbilledet er profetens egen læsning."
+          },
+          {
+            "type": "text",
+            "text": "Tajweed er også navnet på reglerne: hvor i munden en lyd dannes, hvor længe den varer, og hvad der sker, når to lyde mødes. Du kan godt læse rigtigt uden at kende en eneste regels navn, men navnene gør det lettere at tale om en fejl og rette den."
+          },
+          {
+            "type": "text",
+            "text": "Begynd med tre ting, før du går til resten:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Bogstaverne",
+                "text": "Udtal hvert bogstav tydeligt og rigtigt."
+              },
+              {
+                "title": "Tegnene",
+                "text": "Læs de små tegn over og under bogstaverne rigtigt. Samlet hedder de **tashkiil**: fatḥah, ḍammah, kasrah, sukuun, shaddah og tanween."
+              },
+              {
+                "title": "Ingen tydelig fejl",
+                "text": "Læs, så ordet ikke bliver til et andet. Næste afsnit viser, hvad det vil sige."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "I tajweed hedder en forlængelse **madd**. Længden måles i **slag**: et slag er cirka den tid, det tager at bøje en finger. En kort vokal varer ét slag, en almindelig lang vokal to. Nogle tegn beder om mere."
+          }
+        ]
+      },
+      {
+        "id": "to-slags-fejl",
+        "heading": "To slags fejl",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "En fejl i koranlæsning kaldes **laḥn**. Der er to slags, og forskellen er, om ordet og dermed meningen ændrer sig."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "TYDELIG FEJL",
+                "kicker": "forkert vokal",
+                "ar": "أَنْعَمْتَ",
+                "quran": "1:7",
+                "translit": "ʔanʿamta",
+                "caption": "Med fatḥah: \"**du** har vist nåde\". Siger man أَنْعَمْتُ, bliver det \"**jeg** har vist nåde\"."
+              },
+              {
+                "title": "TYDELIG FEJL",
+                "kicker": "forkert bogstav",
+                "ar": "ٱلضَّآلِّينَ",
+                "quran": "1:7",
+                "translit": "aḍ-ḍaalliina",
+                "caption": "ض må ikke blive til ذ eller ز. Så er det et andet bogstav og et andet ord."
+              },
+              {
+                "title": "SKJULT FEJL",
+                "kicker": "for kort madd",
+                "ar": "ٱلسَّمَآءَ",
+                "quran": "67:5",
+                "translit": "as-samaaʔa",
+                "caption": "Den lille bølge (maddah) beder her om 5 slag. Med kun 2 er ordet det samme, men læsningen mindre smuk."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "En **tydelig fejl** (laḥn jalii) ændrer ordet. Det sker typisk, når man bytter en vokal ud, forveksler lang og kort vokal eller udtaler en konsonant som en anden. Lær derfor konsonanter og vokaler godt først."
+          },
+          {
+            "type": "text",
+            "text": "En **skjult fejl** (laḥn khafii) ændrer ikke ordet, men gør læsningen mindre smuk, fx en for kort madd eller en manglende lyd gennem næsen. Nye læsere hører ofte ikke selv, hvilken slags fejl de laver. Lær derfor alle reglerne."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At gætte den sidste vokal. Én lille streg afgør, om der står \"du\" eller \"jeg\". Læs det tegn, der står, ikke det, du tror, ordet skal ende på."
+          }
+        ]
+      },
+      {
+        "id": "koranen-og-skriften",
+        "heading": "Koranen, muṣḥaf og skriften",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Koranen** er Allahs ord. Et enkelt vers er lige så meget koran som hele teksten, på papir såvel som læst højt. En **muṣḥaf** (مُصْحَف) er selve udgaven, du kan holde i hånden, med hele koranen fra den første surah, al-Faatiḥah, til den sidste, an-Naas. Ét vers er altså koran, men det er ikke en muṣḥaf."
+          },
+          {
+            "type": "text",
+            "text": "Koranen er delt i kapitler, som hedder **surah**, og i **vers**. Der er 114 surah'er og 6236 vers. De korteste surah'er har 3 vers, og den længste, al-Baqarah, har 286. Vil du huske 6236, så skriv 23 og sæt et 6-tal på hver side."
+          },
+          {
+            "type": "text",
+            "text": "Koranen beskriver sig selv med smukke ord. Her er tre:"
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ÆDEL",
+                "kicker": "kariim",
+                "ar": "إِنَّهُۥ لَقُرْءَانٌ كَرِيمٌ",
+                "quran": "56:77",
+                "translit": "ʔinnahuu laqurʔaanun kariim",
+                "caption": "\"Det er en ædel koran.\""
+              },
+              {
+                "title": "ÆREFULD",
+                "kicker": "majiid",
+                "ar": "بَلْ هُوَ قُرْءَانٌ مَّجِيدٌ",
+                "quran": "85:21",
+                "translit": "bal huwa qurʔaanum majiid",
+                "caption": "\"Det er en ærefuld koran.\""
+              },
+              {
+                "title": "STOR",
+                "kicker": "ʿaẓiim",
+                "ar": "وَٱلْقُرْءَانَ ٱلْعَظِيمَ",
+                "quran": "15:87",
+                "translit": "wal-qurʔaana l-ʿaẓiim",
+                "caption": "\"Og den store koran.\""
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Koranen skrives i **uthmanisk stil**. Det er en stavemåde, ikke en skrifttype: den bestemmer, hvilke bogstaver hvert ord skrives med. Udgaver kan se forskellige ud, men ordene staves ens. Skriver du et koranvers, så skriv det i uthmanisk stil og lav ikke selv stavemåden om."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ALMINDELIG STAVNING",
+                "ar": "الصَّلَاة",
+                "translit": "aṣ-ṣalaah",
+                "caption": "\"bønnen\" med en almindelig alif"
+              },
+              {
+                "title": "UTHMANISK STIL",
+                "ar": "ٱلصَّلَوٰةَ",
+                "quran": "2:43",
+                "translit": "aṣ-ṣalaata",
+                "caption": "samme ord med waaw og dolk-alif (en lille alif)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "naar-du-laeser",
+        "heading": "Intention, ro og stemme",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "At læse koranen er **tilbedelse** (ʿibaadah), noget man gør for Allah, ligesom bønnen og fasten."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Intention",
+                "text": "Læs alene for Allahs skyld. Intentionen ligger i hjertet; du behøver ikke sige den højt. Forny den, hver gang du begynder at læse eller lære. Den er det vigtigste og det letteste at glemme."
+              },
+              {
+                "title": "Ro",
+                "text": "Læs så roligt og tydeligt, at du selv og den, der lytter, kan følge med. Det hedder **tartiil**. Ordet bruges også om et tempo midt imellem hurtigt og langsomt."
+              },
+              {
+                "title": "Stemme",
+                "text": "Brug din egen smukkeste stemme, uden at overdrive og uden at synge. Du skal ikke lyde som en anden."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "TARTIIL",
+                "ar": "وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+                "quran": "73:4",
+                "translit": "wa rattilil-qurʔaana tartiilaa",
+                "caption": "\"Og læs koranen roligt og tydeligt.\""
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Spørg dig selv:",
+            "text": "Hvem læser jeg for? At læse kun for at vise sin stemme frem eller få ros er at læse for mennesker. At læse for at forstå, følge og komme nærmere Allah er en god intention."
+          }
+        ]
+      },
+      {
+        "id": "renhed",
+        "heading": "Før du rører og læser",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nogle regler handler om den tilstand, du selv er i. Her er ordene, du får brug for. **Wuḍuuʔ** er den rituelle vask før bønnen. **Janaabah** er den tilstand, man er i efter samliv eller sædafgang. Den fjernes med **ghusl**, en rituel vask af hele kroppen. Med **skriften** menes koranens arabiske tekst. **Sajdah**, at lægge panden ned, forklares i næste afsnit."
+          },
+          {
+            "type": "text",
+            "text": "Reglerne her følger Sayyid al-Sistani. Følg din egen marjaʿ (den lærde, du følger i religiøs praksis), hvis han siger noget andet. Hver regel har et mærke: **Pligt** skal du gøre, **Forbudt** må du ikke, **Anbefalet** er godt at gøre, **Frarådet** er bedst at lade være, og **Regel** forklarer, hvordan noget virker."
+          },
+          {
+            "type": "text",
+            "text": "Ved nogle regler står der **forsigtighed**. Pligtmæssig forsigtighed skal du følge. Anbefalet forsigtighed er godt at følge, men ikke et krav. \"De fleste lærde\" og \"nogle lærde\" viser, hvem der siger det."
+          },
+          {
+            "type": "ruling",
+            "level": "forbudt",
+            "text": "Rør ikke koranens skrift, når du ikke har wuḍuuʔ. En oversættelse må du gerne røre.",
+            "ref": "R1",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "316",
+              "url": "https://www.sistani.org/english/book/48/2158/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "forbudt",
+            "strength": "pligtmæssig forsigtighed",
+            "text": "Rør ikke Allahs navn eller hans særlige egenskaber uden wuḍuuʔ, uanset hvilket sprog de står på. Det er også bedre at undgå det med profetens, imamernes og Faaṭimahs navne.",
+            "ref": "R2",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "318",
+              "url": "https://www.sistani.org/english/book/48/2158/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "forbudt",
+            "text": "I janaabah må du ikke røre koranens skrift, og du må ikke læse nogen af de fire vers med pligt-sajdah (32:15, 41:37, 53:62 og 96:19).",
+            "ref": "R3",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "354",
+              "url": "https://www.sistani.org/english/book/48/2163/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "fraraadet",
+            "strength": "de fleste lærde",
+            "text": "I janaabah er det frarådet at læse mere end syv vers, der ikke har pligt-sajdah.",
+            "ref": "R4",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "355",
+              "url": "https://www.sistani.org/english/book/48/2164/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "forbudt",
+            "text": "Under menstruation gælder det samme: rør ikke skriften, og læs ikke de fire vers med pligt-sajdah. Skriften må du først røre igen, når du har udført ghusl.",
+            "ref": "R5",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "448, 457",
+              "url": "https://www.sistani.org/english/book/48/2172/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "fraraadet",
+            "strength": "nogle lærde",
+            "text": "Under menstruation er det frarådet at læse i koranen.",
+            "ref": "R6",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "467",
+              "url": "https://www.sistani.org/english/book/48/2172/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "sajdah",
+        "heading": "Sajdah ved fire vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "En **sajdah** er en nedkastning, hvor du lægger panden ned, som i bønnen. Ved fire vers i koranen er den en pligt. Lær dem at kende:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Surah",
+              "Vers"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "as-Sajdah (32)",
+                "15"
+              ],
+              [
+                "Fuṣṣilat (41)",
+                "37"
+              ],
+              [
+                "an-Najm (53)",
+                "62"
+              ],
+              [
+                "al-ʿAlaq (96)",
+                "19"
+              ]
+            ]
+          },
+          {
+            "type": "ruling",
+            "level": "pligt",
+            "text": "Har du læst eller lyttet til 32:15, 41:37, 53:62 eller 96:19, skal du gøre sajdah, straks når verset er slut. Har du glemt det, gør du det, når du husker det. Har du hørt verset ufrivilligt, er det ikke pligt, men det er bedre at gøre det.",
+            "ref": "R7",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "1079",
+              "url": "https://www.sistani.org/english/book/48/2238/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "regel",
+            "text": "En optagelse udløser ikke sajdah. Det gør en direkte udsendelse, som du lytter til, derimod.",
+            "ref": "R8",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "1082",
+              "url": "https://www.sistani.org/english/book/48/2238/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "regel",
+            "text": "Til denne sajdah behøver du hverken wuḍuuʔ eller ghusl, og du behøver ikke vende dig mod qiblah (bønsretningen). Det er nok at have intentionen. Det anbefales at sige dhikr, altså ord, hvor man husker og lovpriser Allah.",
+            "ref": "R9",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "1083-1085",
+              "url": "https://www.sistani.org/english/book/48/2238/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "regel",
+            "strength": "pligtmæssig forsigtighed",
+            "text": "Læg panden på turbah (den lille bedesten af jord) eller på noget andet, der er gyldigt at lægge panden på under sajdah.",
+            "ref": "R9",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "1083-1085",
+              "url": "https://www.sistani.org/english/book/48/2238/"
+            }
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Tegnet i teksten:",
+            "text": "Tegnet ۩ viser et sted med sajdah. Ved Fuṣṣilat står det efter vers 38, men pligten er ved vers 37. Ved de elleve andre vers med tegnet er det ikke pligt. Lyden i appen er optagelser, så den udløser ikke sajdah."
+          }
+        ]
+      },
+      {
+        "id": "i-boennen",
+        "heading": "Når du læser i bønnen",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "En runde i bønnen hedder en **rakʿah**. I de to første læser man **al-Faatiḥah** og derefter en surah mere. Reglerne har betingelser, så læs dem hele. **Skyldig uvidenhed** betyder, at man godt kunne have lært det, men lod være."
+          },
+          {
+            "type": "ruling",
+            "level": "pligt",
+            "text": "I bønnen skal al-Faatiḥah og surahen læses rigtigt. Bønnen bliver ugyldig, hvis du med vilje eller af skyldig uvidenhed udelader et ord, bytter et bogstav ud (fx siger ذ eller ز i stedet for ض), siger en forkert vokal, så ordet bliver forkert, eller udelader en nødvendig shaddah.",
+            "ref": "R10",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "983, 986",
+              "url": "https://www.sistani.org/english/book/48/2233/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "regel",
+            "text": "Troede du, at et ord var rigtigt, og opdager du først fejlen senere, behøver du ikke at bede bønnen igen.",
+            "ref": "R11",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "987",
+              "url": "https://www.sistani.org/english/book/48/2233/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "regel",
+            "text": "Kan du ikke læse hele al-Faatiḥah rigtigt, men en betydelig del af den, så læs den, som du kan. Er den del ubetydelig, er det pligtmæssig forsigtighed at lægge noget andet fra koranen til, som du kan læse rigtigt; kan du heller ikke det, så sig *subḥaana llaah*. I alle de tilfælde er det anbefalet forsigtighed at bede i fællesskab.",
+            "ref": "R12",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "983",
+              "url": "https://www.sistani.org/english/book/48/2233/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "pligt",
+            "text": "Kan du ikke al-Faatiḥah godt, skal du opfylde din pligt på en af disse måder: lære den, bede i fællesskab bag en imam eller gentage bønnen, når du er i tvivl om din læsning. Er tiden knap, og beder du som beskrevet ovenfor, er bønnen gyldig. Har du forsømt at lære den, skal du bede i fællesskab, hvis det er muligt.",
+            "ref": "R19",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "984",
+              "url": "https://www.sistani.org/english/book/48/2233/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "regel",
+            "text": "Er du i tvivl om, hvorvidt du udtalte et ord rigtigt, kan du se bort fra tvivlen.",
+            "ref": "R13",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "1002",
+              "url": "https://www.sistani.org/english/book/48/2233/"
+            }
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Efter al-Faatiḥah:",
+            "text": "I bønnen siger man ikke \"aamiin\" efter al-Faatiḥah. Beder du ikke bag en imam, er det pligtmæssig forsigtighed at lade være. Det anbefales at sige \"al-ḥamdu lillaahi rabbi l-ʿaalamiin\" (al lovprisning tilhører Allah, verdenernes Herre)."
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt, roligt og med din intention. Kig efter tegnene, før du begynder. Tryk på Lyt, sammenlign, og læs verset igen."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LOVPRISNINGEN",
+                "kicker": "al-Faatiḥah",
+                "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+                "quran": "1:2",
+                "translit": "al-ḥamdu lillaahi rabbil-ʿaalamiin",
+                "caption": "Læg mærke til dolk-alif i det sidste ord og til fatḥah på عَ."
+              },
+              {
+                "title": "DEN LIGE VEJS FOLK",
+                "kicker": "al-Faatiḥah",
+                "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+                "quran": "1:7",
+                "caption": "Pas på تَ i det tredje ord og på ض to steder: her opstår de tydelige fejl."
+              },
+              {
+                "title": "ROLIG LÆSNING",
+                "kicker": "al-Muzzammil",
+                "ar": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+                "quran": "73:4",
+                "caption": "Verset beder om netop det, du øver: en rolig og tydelig læsning."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Tajweed: udtal hvert bogstav rigtigt og smukt.",
+      "En tydelig fejl ændrer ordet. En skjult fejl gør læsningen mindre smuk.",
+      "Begynd med bogstaverne og tegnene, og undgå tydelige fejl.",
+      "Læs for Allahs skyld, roligt, tydeligt og med din smukkeste stemme.",
+      "Rør ikke skriften uden wuḍuuʔ. I janaabah og under menstruation gælder særlige regler.",
+      "Ved 32:15, 41:37, 53:62 og 96:19 er sajdah pligt, når du har læst eller lyttet til verset. En optagelse udløser den ikke.",
+      "I bønnen skal al-Faatiḥah og surahen læses rigtigt. Læs betingelserne i afsnittet om bønnen."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 1",
+    "title": "Før reglerne",
+    "subtitle": "Hvad tajweed er, to slags fejl og reglerne for at røre og læse koranen",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "**Tajweed** er at udtale hvert bogstav rigtigt og smukt. Begynd med **bogstaverne** og **tegnene**, og undgå **tydelige fejl**.",
+    "coreIdeaNote": "Læs for Allahs skyld, roligt og tydeligt, med din smukkeste stemme.",
+    "sections": [
+      {
+        "heading": "To slags fejl",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "TYDELIG FEJL",
+                "kicker": "ændrer ordet",
+                "ar": "أَنْعَمْتَ",
+                "quran": "1:7",
+                "translit": "ʔanʿamta",
+                "caption": "أَنْعَمْتُ betyder \"jeg\", ikke \"du\""
+              },
+              {
+                "title": "SKJULT FEJL",
+                "kicker": "mindre smuk",
+                "ar": "ٱلسَّمَآءَ",
+                "quran": "67:5",
+                "translit": "as-samaaʔa",
+                "caption": "madd på 5 slag læst på 2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Før du rører og læser",
+        "note": "Efter Sayyid al-Sistani. Følg din egen marjaʿ, hvis han siger noget andet.",
+        "blocks": [
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Tilstand",
+              "Forbudt",
+              "Frarådet"
+            ],
+            "rows": [
+              [
+                "Uden wuḍuuʔ",
+                "Røre skriften (en oversættelse må gerne røres). Af pligtmæssig forsigtighed: røre Allahs navn eller særlige egenskaber på alle sprog; bedre også at undgå profetens, imamernes og Faaṭimahs navne.",
+                ""
+              ],
+              [
+                "Janaabah",
+                "Røre skriften og læse et af de fire vers med pligt-sajdah.",
+                "Læse mere end syv vers uden pligt-sajdah (de fleste lærde)."
+              ],
+              [
+                "Menstruation",
+                "Røre skriften (først igen efter ghusl) og læse et af de fire vers med pligt-sajdah.",
+                "Læse i koranen (nogle lærde)."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sajdah og bønnen",
+        "blocks": [
+          {
+            "type": "table",
+            "compact": true,
+            "columns": [
+              "Emne",
+              "Regel"
+            ],
+            "rows": [
+              [
+                "32:15, 41:37, 53:62, 96:19",
+                "**Pligt:** sajdah straks, når du har læst eller lyttet; glemt: når du husker det. Hørt ufrivilligt: ikke pligt, men bedre. En optagelse udløser den ikke; en direkte udsendelse, du lytter til, gør. Wuḍuuʔ, ghusl og qiblah kræves ikke; intention er nok, dhikr anbefales. Panden på turbah eller noget andet gyldigt (pligtmæssig forsigtighed)."
+              ],
+              [
+                "Læse rigtigt i bønnen",
+                "**Pligt** for al-Faatiḥah og surahen. Ugyldig bøn, hvis du med vilje eller af skyldig uvidenhed udelader et ord, bytter et bogstav, siger en forkert vokal, så ordet bliver forkert, eller udelader en nødvendig shaddah. Troede du, et ord var rigtigt, og opdager du fejlen senere: du behøver ikke at bede bønnen igen. Kan du ikke al-Faatiḥah godt: **lær den, bed bag en imam, eller gentag bønnen, når du er i tvivl**. Har du forsømt at lære den: bed i fællesskab, hvis det er muligt. Kan du ikke læse hele rigtigt: se lektionen. Tvivl om udtalen kan du se bort fra."
+              ],
+              [
+                "Madd og stop i bønnen",
+                "Om bønnen er gyldig, afhænger tilsyneladende ikke af madd før hamzah eller sukuun. Undtagelse: وَلَا ٱلضَّآلِّينَ, hvor alif skal forlænges så meget, at alif og shaddah bliver rigtige. Anbefalet forsigtighed: stop ikke på en udtalt vokal, og læs ikke videre med sukuun på et bogstav, der skulle have haft sin vokal."
+              ],
+              [
+                "Godt i bønnen",
+                "**Anbefalet:** \"aʿuudhu billaahi mina sh-shayṭaani r-rajiim\" før al-Faatiḥah i første rakʿah; læs tydeligt, stop ved slutningen af hvert vers og tænk på betydningen. Sig ikke \"aamiin\" efter al-Faatiḥah (uden imam: pligtmæssig forsigtighed); \"al-ḥamdu lillaahi rabbi l-ʿaalamiin\" anbefales."
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "tip",
+            "title": "Når du slutter",
+            "text": "Det anbefales at slutte sin recitation med \"ṣadaqa llaahu l-ʿaliyyu l-ʿaẓiim\". (Kilde: al-islam.org, ikke al-Sistani.)"
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: før reglerne",
+    "instructions": "Svar kort på linjerne. Læs derefter versene højt for hinanden eller for din underviser.",
+    "find": [],
+    "tasks": [
+      {
+        "task": "Forklar med dine egne ord, hvad tajweed er.",
+        "answer": "At udtale hvert bogstav rigtigt og smukt, med profetens egen læsning som forbillede."
+      },
+      {
+        "task": "Hvad sker der, hvis du læser أَنْعَمْتَ med ḍammah til sidst?",
+        "answer": "\"Du har\" bliver til \"jeg har\". Betydningen ændres: en tydelig fejl."
+      },
+      {
+        "task": "Giv et eksempel på en skjult fejl.",
+        "answer": "En madd på 5 slag, der kun får 2, fx i ٱلسَّمَآءَ. Ordet er det samme."
+      },
+      {
+        "task": "Hvilke tre ting begynder man med?",
+        "answer": "Bogstaverne, tegnene og at undgå tydelige fejl."
+      },
+      {
+        "task": "Ved hvilke fire vers er sajdah pligt, når du har læst eller lyttet til dem?",
+        "answer": "32:15, 41:37, 53:62 og 96:19."
+      }
+    ],
+    "read": [
+      {
+        "quran": "1:2",
+        "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "look": "Lange og korte vokaler: giv de lange to slag."
+      },
+      {
+        "quran": "1:7",
+        "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+        "look": "Vokalen på تَ og bogstavet ض."
+      },
+      {
+        "quran": "73:4",
+        "ar": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+        "look": "Roligt tempo, så hvert ord kan følges."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch01-c001",
+      "step": 1,
+      "front": {
+        "ar": "تَجْوِيد",
+        "en": "Hvad vil det sige at læse med tajweed?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**At udtale hvert bogstav rigtigt og smukt**, med profetens egen læsning som forbillede. Selve ordet betyder at gøre smukt eller gøre så godt som muligt."
+      },
+      "translit": "tajwiid",
+      "tags": [
+        "tajweed",
+        "definition"
+      ],
+      "source": "lesson:hvad-er-tajweed"
+    },
+    {
+      "id": "ch01-c002",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Tajweed som fag: hvad er det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Læren om, hvordan hver lyd i koranen udtales**, og hvad der sker, når lydene mødes."
+      },
+      "tags": [
+        "tajweed",
+        "definition"
+      ],
+      "source": "lesson:hvad-er-tajweed"
+    },
+    {
+      "id": "ch01-c006",
+      "step": 1,
+      "front": {
+        "ar": "لَحْن",
+        "en": "Hvad betyder laḥn?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**En fejl i koranlæsningen.** Der er to slags: laḥn jalii (tydelig) og laḥn khafii (skjult)."
+      },
+      "translit": "laḥn",
+      "tags": [
+        "lahn",
+        "definition"
+      ],
+      "source": "lesson:to-slags-fejl"
+    },
+    {
+      "id": "ch01-c007",
+      "step": 1,
+      "front": {
+        "ar": "لَحْنٌ جَلِيٌّ",
+        "en": "Hvad er en tydelig fejl (laḥn jalii)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**En fejl, der ændrer betydningen** af et vers."
+      },
+      "translit": "laḥnun jaliyy",
+      "tags": [
+        "lahn",
+        "lahn-jali"
+      ],
+      "source": "lesson:to-slags-fejl"
+    },
+    {
+      "id": "ch01-c011",
+      "step": 1,
+      "front": {
+        "ar": "لَحْنٌ خَفِيٌّ",
+        "en": "Hvad er en skjult fejl (laḥn khafii)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**En fejl, der ikke ændrer betydningen**, men gør læsningen mindre smuk og mindre fuldkommen."
+      },
+      "translit": "laḥnun khafiyy",
+      "tags": [
+        "lahn",
+        "lahn-khafi"
+      ],
+      "source": "lesson:to-slags-fejl"
+    },
+    {
+      "id": "ch01-c018",
+      "step": 1,
+      "front": {
+        "ar": "مُصْحَف",
+        "en": "Hvad er en muṣḥaf?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Selve udgaven med hele koranen**, fra al-Faatiḥah til an-Naas. Surah al-Baqarah alene er koran, men ikke en muṣḥaf."
+      },
+      "translit": "muṣḥaf",
+      "tags": [
+        "quran-mushaf",
+        "definition"
+      ],
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-c026",
+      "step": 1,
+      "front": {
+        "ar": "عِبَادَة",
+        "en": "At læse koranen er ʿibaadah. Hvad betyder det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**En tilbedelse**, ligesom bønnen og fasten."
+      },
+      "translit": "ʿibaadah",
+      "tags": [
+        "recitation"
+      ],
+      "source": "lesson:naar-du-laeser"
+    },
+    {
+      "id": "ch01-c030",
+      "step": 1,
+      "front": {
+        "ar": "وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+        "en": "Hvad handler tartiil om?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Dit læsetempo:** aldrig så hurtigt, at du eller en lytter ikke kan følge med. Tartiil bruges også om et tempo midt imellem hurtigt og langsomt."
+      },
+      "quran": "73:4",
+      "translit": "wa rattilil-qurʔaana tartiilaa",
+      "tags": [
+        "recitation",
+        "tartil",
+        "quran"
+      ],
+      "source": "lesson:naar-du-laeser"
+    },
+    {
+      "id": "ch01-c031",
+      "step": 1,
+      "front": {
+        "ar": "سُورَة",
+        "en": "Surah: hvad betyder det, og hvor mange er der?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Et kapitel i koranen.** Koranen har **114** surah'er."
+      },
+      "translit": "suurah",
+      "tags": [
+        "surah-ayah"
+      ],
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-c032",
+      "step": 1,
+      "front": {
+        "ar": "آيَة",
+        "en": "Aayah: hvad er det, og hvor mange er der?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Et vers i en surah.** I flertal på arabisk: aayaat (آيَات). Koranen har **6236** vers."
+      },
+      "translit": "aayah",
+      "tags": [
+        "surah-ayah"
+      ],
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-c033",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Korteste og længste surah (antal vers)"
+      },
+      "back": {
+        "ar": "",
+        "en": "Korteste: **3 vers**. Længste: **al-Baqarah, 286 vers**."
+      },
+      "tags": [
+        "surah-ayah"
+      ],
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-c034",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Husketrick til antallet af vers"
+      },
+      "back": {
+        "ar": "",
+        "en": "Skriv **23** og sæt et **6-tal på hver side**: **6236**."
+      },
+      "tags": [
+        "surah-ayah",
+        "tip"
+      ],
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-c035",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad er en sajdah, og ved hvilke vers er den pligt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "En **nedkastning**, hvor panden lægges ned. Pligt ved **32:15, 41:37, 53:62 og 96:19**, når du har læst eller lyttet til verset."
+      },
+      "tags": [
+        "sajdah",
+        "ruling"
+      ],
+      "source": "lesson:sajdah"
+    },
+    {
+      "id": "ch01-c009",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Gør en fejl i al-Faatiḥah altid bønnen ugyldig?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Bønnen bliver ugyldig, hvis du **med vilje eller af skyldig uvidenhed** udelader et ord, bytter et bogstav, siger en forkert vokal, så ordet bliver forkert, eller udelader en nødvendig shaddah. Troede du, at ordet var rigtigt, og opdager du det senere, behøver du ikke at bede bønnen igen."
+      },
+      "tags": [
+        "lahn-jali",
+        "caution"
+      ],
+      "source": "lesson:i-boennen"
+    },
+    {
+      "id": "ch01-c010",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad giver oftest tydelige fejl, og hvad er det første skridt for at undgå dem?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Forkerte **vokaltegn**, forveksling af **lange og korte vokaler** og forkert udtalte **konsonanter**. Første skridt: lær at udtale konsonanter og vokaler."
+      },
+      "tags": [
+        "lahn-jali"
+      ],
+      "source": "lesson:to-slags-fejl"
+    },
+    {
+      "id": "ch01-c013",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor arbejde med skjulte fejl, når de ikke ændrer ordet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Fordi **læsningen bliver mindre smuk** og mindre fuldkommen. Tajweed handler om at læse så godt, man kan."
+      },
+      "tags": [
+        "lahn-khafi",
+        "ruling"
+      ],
+      "source": "lesson:to-slags-fejl"
+    },
+    {
+      "id": "ch01-c014",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "De tre ting, man begynder med"
+      },
+      "back": {
+        "ar": "",
+        "en": "(1) Udtal **bogstaverne** tydeligt og rigtigt, (2) læs **tegnene (tashkiil)** rigtigt, (3) lav **ingen tydelig fejl**."
+      },
+      "tags": [
+        "tajweed",
+        "ruling"
+      ],
+      "source": "lesson:hvad-er-tajweed"
+    },
+    {
+      "id": "ch01-c025",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvordan skriver man et koranvers?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**I uthmanisk stil.** Lav ikke selv stavemåden om."
+      },
+      "tags": [
+        "uthmani",
+        "remember"
+      ],
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-c027",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad er det vigtigste, og det letteste at glemme, når du læser?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Intentionen:** at læse alene for Allahs skyld."
+      },
+      "tags": [
+        "recitation",
+        "conditions"
+      ],
+      "source": "lesson:naar-du-laeser"
+    },
+    {
+      "id": "ch01-c028",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvordan har man sin intention?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Læs **alene for Allahs skyld**. Hav intentionen **i hjertet**; du behøver ikke sige den højt. Forny den, hver gang du begynder at læse eller lære."
+      },
+      "tags": [
+        "recitation",
+        "conditions"
+      ],
+      "source": "lesson:naar-du-laeser"
+    },
+    {
+      "id": "ch01-c029",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Tre ting om selve læsningen"
+      },
+      "back": {
+        "ar": "",
+        "en": "(1) Læs tydeligt og rigtigt, **med tajweed**, (2) læs roligt (**tartiil**), (3) brug din **smukkeste stemme**, uden at overdrive og uden at synge."
+      },
+      "tags": [
+        "recitation",
+        "conditions"
+      ],
+      "source": "lesson:naar-du-laeser"
+    },
+    {
+      "id": "ch01-c036",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Du har ikke wuḍuuʔ. Må du røre koranens skrift?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej, det er forbudt.** En oversættelse må du gerne røre."
+      },
+      "tags": [
+        "purity",
+        "ruling"
+      ],
+      "source": "lesson:renhed"
+    },
+    {
+      "id": "ch01-c037",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Allahs navn på dansk, og du har ikke wuḍuuʔ. Må du røre det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej, af pligtmæssig forsigtighed.** Det gælder Allahs navn og særlige egenskaber på alle sprog. Det er også bedre at undgå det med profetens, imamernes og Faaṭimahs navne."
+      },
+      "tags": [
+        "purity",
+        "ruling"
+      ],
+      "source": "lesson:renhed"
+    },
+    {
+      "id": "ch01-c038",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad gælder for koranen i janaabah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Forbudt:** at røre skriften og at læse et af de fire vers med pligt-sajdah. **Frarådet** (de fleste lærde): at læse mere end syv vers uden pligt-sajdah."
+      },
+      "tags": [
+        "purity",
+        "ruling"
+      ],
+      "source": "lesson:renhed"
+    },
+    {
+      "id": "ch01-c039",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad gælder for koranen under menstruation?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Forbudt:** at røre skriften (først igen efter ghusl) og at læse et af de fire vers med pligt-sajdah. **Frarådet** (nogle lærde): at læse i koranen."
+      },
+      "tags": [
+        "purity",
+        "ruling"
+      ],
+      "source": "lesson:renhed"
+    },
+    {
+      "id": "ch01-c040",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Du har lyttet til en, der læste et af de fire vers. Hvad gør du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sajdah straks**; glemt: når du husker det. Wuḍuuʔ, ghusl og qiblah kræves ikke, og intention er nok. Panden på turbah eller noget andet gyldigt (**pligtmæssig forsigtighed**)."
+      },
+      "tags": [
+        "sajdah",
+        "ruling"
+      ],
+      "source": "lesson:sajdah"
+    },
+    {
+      "id": "ch01-c044",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad siger man efter al-Faatiḥah i bønnen, og hvad siger man ikke?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det anbefales at sige **al-ḥamdu lillaahi rabbi l-ʿaalamiin**. Man siger **ikke aamiin** (for den, der ikke beder bag en imam: pligtmæssig forsigtighed)."
+      },
+      "tags": [
+        "prayer"
+      ],
+      "source": "lesson:i-boennen"
+    },
+    {
+      "id": "ch01-c008",
+      "step": 3,
+      "front": {
+        "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+        "en": "Hvad sker der, hvis det sidste bogstav i أَنْعَمْتَ læses med ḍammah (تُ)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**En tydelig fejl.** \"Dem, **du** har vist nåde\" bliver til \"dem, **jeg** har vist nåde\". Betydningen ændres."
+      },
+      "quran": "1:7",
+      "translit": "ṣiraaṭal-ladhiina ʔanʿamta ʿalayhim",
+      "tags": [
+        "lahn-jali",
+        "quran"
+      ],
+      "source": "lesson:to-slags-fejl"
+    },
+    {
+      "id": "ch01-c012",
+      "rules": [
+        "madd-connected"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلسَّمَآءَ",
+        "en": "Hvor lang er forlængelsen her, og hvad sker der, hvis den kun får 2 slag?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**5 slag.** Kun 2 slag er en **skjult fejl**: versets betydning er den samme."
+      },
+      "quran": "67:5",
+      "translit": "as-samaaʔa",
+      "tags": [
+        "lahn-khafi",
+        "quran"
+      ],
+      "source": "lesson:to-slags-fejl"
+    },
+    {
+      "id": "ch01-c017",
+      "step": 3,
+      "front": {
+        "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+        "en": "Dette ene vers: er det koran eller muṣḥaf?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Koran**, Allahs ord, lige meget hvor lidt eller meget, skrevet eller sagt."
+      },
+      "quran": "1:2",
+      "translit": "al-ḥamdu lillaahi rabbil-ʿaalamiin",
+      "tags": [
+        "quran-mushaf",
+        "quran"
+      ],
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-c020",
+      "step": 3,
+      "front": {
+        "ar": "إِنَّهُۥ لَقُرْءَانٌ كَرِيمٌ",
+        "en": "Hvordan beskriver Allah koranen her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ædel** (kariim): \"Det er en ædel koran.\" (al-Waaqiʿah 77)"
+      },
+      "quran": "56:77",
+      "translit": "ʔinnahuu laqurʔaanun kariim",
+      "tags": [
+        "quran-mushaf",
+        "quran"
+      ],
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-c021",
+      "step": 3,
+      "front": {
+        "ar": "بَلْ هُوَ قُرْءَانٌ مَّجِيدٌ",
+        "en": "Hvordan beskriver Allah koranen her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ærefuld** (majiid): \"Det er en ærefuld koran.\" (al-Buruuj 21)"
+      },
+      "quran": "85:21",
+      "translit": "bal huwa qurʔaanum majiid",
+      "tags": [
+        "quran-mushaf",
+        "quran"
+      ],
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-c024",
+      "step": 3,
+      "front": {
+        "ar": "",
+        "en": "Hvordan staves ordet الصَّلَاة i uthmanisk stil?"
+      },
+      "back": {
+        "ar": "ٱلصَّلَوٰةَ",
+        "en": "Med en waaw, der bærer en lille dolk-alif. Sådan staves det, uanset skrifttype."
+      },
+      "quran": "2:43",
+      "translit": "aṣ-ṣalaah",
+      "tags": [
+        "uthmani",
+        "quran"
+      ],
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-c005",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Kan man læse rigtigt uden at kende reglernes navne?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ja.** Man kan godt læse rigtigt uden at kende navnene. Navnene hjælper, når man skal rette en fejl eller lære andre."
+      },
+      "tags": [
+        "tajweed",
+        "caution"
+      ],
+      "source": "lesson:hvad-er-tajweed"
+    },
+    {
+      "id": "ch01-c016",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor lære alle reglerne?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Mange kan endnu ikke **høre, om en fejl er tydelig eller skjult**. Lærer du alle reglerne, undgår du begge slags."
+      },
+      "tags": [
+        "tajweed",
+        "tip"
+      ],
+      "source": "lesson:to-slags-fejl"
+    },
+    {
+      "id": "ch01-c023",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Er uthmanisk stil en skrifttype?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Det er **stavemåden**: hvilke bogstaver hvert ord skrives med. Udgaver fra forskellige lande ser forskellige ud, men staver ens."
+      },
+      "tags": [
+        "uthmani",
+        "caution"
+      ],
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-c041",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Udløser en optagelse sajdah? Og en direkte udsendelse?"
+      },
+      "back": {
+        "ar": "",
+        "en": "En **optagelse: nej**. En **direkte udsendelse**, som du lytter til: **ja**."
+      },
+      "tags": [
+        "sajdah",
+        "ruling"
+      ],
+      "source": "lesson:sajdah"
+    },
+    {
+      "id": "ch01-c042",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "I bønnen kommer du i tvivl, om du udtalte et ord rigtigt. Hvad så?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Du **kan se bort fra tvivlen**."
+      },
+      "tags": [
+        "prayer",
+        "ruling"
+      ],
+      "source": "lesson:i-boennen"
+    },
+    {
+      "id": "ch01-c043",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Du kan ikke læse hele al-Faatiḥah rigtigt, men en betydelig del. Hvad gør du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Læser den, **som du kan**. Det er **anbefalet forsigtighed** at bede i fællesskab. Har du forsømt at lære den, **skal** du bede i fællesskab, hvis det er muligt."
+      },
+      "tags": [
+        "prayer",
+        "ruling"
+      ],
+      "source": "lesson:i-boennen"
+    },
+    {
+      "id": "ch01-c045",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Du kan ikke al-Faatiḥah godt. Hvordan opfylder du din pligt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "På en af disse måder: **lære den, bede bag en imam, eller gentage bønnen, når du er i tvivl**. Har du forsømt at lære den, skal du bede i fællesskab, hvis det er muligt."
+      },
+      "tags": [
+        "prayer",
+        "ruling"
+      ],
+      "source": "lesson:i-boennen"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch01-q001",
+      "step": 1,
+      "prompt": {
+        "en": "At læse koranen med tajweed (تَجْوِيد) betyder...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "at udtale hvert bogstav rigtigt og smukt"
+        },
+        {
+          "en": "at læse så langsomt som muligt"
+        },
+        {
+          "en": "at kunne koranen udenad"
+        },
+        {
+          "en": "at læse med melodi, som i en sang"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tajweed betyder at gøre smukt og så godt som muligt: hvert bogstav udtales rigtigt.",
+      "source": "lesson:hvad-er-tajweed"
+    },
+    {
+      "id": "ch01-q006",
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken slags fejl ændrer betydningen af et vers?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Skjult fejl (laḥn khafii)"
+        },
+        {
+          "en": "Tydelig fejl (laḥn jalii)"
+        },
+        {
+          "en": "Begge slags"
+        },
+        {
+          "en": "Ingen af dem"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Den tydelige fejl ændrer betydningen; den skjulte lader den være.",
+      "source": "lesson:to-slags-fejl"
+    },
+    {
+      "id": "ch01-q014",
+      "step": 1,
+      "prompt": {
+        "en": "Hvad er \"uthmanisk stil\"?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Den måde, hvert ord i koranen staves på"
+        },
+        {
+          "en": "Den skrifttype, en koranudgave er trykt med"
+        },
+        {
+          "en": "Den måde, versene er nummereret på"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Det er stavemåden, ikke en skrifttype. Udgaver i alle skrifttyper bruger den.",
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-q020",
+      "step": 1,
+      "prompt": {
+        "en": "I dette vers handler tartiil om...",
+        "ar": "وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا"
+      },
+      "quran": "73:4",
+      "options": [
+        {
+          "en": "at læse roligt og tydeligt, så man kan følge med"
+        },
+        {
+          "en": "at have en smuk stemme"
+        },
+        {
+          "en": "at skrive i uthmanisk stil"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tartiil: ikke så hurtigt, at du eller en lytter ikke kan følge med.",
+      "source": "lesson:naar-du-laeser"
+    },
+    {
+      "id": "ch01-q022",
+      "step": 1,
+      "prompt": {
+        "en": "Hvor mange surah'er og vers har koranen?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "114 surah'er, 6236 vers"
+        },
+        {
+          "en": "114 surah'er, 6666 vers"
+        },
+        {
+          "en": "286 surah'er, 6236 vers"
+        },
+        {
+          "en": "113 surah'er, 6236 vers"
+        }
+      ],
+      "correct": 0,
+      "explanation": "114 surah'er og 6236 vers (23 med et 6-tal på hver side). 286 er antallet af vers i al-Baqarah.",
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-q008",
+      "step": 2,
+      "prompt": {
+        "en": "Tydelige fejl skyldes mest...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "forkerte vokaltegn eller forveksling af lang og kort vokal"
+        },
+        {
+          "en": "at give en madd på 5 slag kun 2"
+        },
+        {
+          "en": "ikke at kende reglernes navne"
+        },
+        {
+          "en": "at lyden gennem næsen mangler"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Forkerte tegn, forkerte vokallængder og forkerte konsonanter ændrer ordet. En for kort madd på 5 slag eller manglende lyd gennem næsen er skjulte fejl.",
+      "source": "lesson:to-slags-fejl"
+    },
+    {
+      "id": "ch01-q017",
+      "step": 2,
+      "prompt": {
+        "en": "Hvad er det vigtigste, men letteste at glemme, når du læser?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Intentionen"
+        },
+        {
+          "en": "At læse med tajweed"
+        },
+        {
+          "en": "En smuk stemme"
+        },
+        {
+          "en": "Et roligt tempo"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Intentionen ligger i hjertet og kan ikke høres. Derfor glemmes den let.",
+      "source": "lesson:naar-du-laeser"
+    },
+    {
+      "id": "ch01-q019",
+      "step": 2,
+      "prompt": {
+        "en": "Hvordan har man sin intention, når man læser?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Den skal siges højt før hver læsning"
+        },
+        {
+          "en": "Man har den i hjertet, hver gang man begynder"
+        },
+        {
+          "en": "Man har den én gang, når man begynder at lære"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Intentionen er i hjertet, ikke noget, du skal sige højt, og den fornyes, hver gang du begynder.",
+      "source": "lesson:naar-du-laeser"
+    },
+    {
+      "id": "ch01-q018",
+      "step": 2,
+      "prompt": {
+        "en": "Hvilken intention er forkert?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "At tænke over Allahs ord"
+        },
+        {
+          "en": "At lede bønnen for at vise, hvor dygtig jeg er"
+        },
+        {
+          "en": "At forstå og følge koranen"
+        },
+        {
+          "en": "At gøre det, Allah har bedt os om"
+        }
+      ],
+      "correct": 1,
+      "explanation": "At vise sig frem retter sig mod mennesker, ikke mod Allah.",
+      "source": "lesson:naar-du-laeser"
+    },
+    {
+      "id": "ch01-q021",
+      "step": 2,
+      "prompt": {
+        "en": "At læse med sin smukkeste stemme betyder...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "at bruge sin egen bedste stemme uden at overdrive eller synge"
+        },
+        {
+          "en": "at efterligne stemmen hos en kendt reciter"
+        },
+        {
+          "en": "at synge versene som en sang"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Du skal ikke lyde som en anden. Brug din egen stemme så godt, du kan, uden sang.",
+      "source": "lesson:naar-du-laeser"
+    },
+    {
+      "id": "ch01-q024",
+      "step": 2,
+      "prompt": {
+        "en": "Må du røre koranens skrift, når du ikke har wuḍuuʔ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Nej, det er forbudt"
+        },
+        {
+          "en": "Ja, hvis dine hænder er rene"
+        },
+        {
+          "en": "Ja, men det er frarådet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "At røre skriften kræver wuḍuuʔ. En oversættelse må du gerne røre.",
+      "tags": [
+        "purity",
+        "ruling"
+      ],
+      "source": "lesson:renhed"
+    },
+    {
+      "id": "ch01-q025",
+      "step": 2,
+      "prompt": {
+        "en": "Allahs navn skrevet på dansk, og du har ikke wuḍuuʔ. Hvad gælder?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Du må frit røre det, fordi det ikke er arabisk"
+        },
+        {
+          "en": "Det er forbudt at røre det (pligtmæssig forsigtighed)"
+        },
+        {
+          "en": "Det er kun frarådet at røre det"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Reglen om Allahs navn og særlige egenskaber gælder på alle sprog.",
+      "tags": [
+        "purity",
+        "ruling"
+      ],
+      "source": "lesson:renhed"
+    },
+    {
+      "id": "ch01-q026",
+      "step": 2,
+      "prompt": {
+        "en": "I janaabah: hvornår er det frarådet (de fleste lærde) at læse vers uden pligt-sajdah?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Når du læser mere end syv vers"
+        },
+        {
+          "en": "Allerede ved det første vers"
+        },
+        {
+          "en": "Aldrig; du må læse så meget, du vil"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Frarådet ved mere end syv vers. I janaabah er de fire vers med pligt-sajdah forbudt at læse.",
+      "tags": [
+        "purity",
+        "ruling"
+      ],
+      "source": "lesson:renhed"
+    },
+    {
+      "id": "ch01-q029",
+      "step": 2,
+      "prompt": {
+        "en": "Du skal gøre sajdah ved et af de fire vers. Hvad kræves, ud over at du lægger panden ned?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Wuḍuuʔ"
+        },
+        {
+          "en": "At du vender dig mod qiblah"
+        },
+        {
+          "en": "Intentionen"
+        },
+        {
+          "en": "Ghusl"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Wuḍuuʔ, ghusl og qiblah kræves ikke. Intentionen er nok.",
+      "tags": [
+        "sajdah",
+        "ruling"
+      ],
+      "source": "lesson:sajdah"
+    },
+    {
+      "id": "ch01-q004",
+      "step": 3,
+      "prompt": {
+        "en": "En læser siger أَنْعَمْتُ (ḍammah på det sidste bogstav) i stedet for ordet i verset. Hvilken fejl er det?",
+        "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "En tydelig fejl: betydningen ændres"
+        },
+        {
+          "en": "En skjult fejl: betydningen er den samme"
+        },
+        {
+          "en": "Ingen fejl: det er kun en vokal"
+        }
+      ],
+      "correct": 0,
+      "explanation": "\"Du har vist nåde\" bliver til \"jeg har vist nåde\".",
+      "source": "lesson:to-slags-fejl"
+    },
+    {
+      "id": "ch01-q005",
+      "rules": [
+        "madd-connected"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "En læser giver forlængelsen i dette ord 2 slag i stedet for 5. Hvad er det?",
+        "ar": "ٱلسَّمَآءَ"
+      },
+      "quran": "67:5",
+      "options": [
+        {
+          "en": "En tydelig fejl: ordet bliver til et andet"
+        },
+        {
+          "en": "En skjult fejl: ordet er det samme, men læsningen mindre smuk"
+        },
+        {
+          "en": "Ingen fejl: 2 slag er lige så godt her"
+        }
+      ],
+      "correct": 1,
+      "explanation": "En for kort madd her ændrer ikke betydningen.",
+      "source": "lesson:to-slags-fejl"
+    },
+    {
+      "id": "ch01-q010",
+      "step": 3,
+      "prompt": {
+        "en": "Dette ene vers, taget for sig, er...",
+        "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+      },
+      "quran": "1:2",
+      "options": [
+        {
+          "en": "koran"
+        },
+        {
+          "en": "en muṣḥaf"
+        },
+        {
+          "en": "uthmanisk stil"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Koran er Allahs ord, også et enkelt vers. En muṣḥaf er udgaven med hele koranen.",
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-q013",
+      "step": 3,
+      "prompt": {
+        "en": "Hvilket ord bruger Allah om koranen her?",
+        "ar": "وَٱلْقُرْءَانَ ٱلْعَظِيمَ"
+      },
+      "quran": "15:87",
+      "options": [
+        {
+          "en": "den store (ʿaẓiim)"
+        },
+        {
+          "en": "den ædle (kariim)"
+        },
+        {
+          "en": "den ærefulde (majiid)"
+        },
+        {
+          "en": "den hellige"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ٱلْعَظِيمَ er \"den store\" (al-Ḥijr 87). Kariim står i al-Waaqiʿah 77, majiid i al-Buruuj 21.",
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-q027",
+      "step": 3,
+      "prompt": {
+        "en": "Du lytter til en optagelse af 96:19 i bussen. Skal du gøre sajdah?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Nej, en optagelse udløser ikke sajdah"
+        },
+        {
+          "en": "Ja, med det samme"
+        },
+        {
+          "en": "Ja, men først når du kommer hjem"
+        },
+        {
+          "en": "Ja, fordi du lyttede med vilje"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En optagelse udløser ikke sajdah. En direkte udsendelse, du lytter til, gør.",
+      "tags": [
+        "sajdah",
+        "ruling"
+      ],
+      "source": "lesson:sajdah"
+    },
+    {
+      "id": "ch01-q028",
+      "step": 3,
+      "prompt": {
+        "en": "Du lyttede til 53:62 læst i samme rum, men glemte sajdah og kommer først i tanke om det senere. Hvad gør du?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Gør sajdah, nu hvor du husker det"
+        },
+        {
+          "en": "Ingenting; det er for sent"
+        },
+        {
+          "en": "Venter til næste gang, verset bliver læst"
+        },
+        {
+          "en": "Beder en bøn i stedet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Glemt sajdah gøres, når man husker den.",
+      "tags": [
+        "sajdah",
+        "ruling"
+      ],
+      "source": "lesson:sajdah"
+    },
+    {
+      "id": "ch01-q007",
+      "step": 4,
+      "prompt": {
+        "en": "Du troede, at et ord var rigtigt, men opdager senere, at du sagde det forkert i bønnen. Hvad så?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Du skal altid bede bønnen igen"
+        },
+        {
+          "en": "Du behøver ikke at bede bønnen igen"
+        },
+        {
+          "en": "Du må ikke bede, før udtalen er perfekt"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Troede du, ordet var rigtigt, behøver du ikke at bede bønnen igen. Lær nu den rigtige udtale.",
+      "source": "lesson:i-boennen"
+    },
+    {
+      "id": "ch01-q011",
+      "step": 4,
+      "prompt": {
+        "en": "Surah al-Baqarah alene er...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "koran, men ikke en muṣḥaf"
+        },
+        {
+          "en": "en muṣḥaf, men ikke koran"
+        },
+        {
+          "en": "både koran og en muṣḥaf"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Muṣḥaf er hele koranen fra al-Faatiḥah til an-Naas; enhver del af den er koran.",
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-q016",
+      "step": 4,
+      "prompt": {
+        "en": "Koranudgaver fra forskellige lande har meget forskellig skrift. Hvordan staves ordene i dette vers?",
+        "ar": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ"
+      },
+      "quran": "2:43",
+      "options": [
+        {
+          "en": "Ens: de følger alle uthmanisk stil"
+        },
+        {
+          "en": "Forskelligt: hvert land har sin stavemåde"
+        },
+        {
+          "en": "Kun arabiske udgaver følger uthmanisk stil"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Forskellen er udseendet. Ordene staves ens.",
+      "source": "lesson:koranen-og-skriften"
+    },
+    {
+      "id": "ch01-q030",
+      "step": 4,
+      "prompt": {
+        "en": "Hvilken fejl i al-Faatiḥah gør bønnen ugyldig?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Du udelader med vilje en nødvendig shaddah"
+        },
+        {
+          "en": "Du læser ikke med din smukkeste stemme"
+        },
+        {
+          "en": "Du troede, ordet var rigtigt, og opdager fejlen bagefter"
+        },
+        {
+          "en": "Du er i tvivl om, hvorvidt du sagde ordet rigtigt"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Med vilje eller af skyldig uvidenhed: så er bønnen ugyldig. De andre tilfælde gør den ikke ugyldig.",
+      "tags": [
+        "prayer",
+        "ruling"
+      ],
+      "source": "lesson:i-boennen"
+    },
+    {
+      "id": "ch01-q031",
+      "step": 4,
+      "prompt": {
+        "en": "I bønnen bliver du i tvivl, om du udtalte et ord rigtigt. Hvad gælder?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Du kan se bort fra tvivlen"
+        },
+        {
+          "en": "Bønnen er ugyldig"
+        },
+        {
+          "en": "Du skal bede bønnen igen bagefter"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tvivl om udtalen af et ord kan man se bort fra.",
+      "tags": [
+        "prayer",
+        "ruling"
+      ],
+      "source": "lesson:i-boennen"
+    }
+  ]
+}

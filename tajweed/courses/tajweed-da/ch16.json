@@ -1,0 +1,2924 @@
+{
+  "chapter": 16,
+  "title": "Særlige tilfælde",
+  "rewritten": [],
+  "dropped": [],
+  "added": [],
+  "lesson": {
+    "intro": "De regler, du har lært, dækker langt det meste af Koranen, cirka 98 %. Tilbage er nogle få ord, hvor man skal gøre noget særligt. I dette kapitel møder du dem ét ad gangen.",
+    "sections": [
+      {
+        "id": "saerlige-ord",
+        "heading": "Ord med deres egen regel",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nogle regler gælder kun ét ord eller ganske få ord. Du kan ikke regne dig frem til lyden. Du skal **kende ordet**, lytte og efterligne. Kurset følger læsemåden **Ḥafṣ ʿan ʿAaṣim**."
+          },
+          {
+            "type": "text",
+            "text": "Ofte hjælper teksten dig: et lille tegn, en **prik** eller en **rude** (en firkant på spidsen), viser, at ordet ikke kun læses, som det står."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Tegn",
+              "Hvor",
+              "Navn"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "ـ۪",
+                "rude under bogstavet",
+                "imaalah"
+              ],
+              [
+                "ـ۬",
+                "udfyldt prik over",
+                "tas-hiil"
+              ],
+              [
+                "ـ۫",
+                "rude over linjen",
+                "ishmaam"
+              ]
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find ordet",
+                "text": "Er der et særligt tegn, eller er det et af ordene i dette kapitel?"
+              },
+              {
+                "title": "Nævn reglen",
+                "text": "Imaalah, tas-hiil, ishmaam, den lille yaaʔ eller waaw, eller en hamzah-regel."
+              },
+              {
+                "title": "Se på situationen",
+                "text": "Læser du videre, stopper du på ordet, eller starter du på det? Flere ord ændrer sig."
+              },
+              {
+                "title": "Efterlign",
+                "text": "Lyt til en god oplæser, og gentag, til det lyder ens."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "At \"stoppe på\" et ord",
+            "text": "Når kurset siger, hvad der sker, hvis du stopper på et ord, er det ikke en opfordring til at holde pause dér. Midt i et vers sker det kun, når luften slipper op, eller når en lærer beder om det for at prøve dig. Hvor du selv vælger at stoppe, følger stadig kapitel 3."
+          }
+        ]
+      },
+      {
+        "id": "imaalah",
+        "heading": "Imaalah: et aa, der hælder mod ii",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Imaalah** (إِمَالَة) betyder, at man lader en lyd hælde. Hos Ḥafṣ sker det kun i ét ord, مَجْر۪ىٰهَا (11:41)."
+          },
+          {
+            "type": "text",
+            "text": "To ting ændrer sig. Det **første lange aa** bliver en lyd **mellem aa og ii**. Og **raaʔ** bliver **let**. En let raaʔ siges med bagtungen nede, så lyden bliver tynd. En tung raaʔ har bagtungen løftet og lyder fyldig. Efter de almindelige regler var raaʔ her tung."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "IMAALAH",
+                "ar": "مَجْر۪ىٰهَا",
+                "quran": "11:41",
+                "caption": "mellem aa og ii, let raaʔ"
+              },
+              {
+                "title": "I SIN SAMMENHÆNG",
+                "ar": "ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ",
+                "quran": "11:41",
+                "caption": "lyt, og efterlign"
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Begynd ordet",
+                "text": "Sig \"ma\" og så jiim med sukuun, altså uden vokal, med dens lille hop (qalqalah)."
+              },
+              {
+                "title": "Hold raaʔ let",
+                "text": "Bagtungen bliver nede."
+              },
+              {
+                "title": "Find midten",
+                "text": "Sænk kæben kun delvist, så vokalen lander mellem aa og ii."
+              },
+              {
+                "title": "Gør ordet færdigt",
+                "text": "Hold midterlyden som en lang vokal. Sig så haaʔ og et almindeligt aa."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Prøv: sig \"raa\", så \"rii\", og så lyden imellem. Din lyd skal ligge mellem de to."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At sige et helt almindeligt aa med tung raaʔ. Eller at gå hele vejen til ii. Stop halvvejs."
+          }
+        ]
+      },
+      {
+        "id": "tas-hiil",
+        "heading": "Tas-hiil: en blødere hamzah",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Hamzah** (ء) er det lille hak, hvor struben lukkes og åbnes igen. **Tas-hiil** (تَسْهِيل) betyder at gøre let: hamzah mister sit hak. Hos Ḥafṣ gælder det ءَا۬عْجَمِىٌّ (41:44)."
+          },
+          {
+            "type": "text",
+            "text": "Ordet har tre lyde fra dybt i halsen lige efter hinanden: hamzah, hamzah og ʿayn. Den **anden hamzah** gøres let, så de tre er nemmere at sige. Den skrives som en alif med den udfyldte prik over."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Første hamzah",
+                "text": "Sig den tydeligt med fatḥah (a)."
+              },
+              {
+                "title": "Anden hamzah",
+                "text": "Luk ikke struben helt. Lad lyden glide blødt, mellem hamzah og alif."
+              },
+              {
+                "title": "ʿAyn",
+                "text": "Sig den klart fra midten af halsen, og læs ordet færdigt."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "LET HAMZAH",
+                "ar": "ءَا۬عْجَمِىٌّ",
+                "quran": "41:44",
+                "caption": "kun den anden hamzah er let"
+              },
+              {
+                "title": "ALMINDELIG HAMZAH",
+                "ar": "أَعْجَمِيًّا",
+                "quran": "41:44",
+                "caption": "samme vers, lidt før: helt normal hamzah"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At sige et helt hak begge gange. Eller at erstatte den anden hamzah med et almindeligt langt aa. Der skal være et spor af hamzah tilbage."
+          }
+        ]
+      },
+      {
+        "id": "ishmaam",
+        "heading": "Ishmaam: runde læber uden lyd",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Ishmaam** (إِشْمَام) betyder her, at man runder læberne til et O, uden at der kommer en ny lyd. Det bruges i تَأْمَ۫نَّا (12:11), på det dobbelte nuun."
+          },
+          {
+            "type": "text",
+            "text": "Først to ord, du skal bruge. **Ghunnah** er den nynnende lyd gennem næsen, her i **to slag** (et slag er cirka den tid, det tager at bøje en finger). **Iẓhaar** betyder, at et bogstav siges klart for sig selv."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Meem",
+                "text": "Sig den klart, med iẓhaar. Læberne gør intet særligt endnu."
+              },
+              {
+                "title": "Nuun med shaddah",
+                "text": "Sæt tungespidsen bag fortænderne, og hold ghunnah i to slag."
+              },
+              {
+                "title": "Rund læberne",
+                "text": "Lige før ghunnah slutter, altså før alif, runder du læberne som til ḍammah. Der må ikke høres et u."
+              },
+              {
+                "title": "Åbn",
+                "text": "Åbn læberne til fatḥah og alif."
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ISHMAAM",
+                "ar": "لَا تَأْمَ۫نَّا عَلَىٰ يُوسُفَ",
+                "quran": "12:11",
+                "caption": "læberne rundes lige før det lange aa",
+                "translit": "laa taʔmannaa ʿalaa yuusufa"
+              },
+              {
+                "title": "ORDET ALENE",
+                "ar": "تَأْمَ۫نَّا",
+                "quran": "12:11",
+                "caption": "sig det først langsomt for sig"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Ishmaam skal **ses**. Brug et spejl, og få din lærer til at vise det. Der findes også en anden måde at læse ordet på, **ikhtilaas** (اِخْتِلَاس). Den hører til et højere niveau."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At runde læberne allerede på meem eller først efter alif. At sige et u. At læse et helt almindeligt nuun med shaddah uden rundingen."
+          }
+        ]
+      },
+      {
+        "id": "den-lille-yaa",
+        "heading": "Den lille yaaʔ og waaw, der altid siges",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "I يَسْتَحْىِۦ (28:4) står der en yaaʔ og efter den en **lille yaaʔ** (ـۦ). Begge siges: yastaḥyii. Det gælder, både når du læser videre, og når du stopper. Stopper du, holder du det lange ii i **to slag**."
+          },
+          {
+            "type": "text",
+            "text": "Du kender måske den lille yaaʔ og waaw efter et **haaʔ** (h) til sidst i et ord, som ikke siges, når man stopper. Sådan er det **ikke** her."
+          },
+          {
+            "type": "text",
+            "text": "Det samme gælder alle ord bygget af de tre grundbogstaver **ح ي ي**, fx فَيُحْىِۦ (30:24). Desuden er der fire ord mere:"
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "12:101",
+                "ar": "وَلِىِّۦ",
+                "quran": "12:101",
+                "caption": "waliyyii"
+              },
+              {
+                "title": "7:196",
+                "ar": "وَلِـِّۧىَ",
+                "quran": "7:196",
+                "caption": "waliyyiya"
+              },
+              {
+                "title": "4:135",
+                "ar": "تَلْوُۥٓا۟",
+                "quran": "4:135",
+                "caption": "talwuu, med lille waaw"
+              },
+              {
+                "title": "18:16",
+                "ar": "فَأْوُۥٓا۟",
+                "quran": "18:16",
+                "caption": "faʔwuu, med lille waaw"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Nogle gange er den anden yaaʔ slet ikke skrevet: يُحْىِ ٱللَّهُ (2:73). Her møder to stille lyde hinanden, når du læser videre, og så bliver det lange ii kort. Det hedder **iltiqaaʔ as-saakinayn** (kapitel 13). **Stopper** du på يُحْىِ, siger du alligevel begge: yuḥyii."
+          }
+        ]
+      },
+      {
+        "id": "hamzah-foerst",
+        "heading": "To hamzah'er først i ordet",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Hamzat al-waṣl** (ٱ) siges kun, når du starter på ordet. Læser du videre fra ordet før, springes den over. **Hamzat al-qaṭʿ** (أ, إ, ئ og ء) siges altid."
+          },
+          {
+            "type": "text",
+            "text": "ٱئْتُونِى (46:4) har først en hamzat al-waṣl og så en hamzat al-qaṭʿ. Du siger **kun én** af dem."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Situation",
+              "Du siger"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "Du starter på ordet: اِيتُونِي",
+                "iituunii: hamzat al-waṣl med kasrah (i), og den anden hamzah bliver til langt ii"
+              ],
+              [
+                "Du læser videre fra ٱلسَّمَٰوَٰتِ",
+                "fis-samaawaati ʔtuunii: kun hamzat al-qaṭʿ"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "I ٱلِٱسْمُ (49:11) er der **to hamzat al-waṣl**: én i \"al\" og én i ordet for navn. Det sker kun dette ene sted."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Situation",
+              "Du siger"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "Du læser videre: بِئْسَ ٱلِٱسْمُ",
+                "biʔsa lismu: begge falder væk, og laam får kasrah"
+              ],
+              [
+                "Du starter på ordet: اَلِسْمُ",
+                "alismu: kun den første hamzah, den fra \"al\""
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Nogle lærere tillader også at starte direkte på laam: lismu."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At sige begge hamzah'er. Eller at sige et langt ii i iituunii, selv om du kommer fra ordet før."
+          }
+        ]
+      },
+      {
+        "id": "hamzah-sidst",
+        "heading": "Hamzah på waaw eller yaaʔ til sidst",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "I تَفْتَؤُا۟ (12:85) sidder hamzah oven på en waaw. Waaw er kun en **stol**, der bærer hamzah. Den har ingen lyd. En alif efter den har heller ingen lyd. Det samme gælder en yaaʔ som stol, som i ٱلْبَارِئُ (59:24)."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Ord",
+              "Læser videre",
+              "Stopper"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "تَفْتَؤُا۟",
+                "taftaʔu",
+                "taftaʔ"
+              ],
+              [
+                "يَبْدَؤُا۟",
+                "yabdaʔu",
+                "yabdaʔ"
+              ],
+              [
+                "ٱلْبَارِئُ",
+                "al-baariʔu",
+                "al-baariʔ"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Læser du videre, får hamzah sin vokal. Stopper du, lukker du struben om en hamzah med sukuun og siger ikke mere efter den."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At læse waaw som langt uu eller yaaʔ som langt ii. Eller at tabe hamzah, når du stopper."
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt. Find det særlige ord, og nævn reglen. Læs så igen, og tryk på Lyt for at sammenligne. Facit står i tabellen under versene."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "11:41",
+                "ar": "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌ رَّحِيمٌ",
+                "quran": "11:41",
+                "caption": "Find ét særligt ord."
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "12:11",
+                "ar": "قَالُوا۟ يَٰٓأَبَانَا مَا لَكَ لَا تَأْمَ۫نَّا عَلَىٰ يُوسُفَ وَإِنَّا لَهُۥ لَنَٰصِحُونَ",
+                "quran": "12:11",
+                "caption": "Find ét særligt ord."
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "12:85",
+                "ar": "قَالُوا۟ تَٱللَّهِ تَفْتَؤُا۟ تَذْكُرُ يُوسُفَ حَتَّىٰ تَكُونَ حَرَضًا أَوْ تَكُونَ مِنَ ٱلْهَٰلِكِينَ",
+                "quran": "12:85",
+                "caption": "Læs videre, og prøv så at stoppe på ordet."
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "2:73",
+                "ar": "فَقُلْنَا ٱضْرِبُوهُ بِبَعْضِهَا ۚ كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ وَيُرِيكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَعْقِلُونَ",
+                "quran": "2:73",
+                "caption": "Find ordet af roden ḥ-y-y. Hvad siger du, hvis du stopper på det?"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "11:41",
+                "مَجْر۪ىٰهَا: imaalah med let raaʔ."
+              ],
+              [
+                "12:11",
+                "تَأْمَ۫نَّا: ishmaam på det dobbelte nuun."
+              ],
+              [
+                "12:85",
+                "تَفْتَؤُا۟: videre taftaʔu, stop taftaʔ. Waaw er kun en stol."
+              ],
+              [
+                "2:73",
+                "يُحْىِ: videre yuḥyil-laahu, stop yuḥyii."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "مَجْر۪ىٰهَا: imaalah, en lyd mellem aa og ii, og let raaʔ.",
+      "ءَا۬عْجَمِىٌّ: tas-hiil, den anden hamzah er blød.",
+      "تَأْمَ۫نَّا: ishmaam, rund læberne lydløst lige før ghunnah slutter.",
+      "Den lille yaaʔ eller waaw i يَسْتَحْىِۦ og ordene i samme gruppe siges også ved stop.",
+      "ٱئْتُونِى og ٱلِٱسْمُ: aldrig to hamzah'er.",
+      "Hamzah på waaw eller yaaʔ til sidst: stolen har ingen lyd."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 16",
+    "title": "Særlige tilfælde",
+    "subtitle": "De få ord hos Ḥafṣ, som de almindelige regler ikke dækker",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "Kend ordet. Se, om du **læser videre, stopper eller starter** på det, og efterlign en god oplæser.",
+    "coreIdeaNote": "En lille prik eller rude viser ofte, at ordet har en særlig udtale.",
+    "sections": [
+      {
+        "heading": "Tre særlige lyde",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "IMAALAH",
+                "ar": "مَجْر۪ىٰهَا",
+                "quran": "11:41",
+                "caption": "",
+                "kicker": "mellem aa og ii, let raaʔ"
+              },
+              {
+                "title": "TAS-HIIL",
+                "ar": "ءَا۬عْجَمِىٌّ",
+                "quran": "41:44",
+                "caption": "",
+                "kicker": "anden hamzah blød"
+              },
+              {
+                "title": "ISHMAAM",
+                "ar": "تَأْمَ۫نَّا",
+                "quran": "12:11",
+                "caption": "",
+                "kicker": "rund læberne lydløst"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Den lille yaaʔ og waaw siges også ved stop",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "28:4",
+                "ar": "وَيَسْتَحْىِۦ",
+                "quran": "28:4",
+                "caption": "wa yastaḥyii"
+              },
+              {
+                "title": "12:101",
+                "ar": "وَلِىِّۦ",
+                "quran": "12:101",
+                "caption": "waliyyii"
+              },
+              {
+                "title": "7:196",
+                "ar": "وَلِـِّۧىَ",
+                "quran": "7:196",
+                "caption": "waliyyiya"
+              },
+              {
+                "title": "4:135",
+                "ar": "تَلْوُۥٓا۟",
+                "quran": "4:135",
+                "caption": "talwuu"
+              },
+              {
+                "title": "18:16",
+                "ar": "فَأْوُۥٓا۟",
+                "quran": "18:16",
+                "caption": "faʔwuu"
+              },
+              {
+                "title": "2:73",
+                "ar": "يُحْىِ",
+                "quran": "2:73",
+                "caption": "yuḥyii: ikke skrevet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Hamzah",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "KUN ÉN HAMZAH",
+                "ar": "ٱئْتُونِى",
+                "quran": "46:4",
+                "caption": "start: **iituunii** · videre: **ʔtuunii**",
+                "kicker": "46:4"
+              },
+              {
+                "title": "TO HAMZAT AL-WAṢL",
+                "ar": "ٱلِٱسْمُ",
+                "quran": "49:11",
+                "caption": "videre: **biʔsa lismu** · start: **alismu**",
+                "kicker": "49:11"
+              },
+              {
+                "title": "STOLEN ER STUM",
+                "ar": "تَفْتَؤُا۟",
+                "quran": "12:85",
+                "caption": "videre: **taftaʔu** · stop: **taftaʔ**",
+                "kicker": "12:85"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sådan gør du",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Find ordet",
+                "text": "Et særligt tegn eller et ord fra dette ark."
+              },
+              {
+                "title": "Se på situationen",
+                "text": "Videre, stop eller start."
+              },
+              {
+                "title": "Lyt og efterlign",
+                "text": "Ishmaam skal også ses: få det vist."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: særlige tilfælde",
+    "instructions": "Find det særlige ord i hvert vers. Sæt streg under, og skriv reglen på linjen. Sig ordet højt, både når du læser videre, og når du stopper på det.",
+    "find": [
+      {
+        "spot": "ch16-s001"
+      },
+      {
+        "spot": "ch16-s002"
+      },
+      {
+        "spot": "ch16-s003"
+      },
+      {
+        "spot": "ch16-s006"
+      },
+      {
+        "spot": "ch16-s007"
+      },
+      {
+        "spot": "ch16-s009"
+      },
+      {
+        "spot": "ch16-s011"
+      }
+    ],
+    "read": [
+      {
+        "quran": "7:196",
+        "ar": "إِنَّ وَلِـِّۧىَ ٱللَّهُ ٱلَّذِى نَزَّلَ ٱلْكِتَٰبَ ۖ وَهُوَ يَتَوَلَّى ٱلصَّٰلِحِينَ",
+        "look": "Den lille yaaʔ inde i det andet ord skal høres."
+      },
+      {
+        "quran": "27:29",
+        "ar": "قَالَتْ يَٰٓأَيُّهَا ٱلْمَلَؤُا۟ إِنِّىٓ أُلْقِىَ إِلَىَّ كِتَٰبٌ كَرِيمٌ",
+        "look": "Hamzah på waaw: læs videre, og waaw har ingen lyd."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch16-c001",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor behandles de særlige tilfælde kun kort?"
+      },
+      "back": {
+        "ar": "",
+        "en": "De regler, du har lært indtil nu, dækker cirka **98 %** af Koranen. Reglerne her gælder ét ord eller meget få ord hos Ḥafṣ, så du lærer at håndtere dem uden at gå dybere."
+      },
+      "tags": [
+        "orientation"
+      ],
+      "source": "lesson:saerlige-ord"
+    },
+    {
+      "id": "ch16-c002",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad fortæller en lille prik eller et rudeformet tegn på et ord dig ofte?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ordet følger en **særregel** for netop det ord, eller det har en særlig udtale, som skal kunne høres og ikke bare læses, som det står."
+      },
+      "tags": [
+        "orientation",
+        "symbol"
+      ],
+      "source": "lesson:saerlige-ord"
+    },
+    {
+      "id": "ch16-c003",
+      "rules": [
+        "imalah"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "مَجْر۪ىٰهَا",
+        "en": "Hvilken særregel gælder for dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Imaalah** (إِمَالَة): de almindelige regler giver ikke den rigtige udtale af ordet hos Ḥafṣ."
+      },
+      "quran": "11:41",
+      "tags": [
+        "imalah"
+      ],
+      "source": "lesson:imaalah"
+    },
+    {
+      "id": "ch16-c006",
+      "rules": [
+        "tashil"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "ءَا۬عْجَمِىٌّ",
+        "en": "Hvilken særregel gælder for dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tas-hiil** (تَسْهِيل): den anden hamzah gøres let."
+      },
+      "quran": "41:44",
+      "tags": [
+        "tashil"
+      ],
+      "source": "lesson:tas-hiil"
+    },
+    {
+      "id": "ch16-c007",
+      "rules": [
+        "tashil"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Tas-hiil (تَسْهِيل): hvad betyder ordet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**At gøre let**: udtalen af hamzah gøres let."
+      },
+      "tags": [
+        "tashil",
+        "term"
+      ],
+      "source": "lesson:tas-hiil"
+    },
+    {
+      "id": "ch16-c034",
+      "rules": [
+        "tashil"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "ـ۬",
+        "en": "En udfyldt prik oven på en hamzah"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Tas-hiil**: hamzah gøres let og siges mellem alif og hamzah, uden sit hak."
+      },
+      "tags": [
+        "symbol",
+        "tashil"
+      ],
+      "source": "lesson:tas-hiil"
+    },
+    {
+      "id": "ch16-c010",
+      "rules": [
+        "ishmam"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "تَأْمَ۫نَّا",
+        "en": "Hvilken særregel gælder for dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ishmaam** (إِشْمَام), på det dobbelte nuun."
+      },
+      "quran": "12:11",
+      "tags": [
+        "ishmam"
+      ],
+      "source": "lesson:ishmaam"
+    },
+    {
+      "id": "ch16-c011",
+      "rules": [
+        "ishmam"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Ishmaam (إِشْمَام): hvad betyder det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**At runde læberne**: læberne formes til et O."
+      },
+      "tags": [
+        "ishmam",
+        "term"
+      ],
+      "source": "lesson:ishmaam"
+    },
+    {
+      "id": "ch16-c032",
+      "rules": [
+        "al-ism"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "ٱلِٱسْمُ",
+        "en": "Hvorfor har dette ord to hamzat al-waṣl, og hvor tit sker det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Ordet for navn (ism) begynder selv med hamzat al-waṣl, og \"al\" foran giver én til. Det sker **kun ét sted** i Koranen (surah 49:11)."
+      },
+      "tags": [
+        "ism"
+      ],
+      "source": "lesson:hamzah-foerst",
+      "quran": "49:11"
+    },
+    {
+      "id": "ch16-c004",
+      "rules": [
+        "imalah"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "مَجْر۪ىٰهَا",
+        "en": "Imaalah ændrer dette ord på hvilke to måder?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1) Den første alif lyder **mellem alif og yaaʔ**. 2) Raaʔ er **let**, ikke tung, som reglen ellers ville give."
+      },
+      "tags": [
+        "imalah"
+      ],
+      "source": "lesson:imaalah",
+      "quran": "11:41"
+    },
+    {
+      "id": "ch16-c008",
+      "rules": [
+        "tashil"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "ءَا۬عْجَمِىٌّ",
+        "en": "Hvorfor bruges tas-hiil i dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "For at gøre **tre lyde dybt i halsen lige efter hinanden** (hamzah, hamzah, ʿayn) nemmere at sige."
+      },
+      "tags": [
+        "tashil"
+      ],
+      "source": "lesson:tas-hiil",
+      "quran": "41:44"
+    },
+    {
+      "id": "ch16-c009",
+      "rules": [
+        "tashil"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "ءَا۬عْجَمِىٌّ",
+        "en": "Tas-hiil her: hvilke lyde er normale, og hvilken gøres let?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Den **første hamzah og ʿayn** siges normalt. Den **anden hamzah** (med den udfyldte prik) har intet hak: den lyder **mellem alif og hamzah**."
+      },
+      "tags": [
+        "tashil"
+      ],
+      "source": "lesson:tas-hiil",
+      "quran": "41:44"
+    },
+    {
+      "id": "ch16-c012",
+      "rules": [
+        "ishmam"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "تَأْمَ۫نَّا",
+        "en": "Hvad er de tre trin i ishmaam i dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "1) Meem normalt, med iẓhaar. 2) Det dobbelte nuun med **ghunnah, 2 slag**. 3) **Lige før ghunnah slutter** (før alif) rundes læberne."
+      },
+      "tags": [
+        "ishmam"
+      ],
+      "source": "lesson:ishmaam",
+      "quran": "12:11"
+    },
+    {
+      "id": "ch16-c014",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "يَسْتَحْىِۦ",
+        "en": "Du læser videre til næste ord: hvor mange yaaʔ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**To**: yaaʔ sidst i ordet og den lille yaaʔ efter den."
+      },
+      "quran": "28:4",
+      "translit": "yastaḥyii",
+      "tags": [
+        "small-ya"
+      ],
+      "source": "lesson:den-lille-yaa"
+    },
+    {
+      "id": "ch16-c015",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "يَسْتَحْىِۦ",
+        "en": "Du stopper på dette ord: hvad siger du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Stadig **to yaaʔ**; den anden strækkes **2 slag** (naturlig madd). Særreglen: den lille yaaʔ siges, uanset om du stopper eller læser videre."
+      },
+      "quran": "28:4",
+      "translit": "yastaḥyii",
+      "tags": [
+        "small-ya",
+        "stopping"
+      ],
+      "source": "lesson:den-lille-yaa"
+    },
+    {
+      "id": "ch16-c016",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "يَسْتَحْىِۦ",
+        "en": "Hvilke andre ord følger samme regel som dette ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Alle former af roden **ح ي ي** (ḥ-y-y), fx yuḥyii, tuḥyii, nuḥyii, og fire ord mere: waliyyii (12:101), waliyyiya (7:196), talwuu (4:135) og faʔwuu (18:16)."
+      },
+      "tags": [
+        "small-ya"
+      ],
+      "source": "lesson:den-lille-yaa",
+      "quran": "28:4"
+    },
+    {
+      "id": "ch16-c024",
+      "rules": [
+        "ituni"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "ٱئْتُونِى",
+        "en": "Hvilke to hamzah'er begynder dette ord med, og hvor mange siger du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Hamzat al-waṣl** og så **hamzat al-qaṭʿ**. Du siger kun **én** af dem, aldrig begge."
+      },
+      "quran": "46:4",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-foerst"
+    },
+    {
+      "id": "ch16-c025",
+      "rules": [
+        "ituni"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "ٱئْتُونِى",
+        "en": "Du starter på dette ord: hvordan læses det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Som اِيتُونِي: hamzat al-waṣl får kasrah, og den anden hamzah bliver til et langt ii."
+      },
+      "quran": "46:4",
+      "translit": "iituunii",
+      "tags": [
+        "hamzah",
+        "starting"
+      ],
+      "source": "lesson:hamzah-foerst"
+    },
+    {
+      "id": "ch16-c026",
+      "rules": [
+        "ituni"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى",
+        "en": "Du binder det sidste ord sammen med ordet før: hvordan læses det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Hamzat al-waṣl falder væk, og **hamzat al-qaṭʿ** siges: ...samaawaati ʔtuunii."
+      },
+      "quran": "46:4",
+      "translit": "fis-samaawaati ʔtuunii",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-foerst"
+    },
+    {
+      "id": "ch16-c027",
+      "rules": [
+        "final-hamzah-seat"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "تَفْتَؤُا۟",
+        "en": "Hvordan læses slutningen, når du læser videre, og når du stopper?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: hamzah med **ḍammah** (taftaʔu). Stop: hamzah med **sukuun** (taftaʔ). Waaw siges **aldrig**."
+      },
+      "quran": "12:85",
+      "translit": "taftaʔu",
+      "tags": [
+        "hamzah",
+        "stopping"
+      ],
+      "source": "lesson:hamzah-sidst"
+    },
+    {
+      "id": "ch16-c030",
+      "rules": [
+        "al-ism"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ",
+        "en": "Du læser videre gennem det andet ord: hvad siger du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Spring **begge** hamzat al-waṣl over, og sig kun **laam med kasrah**: biʔsa lismul-fusuuqu."
+      },
+      "quran": "49:11",
+      "translit": "biʔsa lismul-fusuuqu",
+      "tags": [
+        "ism",
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-foerst"
+    },
+    {
+      "id": "ch16-c031",
+      "rules": [
+        "al-ism"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "ٱلِٱسْمُ ٱلْفُسُوقُ",
+        "en": "Du starter på det første ord: hvad siger du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun den **første** hamzat al-waṣl (den i \"al\"); den anden falder væk: det læses اَلِسْمُ."
+      },
+      "quran": "49:11",
+      "translit": "alismul-fusuuqu",
+      "tags": [
+        "ism",
+        "starting"
+      ],
+      "source": "lesson:hamzah-foerst"
+    },
+    {
+      "id": "ch16-c017",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فَيُحْىِۦ بِهِ ٱلْأَرْضَ",
+        "en": "Roden ح ي ي: hvordan læses det første ord, hvis du stopper på det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Med **to yaaʔ**, den anden som naturlig madd i 2 slag: fayuḥyii."
+      },
+      "quran": "30:24",
+      "translit": "fayuḥyii bihil-ʔarḍa",
+      "tags": [
+        "small-ya",
+        "stopping"
+      ],
+      "source": "lesson:den-lille-yaa"
+    },
+    {
+      "id": "ch16-c020",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "أَنتَ وَلِىِّۦ",
+        "en": "Hvordan behandles det andet ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Samme regel som i yastaḥyii: den lille yaaʔ **siges**, også når du stopper på ordet."
+      },
+      "quran": "12:101",
+      "tags": [
+        "small-ya"
+      ],
+      "source": "lesson:den-lille-yaa"
+    },
+    {
+      "id": "ch16-c021",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "إِنَّ وَلِـِّۧىَ ٱللَّهُ",
+        "en": "Hvilken regel dækker det andet ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det er et af de fire ekstra ord under reglen for yastaḥyii: den lille yaaʔ er et rigtigt bogstav og siges."
+      },
+      "quran": "7:196",
+      "tags": [
+        "small-ya"
+      ],
+      "source": "lesson:den-lille-yaa"
+    },
+    {
+      "id": "ch16-c022",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَإِن تَلْوُۥٓا۟",
+        "en": "Hvad med den lille waaw i det andet ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Den siges, både når du læser videre og når du stopper: talwuu. Samme regel som i yastaḥyii, med waaw i stedet for yaaʔ."
+      },
+      "quran": "4:135",
+      "translit": "wa ʔin talwuu",
+      "tags": [
+        "small-ya"
+      ],
+      "source": "lesson:den-lille-yaa"
+    },
+    {
+      "id": "ch16-c023",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فَأْوُۥٓا۟ إِلَى ٱلْكَهْفِ",
+        "en": "Hvad med den lille waaw i det første ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Den siges, både når du læser videre og når du stopper: faʔwuu. Det er et af de fire ekstra ord under reglen for yastaḥyii."
+      },
+      "quran": "18:16",
+      "translit": "faʔwuu ʔilal-kahfi",
+      "tags": [
+        "small-ya"
+      ],
+      "source": "lesson:den-lille-yaa"
+    },
+    {
+      "id": "ch16-c028",
+      "rules": [
+        "final-hamzah-seat"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "يَبْدَؤُا۟ ٱلْخَلْقَ",
+        "en": "Hvordan læses slutningen af det første ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Som taftaʔu (12:85): waaw er kun stol for hamzah og er stum. Videre: hamzah med ḍammah; stop: hamzah med sukuun."
+      },
+      "quran": "10:4",
+      "translit": "yabdaʔul-khalqa",
+      "tags": [
+        "hamzah"
+      ],
+      "source": "lesson:hamzah-sidst"
+    },
+    {
+      "id": "ch16-c029",
+      "rules": [
+        "final-hamzah-seat"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "ٱلْبَارِئُ ٱلْمُصَوِّرُ",
+        "en": "Hamzah på yaaʔ sidst i det første ord: hvordan læses det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Samme regel som hamzah på waaw: yaaʔ siges ikke. Videre: al-baariʔu; stop: al-baariʔ (hamzah med sukuun)."
+      },
+      "quran": "59:24",
+      "translit": "al-baariʔul-muṣawwiru",
+      "tags": [
+        "hamzah",
+        "stopping"
+      ],
+      "source": "lesson:hamzah-sidst"
+    },
+    {
+      "id": "ch16-c037",
+      "rules": [
+        "imalah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Imaalah: hvad gør kæben og tungen ved raaʔ?",
+        "ar": "مَجْر۪ىٰهَا"
+      },
+      "back": {
+        "en": "Kæben lukker sig et stykke fra **a** mod **i**, og bagtungen bliver nede, så raaʔ er **let**.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:imaalah",
+      "quran": "11:41"
+    },
+    {
+      "id": "ch16-c038",
+      "rules": [
+        "tashil"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Tas-hiil: hvor hårdt lukker du struben på den anden hamzah?",
+        "ar": "ءَا۬عْجَمِىٌّ"
+      },
+      "back": {
+        "en": "Kun **let**: samme sted som en hamzah, men med mindre kraft, glidende mod alif.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:tas-hiil",
+      "quran": "41:44"
+    },
+    {
+      "id": "ch16-c039",
+      "rules": [
+        "ishmam"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Med hvilken sans opfanger du ishmaam i dette ord?",
+        "ar": "تَأْمَ۫نَّا"
+      },
+      "back": {
+        "en": "**Synet**: læberne rundes lydløst under ghunnah.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:ishmaam",
+      "quran": "12:11"
+    },
+    {
+      "id": "ch16-c040",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Stop på dette ord. Hvordan slutter det?",
+        "ar": "وَيَسْتَحْىِۦ"
+      },
+      "back": {
+        "en": "Med et langt **ii** i 2 slag efter den skrevne yaaʔ: wa yastaḥyii.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:den-lille-yaa",
+      "quran": "28:4"
+    },
+    {
+      "id": "ch16-c041",
+      "rules": [
+        "final-hamzah-seat"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Stop på dette ord. Hvad slutter din lyd med?",
+        "ar": "ٱلْمَلَؤُا۟"
+      },
+      "back": {
+        "en": "En **lukket hamzah**: al-malaʔ. Waaw og alif er stumme.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:hamzah-sidst",
+      "quran": "27:29"
+    },
+    {
+      "id": "ch16-c005",
+      "rules": [
+        "imalah"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Hvad er vigtigst for at få imaalah rigtigt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "At **lytte til et forbillede** og efterligne det: lyden kan ikke regnes ud fra de almindelige regler."
+      },
+      "tags": [
+        "imalah",
+        "caution"
+      ],
+      "source": "lesson:imaalah"
+    },
+    {
+      "id": "ch16-c013",
+      "rules": [
+        "ishmam"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "تَأْمَ۫نَّا",
+        "en": "Er ishmaam den eneste måde at læse dette ord på?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Nej. Der findes en anden måde, **ikhtilaas** (اِخْتِلَاس), men den hører til et højere niveau; her bruger vi ishmaam. Få det vist: ishmaam skal både **ses** og høres."
+      },
+      "tags": [
+        "ishmam",
+        "caution"
+      ],
+      "source": "lesson:ishmaam",
+      "quran": "12:11"
+    },
+    {
+      "id": "ch16-c018",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ",
+        "en": "Den lille yaaʔ er ikke skrevet på det andet ord. Hvad siger du, hvis du stopper dér?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Du siger **stadig** den anden yaaʔ: yuḥyii. Den er kun udeladt i skriften på grund af **iltiqaaʔ as-saakinayn** (kapitel 13)."
+      },
+      "quran": "2:73",
+      "tags": [
+        "small-ya",
+        "caution"
+      ],
+      "source": "lesson:den-lille-yaa"
+    },
+    {
+      "id": "ch16-c019",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "كَيْفَ تُحْىِ ٱلْمَوْتَىٰ",
+        "en": "Samme rod ح ي ي. Du stopper på det andet ord: hvad siger du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "To yaaʔ, tuḥyii, selv om den anden yaaʔ ikke er skrevet (iltiqaaʔ as-saakinayn, når du læser videre)."
+      },
+      "quran": "2:260",
+      "tags": [
+        "small-ya",
+        "stopping"
+      ],
+      "source": "lesson:den-lille-yaa"
+    },
+    {
+      "id": "ch16-c033",
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Pas på: betyder \"stop på et ord\" i dette kapitel, at du frit må stoppe dér?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Nej. Midt i et vers stopper du kun af nød, fx når luften slipper op, eller når en lærer prøver dig. Hvor du selv vælger at stoppe, følger kapitel 3."
+      },
+      "tags": [
+        "stopping",
+        "caution"
+      ],
+      "source": "lesson:saerlige-ord"
+    },
+    {
+      "id": "ch16-c035",
+      "rules": [
+        "imalah"
+      ],
+      "front": {
+        "ar": "ـ۪",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Imaalah** (ét ord, surah 11:41): alif lyder mellem alif og yaaʔ, og raaʔ er let. Efterlign en oplæser."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "special"
+      ],
+      "source": "lesson:imaalah"
+    },
+    {
+      "id": "ch16-c036",
+      "rules": [
+        "ishmam"
+      ],
+      "front": {
+        "ar": "ـ۫",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ishmaam** (ét ord, surah 12:11): rund læberne lige før ghunnah på det dobbelte nuun slutter."
+      },
+      "step": 4,
+      "tags": [
+        "symbol",
+        "special"
+      ],
+      "source": "lesson:ishmaam"
+    },
+    {
+      "id": "ch16-c042",
+      "rules": [
+        "al-ism"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Findes der en anden godkendt måde at starte på ٱلِٱسْمُ?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**Ja**: nogle lærere tillader også at starte på laam, lismu. Kurset lærer alismu.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:hamzah-foerst"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch16-q026",
+      "step": 1,
+      "prompt": {
+        "en": "Cirka hvor stor en del af Koranen dækker de almindelige regler?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "50 %"
+        },
+        {
+          "en": "98 %"
+        },
+        {
+          "en": "75 %"
+        }
+      ],
+      "correct": 1,
+      "explanation": "De almindelige regler dækker cirka 98 %; dette kapitel tager sig af de få tilbageværende tilfælde på enkelte ord.",
+      "source": "lesson:saerlige-ord"
+    },
+    {
+      "id": "ch16-q001",
+      "rules": [
+        "imalah"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken særregel gælder for dette ord hos Ḥafṣ?",
+        "ar": "مَجْر۪ىٰهَا"
+      },
+      "quran": "11:41",
+      "options": [
+        {
+          "en": "Imaalah"
+        },
+        {
+          "en": "Iẓhaar"
+        },
+        {
+          "en": "Tas-hiil"
+        },
+        {
+          "en": "Ishmaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ordet i 11:41 læses med imaalah: den første alif mellem alif og yaaʔ, og let raaʔ.",
+      "source": "lesson:imaalah"
+    },
+    {
+      "id": "ch16-q004",
+      "rules": [
+        "tashil"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken særregel gælder for dette ord?",
+        "ar": "ءَا۬عْجَمِىٌّ"
+      },
+      "quran": "41:44",
+      "options": [
+        {
+          "en": "Tas-hiil"
+        },
+        {
+          "en": "Imaalah"
+        },
+        {
+          "en": "Ishmaam"
+        },
+        {
+          "en": "Hamzat al-waṣl falder væk"
+        }
+      ],
+      "correct": 0,
+      "explanation": "I 41:44 bruges tas-hiil: den anden hamzah gøres let (tegnet er en udfyldt prik).",
+      "source": "lesson:tas-hiil"
+    },
+    {
+      "id": "ch16-q007",
+      "rules": [
+        "tashil"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvad betyder ordet tas-hiil (تَسْهِيل)?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "At runde læberne"
+        },
+        {
+          "en": "At gøre let"
+        },
+        {
+          "en": "At gøre tydelig"
+        },
+        {
+          "en": "At smelte sammen"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tas-hiil betyder at gøre let. At runde læberne er ishmaam, at smelte sammen er idghaam, og at gøre tydelig er iẓhaar.",
+      "source": "lesson:tas-hiil"
+    },
+    {
+      "id": "ch16-q008",
+      "rules": [
+        "ishmam"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvilken særregel gælder for dette ord?",
+        "ar": "تَأْمَ۫نَّا"
+      },
+      "quran": "12:11",
+      "options": [
+        {
+          "en": "Tas-hiil"
+        },
+        {
+          "en": "Ikhfaaʔ"
+        },
+        {
+          "en": "Ishmaam"
+        },
+        {
+          "en": "Imaalah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "I 12:11 læses det dobbelte nuun (på dette niveau) med ishmaam.",
+      "source": "lesson:ishmaam"
+    },
+    {
+      "id": "ch16-q011",
+      "rules": [
+        "ishmam"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvad betyder ishmaam (إِشْمَام)?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "At skjule nuun"
+        },
+        {
+          "en": "At gøre hamzah let"
+        },
+        {
+          "en": "At runde læberne til et O"
+        },
+        {
+          "en": "At lade alif hælde mod yaaʔ"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Ishmaam er at runde læberne. At gøre hamzah let er tas-hiil, at lade alif hælde er imaalah, og at skjule er ikhfaaʔ.",
+      "source": "lesson:ishmaam"
+    },
+    {
+      "id": "ch16-q024",
+      "rules": [
+        "al-ism"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "Hvor tit forekommer tilfældet i dette ord i Koranen?",
+        "ar": "ٱلِٱسْمُ"
+      },
+      "options": [
+        {
+          "en": "Fire gange"
+        },
+        {
+          "en": "I flere vers"
+        },
+        {
+          "en": "To gange"
+        },
+        {
+          "en": "Kun én gang"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Det forekommer kun ét sted: surah 49:11.",
+      "source": "lesson:hamzah-foerst",
+      "quran": "49:11"
+    },
+    {
+      "id": "ch16-q003",
+      "rules": [
+        "imalah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Med imaalah i dette ord, hvordan lyder den første alif?",
+        "ar": "مَجْر۪ىٰهَا"
+      },
+      "quran": "11:41",
+      "options": [
+        {
+          "en": "Mellem alif og waaw"
+        },
+        {
+          "en": "Mellem alif og yaaʔ"
+        },
+        {
+          "en": "Mellem alif og hamzah"
+        },
+        {
+          "en": "Som en almindelig alif i 2 slag"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Imaalah lader alif hælde mod yaaʔ. \"Mellem alif og hamzah\" er tas-hiil.",
+      "source": "lesson:imaalah"
+    },
+    {
+      "id": "ch16-q002",
+      "rules": [
+        "imalah"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Med imaalah i dette ord, hvordan udtales raaʔ?",
+        "ar": "مَجْر۪ىٰهَا"
+      },
+      "quran": "11:41",
+      "options": [
+        {
+          "en": "Let"
+        },
+        {
+          "en": "Tung ved stop, let når man læser videre"
+        },
+        {
+          "en": "Tung"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Imaalah gør raaʔ let, ikke tung, som den almindelige regel ville give.",
+      "source": "lesson:imaalah"
+    },
+    {
+      "id": "ch16-q005",
+      "rules": [
+        "tashil"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvilken lyd i dette ord gøres let?",
+        "ar": "ءَا۬عْجَمِىٌّ"
+      },
+      "quran": "41:44",
+      "options": [
+        {
+          "en": "Yaaʔ med shaddah"
+        },
+        {
+          "en": "Den anden hamzah"
+        },
+        {
+          "en": "ʿAyn"
+        },
+        {
+          "en": "Den første hamzah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Den første hamzah og ʿayn er normale; kun den anden hamzah gøres let, mellem alif og hamzah.",
+      "source": "lesson:tas-hiil"
+    },
+    {
+      "id": "ch16-q006",
+      "rules": [
+        "tashil"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvorfor bruges tas-hiil i dette ord?",
+        "ar": "ءَا۬عْجَمِىٌّ"
+      },
+      "options": [
+        {
+          "en": "For at gøre raaʔ let"
+        },
+        {
+          "en": "For at undgå, at to stille bogstaver mødes"
+        },
+        {
+          "en": "Fordi ordet står sidst i et vers"
+        },
+        {
+          "en": "For at gøre tre lyde dybt i halsen i træk lettere"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Hamzah, hamzah og ʿayn kommer lige efter hinanden; en let anden hamzah gør dem nemmere at sige.",
+      "source": "lesson:tas-hiil",
+      "quran": "41:44"
+    },
+    {
+      "id": "ch16-q009",
+      "rules": [
+        "ishmam"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvornår præcis runder du læberne i dette ord?",
+        "ar": "تَأْمَ۫نَّا"
+      },
+      "quran": "12:11",
+      "options": [
+        {
+          "en": "På meem"
+        },
+        {
+          "en": "Ved hamzah"
+        },
+        {
+          "en": "Lige før ghunnah slutter, før alif"
+        },
+        {
+          "en": "Efter alif"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Meem siges normalt med iẓhaar, nuun får ghunnah i 2 slag, og læberne rundes lige før ghunnah slutter.",
+      "source": "lesson:ishmaam"
+    },
+    {
+      "id": "ch16-q010",
+      "rules": [
+        "ishmam",
+        "ghunnah-mushaddad"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvor lang er ghunnah på det dobbelte nuun her?",
+        "ar": "تَأْمَ۫نَّا"
+      },
+      "quran": "12:11",
+      "options": [
+        {
+          "en": "6 slag"
+        },
+        {
+          "en": "4 slag"
+        },
+        {
+          "en": "Ingen ghunnah"
+        },
+        {
+          "en": "2 slag"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Det dobbelte nuun får ghunnah i to slag, som ethvert nuun med shaddah.",
+      "source": "lesson:ishmaam"
+    },
+    {
+      "id": "ch16-q012",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Du stopper på dette ord: hvad siger du?",
+        "ar": "يَسْتَحْىِۦ"
+      },
+      "quran": "28:4",
+      "options": [
+        {
+          "en": "To yaaʔ, den anden strakt 2 slag"
+        },
+        {
+          "en": "Én yaaʔ med kasrah"
+        },
+        {
+          "en": "Én yaaʔ med sukuun"
+        },
+        {
+          "en": "To yaaʔ, den anden strakt 4-5 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Særreglen: den lille yaaʔ siges også ved stop, som naturlig madd i 2 slag.",
+      "source": "lesson:den-lille-yaa"
+    },
+    {
+      "id": "ch16-q016",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Hvilket af disse følger samme regel som dette ord?",
+        "ar": "يَسْتَحْىِۦ"
+      },
+      "options": [
+        {
+          "en": "majraahaa (11:41)"
+        },
+        {
+          "en": "al-ismu (49:11)"
+        },
+        {
+          "en": "taftaʔu (12:85)"
+        },
+        {
+          "en": "faʔwuu (18:16)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "De fire ekstra ord er waliyyii (12:101), waliyyiya (7:196), talwuu (4:135) og faʔwuu (18:16).",
+      "source": "lesson:den-lille-yaa",
+      "quran": "28:4"
+    },
+    {
+      "id": "ch16-q017",
+      "rules": [
+        "ituni"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Du starter på dette ord. Hvordan læser du det?",
+        "ar": "ٱئْتُونِى"
+      },
+      "quran": "46:4",
+      "options": [
+        {
+          "en": "atuunii (start med fatḥah)"
+        },
+        {
+          "en": "iʔtuunii (begge hamzah'er)"
+        },
+        {
+          "en": "ʔtuunii (ingen hamzat al-waṣl)"
+        },
+        {
+          "en": "iituunii (én hamzah)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Ved start får hamzat al-waṣl kasrah, og den anden hamzah bliver til et langt ii; aldrig begge hamzah'er.",
+      "source": "lesson:hamzah-foerst"
+    },
+    {
+      "id": "ch16-q018",
+      "rules": [
+        "ituni"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Bundet sammen med ordet før: hvordan læses det sidste ord?",
+        "ar": "فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى"
+      },
+      "quran": "46:4",
+      "options": [
+        {
+          "en": "...samaawaati iʔtuunii"
+        },
+        {
+          "en": "...samaawaati iituunii"
+        },
+        {
+          "en": "...samaawaati ʔtuunii"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Bundet sammen falder hamzat al-waṣl væk, og kun hamzat al-qaṭʿ siges.",
+      "source": "lesson:hamzah-foerst"
+    },
+    {
+      "id": "ch16-q019",
+      "rules": [
+        "final-hamzah-seat"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Du stopper på dette ord: hvordan læses slutningen?",
+        "ar": "تَفْتَؤُا۟"
+      },
+      "quran": "12:85",
+      "options": [
+        {
+          "en": "taftaʔ (hamzah med sukuun)"
+        },
+        {
+          "en": "taftaʔu (med ḍammah)"
+        },
+        {
+          "en": "taftaw (waaw saakinah)"
+        },
+        {
+          "en": "taftaʔuu (langt uu)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved stop får hamzah sukuun; waaw siges aldrig. Læser du videre: taftaʔu.",
+      "source": "lesson:hamzah-sidst"
+    },
+    {
+      "id": "ch16-q022",
+      "rules": [
+        "al-ism"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Du læser videre: hvordan udtales det andet ord?",
+        "ar": "بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ"
+      },
+      "quran": "49:11",
+      "options": [
+        {
+          "en": "biʔsa lismu (begge hamzah'er falder væk)"
+        },
+        {
+          "en": "biʔsa al-ismu (den første hamzah bliver)"
+        },
+        {
+          "en": "biʔsal-ismu (den anden hamzah bliver)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Læser du videre, falder begge hamzat al-waṣl væk; kun laam med kasrah siges.",
+      "source": "lesson:hamzah-foerst"
+    },
+    {
+      "id": "ch16-q023",
+      "rules": [
+        "al-ism"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Du starter på dette ord. Hvordan udtales det?",
+        "ar": "ٱلِٱسْمُ"
+      },
+      "quran": "49:11",
+      "options": [
+        {
+          "en": "ismu (kun den anden hamzah)"
+        },
+        {
+          "en": "lismu (ingen hamzah)"
+        },
+        {
+          "en": "al-ismu (begge hamzah'er)"
+        },
+        {
+          "en": "alismu (kun den første hamzah)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Ved start siges kun den første hamzat al-waṣl (den i \"al\"), og den anden falder væk.",
+      "source": "lesson:hamzah-foerst"
+    },
+    {
+      "id": "ch16-q015",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på det andet ord: hvad sker der med den lille waaw?",
+        "ar": "وَإِن تَلْوُۥٓا۟"
+      },
+      "quran": "4:135",
+      "options": [
+        {
+          "en": "Den siges (talwuu)"
+        },
+        {
+          "en": "Den falder væk (talw)"
+        },
+        {
+          "en": "Den siges kun, når man læser videre"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ordet i 4:135 er et af de fire ekstra ord under reglen for yastaḥyii: det lille bogstav siges, både videre og ved stop.",
+      "source": "lesson:den-lille-yaa"
+    },
+    {
+      "id": "ch16-q020",
+      "rules": [
+        "final-hamzah-seat"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre: hvad sker der med waaw sidst i det første ord?",
+        "ar": "يَبْدَؤُا۟ ٱلْخَلْقَ"
+      },
+      "quran": "10:4",
+      "options": [
+        {
+          "en": "Den er stum: kun hamzah med ḍammah læses"
+        },
+        {
+          "en": "Den læses som en waaw med ḍammah"
+        },
+        {
+          "en": "Den læses som et langt uu"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Som i taftaʔu: waaw er kun stol for hamzah og tæller ikke, hverken ved stop eller videre.",
+      "source": "lesson:hamzah-sidst"
+    },
+    {
+      "id": "ch16-q021",
+      "rules": [
+        "final-hamzah-seat"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på det første ord. Hvordan læses det?",
+        "ar": "ٱلْبَارِئُ ٱلْمُصَوِّرُ"
+      },
+      "quran": "59:24",
+      "options": [
+        {
+          "en": "al-baarii"
+        },
+        {
+          "en": "al-baariʔu"
+        },
+        {
+          "en": "al-baariʔ"
+        },
+        {
+          "en": "al-baariʔii"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Hamzah på yaaʔ følger samme regel: yaaʔ er stum, og ved stop får hamzah sukuun.",
+      "source": "lesson:hamzah-sidst"
+    },
+    {
+      "id": "ch16-q030",
+      "rules": [
+        "ishmam"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad gør dine læber i dette ord, og kan det høres?",
+        "ar": "تَأْمَ۫نَّا"
+      },
+      "options": [
+        {
+          "en": "Rundes under ghunnah, lydløst"
+        },
+        {
+          "en": "Rundes og lægger en kort u-lyd til"
+        },
+        {
+          "en": "Bliver lukket gennem hele nuun"
+        },
+        {
+          "en": "Spredes som til et kort i og lægger lyden til"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ishmaam er kun en mundstilling. En u-lyd ville lægge en vokal til, som ikke er der.",
+      "source": "lesson:ishmaam",
+      "quran": "12:11"
+    },
+    {
+      "id": "ch16-q031",
+      "rules": [
+        "final-hamzah-seat"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre forbi dette ord. Hvilken vokallyd følger efter laam?",
+        "ar": "ٱلْمَلَؤُا۟"
+      },
+      "options": [
+        {
+          "en": "Et kort a og så hamzah med u"
+        },
+        {
+          "en": "Et langt uu helt uden hamzah"
+        },
+        {
+          "en": "Et langt aa og så en waaw"
+        },
+        {
+          "en": "Et kort u og så et langt uu"
+        }
+      ],
+      "correct": 0,
+      "explanation": "malaʔu: hamzah får sin ḍammah; waaw er kun dens stol.",
+      "source": "lesson:hamzah-sidst",
+      "quran": "27:29"
+    },
+    {
+      "id": "ch16-q013",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Den lille yaaʔ er ikke skrevet på det andet ord. Stopper du dér, så:",
+        "ar": "كَذَٰلِكَ يُحْىِ ٱللَّهُ"
+      },
+      "quran": "2:73",
+      "options": [
+        {
+          "en": "Må du slet ikke stoppe dér"
+        },
+        {
+          "en": "Stopper du på kasrah"
+        },
+        {
+          "en": "Stopper du på én yaaʔ med sukuun"
+        },
+        {
+          "en": "Siger du stadig den anden yaaʔ (yuḥyii)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Roden ḥ-y-y: den anden yaaʔ siges ved stop, også når du ikke kan se den skrevet.",
+      "source": "lesson:den-lille-yaa"
+    },
+    {
+      "id": "ch16-q014",
+      "rules": [
+        "yastahyi",
+        "sakinain-drop-madd"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvorfor mangler den lille yaaʔ i skriften på det første ord?",
+        "ar": "يُحْىِ ٱللَّهُ"
+      },
+      "options": [
+        {
+          "en": "Imaalah"
+        },
+        {
+          "en": "Iltiqaaʔ as-saakinayn"
+        },
+        {
+          "en": "Idghaam"
+        },
+        {
+          "en": "Tas-hiil"
+        }
+      ],
+      "correct": 1,
+      "explanation": "To stille lyde mødes, når man læser videre, så tegnet skrives ikke (kapitel 13); ved stop siges den alligevel.",
+      "source": "lesson:den-lille-yaa",
+      "quran": "2:73"
+    },
+    {
+      "id": "ch16-q025",
+      "step": 4,
+      "prompt": {
+        "en": "Når kapitlet siger \"stop på\" et ord midt i et vers, hvornår må du så faktisk gøre det?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Når som helst"
+        },
+        {
+          "en": "Kun hvis du er nødt til det (fx for vejret) eller bliver prøvet"
+        },
+        {
+          "en": "Kun på et ord med en lille yaaʔ"
+        },
+        {
+          "en": "Aldrig, under ingen omstændigheder"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ellers følger du stopreglerne i kapitel 3.",
+      "source": "lesson:saerlige-ord"
+    },
+    {
+      "id": "ch16-q027",
+      "rules": [
+        "imalah"
+      ],
+      "prompt": {
+        "en": "Hvilken særregel markerer dette tegn?",
+        "ar": "ـ۪"
+      },
+      "options": [
+        {
+          "en": "Imaalah"
+        },
+        {
+          "en": "Tas-hiil"
+        },
+        {
+          "en": "Ishmaam"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Imaalah (11:41): alif mellem alif og yaaʔ, og let raaʔ.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:imaalah"
+    },
+    {
+      "id": "ch16-q028",
+      "rules": [
+        "tashil"
+      ],
+      "prompt": {
+        "en": "Hvilken særregel markerer dette tegn?",
+        "ar": "ـ۬"
+      },
+      "options": [
+        {
+          "en": "Imaalah"
+        },
+        {
+          "en": "Tas-hiil"
+        },
+        {
+          "en": "Ishmaam"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tas-hiil (41:44): den anden hamzah gøres let.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:tas-hiil"
+    },
+    {
+      "id": "ch16-q029",
+      "rules": [
+        "ishmam"
+      ],
+      "prompt": {
+        "en": "Hvilken særregel markerer dette tegn?",
+        "ar": "ـ۫"
+      },
+      "options": [
+        {
+          "en": "Imaalah"
+        },
+        {
+          "en": "Tas-hiil"
+        },
+        {
+          "en": "Ishmaam"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Ishmaam (12:11): rund læberne, før ghunnah slutter.",
+      "step": 4,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:ishmaam"
+    },
+    {
+      "id": "ch16-q032",
+      "rules": [
+        "imalah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven læser مَجْر۪ىٰهَا med et tydeligt langt ii. Hvad gik galt?",
+        "ar": "مَجْر۪ىٰهَا"
+      },
+      "options": [
+        {
+          "en": "Vokalen hældte hele vejen; den skal ligge midt imellem"
+        },
+        {
+          "en": "Raaʔ skulle have været tung, som den sædvanlige regel siger"
+        },
+        {
+          "en": "Det skulle have været et almindeligt aa"
+        },
+        {
+          "en": "Der skulle have været en saktah efter raaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Imaalah ligger mellem alif og yaaʔ. Et almindeligt aa er den modsatte fejl, og raaʔ er let.",
+      "source": "lesson:imaalah",
+      "quran": "11:41"
+    },
+    {
+      "id": "ch16-q033",
+      "rules": [
+        "tashil"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Hvor mange faste hak i struben skal høres i ءَا۬عْجَمِىٌّ?",
+        "ar": "ءَا۬عْجَمِىٌّ"
+      },
+      "options": [
+        {
+          "en": "Ét, på den første hamzah"
+        },
+        {
+          "en": "To, ét på hver hamzah"
+        },
+        {
+          "en": "Slet ingen"
+        },
+        {
+          "en": "Ét, på den anden hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kun den anden hamzah gøres let; den første er en almindelig hamzah.",
+      "source": "lesson:tas-hiil",
+      "quran": "41:44"
+    },
+    {
+      "id": "ch16-q034",
+      "rules": [
+        "ituni"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du starter på dette ord. En ven siger iʔtuunii. Hvad skulle det være?",
+        "ar": "ٱئْتُونِى"
+      },
+      "options": [
+        {
+          "en": "iituunii, med et langt ii og intet andet hak"
+        },
+        {
+          "en": "ʔtuunii, med en stille hamzah først"
+        },
+        {
+          "en": "atuunii, med et kort a"
+        },
+        {
+          "en": "iʔtuunii er allerede rigtigt, når du starter her"
+        }
+      ],
+      "correct": 0,
+      "explanation": "To hamzah'er siges aldrig begge. ʔtuunii bruges kun, når man binder fra ordet før.",
+      "source": "lesson:hamzah-foerst",
+      "quran": "46:4"
+    },
+    {
+      "id": "ch16-q035",
+      "rules": [
+        "yastahyi"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du stopper på وَيَسْتَحْىِۦ. En ven slutter det med wa yastaḥ. Hvad mangler?",
+        "ar": "وَيَسْتَحْىِۦ"
+      },
+      "options": [
+        {
+          "en": "Begge yaaʔ-lyde: yii skal høres"
+        },
+        {
+          "en": "Kun en kasrah på ḥaaʔ"
+        },
+        {
+          "en": "Et afsluttende haaʔ med sukuun efter ḥaaʔ"
+        },
+        {
+          "en": "En ghunnah i 2 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Yaaʔ og den lille yaaʔ siges begge ved stop: wa yastaḥyii.",
+      "source": "lesson:den-lille-yaa",
+      "quran": "28:4"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch16-s001",
+      "rules": [
+        "imalah"
+      ],
+      "quran": "11:41",
+      "ar": "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌ رَّحِيمٌ",
+      "word": "مَجْر۪ىٰهَا",
+      "prompt": "Hvordan læses det markerede ord hos Ḥafṣ?",
+      "options": [
+        {
+          "en": "Imaalah: den første alif lyder mellem alif og yaaʔ, men raaʔ forbliver tung"
+        },
+        {
+          "en": "Almindelige regler: en normal alif og tung raaʔ"
+        },
+        {
+          "en": "Imaalah: den første alif lyder mellem alif og yaaʔ, og raaʔ er let"
+        },
+        {
+          "en": "Tas-hiil: alif gøres let, mellem alif og hamzah"
+        }
+      ],
+      "correct": 2,
+      "explanation": "11:41, مَجْر۪ىٰهَا: imaalah. Den første alif lyder mellem alif og yaaʔ, og raaʔ er let; de almindelige regler giver den forkerte lyd.",
+      "source": "lesson:imaalah",
+      "step": 3
+    },
+    {
+      "id": "ch16-s002",
+      "rules": [
+        "tashil"
+      ],
+      "quran": "41:44",
+      "ar": "وَلَوْ جَعَلْنَٰهُ قُرْءَانًا أَعْجَمِيًّا لَّقَالُوا۟ لَوْلَا فُصِّلَتْ ءَايَٰتُهُۥٓ ۖ ءَا۬عْجَمِىٌّ وَعَرَبِىٌّ ۗ قُلْ هُوَ لِلَّذِينَ ءَامَنُوا۟ هُدًى وَشِفَآءٌ ۖ وَٱلَّذِينَ لَا يُؤْمِنُونَ فِىٓ ءَاذَانِهِمْ وَقْرٌ وَهُوَ عَلَيْهِمْ عَمًى ۚ أُو۟لَٰٓئِكَ يُنَادَوْنَ مِن مَّكَانٍۭ بَعِيدٍ",
+      "word": "ءَا۬عْجَمِىٌّ",
+      "prompt": "Hvilken særregel gælder i det markerede ord, og for hvilket bogstav?",
+      "options": [
+        {
+          "en": "Tas-hiil på den anden hamzah: mellem alif og hamzah"
+        },
+        {
+          "en": "Tas-hiil på den første hamzah: mellem alif og hamzah"
+        },
+        {
+          "en": "Tas-hiil på begge hamzah'er; kun ʿayn er normal"
+        },
+        {
+          "en": "Imaalah på alif: mellem alif og yaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tas-hiil: den første hamzah og ʿayn er normale; den anden hamzah (med den udfyldte prik) gøres let, mellem alif og hamzah.",
+      "source": "lesson:tas-hiil",
+      "step": 3
+    },
+    {
+      "id": "ch16-s003",
+      "rules": [
+        "ishmam"
+      ],
+      "quran": "12:11",
+      "ar": "قَالُوا۟ يَٰٓأَبَانَا مَا لَكَ لَا تَأْمَ۫نَّا عَلَىٰ يُوسُفَ وَإِنَّا لَهُۥ لَنَٰصِحُونَ",
+      "word": "تَأْمَ۫نَّا",
+      "prompt": "Hvordan udtales det dobbelte nuun i det markerede ord?",
+      "options": [
+        {
+          "en": "Ishmaam: ghunnah i 2 slag, læberne rundes efter alif"
+        },
+        {
+          "en": "Ishmaam: læberne rundes på meem, så ghunnah i 2 slag"
+        },
+        {
+          "en": "Et almindeligt nuun med shaddah: ghunnah i 2 slag og intet andet"
+        },
+        {
+          "en": "Ishmaam: ghunnah i 2 slag, læberne rundes lige før ghunnah slutter"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Ishmaam: meem med iẓhaar, det dobbelte nuun med ghunnah i 2 slag, og læberne rundes lige før ghunnah slutter (før alif).",
+      "source": "lesson:ishmaam",
+      "step": 3
+    },
+    {
+      "id": "ch16-s004",
+      "rules": [
+        "yastahyi"
+      ],
+      "quran": "28:4",
+      "ar": "إِنَّ فِرْعَوْنَ عَلَا فِى ٱلْأَرْضِ وَجَعَلَ أَهْلَهَا شِيَعًا يَسْتَضْعِفُ طَآئِفَةً مِّنْهُمْ يُذَبِّحُ أَبْنَآءَهُمْ وَيَسْتَحْىِۦ نِسَآءَهُمْ ۚ إِنَّهُۥ كَانَ مِنَ ٱلْمُفْسِدِينَ",
+      "word": "وَيَسْتَحْىِۦ",
+      "prompt": "Hvis du stopper på det markerede ord, hvordan læses slutningen?",
+      "options": [
+        {
+          "en": "Én yaaʔ med sukuun: den lille yaaʔ falder væk ved stop"
+        },
+        {
+          "en": "To yaaʔ, den anden som naturlig madd i 2 slag (yastaḥyii)"
+        },
+        {
+          "en": "To yaaʔ, den anden strakt 4-5 slag"
+        },
+        {
+          "en": "Én yaaʔ med kasrah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Reglen for yastaḥyii: den lille yaaʔ siges også ved stop, som naturlig madd i 2 slag.",
+      "source": "lesson:den-lille-yaa",
+      "step": 3
+    },
+    {
+      "id": "ch16-s005",
+      "rules": [
+        "yastahyi"
+      ],
+      "quran": "4:135",
+      "ar": "وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا",
+      "word": "تَلْوُۥٓا۟",
+      "prompt": "Hvad sker der med den lille waaw i det markerede ord?",
+      "options": [
+        {
+          "en": "Den siges kun, når du læser videre; ved stop falder den væk"
+        },
+        {
+          "en": "Den siges kun, når du stopper"
+        },
+        {
+          "en": "Den siges, uanset om du stopper eller læser videre"
+        },
+        {
+          "en": "Den siges aldrig: den er kun et stavetegn"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Ordet i 4:135 er et af de fire ekstra ord under reglen for yastaḥyii: den lille waaw siges begge veje (talwuu).",
+      "source": "lesson:den-lille-yaa",
+      "step": 3
+    },
+    {
+      "id": "ch16-s006",
+      "rules": [
+        "ituni"
+      ],
+      "quran": "46:4",
+      "ar": "قُلْ أَرَءَيْتُم مَّا تَدْعُونَ مِن دُونِ ٱللَّهِ أَرُونِى مَاذَا خَلَقُوا۟ مِنَ ٱلْأَرْضِ أَمْ لَهُمْ شِرْكٌ فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى بِكِتَٰبٍ مِّن قَبْلِ هَٰذَآ أَوْ أَثَٰرَةٍ مِّنْ عِلْمٍ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "ٱئْتُونِى",
+      "prompt": "Hvis du starter læsningen på det markerede ord, hvordan udtales det?",
+      "options": [
+        {
+          "en": "iʔtuunii: begge hamzah'er siges"
+        },
+        {
+          "en": "iituunii: hamzat al-waṣl med kasrah; den anden hamzah bliver til et langt ii"
+        },
+        {
+          "en": "ʔtuunii: kun hamzat al-qaṭʿ, ingen hamzat al-waṣl"
+        },
+        {
+          "en": "atuunii: hamzat al-waṣl med fatḥah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Hamzat al-waṣl efterfulgt af hamzat al-qaṭʿ: kun den ene siges. Ved start læses det اِيتُونِي (iituunii).",
+      "source": "lesson:hamzah-foerst",
+      "step": 3
+    },
+    {
+      "id": "ch16-s007",
+      "rules": [
+        "final-hamzah-seat"
+      ],
+      "quran": "12:85",
+      "ar": "قَالُوا۟ تَٱللَّهِ تَفْتَؤُا۟ تَذْكُرُ يُوسُفَ حَتَّىٰ تَكُونَ حَرَضًا أَوْ تَكُونَ مِنَ ٱلْهَٰلِكِينَ",
+      "word": "تَفْتَؤُا۟",
+      "prompt": "Hvis du stopper på det markerede ord, hvordan læses slutningen?",
+      "options": [
+        {
+          "en": "taftaʔu: hamzah med ḍammah"
+        },
+        {
+          "en": "taftaʔuu: hamzah og så waaw som langt uu"
+        },
+        {
+          "en": "taftaw: waaw med sukuun; hamzah falder væk"
+        },
+        {
+          "en": "taftaʔ: hamzah med sukuun; waaw er stum"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Hamzah på waaw til sidst: waaw er kun en stol og siges aldrig. Ved stop får hamzah sukuun.",
+      "source": "lesson:hamzah-sidst",
+      "step": 3
+    },
+    {
+      "id": "ch16-s008",
+      "rules": [
+        "final-hamzah-seat"
+      ],
+      "quran": "59:24",
+      "ar": "هُوَ ٱللَّهُ ٱلْخَٰلِقُ ٱلْبَارِئُ ٱلْمُصَوِّرُ ۖ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ يُسَبِّحُ لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+      "word": "ٱلْبَارِئُ",
+      "prompt": "Du læser videre uden at stoppe. Hvordan læses slutningen af det markerede ord?",
+      "options": [
+        {
+          "en": "al-baariʔu: hamzah med ḍammah; stolen yaaʔ er stum"
+        },
+        {
+          "en": "al-baariʔ: hamzah med sukuun"
+        },
+        {
+          "en": "al-baariiʔu: yaaʔ læst som langt ii før hamzah"
+        },
+        {
+          "en": "al-baariyu: yaaʔ læst i stedet for hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hamzah på yaaʔ følger reglen for hamzah på waaw: stolen er stum; læser du videre, beholder hamzah sin ḍammah.",
+      "source": "lesson:hamzah-sidst",
+      "step": 3
+    },
+    {
+      "id": "ch16-s009",
+      "rules": [
+        "al-ism"
+      ],
+      "quran": "49:11",
+      "ar": "وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَٰبِ ۖ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَٰنِ ۚ",
+      "word": "ٱلِٱسْمُ",
+      "prompt": "Du læser videre fra ordet før uden at stoppe. Hvordan udtales det markerede ord?",
+      "options": [
+        {
+          "en": "biʔsa ʔalismu: den første hamzat al-waṣl bliver"
+        },
+        {
+          "en": "biʔsal ʔismu: den anden hamzat al-waṣl bliver"
+        },
+        {
+          "en": "biʔsa lismu: begge hamzat al-waṣl falder væk, laam med kasrah"
+        },
+        {
+          "en": "biʔsa ʔal ʔismu: begge hamzat al-waṣl bliver"
+        }
+      ],
+      "correct": 2,
+      "explanation": "To hamzat al-waṣl (\"al\" + ٱسْمُ). Læser du videre, falder begge væk, og kun laam med kasrah siges: biʔsa lismu.",
+      "source": "lesson:hamzah-foerst",
+      "step": 3
+    },
+    {
+      "id": "ch16-s010",
+      "rules": [
+        "tashil"
+      ],
+      "quran": "41:44",
+      "ar": "وَلَوْ جَعَلْنَٰهُ قُرْءَانًا أَعْجَمِيًّا لَّقَالُوا۟ لَوْلَا فُصِّلَتْ ءَايَٰتُهُۥٓ ۖ ءَا۬عْجَمِىٌّ وَعَرَبِىٌّ ۗ قُلْ هُوَ لِلَّذِينَ ءَامَنُوا۟ هُدًى وَشِفَآءٌ ۖ وَٱلَّذِينَ لَا يُؤْمِنُونَ فِىٓ ءَاذَانِهِمْ وَقْرٌ وَهُوَ عَلَيْهِمْ عَمًى ۚ أُو۟لَٰٓئِكَ يُنَادَوْنَ مِن مَّكَانٍۭ بَعِيدٍ",
+      "word": "أَعْجَمِيًّا",
+      "prompt": "Hvordan udtales hamzah i det markerede ord?",
+      "options": [
+        {
+          "en": "Let (tas-hiil): mellem alif og hamzah"
+        },
+        {
+          "en": "Normalt: en enkelt hamzah, ingen tas-hiil"
+        },
+        {
+          "en": "Den falder væk som en hamzat al-waṣl"
+        },
+        {
+          "en": "Mellem alif og yaaʔ (imaalah)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kun ءَا۬عْجَمِىٌّ senere i verset (to hamzah'er + ʿayn, udfyldt prik) får tas-hiil; her siges én hamzat al-qaṭʿ normalt.",
+      "source": "lesson:tas-hiil",
+      "step": 4
+    },
+    {
+      "id": "ch16-s011",
+      "rules": [
+        "yastahyi"
+      ],
+      "quran": "2:73",
+      "ar": "فَقُلْنَا ٱضْرِبُوهُ بِبَعْضِهَا ۚ كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ وَيُرِيكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَعْقِلُونَ",
+      "word": "يُحْىِ",
+      "prompt": "Der er ikke skrevet nogen lille yaaʔ på det markerede ord. Hvis du stopper på det, hvordan læses det?",
+      "options": [
+        {
+          "en": "yuḥy: én yaaʔ med sukuun, da der ikke står nogen lille yaaʔ"
+        },
+        {
+          "en": "yuḥyi: stop på kasrah"
+        },
+        {
+          "en": "yuḥyii: den anden yaaʔ strakt 4-5 slag"
+        },
+        {
+          "en": "yuḥyii: den anden yaaʔ siges, 2 slag"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Roden ḥ-y-y: den anden yaaʔ er kun uskrevet på grund af iltiqaaʔ as-saakinayn; ved stop siges den stadig (naturlig madd).",
+      "source": "lesson:den-lille-yaa",
+      "step": 4
+    },
+    {
+      "id": "ch16-s012",
+      "rules": [
+        "yastahyi"
+      ],
+      "quran": "18:16",
+      "ar": "وَإِذِ ٱعْتَزَلْتُمُوهُمْ وَمَا يَعْبُدُونَ إِلَّا ٱللَّهَ فَأْوُۥٓا۟ إِلَى ٱلْكَهْفِ يَنشُرْ لَكُمْ رَبُّكُم مِّن رَّحْمَتِهِۦ وَيُهَيِّئْ لَكُم مِّنْ أَمْرِكُم مِّرْفَقًا",
+      "word": "فَأْوُۥٓا۟",
+      "prompt": "Hvilket af kapitlets tilfælde følger det markerede ord?",
+      "options": [
+        {
+          "en": "Reglen for yastaḥyii: den lille waaw siges, både ved stop og videre"
+        },
+        {
+          "en": "Hamzah på waaw til sidst, som i taftaʔu: waaw er stum"
+        },
+        {
+          "en": "To hamzah'er først, som i iituunii: kun én siges"
+        },
+        {
+          "en": "Tas-hiil: hamzah gøres let, mellem alif og hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ordet i 18:16 er et af de fire ekstra ord under reglen for yastaḥyii: faʔwuu, den lille waaw siges. Dets hamzah sidder på alif, ikke på waaw.",
+      "source": "lesson:den-lille-yaa",
+      "step": 4
+    },
+    {
+      "id": "ch16-s013",
+      "rules": [
+        "ituni"
+      ],
+      "quran": "46:4",
+      "ar": "قُلْ أَرَءَيْتُم مَّا تَدْعُونَ مِن دُونِ ٱللَّهِ أَرُونِى مَاذَا خَلَقُوا۟ مِنَ ٱلْأَرْضِ أَمْ لَهُمْ شِرْكٌ فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى بِكِتَٰبٍ مِّن قَبْلِ هَٰذَآ أَوْ أَثَٰرَةٍ مِّنْ عِلْمٍ إِن كُنتُمْ صَٰدِقِينَ",
+      "word": "ٱئْتُونِى",
+      "prompt": "Du læser videre fra ordet før uden at stoppe. Hvordan udtales det markerede ord?",
+      "options": [
+        {
+          "en": "iituunii: hamzat al-waṣl med kasrah og langt ii"
+        },
+        {
+          "en": "iʔtuunii: begge hamzah'er siges"
+        },
+        {
+          "en": "ʔtuunii: hamzat al-waṣl falder væk, hamzat al-qaṭʿ siges"
+        },
+        {
+          "en": "tuunii: begge hamzah'er falder væk"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Bundet til ٱلسَّمَٰوَٰتِ falder hamzat al-waṣl væk, og hamzat al-qaṭʿ siges: fis-samaawaati ʔtuunii. Aldrig begge.",
+      "source": "lesson:hamzah-foerst",
+      "step": 4
+    },
+    {
+      "id": "ch16-s014",
+      "rules": [
+        "al-ism"
+      ],
+      "quran": "49:11",
+      "ar": "وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَٰبِ ۖ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَٰنِ ۚ",
+      "word": "ٱلِٱسْمُ",
+      "prompt": "Hvis du starter læsningen på det markerede ord, hvordan udtales det?",
+      "options": [
+        {
+          "en": "lismu: begge hamzat al-waṣl falder væk"
+        },
+        {
+          "en": "ʔalismu: kun den første hamzat al-waṣl (den i \"al\")"
+        },
+        {
+          "en": "ʔal ʔismu: begge hamzat al-waṣl siges"
+        },
+        {
+          "en": "Tas-hiil: den anden hamzah gøres let, mellem alif og hamzah"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Starter du på ٱلِٱسْمُ: sig kun den første hamzat al-waṣl, og drop den anden; det læses اَلِسْمُ (alismu).",
+      "source": "lesson:hamzah-foerst",
+      "step": 4
+    }
+  ]
+}

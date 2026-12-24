@@ -1,0 +1,3067 @@
+{
+  "chapter": 10,
+  "title": "Qalqalah",
+  "rewritten": [],
+  "dropped": [],
+  "added": [],
+  "lesson": {
+    "intro": "Fem arabiske bogstaver får et lille smæld, når de står uden vokal. Det hedder qalqalah. I dette kapitel lærer du, hvilke bogstaver det er, hvornår smældet kommer, og hvor kraftigt det skal være. Til sidst læser du hele vers.",
+    "sections": [
+      {
+        "id": "hvad-er-qalqalah",
+        "heading": "Hvad er qalqalah?",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Qalqalah** (قَلْقَلَةٌ) betyder rystelse eller uro. Navnet passer godt: bogstavet får et lille ryk, selv om der ingen vokal er. I tajweed er qalqalah et kort smæld, når et bestemt bogstav slippes uden vokal efter."
+          },
+          {
+            "type": "text",
+            "text": "Først tre ord, du får brug for. En **vokal** er den lyd, der bærer bogstavet: **fatḥah** (a), **ḍammah** (u) eller **kasrah** (i). Et bogstav uden vokal kaldes **saakin** (stille), og tegnet for ingen vokal er **sukuun** (ْ)."
+          },
+          {
+            "type": "text",
+            "text": "Når de fem bogstaver har sukuun, lukkes der helt for lyden der, hvor bogstavet dannes. Lyden er spærret inde, og man kan næsten ikke høre, hvilket bogstav det var. Qalqalah lukker den ud."
+          },
+          {
+            "type": "text",
+            "text": "Qalqalah ligger derfor **mellem sukuun og vokal**. Luk for lyden, og åbn igen, men uden at sige a, u eller i."
+          }
+        ]
+      },
+      {
+        "id": "de-fem-bogstaver",
+        "heading": "De fem bogstaver",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Kun fem bogstaver får qalqalah: **ق ط ب ج د**. Husk dem med udtrykket **قُطْبُ جَدٍّ** (quṭbu jadd). Alle andre bogstaver får ingen qalqalah."
+          },
+          {
+            "type": "text",
+            "text": "Hvert bogstav slippes på sin egen **makhraj**, det sted i munden, hvor lyden dannes. Derfor ser munden forskellig ud fra bogstav til bogstav."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Bogstav",
+              "Her lukkes og åbnes der"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "ق",
+                "bagtungen mod den bløde gane helt bagest"
+              ],
+              [
+                "ط",
+                "tungespidsen ved roden af de øverste fortænder, bagtungen løftet, så lyden er fyldig"
+              ],
+              [
+                "ب",
+                "begge læber"
+              ],
+              [
+                "ج",
+                "midten af tungen mod den hårde gane"
+              ],
+              [
+                "د",
+                "tungespidsen ved roden af de øverste fortænder"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Test dig selv med **أَطْ أَدْ أَبْ** (ʔaṭ, ʔad, ʔab). Sig dem for en anden: kan vedkommende høre, hvilken af de tre du sagde? Hvis ikke, har du ikke åbnet tydeligt nok til sidst."
+          },
+          {
+            "type": "text",
+            "text": "Qalqalah kan aldrig stå først i et ord, for et arabisk ord kan ikke begynde med sukuun. Den kommer kun inde i et ord eller til sidst."
+          }
+        ]
+      },
+      {
+        "id": "saadan-goer-munden",
+        "heading": "Sådan gør munden",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Sammenlign de tre muligheder. Med \"delene\" menes de to steder, der mødes og lukker for lyden, fx de to læber."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Hvordan",
+              "Delene",
+              "Kæbe og læber"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "vokal",
+                "går fra hinanden",
+                "fatḥah åbner kæben, ḍammah runder læberne, kasrah sænker kæben"
+              ],
+              [
+                "qalqalah",
+                "går fra hinanden",
+                "ingen vokalbevægelse"
+              ],
+              [
+                "sukuun uden qalqalah",
+                "bliver, hvor de er",
+                "ingen bevægelse"
+              ]
+            ]
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Luk",
+                "text": "Luk helt på bogstavets sted."
+              },
+              {
+                "title": "Slip",
+                "text": "Åbn kort, så lyden kommer ud."
+              },
+              {
+                "title": "Hold munden rolig",
+                "text": "Ingen kæbeåbning og ingen rundede læber."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Hør forskellen: **أَبْ ، أَبَ** (ʔab, ʔaba). Det første ender i et kort smæld og så stilhed. Det andet har et rigtigt a bagefter. Lyder de ens, har du lagt en vokal til."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Pas på nabolydene:",
+            "text": "Lyden før eller efter må ikke farve bogstavet. خَلَقْنَا må ikke blive til خَلَقَنَا (khalaqanaa), og عَبْدِهِۦ må ikke blive til عَبِدِهِۦ (ʿabidihii)."
+          }
+        ]
+      },
+      {
+        "id": "to-slags-sukuun",
+        "heading": "To slags sukuun",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Qalqalah kræver sukuun. Den kan komme på to måder."
+          },
+          {
+            "type": "text",
+            "text": "**Oprindelig sukuun** (السُّكُونُ الأَصْلِيُّ) står skrevet på bogstavet. Den er der altid, så qalqalah kommer, hvad enten du stopper eller læser videre."
+          },
+          {
+            "type": "text",
+            "text": "**Midlertidig sukuun** (السُّكُونُ العَارِضُ) kommer kun, når du **stopper** på et ord. Det sidste bogstav mister sin vokal og bliver stille. Læser du videre, beholder det vokalen, og der er ingen qalqalah."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "OPRINDELIG",
+                "ar": "فَٱهْبِطْ",
+                "quran": "7:13",
+                "translit": "fahbiṭ",
+                "caption": "sukuun står skrevet: altid qalqalah"
+              },
+              {
+                "title": "MIDLERTIDIG",
+                "ar": "ٱلْفَلَقِ",
+                "quran": "113:1",
+                "translit": "al-falaq",
+                "caption": "kun qalqalah, når du stopper"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "En undtagelse: **tanween** er det dobbelte vokaltegn sidst i et ord, som giver et n i lyden. Ender ordet på det dobbelte a-tegn, bliver det til et langt aa ved stop, som i حِسَابًا (ḥisaabaa). Bogstavet beholder altså sin vokal, og der er ingen qalqalah."
+          }
+        ]
+      },
+      {
+        "id": "stor-og-lille",
+        "heading": "Stor og lille qalqalah",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Der er to grader. Graden er, hvor meget luft der kommer ud efter lyden."
+          },
+          {
+            "type": "text",
+            "text": "**Stor qalqalah** (kubraa): bogstavet står **sidst i ordet, og du stopper** der. Intet følger efter, så smældet høres helt. Det gælder både med og uden **shaddah**, tegnet der fordobler bogstavet. Med shaddah bliver du lukket et øjeblik og åbner så én gang."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "MED SHADDAH",
+                "ar": "بِٱلْحَقِّ",
+                "quran": "50:19",
+                "translit": "bil-ḥaqq",
+                "caption": "stop: stor qalqalah på qaaf"
+              },
+              {
+                "title": "MED SHADDAH",
+                "ar": "وَتَبَّ",
+                "quran": "111:1",
+                "translit": "wa tabb",
+                "caption": "læberne lukkes, og åbnes én gang"
+              },
+              {
+                "title": "UDEN SHADDAH",
+                "ar": "ٱلْوَدُودُ",
+                "quran": "85:14",
+                "translit": "al-waduud",
+                "caption": "stop: stor qalqalah på daal"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Lille qalqalah** (ṣughraa): bogstavet har sukuun **inde i ordet**, eller det står sidst i ordet, men **du læser videre**. Smældet er let, fordi du allerede er på vej videre til den næste lyd. Gå direkte videre uden pause."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "INDE I ORDET",
+                "ar": "عَبْدِهِۦ",
+                "quran": "53:10",
+                "translit": "ʿabdihii",
+                "caption": "baaʔ med sukuun midt i ordet"
+              },
+              {
+                "title": "INDE I ORDET",
+                "ar": "أَطْعَمَهُم",
+                "quran": "106:4",
+                "translit": "ʔaṭʿamahum",
+                "caption": "let smæld på ṭaaʔ, så videre til ʿayn"
+              },
+              {
+                "title": "SIDST, VIDERE",
+                "ar": "لَقَدْ خَلَقْنَا",
+                "quran": "95:4",
+                "translit": "laqad khalaqnaa",
+                "caption": "daal slutter ordet, men du læser videre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ingen-qalqalah",
+        "heading": "Når der ikke er qalqalah",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Andre bogstaver.** Selv med sukuun får fx ع, ك og ت ingen qalqalah. At give dem et smæld er en almindelig fejl. Ordet betyder det samme, men bogstavet har fået en egenskab, det ikke skal have."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "ʿAYN",
+                "ar": "نَعْبُدُ",
+                "quran": "1:5",
+                "translit": "naʿbudu",
+                "caption": "ʿayn flyder videre uden smæld"
+              },
+              {
+                "title": "KAAF",
+                "ar": "وَٱسْتَكْبَرَ",
+                "quran": "2:34",
+                "translit": "wastakbara",
+                "caption": "hverken siin eller kaaf smælder"
+              },
+              {
+                "title": "TAAʔ",
+                "ar": "ٱلْأَتْقَى",
+                "quran": "92:17",
+                "translit": "al-ʔatqaa",
+                "caption": "taaʔ er ikke ṭaaʔ"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Et af de fem med vokal.** Har bogstavet en vokal, er det allerede åbent. Sig bare vokalen. Det gælder også det sidste bogstav i et ord, så længe du læser videre."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "MED KASRAH",
+                "ar": "لَخَٰطِـِٔينَ",
+                "quran": "12:91",
+                "translit": "lakhaaṭiʔiin",
+                "caption": "ṭaaʔ har en vokal: ingen qalqalah"
+              },
+              {
+                "title": "MED ḌAMMAH",
+                "ar": "أَبُوهُمْ",
+                "quran": "12:94",
+                "translit": "ʔabuuhum",
+                "caption": "baaʔ har en vokal: ingen qalqalah"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Bogstavet smelter sammen.** Nogle gange har et af de fem slet intet tegn, og næste bogstav har shaddah, som i قَد تَّبَيَّنَ (qat-tabayyana). Så glider det ind i næste bogstav, og der er ingen qalqalah."
+          }
+        ]
+      },
+      {
+        "id": "saadan-afgoer-du",
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Bogstav",
+                "text": "Er det et af ق ط ب ج د? Ellers ingen qalqalah."
+              },
+              {
+                "title": "Sukuun",
+                "text": "Står der sukuun? Så altid qalqalah. Vokal sidst i ordet: kun hvis du stopper. Vokal inde i ordet: ingen."
+              },
+              {
+                "title": "Grad",
+                "text": "Stopper du på bogstavet: stor. Inde i ordet eller læst videre: lille."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Du gør",
+              "Skrevet sukuun",
+              "Vokal på sidste bogstav"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "stopper på ordet",
+                "stor",
+                "stor"
+              ],
+              [
+                "læser videre",
+                "lille",
+                "ingen"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Tabellen gælder det **sidste** bogstav i et ord. Inde i ordet giver skrevet sukuun altid lille qalqalah, og en vokal giver ingen. Husk undtagelsen med det dobbelte a-tegn."
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Læs hvert vers højt, og stop ved versets slutning. Find hver qalqalah, og sig, om den er stor eller lille. Tryk så på Lyt og sammenlign. Facit står under versene."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "106:4",
+                "ar": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+                "quran": "106:4",
+                "caption": "Find ét sted."
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "95:4",
+                "ar": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ",
+                "quran": "95:4",
+                "caption": "Find tre steder."
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "90:1",
+                "ar": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
+                "quran": "90:1",
+                "caption": "Find to steder."
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "111:1",
+                "ar": "تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ",
+                "quran": "111:1",
+                "caption": "Find ét sted."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "106:4",
+                "أَطْعَمَهُم: lille."
+              ],
+              [
+                "95:4",
+                "لَقَدْ og خَلَقْنَا: lille. تَقْوِيمٍ: også lille."
+              ],
+              [
+                "90:1",
+                "أُقْسِمُ: lille. ٱلْبَلَدِ: stor, fordi du stopper."
+              ],
+              [
+                "111:1",
+                "وَتَبَّ: stor. De andre baaʔ har vokal."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Kun ق ط ب ج د får qalqalah: husk قُطْبُ جَدٍّ.",
+      "Qalqalah er et kort smæld uden vokal og uden bevægelse af kæbe eller læber.",
+      "Oprindelig sukuun giver altid qalqalah. Midlertidig sukuun kun, når du stopper.",
+      "Stor: sidst i ordet, og du stopper. Lille: inde i ordet, eller du læser videre.",
+      "Vokal på bogstavet og ingen stop: ingen qalqalah.",
+      "Ingen smæld på andre bogstaver, fx ع, ك og ت."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 10",
+    "title": "Qalqalah: slip lyden ud",
+    "subtitle": "De fem bogstaver, de to slags sukuun og de to grader",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "Kun **ق ط ب ج د** får qalqalah, og kun med **sukuun**. Slip lyden på bogstavets eget sted **uden at bevæge kæben**.",
+    "coreIdeaNote": "Stopper du på bogstavet: **stor**. Inde i ordet eller læst videre: **lille**.",
+    "sections": [
+      {
+        "heading": "Bogstaverne og de to slags sukuun",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "DE FEM",
+                "kicker": "huskeudtryk",
+                "ar": "قُطْبُ جَدٍّ",
+                "translit": "quṭbu jadd",
+                "caption": "ق ط ب ج د"
+              },
+              {
+                "title": "OPRINDELIG",
+                "kicker": "skrevet sukuun",
+                "ar": "فَٱهْبِطْ",
+                "quran": "7:13",
+                "translit": "fahbiṭ",
+                "caption": "altid qalqalah"
+              },
+              {
+                "title": "MIDLERTIDIG",
+                "kicker": "sukuun ved stop",
+                "ar": "ٱلْفَلَقِ",
+                "quran": "113:1",
+                "translit": "al-falaq",
+                "caption": "kun ved stop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Stor eller lille",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "STOR",
+                "kicker": "med shaddah",
+                "ar": "بِٱلْحَقِّ",
+                "quran": "50:19",
+                "translit": "bil-ḥaqq",
+                "caption": "du stopper"
+              },
+              {
+                "title": "STOR",
+                "kicker": "uden shaddah",
+                "ar": "ٱلْوَدُودُ",
+                "quran": "85:14",
+                "translit": "al-waduud",
+                "caption": "du stopper"
+              },
+              {
+                "title": "LILLE",
+                "kicker": "inde i ordet",
+                "ar": "عَبْدِهِۦ",
+                "quran": "53:10",
+                "translit": "ʿabdihii",
+                "caption": "sukuun midt i ordet"
+              },
+              {
+                "title": "LILLE",
+                "kicker": "sidst i ordet",
+                "ar": "لَقَدْ خَلَقْنَا",
+                "quran": "95:4",
+                "translit": "laqad khalaqnaa",
+                "caption": "du læser videre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sådan afgør du det",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Bogstav",
+                "text": "Et af ق ط ب ج د? Ellers ingen."
+              },
+              {
+                "title": "Sukuun",
+                "text": "Skrevet: altid. Vokal sidst i ordet: kun ved stop. Vokal inde i ordet: ingen."
+              },
+              {
+                "title": "Grad",
+                "text": "Stop på bogstavet: stor. Ellers: lille."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Pas på",
+        "blocks": [
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Smæld, ikke vokal",
+            "text": "Intet smæld på ع og heller ikke på ك eller ت. Ingen vokal efter smældet: ikke خَلَقَنَا. Det dobbelte a-tegn bliver til aa ved stop: ingen qalqalah."
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: qalqalah",
+    "instructions": "Find i hvert vers bogstaverne ق ط ب ج د, der har sukuun eller får det ved et stop. Sæt streg under, og skriv på linjen: stor, lille eller ingen, og om du skal stoppe for at få den. Appen viser facit for ét sted i hvert vers; gennemgå de andre sammen.",
+    "find": [
+      {
+        "spot": "ch10-s002"
+      },
+      {
+        "spot": "ch10-s003"
+      },
+      {
+        "spot": "ch10-s007"
+      },
+      {
+        "spot": "ch10-s008"
+      },
+      {
+        "spot": "ch10-s010"
+      },
+      {
+        "spot": "ch10-s013"
+      },
+      {
+        "spot": "ch10-s015"
+      }
+    ],
+    "read": [
+      {
+        "quran": "106:4",
+        "ar": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+        "look": "Lille qalqalah på ṭaaʔ: kort smæld uden vokal. Jiim har en vokal."
+      },
+      {
+        "quran": "112:2",
+        "ar": "ٱللَّهُ ٱلصَّمَدُ",
+        "look": "Stop til sidst: stor qalqalah på daal."
+      },
+      {
+        "quran": "111:1",
+        "ar": "تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ",
+        "look": "Stor qalqalah til sidst: luk læberne, hold et øjeblik, åbn én gang."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch10-c001",
+      "step": 1,
+      "front": {
+        "ar": "قَلْقَلَةٌ",
+        "en": "Hvad betyder ordet bogstaveligt?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Rystelse eller uro.** Navnet passer til det lille ryk, bogstavet får, når det slippes uden vokal."
+      },
+      "translit": "qalqalah",
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:hvad-er-qalqalah"
+    },
+    {
+      "id": "ch10-c002",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvad er qalqalah som fagord i tajweed?"
+      },
+      "back": {
+        "ar": "",
+        "en": "En lyd **mellem helt sukuun** (bogstavet uden vokal) **og en vokal**."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:hvad-er-qalqalah"
+    },
+    {
+      "id": "ch10-c003",
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor har nogle bogstaver brug for qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Med sukuun lukkes der helt på deres sted, så lyden er spærret inde og ikke kan skelnes. Qalqalah lukker den ud."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:hvad-er-qalqalah"
+    },
+    {
+      "id": "ch10-c004",
+      "step": 1,
+      "front": {
+        "ar": "قُطْبُ جَدٍّ",
+        "en": "Hvad giver dette huskeudtryk dig?"
+      },
+      "back": {
+        "ar": "",
+        "en": "De fem **qalqalah-bogstaver**: ق ط ب ج د."
+      },
+      "translit": "quṭbu jadd",
+      "tags": [
+        "letters"
+      ],
+      "source": "lesson:de-fem-bogstaver"
+    },
+    {
+      "id": "ch10-c012",
+      "step": 1,
+      "front": {
+        "ar": "السُّكُونُ الأَصْلِيُّ",
+        "en": "Oprindelig sukuun"
+      },
+      "back": {
+        "ar": "",
+        "en": "Sukuun, der står skrevet på bogstavet. Den ændres ikke, om du stopper eller læser videre: qalqalah **altid**."
+      },
+      "tags": [
+        "sukun"
+      ],
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-c013",
+      "step": 1,
+      "front": {
+        "ar": "السُّكُونُ العَارِضُ",
+        "en": "Midlertidig sukuun"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kommer kun, når du **stopper** på et ord, og forsvinder, når du læser videre: qalqalah kun ved stop."
+      },
+      "tags": [
+        "sukun"
+      ],
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-c043",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "قْ طْ بْ جْ دْ",
+        "en": "Tegnet sukuun står skrevet på et qalqalah-bogstav"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Oprindelig sukuun**: qalqalah **altid**, hvad enten du stopper på ordet eller læser videre."
+      },
+      "tags": [
+        "symbol",
+        "sukun",
+        "original"
+      ],
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-c019",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "step": 1,
+      "front": {
+        "ar": "",
+        "en": "Hvor mange grader har qalqalah, og hvad er en grad?"
+      },
+      "back": {
+        "ar": "",
+        "en": "To: **stor** og **lille**. Graden er, hvor meget luft der kommer ud efter lyden."
+      },
+      "tags": [
+        "degree"
+      ],
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-c005",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvordan laver du qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Slip den spærrede lyd på det sted, hvor bogstavet dannes, som ved et bogstav med vokal, men **uden** vokalens bevægelse med kæbe eller læber."
+      },
+      "tags": [
+        "concept"
+      ],
+      "source": "lesson:saadan-goer-munden"
+    },
+    {
+      "id": "ch10-c006",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad har qalqalah til fælles med en **vokal**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**De to dele, der lukker for lyden, går fra hinanden.**"
+      },
+      "tags": [
+        "mechanism"
+      ],
+      "source": "lesson:saadan-goer-munden"
+    },
+    {
+      "id": "ch10-c007",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad har qalqalah til fælles med **sukuun**?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kæben bevæger sig ikke.** Kun den spærrede lyd slippes ud."
+      },
+      "tags": [
+        "mechanism"
+      ],
+      "source": "lesson:saadan-goer-munden"
+    },
+    {
+      "id": "ch10-c008",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Vokalerne: hvad bevæger sig ved fatḥah, ḍammah og kasrah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Fatḥah åbner kæben, ḍammah runder læberne, kasrah sænker kæben. Qalqalah har ingen af delene."
+      },
+      "tags": [
+        "mechanism"
+      ],
+      "source": "lesson:saadan-goer-munden"
+    },
+    {
+      "id": "ch10-c009",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvor slippes lyden ved بْ og ved دْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "بْ ved **læberne**, دْ med **tungespidsen** ved roden af de øverste fortænder. Hvert bogstav slippes på sin egen makhraj, så munden står forskelligt."
+      },
+      "tags": [
+        "mechanism",
+        "caution"
+      ],
+      "source": "lesson:de-fem-bogstaver"
+    },
+    {
+      "id": "ch10-c010",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Kan qalqalah komme først i et ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Aldrig.** Den kræver sukuun, og arabiske ord kan ikke begynde med sukuun. Kun inde i et ord eller til sidst."
+      },
+      "tags": [
+        "condition"
+      ],
+      "source": "lesson:de-fem-bogstaver"
+    },
+    {
+      "id": "ch10-c011",
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvornår bruges qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun når et **qalqalah-bogstav har sukuun**, oprindelig eller midlertidig."
+      },
+      "tags": [
+        "condition"
+      ],
+      "source": "lesson:hvad-er-qalqalah"
+    },
+    {
+      "id": "ch10-c018",
+      "step": 2,
+      "front": {
+        "ar": "أَطْ أَدْ أَبْ",
+        "en": "Hvordan tjekker du din qalqalah med disse?"
+      },
+      "back": {
+        "ar": "",
+        "en": "De skal lyde **tydeligt forskelligt**. Kan man ikke høre, hvilken du sagde, har du ikke åbnet nok til sidst."
+      },
+      "translit": "ʔaṭ ʔad ʔab",
+      "tags": [
+        "practice"
+      ],
+      "source": "lesson:de-fem-bogstaver"
+    },
+    {
+      "id": "ch10-c020",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad skal der til for **stor** qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Bogstavet står **sidst** i et ord, og du **stopper** på ordet. Med eller uden shaddah."
+      },
+      "tags": [
+        "degree",
+        "major"
+      ],
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-c021",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvad skal der til for **lille** qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Bogstavet står **inde i** et ord, eller **sidst** i et ord, som du **læser videre** fra."
+      },
+      "tags": [
+        "degree",
+        "minor"
+      ],
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-c022",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Hvorfor er qalqalah svagest, når den kommer midt i læsningen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Du er allerede på vej videre, så den næste lyd tager noget af smældet. Ved stop kommer der intet efter."
+      },
+      "tags": [
+        "degree"
+      ],
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-c042",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "step": 2,
+      "front": {
+        "ar": "",
+        "en": "Qalqalah afhænger af situationen. Hvad afgør det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Se først på sukuun. **Oprindelig:** sidst i ordet stor ved stop og lille, når du læser videre. **Midlertidig:** stor ved stop, ingen når du læser videre."
+      },
+      "tags": [
+        "degree"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch10-c046",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "step": 2,
+      "front": {
+        "en": "Test dig selv: sig disse to. Hvad skal være forskelligt?",
+        "ar": "أَبْ ، أَبَ"
+      },
+      "back": {
+        "en": "أَبْ ender i et kort smæld og stilhed. أَبَ har et rigtigt **a** bagefter. Lyder de ens, har du lagt en vokal til.",
+        "ar": ""
+      },
+      "translit": "ʔab, ʔaba",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:saadan-goer-munden"
+    },
+    {
+      "id": "ch10-c014",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قَالَ فَٱهْبِطْ مِنْهَا",
+        "en": "Qalqalah på ط?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ja, altid.** Oprindelig sukuun, hvad enten du stopper eller binder sammen med næste ord."
+      },
+      "quran": "7:13",
+      "translit": "qaala fahbiṭ minhaa",
+      "tags": [
+        "sukun",
+        "original"
+      ],
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-c015",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+        "en": "Qalqalah på det sidste ق?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kun hvis du stopper** på ٱلْفَلَقِ (midlertidig sukuun). Læser du videre, er der ingen qalqalah."
+      },
+      "quran": "113:1",
+      "translit": "qul ʔaʿuudhu birabbi l-falaq",
+      "tags": [
+        "sukun",
+        "temporary"
+      ],
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-c016",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
+        "en": "Hvilke qalqalah-bogstaver er der her, og hvornår?"
+      },
+      "back": {
+        "ar": "",
+        "en": "قْ i أُقْسِمُ: oprindelig sukuun, altid. د i ٱلْبَلَدِ: kun når du stopper."
+      },
+      "quran": "90:1",
+      "translit": "laa ʔuqsimu bihaadha l-balad",
+      "tags": [
+        "sukun"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch10-c017",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "كَذَٰلِكَ نَطْبَعُ عَلَىٰ قُلُوبِ ٱلْمُعْتَدِينَ",
+        "en": "Hvilke qalqalah-bogstaver er der her, og hvornår?"
+      },
+      "back": {
+        "ar": "",
+        "en": "طْ i نَطْبَعُ: oprindelig sukuun, altid. ب i قُلُوبِ: kun hvis du stopper ved det ord."
+      },
+      "quran": "10:74",
+      "translit": "kadhaalika naṭbaʿu ʿalaa quluubi l-muʿtadiin",
+      "tags": [
+        "sukun"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch10-c023",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "بِٱلْحَقِّ",
+        "en": "Du stopper her. Hvilken grad har ق?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Stor.** Sidst i ordet, og du stopper. Shaddah ændrer ikke det."
+      },
+      "quran": "50:19",
+      "translit": "bil-ḥaqq",
+      "tags": [
+        "major"
+      ],
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-c024",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ",
+        "en": "Du stopper ved det sidste ord. Hvilken grad har ج?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Stor.** Bogstavet har shaddah, står sidst, og du stopper."
+      },
+      "quran": "2:189",
+      "translit": "qul hiya mawaaqiitu lin-naasi wal-ḥajj",
+      "tags": [
+        "major"
+      ],
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-c025",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ",
+        "en": "Du stopper ved versets slutning. Hvilken grad har det sidste د?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Stor.** Sidst i ordet, uden shaddah, og du stopper."
+      },
+      "quran": "85:14",
+      "translit": "wa huwa l-ghafuuru l-waduud",
+      "tags": [
+        "major"
+      ],
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-c026",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكْذِيبٍ",
+        "en": "Hvor er der qalqalah, når du stopper til sidst?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det sidste ب i تَكْذِيبٍ: **stor**. كْ har sukuun, men ك er ikke et qalqalah-bogstav."
+      },
+      "quran": "85:19",
+      "translit": "bali lladhiina kafaruu fii takdhiib",
+      "tags": [
+        "major",
+        "caution"
+      ],
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch10-c027",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "لَقَدْ خَلَقْنَا",
+        "en": "Hvilken grad har دْ i لَقَدْ, når du læser videre?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lille.** Bogstavet slutter ordet med sukuun, men du stopper ikke, så det står midt i læsningen."
+      },
+      "quran": "95:4",
+      "translit": "laqad khalaqnaa",
+      "tags": [
+        "minor"
+      ],
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-c028",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فِىٓ أَحْسَنِ تَقْوِيمٍ",
+        "en": "Hvilken grad har قْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lille.** Oprindelig sukuun inde i ordet. Det sidste م er ikke et qalqalah-bogstav."
+      },
+      "quran": "95:4",
+      "translit": "fii ʔaḥsani taqwiim",
+      "tags": [
+        "minor"
+      ],
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-c029",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ",
+        "en": "Hvilken grad har بْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lille.** Oprindelig sukuun inde i ordet."
+      },
+      "quran": "53:10",
+      "translit": "fa ʔawḥaa ʔilaa ʿabdihii",
+      "tags": [
+        "minor"
+      ],
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-c037",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "لَخَٰطِـِٔينَ",
+        "en": "Qalqalah på ط?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Bogstavet har en vokal (kasrah). Qalqalah-bogstaver med vokal får ingen."
+      },
+      "quran": "12:91",
+      "translit": "lakhaaṭiʔiin",
+      "tags": [
+        "vowelled"
+      ],
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-c038",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قَالَ أَبُوهُمْ",
+        "en": "Qalqalah på ب?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** Bogstavet har ḍammah."
+      },
+      "quran": "12:94",
+      "translit": "qaala ʔabuuhum",
+      "tags": [
+        "vowelled"
+      ],
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-c039",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "وَتَصَدَّقْ عَلَيْنَآ",
+        "en": "Qalqalah på قْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ja, altid.** Oprindelig sukuun gælder alle steder i ordet. Her er den lille, fordi du læser videre."
+      },
+      "quran": "12:88",
+      "translit": "wa taṣaddaq ʿalaynaa",
+      "tags": [
+        "original"
+      ],
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-c040",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "أَفَتَطْمَعُونَ",
+        "en": "Qalqalah på طْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ja, altid.** Oprindelig sukuun inde i ordet, så den er lille."
+      },
+      "quran": "2:75",
+      "translit": "ʔafataṭmaʿuuna",
+      "tags": [
+        "original",
+        "minor"
+      ],
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-c041",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "front": {
+        "ar": "قَالَ لَا تَثْرِيبَ",
+        "en": "Qalqalah på det sidste ب?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kun hvis du stopper** ved تَثْرِيبَ (midlertidig sukuun, kun sidst i et ord)."
+      },
+      "quran": "12:92",
+      "translit": "qaala laa tathriib",
+      "tags": [
+        "temporary"
+      ],
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-c044",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Du stopper her. Hvad gør dine læber?",
+        "ar": "وَتَبَّ"
+      },
+      "back": {
+        "en": "De lukker fast, bliver lukkede et øjeblik på det dobbelte **bb** og åbner så én gang med et klart smæld. Ingen vokal efter.",
+        "ar": ""
+      },
+      "quran": "111:1",
+      "translit": "wa tabb",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-c045",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Hvad gør kæben og tungen på دْ?",
+        "ar": "يَدْخُلُونَ"
+      },
+      "back": {
+        "en": "Tungespidsen lukker og slipper straks og går videre til خ. Kæben åbner ikke til en vokal: **yad-khuluuna**, ikke yada-khuluuna.",
+        "ar": ""
+      },
+      "quran": "110:2",
+      "translit": "yadkhuluuna",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:saadan-goer-munden"
+    },
+    {
+      "id": "ch10-c030",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Du stopper ikke ved bil-ḥaqq, wal-ḥajj, al-waduud eller takdhiib. Hvilken grad?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Slet ingen.** Uden stop kommer der ingen midlertidig sukuun og derfor ingen qalqalah."
+      },
+      "tags": [
+        "temporary",
+        "caution"
+      ],
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-c031",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "خَلَقْنَا",
+        "en": "Hvad er den almindelige fejl på قْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "At nabobogstaverne farver det til en vokal (det lyder som خَلَقَنَا). Slip lyden, og læg ingen vokal til."
+      },
+      "quran": "95:4",
+      "translit": "khalaqnaa",
+      "tags": [
+        "caution",
+        "minor"
+      ],
+      "source": "lesson:saadan-goer-munden"
+    },
+    {
+      "id": "ch10-c032",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "عَبْدِهِۦ",
+        "en": "Hvad er den almindelige fejl på بْ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "At udtale det med en kasrah (عَبِدِهِۦ), påvirket af næste bogstav. Hold det uden vokal, og slip det rent."
+      },
+      "quran": "53:10",
+      "translit": "ʿabdihii",
+      "tags": [
+        "caution",
+        "minor"
+      ],
+      "source": "lesson:saadan-goer-munden"
+    },
+    {
+      "id": "ch10-c033",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "",
+        "en": "Qalqalah på et bogstav, der ikke er et af ق ط ب ج د?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det er en **fejl**. Ordet betyder det samme, men man må ikke lægge egenskaber til et bogstav, hvor de ikke skal være."
+      },
+      "tags": [
+        "caution"
+      ],
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-c034",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "إِيَّاكَ نَعْبُدُ",
+        "en": "Skal عْ have qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** ع er ikke et qalqalah-bogstav. At give det et smæld er en almindelig fejl."
+      },
+      "quran": "1:5",
+      "translit": "ʔiyyaaka naʿbudu",
+      "tags": [
+        "caution"
+      ],
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-c035",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ",
+        "en": "Skal كْ have qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** ك er ikke et qalqalah-bogstav, heller ikke med sukuun."
+      },
+      "quran": "2:34",
+      "translit": "ʔillaa ʔibliisa ʔabaa wastakbara",
+      "tags": [
+        "caution"
+      ],
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-c036",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "front": {
+        "ar": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى",
+        "en": "Skal تْ have qalqalah?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** ت er ikke ط. Det er ikke et qalqalah-bogstav."
+      },
+      "quran": "92:17",
+      "translit": "wa sayujannabuha l-ʔatqaa",
+      "tags": [
+        "caution"
+      ],
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-c047",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Du læser videre. Hvilke bogstaver her får smæld?",
+        "ar": "لَآ أَعْبُدُ"
+      },
+      "back": {
+        "en": "**Ingen.** ع er ikke et af de fem, og ب og د har vokaler. Stopper du efter det sidste ord, får د stor qalqalah.",
+        "ar": ""
+      },
+      "quran": "109:2",
+      "translit": "laa ʔaʿbudu",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:ingen-qalqalah"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch10-q001",
+      "step": 1,
+      "prompt": {
+        "en": "Hvad betyder ordet qalqalah bogstaveligt?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Rystelse eller uro"
+        },
+        {
+          "en": "Lyd gennem næsen"
+        },
+        {
+          "en": "Tyngde"
+        },
+        {
+          "en": "Forlængelse"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Qalqalah betyder rystelse eller uro: noget, der ikke ligger helt stille.",
+      "source": "lesson:hvad-er-qalqalah"
+    },
+    {
+      "id": "ch10-q002",
+      "step": 1,
+      "prompt": {
+        "en": "Hvilket sæt er qalqalah-bogstaverne?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "ق ط ب ج د"
+        },
+        {
+          "en": "ق ط ب ج ك"
+        },
+        {
+          "en": "ق ت ب ج د"
+        },
+        {
+          "en": "ق ط ب ع د"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Huskeudtrykket قُطْبُ جَدٍّ rummer præcis ق ط ب ج د. ك, ت og ع er de bogstaver, man oftest tager med ved en fejl.",
+      "source": "lesson:de-fem-bogstaver"
+    },
+    {
+      "id": "ch10-q003",
+      "step": 1,
+      "prompt": {
+        "en": "Qalqalah er en lyd mellem...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "en vokal og sukuun"
+        },
+        {
+          "en": "oprindelig og midlertidig sukuun"
+        },
+        {
+          "en": "shaddah og sukuun"
+        },
+        {
+          "en": "lyd i næsen og forlængelse"
+        }
+      ],
+      "correct": 0,
+      "explanation": "De to dele går fra hinanden som ved en vokal, men kæben bevæger sig ikke, ligesom ved sukuun.",
+      "source": "lesson:hvad-er-qalqalah"
+    },
+    {
+      "id": "ch10-q011",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "step": 1,
+      "prompt": {
+        "en": "To venner giver ق et smæld her: den ene stopper på ordet, den anden læser videre. Hvem gør det rigtigt?",
+        "ar": "بِٱلْحَقِّ"
+      },
+      "quran": "50:19",
+      "options": [
+        {
+          "en": "Kun den, der stopper"
+        },
+        {
+          "en": "Kun den, der læser videre"
+        },
+        {
+          "en": "Begge"
+        },
+        {
+          "en": "Ingen af dem"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved stop får bogstavet sukuun (stor qalqalah). Læser man videre, beholder det sin kasrah, og der er ingen qalqalah.",
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-q004",
+      "step": 2,
+      "prompt": {
+        "en": "Hvad har qalqalah til fælles med et bogstav med vokal?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "De to dele, der lukker for lyden, går fra hinanden"
+        },
+        {
+          "en": "Kæben bevæger sig"
+        },
+        {
+          "en": "Læberne rundes"
+        },
+        {
+          "en": "De to dele presses sammen og bliver dér"
+        }
+      ],
+      "correct": 0,
+      "explanation": "I begge tilfælde åbnes der. Qalqalah har bare ikke vokalens bevægelse med kæbe eller læber.",
+      "source": "lesson:saadan-goer-munden"
+    },
+    {
+      "id": "ch10-q005",
+      "step": 2,
+      "prompt": {
+        "en": "Hvor slippes den spærrede lyd ved دْ?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Med tungespidsen ved roden af de øverste fortænder"
+        },
+        {
+          "en": "Ved læberne"
+        },
+        {
+          "en": "I halsen"
+        },
+        {
+          "en": "I næsen"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hvert bogstav slippes på sin egen makhraj: د med tungespidsen, ب ved læberne.",
+      "source": "lesson:de-fem-bogstaver"
+    },
+    {
+      "id": "ch10-q006",
+      "step": 2,
+      "prompt": {
+        "en": "Hvor i et ord kan der aldrig være qalqalah?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "I begyndelsen"
+        },
+        {
+          "en": "I midten"
+        },
+        {
+          "en": "Til sidst, når man stopper"
+        },
+        {
+          "en": "Til sidst, når man læser videre"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Qalqalah kræver sukuun, og arabiske ord kan ikke begynde med sukuun.",
+      "source": "lesson:de-fem-bogstaver"
+    },
+    {
+      "id": "ch10-q010",
+      "step": 2,
+      "prompt": {
+        "en": "Du siger أَطْ أَدْ أَبْ. Hvordan ved du, at din qalqalah er rigtig?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "De tre lyder tydeligt forskelligt"
+        },
+        {
+          "en": "De tre lyder ens, korte og dæmpede"
+        },
+        {
+          "en": "Hver af dem trækkes i 2 slag"
+        },
+        {
+          "en": "Hver af dem ender med en let vokal"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kan de tre ikke skelnes fra hinanden, har du ikke åbnet tydeligt nok til sidst.",
+      "source": "lesson:de-fem-bogstaver"
+    },
+    {
+      "id": "ch10-q036",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 2,
+      "prompt": {
+        "en": "Du stopper på det sidste ord. Hvor slippes den spærrede lyd?",
+        "ar": "ٱللَّهُ ٱلصَّمَدُ"
+      },
+      "quran": "112:2",
+      "options": [
+        {
+          "en": "Ved de lukkede læber"
+        },
+        {
+          "en": "Bagest på tungen"
+        },
+        {
+          "en": "Inde i næsen"
+        },
+        {
+          "en": "Ved tungespidsen"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Ordet ender på د, som dannes med tungespidsen. Læberne hører til ب og bagtungen til ق.",
+      "source": "lesson:de-fem-bogstaver"
+    },
+    {
+      "id": "ch10-q007",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvornår får ط qalqalah?",
+        "ar": "قَالَ فَٱهْبِطْ مِنْهَا"
+      },
+      "quran": "7:13",
+      "options": [
+        {
+          "en": "Altid, både ved stop og når man læser videre"
+        },
+        {
+          "en": "Kun hvis man stopper på فَٱهْبِطْ"
+        },
+        {
+          "en": "Aldrig, fordi م følger efter"
+        },
+        {
+          "en": "Kun når man læser videre"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sukuun står skrevet (oprindelig), så det gør ingen forskel, om du stopper.",
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-q008",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvornår får det sidste ق qalqalah?",
+        "ar": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ"
+      },
+      "quran": "113:1",
+      "options": [
+        {
+          "en": "Kun hvis man stopper på ٱلْفَلَقِ"
+        },
+        {
+          "en": "Altid"
+        },
+        {
+          "en": "Aldrig, det har kasrah"
+        },
+        {
+          "en": "Kun når man læser videre til næste vers"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stoppet giver en midlertidig sukuun. Læser du videre, er der ingen qalqalah.",
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-q009",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilket bogstav får qalqalah, også når du læser videre?",
+        "ar": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ"
+      },
+      "quran": "90:1",
+      "options": [
+        {
+          "en": "ق i أُقْسِمُ"
+        },
+        {
+          "en": "د i ٱلْبَلَدِ"
+        },
+        {
+          "en": "ب i بِهَٰذَا"
+        },
+        {
+          "en": "Ingen af dem"
+        }
+      ],
+      "correct": 0,
+      "explanation": "قْ har oprindelig sukuun. د får kun en midlertidig sukuun ved stop, og ب har kasrah.",
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-q026",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken qalqalah kan falde væk, og hvornår?",
+        "ar": "وَمَن يُعَظِّمْ شَعَٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ"
+      },
+      "quran": "22:32",
+      "options": [
+        {
+          "en": "ب i ٱلْقُلُوبِ, hvis du læser videre"
+        },
+        {
+          "en": "ق i تَقْوَى, hvis du læser videre"
+        },
+        {
+          "en": "ق i ٱلْقُلُوبِ, hvis du stopper"
+        },
+        {
+          "en": "Ingen af dem kan falde væk"
+        }
+      ],
+      "correct": 0,
+      "explanation": "قْ i تَقْوَى har oprindelig sukuun (altid, lille). Det sidste ب får kun qalqalah ved stop.",
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch10-q029",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Læs de to ord sammen, og stop først efter det sidste. Er der qalqalah?",
+        "ar": "حَدَآئِقَ وَأَعْنَٰبًا"
+      },
+      "quran": "78:32",
+      "options": [
+        {
+          "en": "Ingen"
+        },
+        {
+          "en": "ق i حَدَآئِقَ"
+        },
+        {
+          "en": "ب i وَأَعْنَٰبًا ved stoppet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sat sammen har ق en vokal. Stop på det dobbelte a-tegn giver aa, så ب beholder sin vokal. Stoppede man på det første ord, ville ق få stor qalqalah.",
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch10-q012",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper her. Hvilken grad har ق?",
+        "ar": "وَجَآءَتْ سَكْرَةُ ٱلْمَوْتِ بِٱلْحَقِّ"
+      },
+      "quran": "50:19",
+      "options": [
+        {
+          "en": "Stor"
+        },
+        {
+          "en": "Lille"
+        },
+        {
+          "en": "Ingen, shaddah forhindrer qalqalah"
+        },
+        {
+          "en": "Lille på grund af shaddah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sidst i ordet, og du stopper: stor, med eller uden shaddah.",
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-q013",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper ved versets slutning. Hvilken grad har det sidste د?",
+        "ar": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ"
+      },
+      "quran": "85:14",
+      "options": [
+        {
+          "en": "Stor"
+        },
+        {
+          "en": "Lille"
+        },
+        {
+          "en": "Ingen, det har ḍammah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stoppet giver en midlertidig sukuun sidst i ordet: stor qalqalah.",
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-q014",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken grad har ق?",
+        "ar": "فِىٓ أَحْسَنِ تَقْوِيمٍ"
+      },
+      "quran": "95:4",
+      "options": [
+        {
+          "en": "Lille"
+        },
+        {
+          "en": "Stor"
+        },
+        {
+          "en": "Ingen"
+        },
+        {
+          "en": "Kun hvis man stopper på تَقْوِيمٍ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "قْ har oprindelig sukuun inde i ordet: lille, altid.",
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-q015",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre uden at stoppe. Hvilken grad har د i لَقَدْ?",
+        "ar": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ"
+      },
+      "quran": "95:4",
+      "options": [
+        {
+          "en": "Lille"
+        },
+        {
+          "en": "Stor, for det står sidst i ordet"
+        },
+        {
+          "en": "Ingen, sidst i et ord kræver det et stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Oprindelig sukuun sidst i et ord, der bindes til det næste: lille. Stor kræver et stop.",
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-q016",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvilken grad har ب?",
+        "ar": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ مَآ أَوْحَىٰ"
+      },
+      "quran": "53:10",
+      "options": [
+        {
+          "en": "Lille"
+        },
+        {
+          "en": "Stor"
+        },
+        {
+          "en": "Ingen"
+        },
+        {
+          "en": "Kun hvis man stopper på عَبْدِهِۦ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "بْ har oprindelig sukuun inde i ordet: lille.",
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-q023",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Qalqalah på ط?",
+        "ar": "لَخَٰطِـِٔينَ"
+      },
+      "quran": "12:91",
+      "options": [
+        {
+          "en": "Nej, bogstavet har en vokal"
+        },
+        {
+          "en": "Ja, lille"
+        },
+        {
+          "en": "Ja, stor"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Qalqalah kræver sukuun. Et qalqalah-bogstav med vokal får ingen.",
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-q024",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Qalqalah på ط?",
+        "ar": "أَفَتَطْمَعُونَ"
+      },
+      "quran": "2:75",
+      "options": [
+        {
+          "en": "Ja, altid (lille): oprindelig sukuun"
+        },
+        {
+          "en": "Kun hvis man stopper på ordet"
+        },
+        {
+          "en": "Nej, det står midt i ordet"
+        },
+        {
+          "en": "Ja, stor"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Oprindelig sukuun gælder altid og alle steder i ordet. Midt i ordet er den lille.",
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-q027",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Er der qalqalah i dette vers?",
+        "ar": "جَزَآءً مِّن رَّبِّكَ عَطَآءً حِسَابًا"
+      },
+      "quran": "78:36",
+      "options": [
+        {
+          "en": "Nej, alle qalqalah-bogstaverne har vokal"
+        },
+        {
+          "en": "Ja, på ب i رَّبِّكَ (shaddah)"
+        },
+        {
+          "en": "Ja, på ط i عَطَآءً"
+        },
+        {
+          "en": "Ja, på ب i حِسَابًا ved stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Intet qalqalah-bogstav har sukuun. Stop på حِسَابًا giver aa, så ب beholder sin fatḥah.",
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-q028",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvor er der qalqalah?",
+        "ar": "حَتَّىٰٓ إِذَا هَلَكَ قُلْتُمْ لَن يَبْعَثَ ٱللَّهُ مِنۢ بَعْدِهِۦ رَسُولًا"
+      },
+      "quran": "40:34",
+      "options": [
+        {
+          "en": "På ب i يَبْعَثَ"
+        },
+        {
+          "en": "På ق i قُلْتُمْ"
+        },
+        {
+          "en": "På د i بَعْدِهِۦ"
+        },
+        {
+          "en": "Der er ingen"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kun بْ i يَبْعَثَ er et qalqalah-bogstav med sukuun. ق og د har vokaler.",
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch10-q030",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvornår får hvert ج her qalqalah?",
+        "ar": "لَّيْسَ عَلَى ٱلْأَعْمَىٰ حَرَجٌ وَلَا عَلَى ٱلْأَعْرَجِ حَرَجٌ"
+      },
+      "quran": "48:17",
+      "options": [
+        {
+          "en": "Kun hvis man stopper på ordet"
+        },
+        {
+          "en": "Altid"
+        },
+        {
+          "en": "Aldrig"
+        },
+        {
+          "en": "Kun når man læser videre forbi ordet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hvert ج står sidst i et ord og har vokal. Kun et stop giver midlertidig sukuun.",
+      "source": "lesson:to-slags-sukuun"
+    },
+    {
+      "id": "ch10-q031",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på عَمِيقٍ. Hvilken grad har ق?",
+        "ar": "مِن كُلِّ فَجٍّ عَمِيقٍ"
+      },
+      "quran": "22:27",
+      "options": [
+        {
+          "en": "Stor"
+        },
+        {
+          "en": "Lille"
+        },
+        {
+          "en": "Ingen, det har tanween"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sidst i ordet, og du stopper: midlertidig sukuun og stor qalqalah.",
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-q032",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Qalqalah i dette vers?",
+        "ar": "ذَٰلِكُم بِمَا كُنتُمْ تَفْرَحُونَ فِى ٱلْأَرْضِ بِغَيْرِ ٱلْحَقِّ"
+      },
+      "quran": "40:75",
+      "options": [
+        {
+          "en": "På ق i ٱلْحَقِّ, kun ved stop"
+        },
+        {
+          "en": "På ق i ٱلْحَقِّ, altid"
+        },
+        {
+          "en": "På ب i بِغَيْرِ"
+        },
+        {
+          "en": "Ingen steder"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ٱلْحَقِّ ender på et ق med vokal: qalqalah kun, hvis du stopper.",
+      "source": "lesson:saadan-afgoer-du"
+    },
+    {
+      "id": "ch10-q034",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Hvad gør du på طْ?",
+        "ar": "أَطْعَمَهُم"
+      },
+      "quran": "106:4",
+      "options": [
+        {
+          "en": "Slipper den og lægger et kort a til"
+        },
+        {
+          "en": "Slipper den kort, uden vokal"
+        },
+        {
+          "en": "Holder den med en lang nynnen i næsen"
+        },
+        {
+          "en": "Holder den lukket, fordi den står midt i ordet"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Oprindelig sukuun giver lille qalqalah: et let smæld, ingen vokal, og straks videre til ع. Bliver bogstavet lukket, mangler qalqalah.",
+      "source": "lesson:saadan-goer-munden"
+    },
+    {
+      "id": "ch10-q035",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du stopper på det sidste ord. Hvad er anderledes, end hvis du læste videre?",
+        "ar": "ٱلْبُرُوجِ"
+      },
+      "quran": "85:1",
+      "options": [
+        {
+          "en": "ج beholder sin kasrah og smælder"
+        },
+        {
+          "en": "ج bliver stumt uden at blive sluppet"
+        },
+        {
+          "en": "ج mister sin kasrah og smælder"
+        },
+        {
+          "en": "ب smælder i stedet for ج"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Stoppet giver ج en midlertidig sukuun, så det får stor qalqalah. Et bogstav med vokal smælder ikke, og ب har ḍammah her.",
+      "source": "lesson:stor-og-lille"
+    },
+    {
+      "id": "ch10-q017",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du stopper IKKE ved وَٱلْحَجِّ. Qalqalah på ج?",
+        "ar": "قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ"
+      },
+      "quran": "2:189",
+      "options": [
+        {
+          "en": "Slet ingen"
+        },
+        {
+          "en": "Lille"
+        },
+        {
+          "en": "Stor på grund af shaddah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Uden stop er der ingen midlertidig sukuun og ingen qalqalah af nogen grad.",
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-q018",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Nabolydene kan let farve قْ her med en vokal. Hvordan lyder den fejl?",
+        "ar": "خَلَقْنَا"
+      },
+      "quran": "95:4",
+      "options": [
+        {
+          "en": "Det får en vokal, så det lyder som خَلَقَنَا"
+        },
+        {
+          "en": "Det får stor qalqalah"
+        },
+        {
+          "en": "Der kommer lyd i næsen på ن"
+        },
+        {
+          "en": "لَ trækkes i 2 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ved lille qalqalah må bogstavet ikke påvirkes af bogstaverne før eller efter.",
+      "source": "lesson:saadan-goer-munden"
+    },
+    {
+      "id": "ch10-q019",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Skal عْ have qalqalah?",
+        "ar": "إِيَّاكَ نَعْبُدُ"
+      },
+      "quran": "1:5",
+      "options": [
+        {
+          "en": "Nej, ع er ikke et qalqalah-bogstav"
+        },
+        {
+          "en": "Ja, alle bogstaver med sukuun får det"
+        },
+        {
+          "en": "Ja, lille, fordi det står midt i ordet"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kun ق ط ب ج د får qalqalah. Et smæld på ع er en almindelig fejl.",
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-q020",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "سْ og كْ har sukuun. Qalqalah på dem?",
+        "ar": "إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ"
+      },
+      "quran": "2:34",
+      "options": [
+        {
+          "en": "På ingen af dem"
+        },
+        {
+          "en": "Kun på كْ"
+        },
+        {
+          "en": "På begge"
+        },
+        {
+          "en": "Kun på سْ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ingen af dem er qalqalah-bogstaver. Et smæld på ك er en almindelig fejl.",
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-q021",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Skal تْ have qalqalah?",
+        "ar": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى"
+      },
+      "quran": "92:17",
+      "options": [
+        {
+          "en": "Nej, ت er ikke et qalqalah-bogstav"
+        },
+        {
+          "en": "Ja, lille, for det har oprindelig sukuun"
+        },
+        {
+          "en": "Ja, stor, for det står tæt på versets slutning"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ت er ikke ط. Qalqalah på et bogstav uden for ق ط ب ج د er en fejl.",
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-q022",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Qalqalah på et bogstav, der ikke er et qalqalah-bogstav, er...",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "en fejl, selv om den ikke ændrer betydningen"
+        },
+        {
+          "en": "en tydelig fejl, der ændrer betydningen"
+        },
+        {
+          "en": "tilladt som lille qalqalah"
+        },
+        {
+          "en": "nødvendigt, når bogstavet har sukuun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Betydningen ændres ikke, men det er stadig en fejl at lægge en egenskab til, som bogstavet ikke skal have.",
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-q025",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Påstand: \"Qalqalah bruges altid på bogstaver med sukuun.\"",
+        "ar": ""
+      },
+      "options": [
+        {
+          "en": "Forkert: kun på ق ط ب ج د"
+        },
+        {
+          "en": "Rigtigt"
+        },
+        {
+          "en": "Forkert: kun på bogstaver med shaddah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sukuun er ikke nok. Det skal også være et af de fem bogstaver.",
+      "source": "lesson:ingen-qalqalah"
+    },
+    {
+      "id": "ch10-q033",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven læser dette ord som \"ḥabilun\". Hvad gik galt?",
+        "ar": "حَبْلٌ"
+      },
+      "quran": "111:5",
+      "options": [
+        {
+          "en": "بْ fik en vokal"
+        },
+        {
+          "en": "بْ fik slet intet smæld"
+        },
+        {
+          "en": "بْ fik et stort smæld"
+        }
+      ],
+      "correct": 0,
+      "explanation": "بْ har sukuun. Smældet skal være kort og uden vokal efter. Et kraftigere smæld alene ville ikke give en ny stavelse.",
+      "source": "lesson:saadan-goer-munden"
+    },
+    {
+      "id": "ch10-q037",
+      "rules": [
+        "qalqalah-none",
+        "qalqalah-major"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En ven læser videre til de næste ord og giver det sidste ب et smæld her. Hvad er galt?",
+        "ar": "لَهَبٍ"
+      },
+      "quran": "111:3",
+      "options": [
+        {
+          "en": "Bogstavet har en vokal her"
+        },
+        {
+          "en": "Det er ikke et af de fem bogstaver"
+        },
+        {
+          "en": "Smældet skulle være stærkere"
+        },
+        {
+          "en": "Kun det første bogstav må smælde"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Læser man videre, beholder ordet sin tanween, så ب har vokal: ingen qalqalah. Ved stop smælder det.",
+      "source": "lesson:ingen-qalqalah"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch10-s001",
+      "rules": [
+        "qalqalah-minor",
+        "qalqalah-major"
+      ],
+      "quran": "7:13",
+      "ar": "قَالَ فَٱهْبِطْ مِنْهَا فَمَا يَكُونُ لَكَ أَن تَتَكَبَّرَ فِيهَا فَٱخْرُجْ إِنَّكَ مِنَ ٱلصَّٰغِرِينَ",
+      "word": "فَٱهْبِطْ",
+      "prompt": "Hvornår får ط i det markerede ord qalqalah?",
+      "options": [
+        {
+          "en": "Altid: oprindelig sukuun"
+        },
+        {
+          "en": "Kun hvis man stopper på ordet: midlertidig sukuun"
+        },
+        {
+          "en": "Aldrig: bogstavet har en vokal"
+        },
+        {
+          "en": "Aldrig: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sukuun står skrevet (oprindelig): qalqalah, hvad enten du stopper eller binder sammen med næste ord.",
+      "source": "lesson:to-slags-sukuun",
+      "step": 3
+    },
+    {
+      "id": "ch10-s002",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "quran": "113:1",
+      "ar": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+      "word": "ٱلْفَلَقِ",
+      "prompt": "Hvornår får det sidste ق i det markerede ord qalqalah?",
+      "options": [
+        {
+          "en": "Altid: oprindelig sukuun"
+        },
+        {
+          "en": "Kun hvis man stopper på ordet: midlertidig sukuun"
+        },
+        {
+          "en": "Aldrig: bogstavet har en vokal"
+        },
+        {
+          "en": "Aldrig: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 1,
+      "explanation": "ق har kasrah. Stoppet giver en midlertidig sukuun, så der kun er qalqalah ved stop. Læser du videre: ingen.",
+      "source": "lesson:to-slags-sukuun",
+      "step": 3
+    },
+    {
+      "id": "ch10-s003",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "quran": "90:1",
+      "ar": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
+      "word": "أُقْسِمُ",
+      "prompt": "Hvornår får ق i det markerede ord qalqalah?",
+      "options": [
+        {
+          "en": "Altid: oprindelig sukuun"
+        },
+        {
+          "en": "Kun hvis man stopper på ordet: midlertidig sukuun"
+        },
+        {
+          "en": "Aldrig: bogstavet har en vokal"
+        },
+        {
+          "en": "Aldrig: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "قْ har skrevet sukuun (oprindelig): qalqalah altid, ved stop og når du læser videre.",
+      "source": "lesson:to-slags-sukuun",
+      "step": 3
+    },
+    {
+      "id": "ch10-s004",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "quran": "10:74",
+      "ar": "ثُمَّ بَعَثْنَا مِنۢ بَعْدِهِۦ رُسُلًا إِلَىٰ قَوْمِهِمْ فَجَآءُوهُم بِٱلْبَيِّنَٰتِ فَمَا كَانُوا۟ لِيُؤْمِنُوا۟ بِمَا كَذَّبُوا۟ بِهِۦ مِن قَبْلُ ۚ كَذَٰلِكَ نَطْبَعُ عَلَىٰ قُلُوبِ ٱلْمُعْتَدِينَ",
+      "word": "قُلُوبِ",
+      "prompt": "Hvornår får det sidste ب i det markerede ord qalqalah?",
+      "options": [
+        {
+          "en": "Altid: oprindelig sukuun"
+        },
+        {
+          "en": "Kun hvis man stopper på ordet: midlertidig sukuun"
+        },
+        {
+          "en": "Aldrig: bogstavet har en vokal"
+        },
+        {
+          "en": "Aldrig: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Det sidste ب har kasrah. Kun et stop på قُلُوبِ giver midlertidig sukuun og qalqalah.",
+      "source": "lesson:to-slags-sukuun",
+      "step": 3
+    },
+    {
+      "id": "ch10-s005",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "quran": "50:19",
+      "ar": "وَجَآءَتْ سَكْرَةُ ٱلْمَوْتِ بِٱلْحَقِّ ۖ ذَٰلِكَ مَا كُنتَ مِنْهُ تَحِيدُ",
+      "word": "بِٱلْحَقِّ",
+      "prompt": "Hvis du stopper på det markerede ord, hvilken grad af qalqalah får ق?",
+      "options": [
+        {
+          "en": "Stor qalqalah"
+        },
+        {
+          "en": "Lille qalqalah"
+        },
+        {
+          "en": "Ingen qalqalah: bogstavet har en vokal"
+        },
+        {
+          "en": "Ingen qalqalah: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sidst i ordet, og du stopper: stor qalqalah, med eller uden shaddah.",
+      "source": "lesson:stor-og-lille",
+      "step": 3
+    },
+    {
+      "id": "ch10-s006",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "quran": "2:189",
+      "ar": "۞ يَسْـَٔلُونَكَ عَنِ ٱلْأَهِلَّةِ ۖ قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ ۗ وَلَيْسَ ٱلْبِرُّ بِأَن تَأْتُوا۟ ٱلْبُيُوتَ مِن ظُهُورِهَا وَلَٰكِنَّ ٱلْبِرَّ مَنِ ٱتَّقَىٰ ۗ وَأْتُوا۟ ٱلْبُيُوتَ مِنْ أَبْوَٰبِهَا ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ",
+      "word": "وَٱلْحَجِّ",
+      "prompt": "Hvis du stopper på det markerede ord, hvilken grad af qalqalah får ج?",
+      "options": [
+        {
+          "en": "Stor qalqalah"
+        },
+        {
+          "en": "Lille qalqalah"
+        },
+        {
+          "en": "Ingen qalqalah: bogstavet har en vokal"
+        },
+        {
+          "en": "Ingen qalqalah: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "ج med shaddah sidst i ordet, og du stopper: stor qalqalah.",
+      "source": "lesson:stor-og-lille",
+      "step": 3
+    },
+    {
+      "id": "ch10-s007",
+      "rules": [
+        "qalqalah-major"
+      ],
+      "quran": "85:14",
+      "ar": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ",
+      "word": "ٱلْوَدُودُ",
+      "prompt": "Hvis du stopper på det markerede ord (versets slutning), hvilken grad får det sidste د?",
+      "options": [
+        {
+          "en": "Stor qalqalah"
+        },
+        {
+          "en": "Lille qalqalah"
+        },
+        {
+          "en": "Ingen qalqalah: bogstavet har en vokal"
+        },
+        {
+          "en": "Ingen qalqalah: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Stoppet giver det sidste د en midlertidig sukuun sidst i ordet: stor qalqalah.",
+      "source": "lesson:stor-og-lille",
+      "step": 3
+    },
+    {
+      "id": "ch10-s008",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "quran": "53:10",
+      "ar": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ مَآ أَوْحَىٰ",
+      "word": "عَبْدِهِۦ",
+      "prompt": "Hvilken grad af qalqalah får ب i det markerede ord?",
+      "options": [
+        {
+          "en": "Stor qalqalah"
+        },
+        {
+          "en": "Lille qalqalah"
+        },
+        {
+          "en": "Ingen qalqalah: bogstavet har en vokal"
+        },
+        {
+          "en": "Ingen qalqalah: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 1,
+      "explanation": "بْ har oprindelig sukuun inde i ordet: lille qalqalah.",
+      "source": "lesson:stor-og-lille",
+      "step": 3
+    },
+    {
+      "id": "ch10-s009",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "quran": "12:88",
+      "ar": "فَلَمَّا دَخَلُوا۟ عَلَيْهِ قَالُوا۟ يَٰٓأَيُّهَا ٱلْعَزِيزُ مَسَّنَا وَأَهْلَنَا ٱلضُّرُّ وَجِئْنَا بِبِضَٰعَةٍ مُّزْجَىٰةٍ فَأَوْفِ لَنَا ٱلْكَيْلَ وَتَصَدَّقْ عَلَيْنَآ ۖ إِنَّ ٱللَّهَ يَجْزِى ٱلْمُتَصَدِّقِينَ",
+      "word": "وَتَصَدَّقْ",
+      "prompt": "Du læser videre til næste ord uden at stoppe. Hvilken grad får det sidste ق?",
+      "options": [
+        {
+          "en": "Stor qalqalah"
+        },
+        {
+          "en": "Lille qalqalah"
+        },
+        {
+          "en": "Ingen qalqalah: bogstavet har en vokal"
+        },
+        {
+          "en": "Ingen qalqalah: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 1,
+      "explanation": "قْ har oprindelig sukuun sidst i et ord, der bindes til det næste: lille qalqalah.",
+      "source": "lesson:stor-og-lille",
+      "step": 3
+    },
+    {
+      "id": "ch10-s010",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "quran": "95:4",
+      "ar": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ",
+      "word": "لَقَدْ",
+      "prompt": "Du læser videre uden at stoppe. Hvilken grad får د?",
+      "options": [
+        {
+          "en": "Stor qalqalah"
+        },
+        {
+          "en": "Lille qalqalah"
+        },
+        {
+          "en": "Ingen qalqalah: bogstavet har en vokal"
+        },
+        {
+          "en": "Ingen qalqalah: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 1,
+      "explanation": "دْ slutter ordet med oprindelig sukuun, men du stopper ikke, så det står midt i læsningen: lille, ikke stor.",
+      "source": "lesson:stor-og-lille",
+      "step": 3
+    },
+    {
+      "id": "ch10-s011",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "quran": "2:75",
+      "ar": "۞ أَفَتَطْمَعُونَ أَن يُؤْمِنُوا۟ لَكُمْ وَقَدْ كَانَ فَرِيقٌ مِّنْهُمْ يَسْمَعُونَ كَلَٰمَ ٱللَّهِ ثُمَّ يُحَرِّفُونَهُۥ مِنۢ بَعْدِ مَا عَقَلُوهُ وَهُمْ يَعْلَمُونَ",
+      "word": "أَفَتَطْمَعُونَ",
+      "prompt": "Hvornår får ط i det markerede ord qalqalah?",
+      "options": [
+        {
+          "en": "Altid: oprindelig sukuun"
+        },
+        {
+          "en": "Kun hvis man stopper på ordet: midlertidig sukuun"
+        },
+        {
+          "en": "Aldrig: bogstavet har en vokal"
+        },
+        {
+          "en": "Aldrig: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 0,
+      "explanation": "طْ har oprindelig sukuun: qalqalah altid og alle steder i ordet (her lille, midt i ordet).",
+      "source": "lesson:to-slags-sukuun",
+      "step": 3
+    },
+    {
+      "id": "ch10-s012",
+      "rules": [
+        "qalqalah-minor"
+      ],
+      "quran": "95:4",
+      "ar": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ",
+      "word": "تَقْوِيمٍ",
+      "prompt": "Hvis du stopper på det markerede ord, hvilken grad af qalqalah får ق?",
+      "options": [
+        {
+          "en": "Stor qalqalah"
+        },
+        {
+          "en": "Lille qalqalah"
+        },
+        {
+          "en": "Ingen qalqalah: bogstavet har en vokal"
+        },
+        {
+          "en": "Ingen qalqalah: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 1,
+      "explanation": "قْ står inde i ordet (oprindelig sukuun): lille. Stoppet rammer kun det sidste م.",
+      "source": "lesson:stor-og-lille",
+      "step": 4
+    },
+    {
+      "id": "ch10-s013",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "quran": "85:19",
+      "ar": "بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكْذِيبٍ",
+      "word": "تَكْذِيبٍ",
+      "prompt": "Du læser videre til næste vers uden at stoppe. Er der qalqalah på det sidste ب?",
+      "options": [
+        {
+          "en": "Stor qalqalah"
+        },
+        {
+          "en": "Lille qalqalah"
+        },
+        {
+          "en": "Ingen qalqalah: bogstavet har en vokal"
+        },
+        {
+          "en": "Ingen qalqalah: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Uden stop er der ingen midlertidig sukuun: ب beholder sin tanween med kasrah, så der er ingen qalqalah.",
+      "source": "lesson:ingen-qalqalah",
+      "step": 4
+    },
+    {
+      "id": "ch10-s014",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "quran": "2:34",
+      "ar": "وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ وَكَانَ مِنَ ٱلْكَٰفِرِينَ",
+      "word": "وَٱسْتَكْبَرَ",
+      "prompt": "Hvornår får كْ i det markerede ord qalqalah?",
+      "options": [
+        {
+          "en": "Altid: oprindelig sukuun"
+        },
+        {
+          "en": "Kun hvis man stopper på ordet: midlertidig sukuun"
+        },
+        {
+          "en": "Aldrig: bogstavet har en vokal"
+        },
+        {
+          "en": "Aldrig: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ك er ikke et af ق ط ب ج د. Et smæld på det er en fejl, også med sukuun.",
+      "source": "lesson:ingen-qalqalah",
+      "step": 4
+    },
+    {
+      "id": "ch10-s015",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "quran": "92:17",
+      "ar": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى",
+      "word": "ٱلْأَتْقَى",
+      "prompt": "Hvornår får تْ i det markerede ord qalqalah?",
+      "options": [
+        {
+          "en": "Altid: oprindelig sukuun"
+        },
+        {
+          "en": "Kun hvis man stopper på ordet: midlertidig sukuun"
+        },
+        {
+          "en": "Aldrig: bogstavet har en vokal"
+        },
+        {
+          "en": "Aldrig: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 3,
+      "explanation": "ت er ikke ط og ikke et qalqalah-bogstav. Qalqalah her er en fejl, også med sukuun.",
+      "source": "lesson:ingen-qalqalah",
+      "step": 4
+    },
+    {
+      "id": "ch10-s016",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "quran": "12:91",
+      "ar": "قَالُوا۟ تَٱللَّهِ لَقَدْ ءَاثَرَكَ ٱللَّهُ عَلَيْنَا وَإِن كُنَّا لَخَٰطِـِٔينَ",
+      "word": "لَخَٰطِـِٔينَ",
+      "prompt": "Hvornår får ط i det markerede ord qalqalah?",
+      "options": [
+        {
+          "en": "Altid: oprindelig sukuun"
+        },
+        {
+          "en": "Kun hvis man stopper på ordet: midlertidig sukuun"
+        },
+        {
+          "en": "Aldrig: bogstavet har en vokal"
+        },
+        {
+          "en": "Aldrig: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ط har kasrah. Et qalqalah-bogstav med vokal får ingen qalqalah.",
+      "source": "lesson:ingen-qalqalah",
+      "step": 4
+    },
+    {
+      "id": "ch10-s017",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "quran": "12:94",
+      "ar": "وَلَمَّا فَصَلَتِ ٱلْعِيرُ قَالَ أَبُوهُمْ إِنِّى لَأَجِدُ رِيحَ يُوسُفَ ۖ لَوْلَآ أَن تُفَنِّدُونِ",
+      "word": "أَبُوهُمْ",
+      "prompt": "Hvornår får ب i det markerede ord qalqalah?",
+      "options": [
+        {
+          "en": "Altid: oprindelig sukuun"
+        },
+        {
+          "en": "Kun hvis man stopper på ordet: midlertidig sukuun"
+        },
+        {
+          "en": "Aldrig: bogstavet har en vokal"
+        },
+        {
+          "en": "Aldrig: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 2,
+      "explanation": "ب har ḍammah midt i ordet. Et qalqalah-bogstav med vokal får ingen qalqalah.",
+      "source": "lesson:ingen-qalqalah",
+      "step": 4
+    },
+    {
+      "id": "ch10-s018",
+      "rules": [
+        "qalqalah-none"
+      ],
+      "quran": "12:92",
+      "ar": "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ ۖ يَغْفِرُ ٱللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+      "word": "تَثْرِيبَ",
+      "prompt": "Du læser videre uden at stoppe. Er der qalqalah på det sidste ب?",
+      "options": [
+        {
+          "en": "Stor qalqalah"
+        },
+        {
+          "en": "Lille qalqalah"
+        },
+        {
+          "en": "Ingen qalqalah: bogstavet har en vokal"
+        },
+        {
+          "en": "Ingen qalqalah: ikke et qalqalah-bogstav"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Det sidste ب har fatḥah. Qalqalah kommer kun med en midlertidig sukuun ved stop.",
+      "source": "lesson:ingen-qalqalah",
+      "step": 4
+    }
+  ]
+}

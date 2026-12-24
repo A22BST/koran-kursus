@@ -1,0 +1,3997 @@
+{
+  "families": [
+    {
+      "id": "stop-signs",
+      "title": "Stoptegn",
+      "chapters": [
+        2
+      ]
+    },
+    {
+      "id": "uthmani-signs",
+      "title": "Udtaletegn i uthmanisk stil",
+      "chapters": [
+        2
+      ]
+    },
+    {
+      "id": "other-signs",
+      "title": "Andre tegn i Koranen",
+      "chapters": [
+        2
+      ]
+    },
+    {
+      "id": "stopping-resuming",
+      "title": "Begynd, stop, genoptag og slut",
+      "chapters": [
+        3
+      ]
+    },
+    {
+      "id": "stop-forms",
+      "title": "Sådan lyder sidste ord ved stop",
+      "chapters": [
+        3
+      ]
+    },
+    {
+      "id": "madd",
+      "title": "Madd (forlængelse)",
+      "chapters": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "hamzah",
+      "title": "Hamzah: qaṭʿ og waṣl",
+      "chapters": [
+        6
+      ]
+    },
+    {
+      "id": "lam-sakinah",
+      "title": "Laam saakinah: måne, sol og Allahs navn",
+      "chapters": [
+        7
+      ]
+    },
+    {
+      "id": "nun-sakinah",
+      "title": "Nuun saakinah og tanween",
+      "chapters": [
+        8
+      ]
+    },
+    {
+      "id": "ghunnah-shaddah",
+      "title": "Ghunnah ved nuun og meem med shaddah",
+      "chapters": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "mim-sakinah",
+      "title": "Meem saakinah",
+      "chapters": [
+        9
+      ]
+    },
+    {
+      "id": "qalqalah",
+      "title": "Qalqalah",
+      "chapters": [
+        10
+      ]
+    },
+    {
+      "id": "assimilation",
+      "title": "Idghaam af ens og beslægtede bogstaver",
+      "chapters": [
+        11
+      ]
+    },
+    {
+      "id": "heavy-light",
+      "title": "Tunge og lette bogstaver",
+      "chapters": [
+        12
+      ]
+    },
+    {
+      "id": "two-sakins",
+      "title": "To stille bogstaver mødes (iltiqaaʔ as-saakinayn)",
+      "chapters": [
+        13
+      ]
+    },
+    {
+      "id": "disjointed-letters",
+      "title": "Adskilte bogstaver",
+      "chapters": [
+        14
+      ]
+    },
+    {
+      "id": "comparisons",
+      "title": "Bogstaver, der ligner hinanden",
+      "chapters": [
+        15
+      ]
+    },
+    {
+      "id": "special-cases",
+      "title": "Særlige tilfælde",
+      "chapters": [
+        16
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "ayah-end-stop",
+      "family": "stop-signs",
+      "chapter": 2,
+      "name": "Stop ved versets slutning",
+      "what": "Cirklen med et nummer viser **versets slutning**. Det er det tryggeste sted at stoppe; man må gerne læse videre.",
+      "when": "Ved hvert verstegn ۝١, også når versene er meget korte, og hvilket andet tegn der end står der. Et stoptegn inde i et langt vers er det næstbedste sted.",
+      "sound": "Stop ved versets slutning, træk vejret, og begynd på næste vers. Det sidste ord siges, som man siger et ord, man stopper på.",
+      "mistake": "At tro, at man altid skal stoppe her, eller at tro, at pause og slutning er det samme. Har verstegnet et lille لا, må du holde pause, men ikke slutte din læsning.",
+      "example": {
+        "item": "ch03-c016",
+        "quran": "107:4",
+        "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+        "translit": "fa waylul lil-muṣalliin",
+        "note": "Verset slutter: det tryggeste sted at stoppe. Nogle udgaver sætter لا over; slut så ikke din læsning her."
+      },
+      "source": "lesson:ch02/vers-slut",
+      "deep": {
+        "steps": [
+          "Gem luft nok til at sige det sidste ord færdigt, når du nærmer dig cirklen.",
+          "Slip ordets korte slutvokal, som ved ethvert stop.",
+          "Stop stemmen helt, og træk vejret.",
+          "Begynd på næste vers, og læs videre."
+        ],
+        "check": "Optag dig selv: der skal være en ren stilhed og en vejrtrækning ved hver cirkel, og ingen vokal tilbage på det sidste ord.",
+        "practice": [
+          "Sig أَحَدٌ og stop: aḥad, uden slutvokal.",
+          "Læs قُلْ هُوَ ٱللَّهُ أَحَدٌ i ét åndedrag, og stop helt.",
+          "Læs surah Al-Ikhlaaṣ, og træk kun vejret ved verstegnene.",
+          "Gør det samme med Al-Maaʿuun; hold en pause, men slut ikke, ved vers 4."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At løbe videre til næste vers for at spare tid.",
+            "fix": "Stands ved cirklen, når du har brug for det; det er det tryggeste sted."
+          },
+          {
+            "wrong": "At stoppe, men beholde den sidste vokal.",
+            "fix": "Skift til ordets stopform, før du tier."
+          }
+        ]
+      }
+    },
+    {
+      "id": "waqf-lazim",
+      "family": "stop-signs",
+      "chapter": 2,
+      "ar": "الْوَقْفُ اللَّازِمُ",
+      "name": "Al-waqf al-laazim (stop her)",
+      "translit": "al-waqf al-laazim",
+      "what": "En lille meem ـۘ efter et ord betyder **stop her**: læses ordene i ét, ændres versets betydning.",
+      "when": "Når den lille meem står sidst i et ord, fx efter يَسْمَعُونَ i Al-Anʿaam 36.",
+      "sound": "Stop på ordet med tegnet, og fortsæt fra næste ord. Læs ikke hen over tegnet.",
+      "mistake": "At læse hen over det: i Al-Anʿaam 36 kommer det til at lyde, som om de døde svarer sammen med dem, der lytter.",
+      "example": {
+        "item": "ch02-s001",
+        "quran": "6:36",
+        "ar": "يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ",
+        "word": "يَسْمَعُونَ ۘ",
+        "translit": "yasmaʿuun, wal-mawtaa",
+        "note": "Lille meem efter يَسْمَعُونَ: stop, og begynd så en ny sætning."
+      },
+      "source": "lesson:ch02/stoptegn",
+      "deep": {
+        "steps": [
+          "Kig frem, og find den lille meem, før du når ordet.",
+          "Giv ordet dets stopform.",
+          "Stop stemmen, og træk vejret.",
+          "Læs videre fra ordet efter tegnet, så en ny sætning begynder."
+        ],
+        "check": "En lytter hører et tydeligt ophold ved tegnet, som to sætninger.",
+        "practice": [
+          "Sig يَسْمَعُونَ med stop: yasmaʿuun.",
+          "Læs frem til tegnet i Al-Anʿaam 36, træk vejret, og læs resten.",
+          "Gør det samme ved قَوْلُهُمْ i Yuunus 65."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At glide direkte fra ordet til det næste.",
+            "fix": "Lav et rigtigt stop med vejrtrækning; et lille hul er ikke nok."
+          },
+          {
+            "wrong": "At behandle det som tegnet for tilladt stop.",
+            "fix": "Kun den lille meem siger, at du skal stoppe her."
+          }
+        ]
+      }
+    },
+    {
+      "id": "waqf-muanaqah",
+      "family": "stop-signs",
+      "chapter": 2,
+      "ar": "الْوَقْفُ الْمُتَعَانِقُ",
+      "name": "Al-waqf al-mutaʿaaniq (sammenflettede stop)",
+      "translit": "al-waqf al-mutaʿaaniq",
+      "what": "To tre-prik-tegn ـۛ ـۛ tæt på hinanden: stop ved **ét** af dem, **ikke begge**.",
+      "when": "Når to tre-prik-tegn ـۛ står nær hinanden, som ved رَيْبَ og فِيهِ i Al-Baqarah 2.",
+      "sound": "Vælg et af de to steder. Stopper du ved det første, læser du forbi det andet; læser du forbi det første, kan du stoppe ved det andet.",
+      "mistake": "At stoppe ved begge. Hvert enkelt stop giver en rigtig mening (\"ingen tvivl; i den er der vejledning\" eller \"som der ikke er tvivl om; den er vejledning\").",
+      "example": {
+        "item": "ch02-s003",
+        "quran": "2:2",
+        "ar": "لَا رَيْبَ ۛ فِيهِ ۛ هُدًى",
+        "word": "رَيْبَ ۛ",
+        "translit": "laa rayb fiihi hudaa",
+        "note": "Tre prikker på رَيْبَ og på فِيهِ: stop kun ved ét af dem."
+      },
+      "source": "lesson:ch02/tre-prikker-og-saktah",
+      "deep": {
+        "steps": [
+          "Læg mærke til begge tegn, før du når det første.",
+          "Vælg, hvilket du stopper ved, mens du endnu har luft.",
+          "Stop helt ved det ene.",
+          "Læs direkte forbi det andet."
+        ],
+        "check": "Tæl dine stop ved de to tegn: højst ét.",
+        "practice": [
+          "Al-Baqarah 2: stop ved رَيْبَ, og læs forbi فِيهِ.",
+          "Læs det igen: læs forbi رَيْبَ, og stop ved فِيهِ.",
+          "Prøv de to tegn i Al-Maaʔidah 26 på begge måder."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At stoppe ved det første og igen ved det andet.",
+            "fix": "Efter det første stop læser du forbi det andet tegn."
+          },
+          {
+            "wrong": "At vælge først, når du når det andet tegn.",
+            "fix": "Kig frem, og vælg tidligt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-no-end",
+      "family": "stop-signs",
+      "chapter": 2,
+      "ar": "لَا",
+      "name": "Laa-tegnet (slut ikke her)",
+      "translit": "laa",
+      "what": "Et lille لا ـۙ betyder, at du **ikke må slutte** din læsning (eller gå i rukuuʿ) dér: meningen er ikke færdig.",
+      "when": "Når tegnet står efter et ord inde i et vers, eller over et verstegn (fx i Al-Maaʿuun 4). Nogle koranudgaver trykker det ikke.",
+      "sound": "Du må gerne holde pause for at trække vejret og så læse videre; ved versets slutning er det stadig det tryggeste sted at stoppe. Slut aldrig din læsning her, og begynd ikke en ny læsning lige efter.",
+      "mistake": "At forveksle pause og slutning: slutter du ved Al-Maaʿuun 4, står der kun \"ve dem, der beder\", og betydningen bliver forkert.",
+      "example": {
+        "item": "ch02-s005",
+        "quran": "5:9",
+        "ar": "وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ ۙ لَهُم مَّغْفِرَةٌ",
+        "word": "ٱلصَّٰلِحَٰتِ ۙ",
+        "translit": "wa ʿamiluṣ-ṣaaliḥaati lahum maghfiratun",
+        "note": "لا efter det markerede ord: løftet, der følger, gør meningen færdig, så slut ikke her."
+      },
+      "source": "lesson:ch02/vers-slut",
+      "deep": {
+        "steps": [
+          "Læg mærke til det lille لا, før du når det.",
+          "Har du luft, så læs videre.",
+          "Ved et verstegn med tegnet må du trække vejret og så fortsætte.",
+          "Slut ikke din læsning, og bøj dig ikke i rukuuʿ her."
+        ],
+        "check": "Spørg dig selv: hvis jeg lukkede Koranen her, ville meningen så være færdig? Ved dette tegn er den ikke.",
+        "practice": [
+          "Læs فَوَيْلٌ لِّلْمُصَلِّينَ, hold pause, og læs straks videre til vers 5.",
+          "Læs Al-Maaʿuun fra vers 4 til slut som én sammenhængende tanke."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At slutte læsningen på dette tegn.",
+            "fix": "Læs videre, til sætningen er færdig, og slut så."
+          },
+          {
+            "wrong": "At tro, at du ikke engang må trække vejret ved et verstegn med tegnet.",
+            "fix": "Du må holde pause dér; du må ikke slutte dér."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sila",
+      "family": "stop-signs",
+      "chapter": 2,
+      "ar": "الْوَصْلُ أَوْلَى",
+      "name": "Ṣila (bedre at læse videre)",
+      "translit": "al-waṣlu ʔawlaa",
+      "what": "Tegnet ـۖ (ṣila, af al-waṣlu ʔawlaa, \"det er bedre at forbinde\") viser et sted, hvor du må stoppe, men hvor det er **bedre at læse videre**.",
+      "when": "Når ـۖ står efter et ord. Nogle husker det som 70 læs videre og 30 stop.",
+      "sound": "Læs videre forbi tegnet. Mangler du luft, er det et godt sted: stop, og fortsæt så fra ordet efter tegnet uden at gentage noget.",
+      "mistake": "At forveksle det med qila ـۗ, det modsatte (bedre at stoppe). Ingen af dem kræver et stop.",
+      "example": {
+        "item": "ch02-s006",
+        "quran": "104:4",
+        "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ",
+        "word": "كَلَّا ۖ",
+        "translit": "kallaa layunbadhanna",
+        "note": "Ṣila efter كَلَّا: meningen er den samme, men det er bedre at læse videre."
+      },
+      "source": "lesson:ch02/stoptegn",
+      "deep": {
+        "steps": [
+          "Sigt efter at have luft nok til at komme forbi tegnet.",
+          "Behold ordets vokal, og bind det til det næste.",
+          "Må du trække vejret, så stop her i stopformen.",
+          "Fortsæt så fra næste ord uden at gentage."
+        ],
+        "check": "Læser du igennem, er der intet hul, og ordets vokal høres stadig.",
+        "practice": [
+          "Bind كَلَّا til næste ord uden hul.",
+          "Læs هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا, og prøv ikke at stoppe ved tegnet."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At stoppe der hver gang.",
+            "fix": "Læs videre, medmindre du har brug for luft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "qila",
+      "family": "stop-signs",
+      "chapter": 2,
+      "ar": "الْوَقْفُ أَوْلَى",
+      "name": "Qila (bedre at stoppe)",
+      "translit": "al-waqfu ʔawlaa",
+      "what": "Tegnet ـۗ (qila, af al-waqfu ʔawlaa, \"det er bedre at stoppe\") viser et sted, hvor du må læse videre, men hvor det er **bedre at stoppe**, som ved et punktum.",
+      "when": "Når ـۗ står efter et ord. Nogle husker det som 30 læs videre og 70 stop.",
+      "sound": "Stop ved tegnet, så den første sætning er færdig, og læs så videre fra næste ord.",
+      "mistake": "At forveksle det med ṣila ـۖ (bedre at læse videre). Ingen af dem kræver et stop; kun den lille meem ـۘ siger \"stop her\".",
+      "example": {
+        "item": "ch02-s008",
+        "quran": "2:87",
+        "ar": "بِرُوحِ ٱلْقُدُسِ ۗ أَفَكُلَّمَا",
+        "word": "ٱلْقُدُسِ ۗ",
+        "translit": "biruuḥil-qudus, ʔafakullamaa",
+        "note": "Qila efter ٱلْقُدُسِ: gør sætningen færdig før den nye."
+      },
+      "source": "lesson:ch02/stoptegn",
+      "deep": {
+        "steps": [
+          "Se tegnet tidligt, og planlæg at trække vejret dér.",
+          "Giv ordet stopformen, og stop stemmen.",
+          "Træk vejret.",
+          "Begynd den nye sætning fra næste ord."
+        ],
+        "check": "Det, der står før tegnet, lyder som en færdig sætning.",
+        "practice": [
+          "Stop på ٱلْقُدُسِ i Al-Baqarah 87, og begynd så fra أَفَكُلَّمَا.",
+          "Gør det samme ved dette tegn på den næste side, du læser."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At læse igennem, som var det tegnet for bedre at læse videre.",
+            "fix": "Dette tegn hælder til stop."
+          },
+          {
+            "wrong": "At stoppe, men beholde slutvokalen.",
+            "fix": "Brug stopformen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "waqf-jaiz",
+      "family": "stop-signs",
+      "chapter": 2,
+      "ar": "وَقْفٌ جَائِزٌ",
+      "name": "Jiim: waqf jaaʔiz (tilladt stop)",
+      "translit": "waqf jaaʔiz",
+      "what": "Tegnet ـۚ (jiim, for waqf jaaʔiz) viser et **tilladt stop**: at stoppe og at læse videre er lige godt.",
+      "when": "Når ـۚ står efter et ord.",
+      "sound": "Stop eller læs videre, som du vil: meningen bliver hverken klarere eller mere uklar. Et godt sted at trække vejret.",
+      "mistake": "At tro, at det betyder \"stop her\" (det er den lille meem ـۘ) eller \"bedre at stoppe\" (qila ـۗ).",
+      "example": {
+        "item": "ch02-s009",
+        "quran": "110:3",
+        "ar": "وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ",
+        "word": "وَٱسْتَغْفِرْهُ ۚ",
+        "translit": "wastaghfirhu ʔinnahuu",
+        "note": "Jiim efter وَٱسْتَغْفِرْهُ: stop eller læs videre."
+      },
+      "source": "lesson:ch02/stoptegn",
+      "deep": {
+        "steps": [
+          "Når du ser jiim, så mærk efter, hvor meget luft du har.",
+          "Har du nok, så læs igennem og behold ordets vokal.",
+          "Har du lidt, så stop i stopformen og træk vejret.",
+          "Fortsæt efter et stop fra næste ord."
+        ],
+        "check": "I begge tilfælde lyder sætningen naturlig, og du gisper ikke senere i linjen.",
+        "practice": [
+          "Læs فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا én gang med stop ved tegnet og én gang uden.",
+          "Vælg på en side ved hver jiim efter din vejrtrækning."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At tro, at du skal stoppe.",
+            "fix": "Begge valg er lige gode."
+          },
+          {
+            "wrong": "At stoppe halvt: trække vejret, mens vokalen beholdes.",
+            "fix": "Enten stop rigtigt eller bind rigtigt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "saktah",
+      "family": "stop-signs",
+      "chapter": 2,
+      "ar": "سَكْتَة",
+      "name": "Saktah (kort pause)",
+      "translit": "saktah",
+      "what": "Et lille siin ـۜ viser en **saktah**: en ganske kort pause uden at trække vejret, så ordene før og efter ikke bindes sammen.",
+      "when": "Når ـۜ står efter et ord. Bedst kendt er slutningen af Al-Kahf 1 (عِوَجَا); den findes tre andre steder.",
+      "sound": "Læser du videre: stands kort uden vejrtrækning, og læs så videre. Du må også stoppe helt og trække vejret og fortsætte efter tegnet.",
+      "mistake": "At binde ordene sammen over pausen: i Al-Kahf 1-2 bliver qayyiman (\"lige, rigtig\") bundet til ʿiwajan (\"skævhed\"), som om det beskrev skævheden og ikke Koranen.",
+      "example": {
+        "item": "ch02-s011",
+        "quran": "18:1",
+        "ar": "عِوَجَا ۜ",
+        "translit": "ʿiwajaa",
+        "note": "Lille siin efter عِوَجَا: pause uden vejrtrækning før qayyiman."
+      },
+      "source": "lesson:ch02/tre-prikker-og-saktah",
+      "deep": {
+        "steps": [
+          "Læg mærke til det lille siin over linjen, før du når det.",
+          "Sig ordet uden at gå videre til det næste.",
+          "Luk lyden et kort øjeblik, og hold vejret: træk ikke vejret.",
+          "Læs videre med det samme på samme åndedrag.",
+          "Ved 18:1 bliver tanween fatḥah til et langt aa før pausen."
+        ],
+        "check": "Man hører en kort stilhed, men ingen vejrtrækning. Læg en hånd på brystet: det må ikke hæve sig.",
+        "practice": [
+          "Sig مَنْ, hold pause, og sig رَاقٍ, på ét åndedrag.",
+          "Gør det samme med بَلْ og رَانَ: laam forbliver klar.",
+          "Læs مَنۢ بَعَثَنَا مِن مَّرْقَدِنَا ۜ ۗ هَٰذَا مَا وَعَدَ ٱلرَّحْمَٰنُ وَصَدَقَ ٱلْمُرْسَلُونَ med den korte pause efter مَّرْقَدِنَا.",
+          "Bind Al-Kahf 1 til 2 med ʿiwajaa, pause, qayyiman."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At trække vejret i pausen.",
+            "fix": "Så er det et stop, ikke en saktah: hold vejret."
+          },
+          {
+            "wrong": "At smelte nuun eller laam sammen over tegnet i 75:27 og 83:14.",
+            "fix": "Pausen holder bogstaverne adskilt; sig hvert klart."
+          }
+        ],
+        "differs": "Nogle lærere sætter pausens længde til cirka to slag, andre kortere, og nogle tillader et helt stop kun ved 18:1 og 36:52, ikke ved 75:27 og 83:14."
+      }
+    },
+    {
+      "id": "dagger-alif",
+      "family": "uthmani-signs",
+      "chapter": 2,
+      "ar": "الْأَلِفُ الْخَنْجَرِيَّةُ",
+      "name": "Dolk-alif (al-alif al-khinjariyyah)",
+      "translit": "al-alif al-khinjariyyah",
+      "what": "En lille lodret alif ـٰ på et bogstav betyder **udtal en alif**: et langt aa, som en almindelig alif.",
+      "when": "Overalt, hvor ـٰ står: inde i et ord eller på et afsluttende ى.",
+      "sound": "Læs et langt aa, som om der stod en hel alif: ٱلْكِتَٰبُ = al-kitaabu.",
+      "mistake": "At springe den over (al-kitabu) er en tydelig fejl, fordi den ændrer ordet.",
+      "example": {
+        "item": "ch02-c023",
+        "quran": "2:2",
+        "ar": "ٱلْكِتَٰبُ",
+        "translit": "al-kitaabu",
+        "note": "Dolk-alif på taaʔ: et langt aa."
+      },
+      "source": "lesson:ch02/smaa-tegn",
+      "deep": {
+        "steps": [
+          "Kig efter den lille lodrette streg over bogstavet.",
+          "Sig bogstavet med fatḥah, og hold munden åben.",
+          "Hold lyden som et langt aa, som ved en skrevet alif."
+        ],
+        "check": "Sig ordet med længden og så uden: de to skal lyde tydeligt forskelligt.",
+        "practice": [
+          "Sig ٱلْكِتَٰبُ.",
+          "Læs ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ, og behold det lange aa."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At læse den kort.",
+            "fix": "Giv den samme længde som en hel alif."
+          }
+        ]
+      }
+    },
+    {
+      "id": "small-waw",
+      "family": "uthmani-signs",
+      "chapter": 2,
+      "name": "Lille waaw (udtal waaw)",
+      "what": "En lille waaw ـۥ betyder **udtal waaw**: et langt uu, som bogstavet و.",
+      "when": "Inde i et ord udtales den altid (يَلْوُۥنَ: man hører to waaw). Mellem to ord, efter et afsluttende haaʔ (حَوْلَهُۥ ذَهَبَ), udtales den kun, når du binder ordene sammen.",
+      "sound": "Læs et langt uu. Stopper du på et ord, der ender på ـهُۥ, udtales den lille waaw ikke.",
+      "mistake": "At springe den over inde i et ord eller når du læser videre (en tydelig fejl), eller at sige den, når du stopper på ordet.",
+      "example": {
+        "item": "ch02-s013",
+        "quran": "3:78",
+        "ar": "يَلْوُۥنَ",
+        "translit": "yalwuuna",
+        "note": "Lille waaw inde i ordet: yalwuuna, et langt uu efter den skrevne waaw."
+      },
+      "source": "lesson:ch02/smaa-tegn",
+      "deep": {
+        "steps": [
+          "Se, om den lille waaw står inde i et ord eller efter et afsluttende haaʔ.",
+          "Inde i et ord siger du altid et langt uu.",
+          "Efter et afsluttende haaʔ siger du den kun, hvis du læser videre.",
+          "Stopper du på ordet, så udelad den, og haaʔ får sukuun."
+        ],
+        "check": "Læberne runder sig og holder, når du læser videre; ved stop høres kun et blødt h.",
+        "practice": [
+          "Sig يَلْوُۥنَ, og lyt efter to waaw-lyde.",
+          "Bind حَوْلَهُۥ til ذَهَبَ, og sig så حَوْلَهُۥ alene med stop."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At sige uu ved et stop.",
+            "fix": "Ved stop får haaʔ sukuun."
+          },
+          {
+            "wrong": "At springe den over inde i et ord.",
+            "fix": "Inde i et ord høres den altid."
+          }
+        ]
+      }
+    },
+    {
+      "id": "small-ya",
+      "family": "uthmani-signs",
+      "chapter": 2,
+      "name": "Lille yaaʔ (udtal yaaʔ)",
+      "what": "En lille yaaʔ ـۦ betyder **udtal yaaʔ**: et langt ii.",
+      "when": "Inde i et ord udtales den altid (إِۦلَٰفِهِمْ = ʔiilaafihim). Mellem to ord (مِّثْلِهِۦ وَٱدْعُوا۟) udtales den kun, når du binder dem sammen.",
+      "sound": "Læs et langt ii. Stopper du på et ord, der ender på ـهِۦ, udtales den lille yaaʔ ikke.",
+      "mistake": "At springe den over, når du læser videre, eller at lægge den til, når du stopper på ordet.",
+      "example": {
+        "item": "ch02-c027",
+        "quran": "2:23",
+        "ar": "مِّثْلِهِۦ وَٱدْعُوا۟",
+        "word": "مِّثْلِهِۦ",
+        "translit": "mithlihii wadʿuu",
+        "note": "Lille yaaʔ mellem to ord: ii læses kun, når du læser videre."
+      },
+      "source": "lesson:ch02/smaa-tegn",
+      "deep": {
+        "steps": [
+          "Find den lille yaaʔ, og se, om den står inde i et ord eller til sidst.",
+          "Inde i et ord siger du altid et langt ii.",
+          "Sidst i et ord efter haaʔ siger du den kun, når du læser videre.",
+          "Stopper du der, får haaʔ sukuun, og ii udelades."
+        ],
+        "check": "Læser du videre, høres et langt ii før næste ord; stopper du, ender ordet på et rent h.",
+        "practice": [
+          "Sig إِۦلَٰفِهِمْ med begge lange vokaler.",
+          "Bind مِّثْلِهِۦ til وَٱدْعُوا۟, og stop så på مِّثْلِهِۦ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At udelade ii, når du læser videre.",
+            "fix": "Forlæng den, før du går videre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "silent-letter",
+      "family": "uthmani-signs",
+      "chapter": 2,
+      "name": "Stumt bogstav (rundt nul)",
+      "what": "Et lille rundt nul ـ۟ på et bogstav betyder, at bogstavet er **stumt**: læs ordet, som om det ikke stod der.",
+      "when": "På bogstaver, der skrives i uthmanisk stil, men ikke udtales: den sidste alif i يَفْرَحُوا۟ og ord som لِشَا۟ىْءٍ، مِا۟ئَةَ، أُو۟لُوا۟، تَا۟يْـَٔسُوا۟.",
+      "sound": "Udtales aldrig, hverken når du stopper på ordet eller læser videre: يَفْرَحُوا۟ læses yafraḥuu.",
+      "mistake": "At forveksle det med det ovale nul ـ۠ (stumt kun, når man læser videre).",
+      "example": {
+        "item": "ch02-s014",
+        "quran": "3:120",
+        "ar": "يَفْرَحُوا۟ بِهَا",
+        "word": "يَفْرَحُوا۟",
+        "translit": "yafraḥuu bihaa",
+        "note": "Rundt nul på den sidste alif: aldrig udtalt."
+      },
+      "source": "lesson:ch02/uden-lyd",
+      "deep": {
+        "steps": [
+          "Kig efter det lille runde nul over et bogstav.",
+          "Spring bogstavet helt over: ingen lyd og ingen længde fra det.",
+          "Gå direkte fra bogstavet før til det, der følger, både ved stop og videre."
+        ],
+        "check": "Dæk det markerede bogstav med en finger, og læs: lyden skal være præcis den samme.",
+        "practice": [
+          "Sig يَفْرَحُوا۟ med stop: yafraḥuu.",
+          "Læs ordene لِشَا۟ىْءٍ og مِا۟ئَةَ ét for ét."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At strække den markerede alif.",
+            "fix": "Den lægger intet til; længden kommer fra de andre bogstaver."
+          }
+        ]
+      }
+    },
+    {
+      "id": "oval-zero",
+      "family": "uthmani-signs",
+      "chapter": 2,
+      "name": "Betinget stum alif (ovalt nul)",
+      "what": "Et ovalt nul ـ۠ på en afsluttende alif betyder, at alifen er **stum, når du læser videre**, og **udtales, når du stopper** på ordet.",
+      "when": "Kun på en afsluttende alif, i de syv tilfælde al-alifaat as-sabʿ: hvert ʔanaa, laakinnaa (18:38), aẓ-ẓunuunaa (33:10), ar-rasuulaa (33:66), as-sabiilaa (33:67), salaasilaa (76:4) og qawaariiraa (76:15).",
+      "sound": "Videre: udelad alifen (ʔana khayrun). Ved stop: læs alifen (ʔanaa).",
+      "mistake": "At forveksle det med det runde nul ـ۟, som altid er stumt.",
+      "example": {
+        "item": "ch02-s020",
+        "quran": "38:76",
+        "ar": "قَالَ أَنَا۠ خَيْرٌ",
+        "word": "أَنَا۠",
+        "translit": "qaala ʔana khayrun",
+        "note": "Ovalt nul på alifen i أَنَا: udelades, når du læser videre."
+      },
+      "source": "lesson:ch02/uden-lyd",
+      "deep": {
+        "steps": [
+          "Kig efter et højt ovalt (ikke rundt) nul på en afsluttende alif.",
+          "Vælg først: stopper jeg her, eller læser jeg videre?",
+          "Videre: slut ordet på en kort fatḥah.",
+          "Stop: sig det lange aa fra alifen."
+        ],
+        "check": "Sig ordet på begge måder: videre er det kort til sidst, ved stop er det langt.",
+        "practice": [
+          "Sig أَنَا۠ alene med stop.",
+          "Bind أَنَا۠ خَيْرٌ med et kort a til sidst.",
+          "Stop på ٱلظُّنُونَا۠, og læs så ordet videre."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At strække aa, mens du læser videre.",
+            "fix": "Hold det kort, når du læser videre."
+          },
+          {
+            "wrong": "At forveksle det med det runde nul.",
+            "fix": "Rundt: altid stumt. Ovalt: læses ved stop."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sajdah",
+      "family": "other-signs",
+      "chapter": 2,
+      "ar": "سُجُود",
+      "name": "Sajdah-tegnet",
+      "translit": "sujuud",
+      "what": "Tegnet ۩ ved slutningen af et vers viser, at verset har en **sajdah**: at lægge sig med panden mod jorden.",
+      "when": "Sajdah er pligt, når du har læst eller lyttet til 32:15, 41:37, 53:62 eller 96:19. Ved de elleve andre steder med tegnet er det ikke pligt. I nogle udgaver står der en streg over det ord, det handler om (يَسْجُدُونَ i Al-Aʿraaf 206).",
+      "sound": "Ved de fire vers: læs verset færdigt, og lav sajdah straks. Glemmer du det, så gør det, når du husker det.",
+      "mistake": "At tage det for et stoptegn. En optagelse udløser ikke sajdah; det gør en direkte udsendelse, du lytter til.",
+      "example": {
+        "item": "ch02-s016",
+        "quran": "7:206",
+        "ar": "يَسْجُدُونَ ۩",
+        "translit": "yasjuduun",
+        "note": "Sajdah-tegnet afslutter verset. Ved dette vers (7:206) er sajdah ikke pligt."
+      },
+      "source": "lesson:ch02/andre-tegn",
+      "deep": {
+        "steps": [
+          "Læg mærke til tegnet ved versets slutning.",
+          "Læs verset færdigt.",
+          "Ved de fire vers: lav sajdah straks.",
+          "Vend derefter tilbage til din læsning."
+        ],
+        "check": "Du har læst hele verset, før du går ned.",
+        "practice": [
+          "Find tegnet ved slutningen af Al-Aʿraaf 206.",
+          "Find de fire vers med pligt-sajdah: 32:15, 41:37, 53:62 og 96:19."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At lave sajdah, før verset er slut.",
+            "fix": "Læs verset færdigt først."
+          },
+          {
+            "wrong": "At læse tegnet som et stoptegn for betydningen.",
+            "fix": "Det handler om sajdah."
+          }
+        ]
+      }
+    },
+    {
+      "id": "start",
+      "family": "stopping-resuming",
+      "chapter": 3,
+      "name": "Begynd (hvor du starter)",
+      "what": "**Begynd** din læsning et sted, der ikke hænger sammen med det foregående, hverken i mening eller i grammatik.",
+      "when": "Forstår du ikke arabisk endnu: (1) begynd altid ved begyndelsen af et vers, (2) aldrig efter et vers, der slutter med لا, (3) ikke ved et ord med kasrah til sidst. Regel 3 bruges også, når du genoptager (غَيْرِ i 1:7).",
+      "sound": "Du begynder ved et vers, hvis mening ikke hænger på verset før.",
+      "mistake": "At begynde, hvor meningen fortsætter: 2:220 efter لا i vers 219, eller vers 2 i Ibrahim, som starter med ٱللَّهِ.",
+      "example": {
+        "item": "ch03-s001",
+        "quran": "2:220",
+        "ar": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ",
+        "word": "فِى",
+        "translit": "fid-dunyaa wal-ʔaakhirati",
+        "note": "Vers 219 slutter med لا: begynd ikke ved vers 220."
+      },
+      "source": "lesson:ch03/hvor-du-begynder",
+      "deep": {
+        "steps": [
+          "Find nærmeste begyndelse af et vers, før du starter.",
+          "Se på slutningen af verset før: står der لا, så gå længere tilbage.",
+          "Se på første ord: ender det på kasrah, hænger det på noget før.",
+          "Begynd, hvor de første ord giver mening alene."
+        ],
+        "check": "Forestil dig en, der ikke har hørt noget før: de første ord må ikke lyde afskåret.",
+        "practice": [
+          "Surah al-Faatiḥah: hvilke vers begynder med et ord med kasrah til sidst?",
+          "Se på Ibrahim 1-2, og vælg dit startsted.",
+          "Se på 2:219-220, og vælg dit startsted."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At slå op i koranen og begynde øverst på siden.",
+            "fix": "Gå først tilbage til et godt startsted."
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume",
+      "family": "stopping-resuming",
+      "chapter": 3,
+      "name": "Genoptag (hvor du læser videre)",
+      "what": "Efter en pause **genoptager** du et sted, hvor meningen forbliver hel.",
+      "when": "Første valg: begyndelsen af næste vers (går altid, også efter لا). Andet valg: lige efter et stoptegn. Ellers bruges stop og fortsæt eller stop og gentag.",
+      "sound": "Læs videre fra næste vers eller fra ordet efter tegnet uden at gentage.",
+      "mistake": "At læse videre lige efter et ord uden tegn og uden versslut uden at se på sætningen: det kan blive en forkert begyndelse.",
+      "example": {
+        "item": "ch03-s013",
+        "quran": "107:5",
+        "ar": "ٱلَّذِينَ هُمْ عَن",
+        "word": "ٱلَّذِينَ",
+        "translit": "alladhiina hum ʿan",
+        "note": "Efter pause ved slutningen af vers 4 (med لا) er vers 5 i orden."
+      },
+      "source": "lesson:ch03/genoptag",
+      "deep": {
+        "steps": [
+          "Husk, hvor du stoppede: versslut, tegn eller ingen af delene.",
+          "Ved versslut: begynd næste vers.",
+          "Ved stoptegn: begynd lige efter tegnet.",
+          "Ellers: vælg mellem fortsæt og gentag, før du taler."
+        ],
+        "check": "Den første sætningsdel efter vejrtrækningen giver mening sammen med det, du læste før.",
+        "practice": [
+          "Stop ved hvert tegn på én side, og læs videre fra næste ord.",
+          "Hold pause ved 107:4, og læs videre ved vers 5."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At læse videre, hvor luften tilfældigt slap op.",
+            "fix": "Tjek stedet; er du i tvivl, så gentag to eller tre ord."
+          }
+        ]
+      }
+    },
+    {
+      "id": "stop-and-continue",
+      "family": "stopping-resuming",
+      "chapter": 3,
+      "name": "Stop og fortsæt",
+      "what": "For den, der forstår arabisk: stop midt i et vers (ikke ved et tegn), og **fortsæt med næste ord** uden at gentage.",
+      "when": "Kun hvis du følger meningen, og stoppet ikke deler en sætning i to, fx efter تَسُؤْهُمْ i 3:120.",
+      "sound": "Stop, hvor en sætning er færdig, træk vejret, og læs videre fra næste ord (وَإِن).",
+      "mistake": "At bruge den midt i en sætning: stop ved عَلَيْهِمْ i 2:6 og videre ved ءَأَنذَرْتَهُمْ er en **forkert begyndelse**. Det er i orden at stoppe dér, men ikke at begynde dér igen.",
+      "example": {
+        "item": "ch03-s014",
+        "quran": "3:120",
+        "ar": "تَسُؤْهُمْ وَإِن تُصِبْكُمْ",
+        "word": "وَإِن",
+        "translit": "tasuʔhum wa ʔin tuṣibkum",
+        "note": "Stop efter تَسُؤْهُمْ, og fortsæt fra وَإِن: ingen sætning deles."
+      },
+      "source": "lesson:ch03/genoptag",
+      "deep": {
+        "steps": [
+          "Forstå sætningen først.",
+          "Vælg et sted, hvor en hel sætning slutter.",
+          "Stop i stopformen, og træk vejret.",
+          "Fortsæt med det allernæste ord."
+        ],
+        "check": "Oversæt hver halvdel for sig: begge skal sige noget helt og rigtigt.",
+        "practice": [
+          "Stop efter تَسُؤْهُمْ i 3:120, og fortsæt fra وَإِن.",
+          "Forklar, hvorfor det ikke går ved عَلَيْهِمْ i 2:6."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At bruge metoden uden at kende meningen.",
+            "fix": "Brug stop og gentag i stedet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "stop-and-repeat",
+      "family": "stopping-resuming",
+      "chapter": 3,
+      "name": "Stop og gentag",
+      "what": "For alle: er du nødt til at stoppe, hvor der hverken er versslut eller tegn, så **gentag to eller tre ord** fra før stoppet, når du læser videre.",
+      "when": "Et nødstop: luften slipper op, eller du er ikke sikker på, at sætningen er færdig. Virker, hvad enten du forstår arabisk eller ej.",
+      "sound": "Stop, træk vejret, gå 2-3 ord tilbage, og læs videre, så sætningen hænger sammen (2:164: stop ved تَجْرِى, begynd ved وَٱلْفُلْكِ).",
+      "mistake": "At begynde lige efter \"han sagde\" / \"de sagde\": så skilles citatet fra (3:181: gå tilbage til قَالُوٓا۟, ikke إِنَّ). Begyndere bør undgå at begynde efter قَالُوا, også hvor meningen holder.",
+      "example": {
+        "item": "ch03-c025",
+        "quran": "2:164",
+        "ar": "وَٱلْفُلْكِ ٱلَّتِى تَجْرِى",
+        "translit": "wal-fulkil-latii tajrii",
+        "note": "Stoppede du ved تَجْرِى, så begynd ved وَٱلْفُلْكِ, to ord tilbage."
+      },
+      "source": "lesson:ch03/genoptag",
+      "deep": {
+        "steps": [
+          "Slipper luften op, så gør ordet færdigt.",
+          "Stop på det i stopformen, og træk vejret.",
+          "Gå to eller tre ord tilbage til et godt sted.",
+          "Læs forbi det ord, du stoppede på, og fortsæt."
+        ],
+        "check": "De gentagne ord og resten lyder som én sammenhængende sætning.",
+        "practice": [
+          "I 2:164: stop på تَجْرِى, og begynd igen ved وَٱلْفُلْكِ.",
+          "Vælg et langt vers, stop tilfældigt én gang, og find det bedste ord at begynde ved.",
+          "Gør det i 3:181 og gå tilbage til قَالُوٓا۟."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At stoppe midt i et ord.",
+            "fix": "Gør altid ordet færdigt først."
+          },
+          {
+            "wrong": "At begynde lige ved et citat.",
+            "fix": "Tag ordet \"sagde\" med i det, du gentager."
+          }
+        ]
+      }
+    },
+    {
+      "id": "discontinue",
+      "family": "stopping-resuming",
+      "chapter": 3,
+      "name": "Slut (afslut læsningen)",
+      "what": "**At slutte** er at afslutte læsningen eller gå i rukuuʿ i bønnen. Det skal ske, hvor meningen er hel.",
+      "when": "To regler: (1) slut aldrig ved tegnet لا, (2) slut aldrig midt i en sætning.",
+      "sound": "Stop ved et godt sted med sidste ord i stopformen. Bagefter anbefales det at sige \"ṣadaqa llaahu l-ʿaliyyu l-ʿaẓiim\" (al-islam.org, ikke al-Sistani).",
+      "mistake": "Slutter du ved 107:4 (med لا), ender du på en trussel mod dem, der beder, og det er ikke meningen.",
+      "example": {
+        "item": "ch03-s005",
+        "quran": "107:4",
+        "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+        "word": "لِّلْمُصَلِّينَ",
+        "translit": "fa waylul lil-muṣalliin",
+        "note": "Versslut med لا: du må holde pause, men aldrig slutte her."
+      },
+      "source": "lesson:ch03/at-slutte",
+      "deep": {
+        "steps": [
+          "Vælg dit slutsted et par linjer før.",
+          "Vælg et sted, hvor emnet eller sætningen er færdig, aldrig ved لا.",
+          "Stop på sidste ord i stopformen."
+        ],
+        "check": "Spørg: vil den sidste sætning tilfredsstille en lytter, eller venter man på mere?",
+        "practice": [
+          "Vælg et slutsted i surah al-Maaʿuun.",
+          "Marker to gode slutsteder på din næste side, før du læser."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At slutte, hvor tiden tilfældigvis løber ud.",
+            "fix": "Læs sætningen færdig."
+          }
+        ]
+      }
+    },
+    {
+      "id": "stop-sukun",
+      "family": "stop-forms",
+      "chapter": 3,
+      "name": "Midlertidig sukuun (stop på en endelsesvokal)",
+      "ar": "سُكُونٌ عَارِضٌ",
+      "translit": "sukuun ʿaariḍ",
+      "what": "Når du stopper på et ord, bliver dets sidste vokal eller tanween (fatḥah, ḍammah, kasrah, tanween) til **sukuun**. Den er midlertidig og hører ikke til ordet.",
+      "when": "På det ord, du stopper ved, uanset endelsen. Undtagelser: tanween fatḥah (lang aa) og ة (h). Tanween siges kun, når du læser videre.",
+      "sound": "Lad sidste vokal og tanween falde: ٱلرَّسُولِ bliver ar-rasuul, عَلِيمٌ bliver ʿaliim, جَنَّٰتٍ bliver jannaat.",
+      "mistake": "At ændre endelsen på et ord, du læser forbi: læser du videre, beholder ٱلرَّسُولِ sin kasrah; kun ordet, du stopper ved (ٱلْمُبِينُ), får sukuun.",
+      "example": {
+        "item": "ch03-s006",
+        "quran": "29:18",
+        "ar": "ٱلرَّسُولِ",
+        "translit": "ar-rasuul",
+        "note": "Stop her: kasrah bliver til sukuun (ar-rasuul)."
+      },
+      "source": "lesson:ch03/stoplyden",
+      "deep": {
+        "steps": [
+          "Find det ord, du stopper på: kun det ændres.",
+          "Sig sidste bogstav på dets dannelsessted.",
+          "Giv det ingen vokal og ikke tanweens n.",
+          "Stop lyden, og træk så vejret."
+        ],
+        "check": "Optag ordet: efter sidste bogstav skal der være stille, ikke et svagt a, i eller u.",
+        "practice": [
+          "Sig أَحَدٌ med stop: ʔaḥad.",
+          "Sig نَسْتَعِينُ med stop: nastaʿiin.",
+          "Læs ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ med stop på sidste ord.",
+          "Læs قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ og stop på qaaf."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At lade en halv vokal hænge.",
+            "fix": "Luk bogstavet rent."
+          },
+          {
+            "wrong": "At sluge det sidste bogstav.",
+            "fix": "Lad vokalen falde, ikke bogstavet."
+          }
+        ],
+        "differs": "Nogle lærere lærer også to videregående måder at stoppe på: rawm (en svag rest af ḍammah eller kasrah) og ishmaam (at runde læberne lydløst efter en ḍammah)."
+      }
+    },
+    {
+      "id": "stop-tanwin-fath",
+      "family": "stop-forms",
+      "chapter": 3,
+      "name": "Stop på tanween fatḥah (læg en alif til)",
+      "what": "Når du stopper på et ord, der ender på alif eller hamzah med **tanween fatḥah**, så drop n-lyden, og sig en lang **aa**.",
+      "when": "Ord med tanween fatḥah med skrevet alif (قَرَارًا) eller på hamzah uden alif (بِنَآءً). Ikke ة med tanween fatḥah, som får h.",
+      "sound": "Stop: qaraaraa, binaaʔaa. Videre: qaraaran, binaaʔan.",
+      "mistake": "At stoppe med bar sukuun (qaraar), eller at lægge en alif til tanween ḍammah eller kasrah: سَوَآءٌ stopper som sawaaʔ.",
+      "example": {
+        "item": "ch03-s010",
+        "quran": "40:64",
+        "ar": "قَرَارًا",
+        "translit": "qaraaraa",
+        "note": "Tanween fatḥah ved stop: en lang aa."
+      },
+      "source": "lesson:ch03/stoplyden",
+      "deep": {
+        "steps": [
+          "Find de to fatḥah på det ord, du stopper på.",
+          "Tjek, at det ikke er en taaʔ marbuuṭah.",
+          "Sig bogstavet med én fatḥah, og udelad n.",
+          "Hold aa i 2 slag, og stop."
+        ],
+        "check": "Din tungespids må ikke røre ganekanten til sidst. Gør den det, siger du stadig n.",
+        "practice": [
+          "Sig مِهَٰدًا: mihaadaa.",
+          "Læs أَلَمْ نَجْعَلِ ٱلْأَرْضَ مِهَٰدًا med stop.",
+          "Sig بِنَآءً med stop: binaaʔaa."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At stoppe med bar sukuun.",
+            "fix": "Behold fatḥah, og forlæng den til aa."
+          },
+          {
+            "wrong": "At trække den meget længere end en normal alif.",
+            "fix": "Kun to slag."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta-marbutah",
+      "family": "stop-forms",
+      "chapter": 3,
+      "name": "Taaʔ marbuuṭah: h ved stop, t når du læser videre",
+      "ar": "تَاءٌ مَرْبُوطَةٌ",
+      "translit": "taaʔ marbuuṭah",
+      "what": "Et ord, der ender på **taaʔ marbuuṭah** ة / ـة (rund, to prikker), læses med **h**, når du stopper på det, og med **t**, når du læser videre.",
+      "when": "Kun sidst i et ord. Det er stavemåden, der bestemmer: en rund ة stoppes med h, en åben ت forbliver t.",
+      "sound": "Stop: وَرَحْمَةً bliver wa raḥmah, også med tanween fatḥah (ingen alif). Videre: den siges som t.",
+      "mistake": "At lægge en alif til på grund af tanween fatḥah (raḥmataa), eller at beholde t ved stop.",
+      "example": {
+        "item": "ch03-s018",
+        "quran": "46:12",
+        "ar": "وَرَحْمَةً",
+        "translit": "wa raḥmah",
+        "note": "ة ved stop: h, og ingen alif."
+      },
+      "source": "lesson:ch03/stoplyden",
+      "deep": {
+        "steps": [
+          "Se på sidste bogstav: rundt med to prikker.",
+          "Stop: skift t ud med et let h fra bunden af halsen.",
+          "Lad lidt luft slippe ud, så h høres.",
+          "Læser du videre: behold t med sin vokal."
+        ],
+        "check": "Hold hånden foran munden: du skal mærke et blødt pust på det stoppede h.",
+        "practice": [
+          "Sig ٱلْقَارِعَةُ med stop: al-qaariʿah.",
+          "Sig نَّاعِمَةٌ med stop.",
+          "Læs وُجُوهٌ يَوْمَئِذٍ نَّاعِمَةٌ én gang med stop og én gang videre til næste vers."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At droppe h, så ordet ender på et bart a.",
+            "fix": "Lad h blive hørt."
+          },
+          {
+            "wrong": "At lægge aa til på grund af de to fatḥah.",
+            "fix": "Ingen alif på taaʔ marbuuṭah, kun h."
+          }
+        ]
+      }
+    },
+    {
+      "id": "madd-natural",
+      "family": "madd",
+      "chapter": 4,
+      "name": "Naturlig madd",
+      "ar": "الْمَدُّ الطَّبِيعِيُّ",
+      "translit": "al-madd aṭ-ṭabiiʿii",
+      "what": "Den grundlæggende længde på alle **madd-bogstaver**: alif, waaw eller yaaʔ holdes i 2 slag. Kaldes også grundmadd (al-madd al-aṣlii).",
+      "when": "Alif, waaw eller yaaʔ uden egen vokal efter den rigtige korte vokal: fatḥah før ا, ḍammah før و, kasrah før ى (huskeord نُوحِيهَآ). Lille alif, waaw og yaaʔ inde i et ord tæller med. Der må ikke komme noget lige efter, som giver sekundær madd (hamzah eller sukuun, kapitel 5). Et sidste waaw efter ḍammah eller yaaʔ efter kasrah med fatḥah (هُوَ، مَعِىَ) bliver kun naturlig madd, når du stopper på det.",
+      "sound": "Forlæng den lange vokal i **2 slag**: بَا varer lige så længe som بَ + بَ, cirka ét sekund. Hverken kortere eller længere. Den kan ikke springes over.",
+      "mistake": "At forkorte den er laḥn jalii og kan ændre betydningen: أَخَذْنَا \"vi tog\" lyder forkortet som \"kvinderne tog\". At forlænge den for meget (صِرَٰطَ i al-Faatiḥah) ændrer ikke betydningen, men er stadig en fejl. En hamzah foran madd-bogstavet (ءَامَنُكُمْ) forlænger den ikke.",
+      "example": {
+        "item": "ch04-s008",
+        "quran": "2:8",
+        "ar": "يَقُولُ",
+        "translit": "yaquulu",
+        "note": "waaw uden vokal efter ḍammah på qaaf: 2 slag"
+      },
+      "source": "lesson:ch04/naturlig-madd",
+      "deep": {
+        "steps": [
+          "Form munden til vokalen: **alif** åben mund, **waaw** runde læber, **yaaʔ** sænket underkæbe.",
+          "Lad stemmen komme ud gennem munden, ikke næsen.",
+          "Hold den ene form uden at flytte den, til tiden er gået. Et alif forbliver let eller tungt som bogstavet foran.",
+          "Tæl **2**: en fingerbøjning pr. slag, samme længde som بَ + بَ.",
+          "Lad tællingen følge dit tempo: hvert slag varer lige så længe som en af dine korte vokaler."
+        ],
+        "check": "Optag بَ بَ og derefter بَا: det lange skal vare lige så længe som de to korte tilsammen. Klem næsen sammen, mens du holder vokalen: lyden må ikke ændre sig.",
+        "practice": [
+          "بَا بُو بِي: luk to fingre, én pr. slag, ti gange hver.",
+          "نُوحِيهَآ (11:49): tre madd i ét ord; de to første er lige lange (det sidste har bølgetegn, kapitel 5).",
+          "قِيلَ لَهُمْ (2:11): det lange yaaʔ er dobbelt så langt som de korte vokaler omkring det.",
+          "Indtal al-Faatiḥah. Sammenlign alle 2-slags madd med hinanden og derefter med en reciter, du følger."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Læberne runder sig under et langt alif, så det glider mod waaw.",
+            "fix": "Åbn munden, og lad læberne være, til tiden er gået."
+          },
+          {
+            "wrong": "Underkæben bliver oppe på et langt yaaʔ, så det lyder utydeligt.",
+            "fix": "Sænk kæben, og hold den der i begge slag."
+          },
+          {
+            "wrong": "Den lange vokal summer gennem næsen, oftest waaw.",
+            "fix": "Send lyden frem gennem munden; test ved at klemme næsen."
+          },
+          {
+            "wrong": "2 slag i ét ord, 4 i det næste.",
+            "fix": "Vælg et tempo, før du begynder, og giv hver naturlig madd de samme to slag."
+          }
+        ],
+        "differs": "Nogle lærere fraråder at tælle de lange madd på fingrene og bygger i stedet tiden på længden af en kort vokal. Under alle omstændigheder er det sikrest at lytte til en god reciter eller din lærer."
+      }
+    },
+    {
+      "id": "lin-no-madd",
+      "family": "madd",
+      "chapter": 4,
+      "name": "Liin-bogstav (ingen madd)",
+      "ar": "حَرْفُ لِينٍ",
+      "translit": "ḥarfu liin",
+      "what": "Et waaw eller yaaʔ uden vokal efter en fatḥah er et **liin-bogstav** (\"blødhed\"). Det udtales normalt, uden madd.",
+      "when": "وْ eller يْ uden egen vokal, og bogstavet foran har fatḥah: قُرَيْشٍ، ٱلْمَوْتَ. Kun waaw og yaaʔ: alif kan aldrig være liin. Det gælder, når du læser videre, og også ved stop, hvis liin-bogstavet ikke er det næstsidste bogstav (يَوْمًا).",
+      "sound": "Sig det let og i normal længde (aw, ay): der lægges ingen slag til.",
+      "mistake": "Gør det ikke til et madd-bogstav, bare fordi det har sukuun: vokalen foran er fatḥah, ikke den rigtige ḍammah eller kasrah (عَلَيْهِمُ læses ʿalayhim). Liin-bogstaver har ingen små tegn i koranteksten.",
+      "example": {
+        "item": "ch04-s009",
+        "quran": "28:66",
+        "ar": "عَلَيْهِمُ",
+        "translit": "ʿalayhimu",
+        "note": "yaaʔ uden vokal efter fatḥah på laam: liin, ingen madd"
+      },
+      "source": "lesson:ch04/liin",
+      "deep": {
+        "steps": [
+          "Sig **fatḥah** i normal, kort længde.",
+          "Gå direkte over i bogstavet: **waaw** ved at runde læberne, **yaaʔ** med midten af tungen og en afslappet kæbe.",
+          "Lad lyden glide blødt uden kraft.",
+          "Gå videre til næste bogstav uden at holde nogen slag."
+        ],
+        "check": "Du skal høre et kort a og så et blødt w eller j (aw, ay), aldrig én lang, flad vokal som et langt å eller æ.",
+        "practice": [
+          "أَوْ og أَيْ: sig hver fem gange, kort og blødt.",
+          "كَيْفَ (105:1): intet slag på yaaʔ, når du læser videre.",
+          "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ (105:1) uden at stoppe.",
+          "Surah Quraysh, bind ordene sammen, og lyt efter liin-bogstaver, der bliver strakt."
+        ],
+        "mistakes": [
+          {
+            "wrong": "aw bliver til et langt å, ay til et langt æ.",
+            "fix": "Hold en ren fatḥah, og gå så helt over til waaw eller yaaʔ."
+          },
+          {
+            "wrong": "Fatḥah trækkes ud, så ordet lyder som madd.",
+            "fix": "Gør fatḥah lige så kort som alle andre."
+          },
+          {
+            "wrong": "Waaw eller yaaʔ presses hårdt eller gøres tungt.",
+            "fix": "Hold det let: liin betyder blødhed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "not-madd-letter",
+      "family": "madd",
+      "chapter": 4,
+      "name": "Ikke et madd-bogstav (ingen madd)",
+      "what": "Et waaw eller yaaʔ med egen vokal eller shaddah er en almindelig konsonant, ikke et madd-bogstav: det får ingen madd.",
+      "when": "Waaw eller yaaʔ har fatḥah, ḍammah, kasrah eller shaddah (فَعَمِيَتْ، قُوَّةٍ، ٱلْغَىِّ), eller det står først i ordet (يَوْمَئِذٍ: et madd-bogstav kan aldrig begynde et ord). Et sidste waaw eller yaaʔ med fatḥah (هُوَ) hører kun hertil, når du læser videre. Alif hører aldrig hertil: det kan kun være madd-bogstav.",
+      "sound": "Udtal bogstavet som en konsonant med sin egen vokal (huwa, faʿamiyat, quwwatin); stræk det ikke.",
+      "mistake": "Forlæng ikke et yaaʔ, bare fordi der står kasrah foran: i فَعَمِيَتْ har yaaʔ selv fatḥah. Men stopper du på هُوَ, bliver fatḥah til sukuun, og det bliver naturlig madd (huu, 2 slag).",
+      "example": {
+        "item": "ch04-s012",
+        "quran": "28:66",
+        "ar": "فَعَمِيَتْ",
+        "translit": "faʿamiyat",
+        "note": "yaaʔ har en fatḥah: ingen madd"
+      },
+      "source": "lesson:ch04/almindelige-bogstaver",
+      "deep": {
+        "steps": [
+          "Se på waaw eller yaaʔ selv: en vokal eller shaddah på det betyder, at det er en konsonant.",
+          "Ved **waaw**: rund læberne, og lad dem gå over i vokalen.",
+          "Ved **yaaʔ**: løft midten af tungen mod ganen, og slip ud i vokalen.",
+          "Med shaddah: hold bogstavet et øjeblik, og slip så, uden en lang vokal før eller efter."
+        ],
+        "check": "Du skal høre en w- eller j-lyd, der begynder en stavelse (hu-wa, quw-wa), ikke en vokal, der strækkes.",
+        "practice": [
+          "وَ يَ: sig hver fem gange hurtigt.",
+          "كُفُوًا (112:4): kufu-wan, waaw er et w.",
+          "Sig هُوَ, mens du læser videre (huwa), og stop så på det (huu, 2 slag).",
+          "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ (112:4): sorter hvert waaw i madd-tegn eller konsonant."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Et waaw eller yaaʔ med vokal strækkes, fordi vokalen foran passer.",
+            "fix": "Bogstavets egen vokal afgør det: sig det kort, og gå videre."
+          },
+          {
+            "wrong": "Shaddah falder ud: quwatin.",
+            "fix": "Luk på den første halvdel af det dobbelte waaw, før du slipper: quw-watin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "madd-connected",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Forbundet madd",
+      "ar": "الْمَدُّ الْمُتَّصِلُ",
+      "translit": "al-madd al-muttaṣil",
+      "what": "En længere madd, fordi en hamzah står i **samme ord** som madd-bogstavet. Fagnavnet er også مَدٌّ وَاجِبٌ (madd waajib); waajib betyder her: fast i tajweed, ikke en religiøs pligt.",
+      "when": "Et madd-bogstav fulgt af en hamzah (ء, eller på en stol: أ إ ؤ ئ) inde i ét ord: عِشَآءً، أُو۟لَٰٓئِكَ، إِسْرَٰٓءِيلَ. Madd-bogstavet har tegnet ـٓ. Ikke يَٰٓ eller هَٰٓ skrevet sammen med et ord, der begynder med hamzah (يَٰٓأَيُّهَا، يَٰٓأَهْلَ، يَٰٓـَٔادَمُ، هَٰٓأَنتُمْ, og den første madd i هَٰٓؤُلَآءِ): det er to ord skrevet som ét, altså adskilt madd.",
+      "sound": "Stræk madd-bogstavet i **5 slag**, altid, også når du siger ordet alene.",
+      "mistake": "Kort den ikke ned til de 4 (eller 2) slag, som adskilt madd har. En hamzah **før** madd-bogstavet (ءَامَنُكُمْ) udløser intet: den alif er naturlig madd, 2 slag.",
+      "example": {
+        "item": "ch05-s002",
+        "quran": "12:16",
+        "ar": "عِشَآءً",
+        "translit": "ʿishaaʔan",
+        "note": "alif og hamzah i ét ord: 5 slag"
+      },
+      "source": "lesson:ch05/hamzah-samme-ord",
+      "deep": {
+        "steps": [
+          "Find den: et madd-bogstav med ـٓ og en hamzah inde i samme ord.",
+          "Sæt munden til madd-bogstavet, og start lyden.",
+          "Tæl **5** jævnt, cirka to en halv naturlig madd, med samme styrke og mundform.",
+          "Luk halsen rent til hamzah: én hamzah, ikke dobbelt.",
+          "Slutter ordet på den hamzah, og stopper du, så lad hamzah høres tydeligt efter den lange vokal."
+        ],
+        "check": "Tæl på fingrene, mens du optager dig selv: hver forbundet madd har lige mange slag og slutter med en ren, enkelt hamzah.",
+        "practice": [
+          "بَا holdt i 2, så 4, så 5, en finger mere for hvert slag.",
+          "جَآءَ (110:1), fem gange med samme længde.",
+          "ٱلسَّمَآءُ og أُو۟لَٰٓئِكَ: stop på den ene, læs videre gennem den anden.",
+          "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ (110:1): sammenlign de 5 med de 2 i إِذَا."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Madden skrumper til 2 eller 3, når du læser hurtigere.",
+            "fix": "Hurtigt eller langsomt: den er meget længere end din naturlige madd. Tæl igen i dit nye tempo."
+          },
+          {
+            "wrong": "Hamzah bagefter slås an som et dobbelt bogstav.",
+            "fix": "Slip én let, enkelt hamzah."
+          },
+          {
+            "wrong": "Hamzah forsvinder, når du stopper på den.",
+            "fix": "Giv den et lille, tydeligt skub ved stoppet."
+          }
+        ],
+        "differs": "Nogle lærere tillader 4 eller 5 slag ved forbundet madd, og op til 6, når du stopper på en hamzah sidst i ordet."
+      }
+    },
+    {
+      "id": "madd-disconnected",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Adskilt madd",
+      "ar": "الْمَدُّ الْمُنْفَصِلُ",
+      "translit": "al-madd al-munfaṣil",
+      "what": "En længere madd, hvor madd-bogstavet **slutter ét ord**, og hamzah **begynder det næste**. Fagnavnet er også مَدٌّ جَائِزٌ (madd jaaʔiz).",
+      "when": "Et ord slutter på et madd-bogstav, og næste ord begynder med hamzah: بِمَآ أُنزِلَ، حَتَّىٰٓ إِذَا. Madd-bogstavet har ـٓ. Udtryk skrevet som ét ord, men bygget af to, hører med: يَٰٓ eller هَٰٓ skrevet sammen med et ord med hamzah (يَٰٓأَيُّهَا، يَٰٓأَهْلَ، يَٰٓـَٔادَمُ، يَٰٓأَبَتِ، هَٰٓأَنتُمْ, og den første madd i هَٰٓؤُلَآءِ). Kun når du læser videre: stopper du på det første ord, får madd-bogstavet kun 2 slag.",
+      "sound": "**4 slag**, hvis du forlænger. Ellers stadig 2 slag som naturlig madd, aldrig kortere. Som begynder er det godt altid at forlænge.",
+      "mistake": "At det kan vælges, betyder ikke, at du må blande: vælg ved det første sted (4 eller 2), og hold valget til slut. Læs ikke يَٰٓأَيُّهَا som forbundet madd (5).",
+      "example": {
+        "item": "ch05-s001",
+        "quran": "2:4",
+        "ar": "بِمَآ أُنزِلَ",
+        "word": "بِمَآ",
+        "translit": "bimaa ʔunzila",
+        "note": "alif slutter bimaa, hamzah begynder ʔunzila: 4 slag (eller 2)"
+      },
+      "source": "lesson:ch05/hamzah-naeste-ord",
+      "deep": {
+        "steps": [
+          "Vælg din længde, før du begynder: **4** (godt for begyndere) eller 2.",
+          "Find den: ordet slutter på et madd-bogstav, og næste ord begynder med hamzah.",
+          "Hold vokalen i dit antal slag uden at trække vejret.",
+          "Gå fra vokalen direkte ind i hamzah i næste ord.",
+          "Stopper du på det første ord, så giv det kun 2 slag."
+        ],
+        "check": "Tæl hver adskilt madd på din optagelse: de skal alle have det tal, du valgte fra start.",
+        "practice": [
+          "مَآ أَ: 4 slag, så hamzah, fem gange.",
+          "قَالُوٓا۟ أَتَجْعَلُ (2:30): bind med 4, stop så på قَالُوا۟ med 2.",
+          "يَٰٓأَيُّهَا ٱلْكَٰفِرُونَ (109:1): 4 på yaa.",
+          "Læs 2:4, og hold begge adskilte madd'er lige lange."
+        ],
+        "mistakes": [
+          {
+            "wrong": "4 ét sted, 2 det næste.",
+            "fix": "Vælg én gang, og hold det til slut."
+          },
+          {
+            "wrong": "At trække vejret mellem madden og hamzah, mens du strækker i 4.",
+            "fix": "Bind uden at trække vejret, eller stop og giv kun 2 slag."
+          }
+        ],
+        "differs": "Nogle lærere siger, at adskilt madd er 4 eller 5 slag i den almindelige læsning efter Ḥafṣ, og at 2 slag hører til en anden overlevering med sine egne betingelser. Spørg din underviser, før du vælger 2."
+      }
+    },
+    {
+      "id": "madd-lazim",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Madd laazim",
+      "ar": "مَدٌّ لَازِمٌ",
+      "translit": "madd laazim",
+      "what": "En længere madd, fordi der står en sukuun lige efter madd-bogstavet i samme ord. Laazim betyder bindende: den skal altid med.",
+      "when": "Et madd-bogstav fulgt i samme ord af et bogstav med sukuun-tegn (ءَآلْـَٰٔنَ) eller shaddah, som rummer en sukuun (ٱلضَّآلِّينَ، أَتُحَآجُّونَنَا). Den går aldrig over to ord, for intet ord begynder i sig selv med sukuun eller shaddah.",
+      "sound": "Stræk madd-bogstavet i **6 slag**, den længste længde i Koranen. Spring den aldrig over, kort den ikke af, og læs den ikke som naturlig madd.",
+      "mistake": "Længere end 6 slag er en fejl. Forveksl den ikke med stop-madd: madd laazim har en skrevet sukuun eller shaddah; stop-madd kommer kun af at stoppe.",
+      "example": {
+        "item": "ch05-s004",
+        "quran": "1:7",
+        "ar": "ٱلضَّآلِّينَ",
+        "translit": "aḍ-ḍaalliin",
+        "note": "alif før det dobbelte laam (لّ): 6 slag"
+      },
+      "source": "lesson:ch05/sukuun-efter",
+      "deep": {
+        "steps": [
+          "Find den: madd-bogstav, så shaddah eller skrevet sukuun i samme ord.",
+          "Åbn munden til madd-bogstavet, og få nok luft først.",
+          "Tæl **6** jævnt: tre naturlige madd'er i træk.",
+          "Efter de 6 løfter du stemmen lidt og lukker fast på den første halvdel af det dobbelte bogstav, den uden vokal.",
+          "Slip over i vokalen."
+        ],
+        "check": "Din optagelse har en vokal på tre naturlige madd-længder og derefter et dobbelt bogstav, du tydeligt kan høre.",
+        "practice": [
+          "آ holdt i 2 + 2 + 2 uden pause.",
+          "ٱلصَّآخَّةُ (80:33): 6 slag, så et fast dobbelt khaaʔ.",
+          "جَآءَتِ ٱلطَّآمَّةُ (79:34): 5 på første madd, 6 på den anden.",
+          "Al-Faatiḥah vers 7, med stop på ٱلضَّآلِّينَ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Madden skæres af, når shaddah kommer.",
+            "fix": "Gør alle 6 slag færdige, før du rører næste bogstav."
+          },
+          {
+            "wrong": "Det dobbelte bogstav bliver enkelt (aḍ-ḍaaliin).",
+            "fix": "Tryk på den første halvdel med et lille eftertryk, før du slipper."
+          }
+        ],
+        "differs": "Nogle lærere siger, at Ḥafṣ i spørgeordene ءَآللَّهُ, ءَآلْـَٰٔنَ og ءَآلذَّكَرَيْنِ også må læse den anden hamzah blødt i stedet for at give madd i 6 slag."
+      }
+    },
+    {
+      "id": "madd-temporary",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Stop-madd",
+      "ar": "الْمَدُّ الْعَارِضُ لِلسُّكُونِ",
+      "translit": "al-madd al-ʿaariḍ lis-sukuun",
+      "what": "En længere madd, fordi der opstår en **midlertidig sukuun**, når du stopper på et ord.",
+      "when": "Du stopper på et ord, og et madd-bogstav står næstsidst: ٱلْعَٰلَمِينَ، يُوقِنُونَ، نَسْتَعِينُ. Der står intet tegn over den i Koranen. Den ses tit sidst i vers.",
+      "sound": "Vælg **2, 4 eller 6 slag**. Læser du videre uden at stoppe, er det bare naturlig madd, 2 slag (وَٱلْفُرْقَانَ).",
+      "mistake": "Hold den længde, du valgte (fx 6), ved hver stop-madd, til du er færdig. Skift ikke mellem 2, 4 og 6.",
+      "example": {
+        "item": "ch05-s007",
+        "quran": "1:2",
+        "ar": "ٱلْعَٰلَمِينَ",
+        "translit": "al-ʿaalamiin",
+        "note": "stop: yaaʔ står før det sidste bogstav, 2, 4 eller 6 slag"
+      },
+      "source": "lesson:ch05/naar-du-stopper",
+      "deep": {
+        "steps": [
+          "Før du læser, vælg **2, 4 eller 6** til alle dine stop.",
+          "Ved stoppet fjerner du den sidste vokal, så det sidste bogstav står uden vokal.",
+          "Stræk madd-bogstavet før det i dit antal slag med samme mundform.",
+          "Sig så det sidste bogstav tydeligt, og træk vejret."
+        ],
+        "check": "Læs tre vers, der slutter sådan: de tre slutninger på din optagelse skal have samme længde.",
+        "practice": [
+          "ـِينْ holdt i 2, så 4, så 6 for at lære forskellen.",
+          "ٱلْمُفْلِحُونَ (2:5): stop med din valgte længde.",
+          "1:2 til 1:4 med stop på hvert vers, samme tal tre gange.",
+          "Læs et vers videre (2 slag), og stop så på det (dit tal)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Længden vokser og skrumper fra vers til vers.",
+            "fix": "Læg tallet fast før det første vers, og tæl det hver gang."
+          },
+          {
+            "wrong": "Det sidste bogstav sluges efter den lange vokal.",
+            "fix": "Gør vokalen færdig, og form så selve bogstavet."
+          },
+          {
+            "wrong": "4 eller 6 slag, selv om du læser videre.",
+            "fix": "Intet stop, ingen stop-madd: 2 slag."
+          }
+        ]
+      }
+    },
+    {
+      "id": "madd-symbol-between",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Lille waaw eller yaaʔ mellem ord",
+      "what": "En lille waaw ـۥ eller lille yaaʔ ـۦ sidst i et ord, uden madd-tegn, læses kun, når du binder de to ord sammen.",
+      "when": "Det lille tegn slutter ordet, og næste ord begynder ikke med hamzah: بِهِۦ وَذِكْرَىٰ، لَهُۥ رَبُّهُۥٓ.",
+      "sound": "Læser du videre: **2 slag** (naturlig madd). Stopper du på ordet: tegnet siges ikke, slet ingen madd.",
+      "mistake": "Sig den ikke, når du stopper på ordet. En lille waaw eller yaaʔ inde i et ord (إِبْرَٰهِـۧمَ، يَسْتَوُۥنَ) er noget andet: den hører til ordet og får altid 2 slag.",
+      "example": {
+        "item": "ch05-s008",
+        "quran": "2:131",
+        "ar": "لَهُۥ رَبُّهُۥٓ",
+        "word": "لَهُۥ",
+        "translit": "lahuu rabbuhuu",
+        "note": "lille waaw, ingen hamzah efter: 2 slag, når du læser videre"
+      },
+      "source": "lesson:ch05/lille-waaw-og-yaa",
+      "deep": {
+        "steps": [
+          "Find den lille waaw eller yaaʔ sidst i ordet **uden** ـٓ.",
+          "Læser du videre: efter haaʔ runder du læberne (waaw) eller sænker kæben (yaaʔ) og holder **2** slag.",
+          "Gå direkte til næste ord.",
+          "Stopper du her: udelad tegnet, og slut på et haaʔ uden vokal."
+        ],
+        "check": "Bundet hører man huu eller hii så længe som en naturlig madd; ved stop hører man kun et pustet h til sidst.",
+        "practice": [
+          "لَهُۥ: én gang bundet (lahuu), én gang stoppet (lah).",
+          "لَّهُۥ كُفُوًا (112:4): 2 slag, bind videre.",
+          "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ (112:4) uden at stoppe."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Tegnet haspes af, så det lyder som en almindelig ḍammah.",
+            "fix": "Giv det de fulde to slag, når du binder."
+          },
+          {
+            "wrong": "Det siges stadig ved stop: lahuu.",
+            "fix": "Udelad det ved stop: lah."
+          }
+        ]
+      }
+    },
+    {
+      "id": "madd-symbol-hamzah",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Lille waaw eller yaaʔ før hamzah",
+      "what": "En lille waaw eller lille yaaʔ sidst i et ord har madd-tegnet (ـۥٓ ـۦٓ), når næste ord begynder med hamzah.",
+      "when": "Det lille tegn med ـٓ slutter ordet, og næste ord begynder med hamzah: أَضْطَرُّهُۥٓ إِلَىٰ، رَبُّهُۥٓ أَسْلِمْ، رَبِّهِۦٓ أَنْ.",
+      "sound": "Læser du videre: **2 eller 4 slag**. Stopper du på ordet: tegnet siges ikke, slet ingen madd.",
+      "mistake": "Giv den ikke 5 slag som forbundet madd: hamzah står i næste ord. Stopper du på ordet, siges tegnet ikke.",
+      "example": {
+        "item": "ch05-s009",
+        "quran": "2:131",
+        "ar": "رَبُّهُۥٓ أَسْلِمْ",
+        "word": "رَبُّهُۥٓ",
+        "translit": "rabbuhuu ʔaslim",
+        "note": "lille waaw med ـٓ før ʔaslim: 2 eller 4 slag, når du læser videre"
+      },
+      "source": "lesson:ch05/lille-waaw-og-yaa",
+      "deep": {
+        "steps": [
+          "Find den lille waaw eller yaaʔ med ـٓ og en hamzah først i næste ord.",
+          "Brug samme tal, som du valgte til adskilt madd: 2 eller 4.",
+          "Hold uu eller ii i det antal slag, og gå direkte ind i hamzah.",
+          "Stopper du på ordet: udelad tegnet, og slut på et haaʔ uden vokal."
+        ],
+        "check": "På din optagelse passer denne madd med dine adskilte madd'er; ved stop er der ingen lang vokal.",
+        "practice": [
+          "ـهُ og så أَ: hold 4 slag imellem.",
+          "مَالَهُۥٓ أَخْلَدَهُۥ (104:3): bind, og stop så på مَالَهُ.",
+          "104:3 bundet til 104:4; tjek hvert lille tegn."
+        ],
+        "mistakes": [
+          {
+            "wrong": "5 eller 6 slag, som en forbundet madd.",
+            "fix": "Behandl den som en del af dit valg for adskilt madd."
+          },
+          {
+            "wrong": "Tegnet siges stadig ved stop.",
+            "fix": "Stop på et haaʔ uden vokal."
+          }
+        ],
+        "differs": "Nogle lærere giver denne madd 4 eller 5 slag i den almindelige læsning efter Ḥafṣ, det samme som deres adskilte madd."
+      }
+    },
+    {
+      "id": "madd-lin",
+      "family": "madd",
+      "chapter": 5,
+      "name": "Liin-bogstav ved stop",
+      "what": "Et **liin-bogstav** får kun madd i ét tilfælde: når du stopper på ordet, og det står næstsidst.",
+      "when": "وْ eller يْ efter fatḥah står næstsidst i det ord, du stopper på: قُرَيْشٍ، خَيْرٍ، وَٱلصَّيْفِ.",
+      "sound": "Ved stop: stræk **2, 4 eller 6 slag**. Læser du videre: slet ingen madd.",
+      "mistake": "Kun når bogstavet er næstsidst: i يَوْمًا følger der flere bogstaver efter waaw, så selv ved stop er der ingen madd. Stræk aldrig et liin-bogstav, når du læser videre.",
+      "example": {
+        "item": "ch05-s010",
+        "quran": "106:1",
+        "ar": "قُرَيْشٍ",
+        "translit": "quraysh",
+        "note": "stop: yaaʔ uden vokal efter fatḥah, før det sidste bogstav: 2, 4 eller 6 slag"
+      },
+      "source": "lesson:ch05/naar-du-stopper",
+      "deep": {
+        "steps": [
+          "Kun ved stop: liin-bogstavet skal være næstsidst.",
+          "Fjern den sidste vokal.",
+          "Sig en kort fatḥah, gå ind i waaw eller yaaʔ, og stræk **det bogstav**, ikke fatḥah: 2, 4 eller 6.",
+          "Slut med det sidste bogstav tydeligt."
+        ],
+        "check": "Du hører et hurtigt a, så et langt blødt w eller j og til sidst det sidste bogstav. Et langt aa, oo eller ee betyder, at strækningen er det forkerte sted.",
+        "practice": [
+          "بَيْ og خَوْ: hold den anden lyd i 2, 4 og 6.",
+          "ٱلْبَيْتِ (106:3): stop.",
+          "خَوْفٍ (106:4): stop.",
+          "Surah Quraysh med stop på hvert vers og samme længde."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Fatḥah strækkes: baaayt.",
+            "fix": "Kort fatḥah af, og forlæng på yaaʔ."
+          },
+          {
+            "wrong": "aw bliver til et langt oo.",
+            "fix": "Rund læberne til en rigtig waaw, og hold den."
+          }
+        ],
+        "differs": "Nogle lærere tilføjer, at liin-stoppet i samme læsning ikke må være længere end din stop-madd."
+      }
+    },
+    {
+      "id": "hamzat-qat",
+      "family": "hamzah",
+      "chapter": 6,
+      "name": "Hamzat al-qaṭʿ",
+      "ar": "هَمْزَةُ الْقَطْعِ",
+      "translit": "hamzat al-qaṭʿ",
+      "what": "Den skærende hamzah: en rigtig konsonant, som **altid siges**, både når du starter på ordet, og når du læser videre fra ordet før.",
+      "when": "En hamzah skrevet som hamzah-tegn med egen vokal eller sukuun, i alle former: ء alene, أ (med fatḥah, ḍammah eller sukuun), إ (med kasrah), ؤ (på en waaw), ئ / ـئـ (på en yaaʔ uden prikker). Den kan stå først, midt i eller sidst i et ord.",
+      "sound": "Luk kort for luften, så hamzah dannes, og sig så vokalen. Læser du videre, siges den stadig: qaaluu innaa lillaahi.",
+      "example": {
+        "item": "ch06-s002",
+        "quran": "2:156",
+        "ar": "إِذَآ أَصَٰبَتْهُم",
+        "word": "أَصَٰبَتْهُم",
+        "translit": "idhaa aṣaabathum",
+        "note": "Hamzah med fatḥah på alif (أَ): siges, også efter إِذَآ."
+      },
+      "mistake": "Spring den ikke over, når du læser videre, sådan som du gør med hamzat al-waṣl. Og forveksl ikke hamzah, en konsonant, med alif, en lang vokal.",
+      "source": "lesson:ch06/hamzat-al-qat",
+      "deep": {
+        "steps": [
+          "Luk stemmebåndene helt, dybt nede i halsen, så ingen luft slipper ud.",
+          "Slip direkte over i vokalen.",
+          "Har hamzah sukuun, så luk og bliv dér et øjeblik, uden hop, og gå så videre.",
+          "Gør det let: bagtungen bliver nede."
+        ],
+        "check": "Sig أَأْ: lyden skal stoppe skarpt i halsen, uden luft, ekko eller hop bagefter.",
+        "practice": [
+          "أَ إِ أُ, og så أَأْ.",
+          "بِئْسَ: et rent stop midt i ordet.",
+          "ءَأَنتُمْ (79:27): to hele hamzah, hver for sig.",
+          "Vers 2:6: læs langsomt, og lyt efter hver hamzah."
+        ],
+        "mistakes": [
+          {
+            "wrong": "En hamzah med sukuun bliver til en lang vokal eller forsvinder.",
+            "fix": "Luk halsen helt, før du går videre."
+          },
+          {
+            "wrong": "Den hopper som et qalqalah-bogstav.",
+            "fix": "Stop og gå videre; kun bogstaverne ق ط ب ج د hopper."
+          },
+          {
+            "wrong": "Den presses frem som et host eller bliver tung.",
+            "fix": "Brug et lille, rent lukke."
+          }
+        ],
+        "differs": "Nogle lærere nævner ét ord, hvor læsningen efter Ḥafṣ gør en hamzah blødere: i ءَا۬عْجَمِىٌّ (41:44) siges den anden let, mellem en hamzah og en alif."
+      }
+    },
+    {
+      "id": "hamzat-wasl",
+      "family": "hamzah",
+      "chapter": 6,
+      "name": "Hamzat al-waṣl",
+      "ar": "هَمْزَةُ الْوَصْلِ",
+      "translit": "hamzat al-waṣl",
+      "what": "Den forbindende hamzah først i et ord: siges **kun, når du starter** på ordet uden noget foran ٱ, og **falder helt væk** ellers (efter ordet før eller efter en forstavelse som وَ eller بِ).",
+      "when": "En alif med et lille ص ovenover og intet vokaltegn: ٱ. Den står kun først i et ord, aldrig midt i eller sidst; oftest i kendeordet ٱلْ.",
+      "sound": "Læser du videre: spring ٱ over, og bind ordet før direkte til næste bogstav: ḥajja l-bayta, awi ʿtamara. Starter du på ordet: sig en hamzah med startvokalen (fatḥah, kasrah eller ḍammah). Det samme med en forstavelse foran: وَٱلشَّمْسِ læses wa-sh-shamsi.",
+      "example": {
+        "item": "ch06-s017",
+        "quran": "2:40",
+        "ar": "إِسْرَٰٓءِيلَ ٱذْكُرُوا۟",
+        "word": "ٱذْكُرُوا۟",
+        "translit": "israaʔiila dhkuruu",
+        "note": "ٱ først i ٱذْكُرُوا۟, læst videre fra إِسْرَٰٓءِيلَ: falder væk."
+      },
+      "mistake": "Sig ikke ٱ midt i din læsning; startvokalerne gælder kun, når du starter på ordet. Med en sol-laam falder både ٱ og laam væk.",
+      "source": "lesson:ch06/hamzat-al-wasl",
+      "deep": {
+        "steps": [
+          "Find ٱ, og spørg: starter jeg her, eller kommer jeg fra et ord før?",
+          "Kommer du fra ordet før, så hold ordets sidste vokal klar.",
+          "Glid fra den vokal direkte til bogstavet efter ٱ, uden hak i halsen.",
+          "Starter du her, så sig en hel hamzah med startvokalen."
+        ],
+        "check": "Sig de to ord sammen: der må hverken være pause eller klik i halsen imellem.",
+        "practice": [
+          "وَٱ: wal-, ikke wa-al.",
+          "رَبِّكَ ٱلَّذِى (96:1): rabbika-lladhii.",
+          "ٱقْرَأْ بِٱسْمِ رَبِّكَ (96:1): start med en hamzah, og spring så den næste ٱ over.",
+          "Vers 1:6 og 1:7: læs dem én gang med stop og én gang bundet sammen, og sig for hver ٱ, hvad der sker."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Der siges en hamzah midt i læsningen: bi-ismi.",
+            "fix": "Gå direkte fra bi til siin: bismi."
+          },
+          {
+            "wrong": "Stemmen stopper før ٱ for at gøre det nemmere.",
+            "fix": "Hold ét åndedrag, og bind vokalen til næste bogstav."
+          }
+        ]
+      }
+    },
+    {
+      "id": "wasl-start-fathah",
+      "family": "hamzah",
+      "chapter": 6,
+      "name": "Start på hamzat al-waṣl med fatḥah",
+      "what": "Starter du på et ord, hvor ٱ hører til **kendeordet** ٱلْ, læses hamzat al-waṣl med **fatḥah**: al-.",
+      "when": "Kun når du starter på ordet. Ordet begynder med kendeordet ٱلْ, fx ٱلْبَيْتَ; det samme gælder ٱلَّذِينَ og ٱللَّه.",
+      "sound": "Sig en hamzah med fatḥah, og så laam efter reglen om måne- eller sol-laam: al-bayta, aṣ-ṣalaata.",
+      "example": {
+        "item": "ch06-c017",
+        "quran": "2:158",
+        "ar": "ٱلْبَيْتَ",
+        "translit": "al-bayta",
+        "note": "Ved start: اَلْبَيْتَ. Kendeordet får fatḥah."
+      },
+      "mistake": "Giv ikke kendeordet den kasrah, som de fire navneord (ism, ibn, imraʔah, ithnaan) får. Og læser du videre, falder ٱ væk, så der siges ingen vokal.",
+      "source": "lesson:ch06/start-paa-navneord",
+      "deep": {
+        "steps": [
+          "Tjek, at du virkelig starter på ordet.",
+          "Se kendeordet ٱلْ (også ٱلَّذِى og ٱللَّه).",
+          "Begynd med en tydelig hamzah og **fatḥah**.",
+          "Tag så laam: tydelig (al-) eller sammensmeltet (aṣ-, ash-)."
+        ],
+        "check": "Den første lyd er et kort a med hamzah, hverken strakt eller i.",
+        "practice": [
+          "أَلْ, أَصْ: start med måne- og sol-bogstav.",
+          "Start på ٱلْقَارِعَةُ (101:1).",
+          "Start på ٱلنَّاسُ og ٱلَّذِى, og bind dem så til ordet før."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Fatḥah strækkes: aal-.",
+            "fix": "Hold den kort."
+          },
+          {
+            "wrong": "Hamzah bliver sagt, selv om du læser videre.",
+            "fix": "Den hører kun til en start."
+          }
+        ]
+      }
+    },
+    {
+      "id": "wasl-start-kasrah",
+      "family": "hamzah",
+      "chapter": 6,
+      "name": "Start på hamzat al-waṣl med kasrah",
+      "what": "Starter du på bestemte ord, der begynder med ٱ, læses hamzat al-waṣl med **kasrah**: i-.",
+      "when": "Kun når du starter på ordet. (1) De fire navneord ism, ibn, imraʔah, ithnaan (ٱسْمُهُۥٓ، ٱبْنَ، ٱمْرَأَتُ، ٱثْنَانِ). (2) Et udsagnsord, hvor tredje bogstav (ٱ er det første) har fatḥah eller kasrah (ٱقْتَرَبَتِ، ٱهْدِنَا). (3) Verbalnavneord som ٱسْتِغْفَارُ، ٱسْتِكْبَارًا. (4) De fem undtagelser, selv om tredje bogstav har ḍammah: ٱبْنُوا۟، ٱقْضُوٓا۟، ٱمْشُوا۟، ٱئْتُونِى، ٱئْتُوا۟.",
+      "sound": "Sig en hamzah med kasrah, og fortsæt: ibna, ihdinaa, iqtarabati, istikbaaran, ibnuu.",
+      "example": {
+        "item": "ch06-s012",
+        "quran": "1:6",
+        "ar": "ٱهْدِنَا",
+        "translit": "ihdinaa",
+        "note": "Udsagnsord: tredje bogstav دِ har kasrah, så start med kasrah."
+      },
+      "mistake": "Ved de fem undtagelser må du ikke følge ḍammah på tredje bogstav, og verbalnavneord får kasrah, ikke den fatḥah, ٱلْ får. Startvokalen siger heller ikke noget om, hvor det er klogt at begynde.",
+      "source": "lesson:ch06/start-paa-navneord",
+      "deep": {
+        "steps": [
+          "Tjek, at du virkelig starter her.",
+          "Prøv ordet: et af de fire navneord, et verbalnavneord, en af de fem undtagelser, eller et udsagnsord med fatḥah eller kasrah på tredje bogstav.",
+          "Begynd med en hamzah og en kort **kasrah**, og sænk kæben.",
+          "Gå straks videre til næste bogstav."
+        ],
+        "check": "Starten er et kort i, ikke et langt ii og ikke a.",
+        "practice": [
+          "إِضْ, إِسْ: kort og skarpt.",
+          "Start på ٱضْرِب (2:60).",
+          "Start på ٱرْجِعِىٓ (89:28).",
+          "Start på ٱمْرَأَتُ, ٱسْتِغْفَارُ og ٱبْنُوا۟, og sig, hvorfor hver får kasrah."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Der bruges ḍammah i ٱمْشُوا۟ og de andre i den gruppe.",
+            "fix": "Det er de fem undtagelser: kasrah."
+          },
+          {
+            "wrong": "ٱئْتُونِى startes med to hamzah.",
+            "fix": "Sig én hamzah og en lang ii (ʔiituunii), og bed din lærer om at tjekke det."
+          }
+        ],
+        "differs": "Nogle lærere tæller flere end de fire navneord og tager former som ibnat, imruʔ og ithnataan med. Og starter du på ٱئْتُونِى eller ٱئْتُوا۟, siges hamzah med sukuun som en lang ii."
+      }
+    },
+    {
+      "id": "wasl-start-dammah",
+      "family": "hamzah",
+      "chapter": 6,
+      "name": "Start på hamzat al-waṣl med ḍammah",
+      "what": "Starter du på et **udsagnsord** med ٱ, hvor **tredje bogstav har ḍammah**, læses hamzat al-waṣl med **ḍammah**: u-.",
+      "when": "Kun når du starter på ordet. Tæl ٱ som bogstav 1, og se vokalen på bogstav 3, uanset ordets længde: ٱدْعُ، ٱرْكُضْ، ٱضْطُرَّ، ٱنظُرْ. Ikke ved de fem undtagelser ٱبْنُوا۟، ٱقْضُوٓا۟، ٱمْشُوا۟، ٱئْتُونِى، ٱئْتُوا۟, som får kasrah.",
+      "sound": "Sig en hamzah med ḍammah, og fortsæt: udʿu, urkuḍ, uḍṭurra, unẓur.",
+      "example": {
+        "item": "ch06-s010",
+        "quran": "16:125",
+        "ar": "ٱدْعُ",
+        "translit": "udʿu",
+        "note": "Udsagnsord: ٱ (1), د (2), عُ (3) har ḍammah, så start med ḍammah."
+      },
+      "mistake": "Tæl fra selve ٱ, ikke fra den første skrevne vokal. Tjek de fem undtagelser, før du vælger ḍammah. Startvokalen fortæller, hvordan starten lyder, ikke om verset bør deles dér.",
+      "source": "lesson:ch06/start-paa-udsagnsord",
+      "deep": {
+        "steps": [
+          "Tjek, at du virkelig starter her, og at ordet er et udsagnsord.",
+          "Tæl ٱ som bogstav 1, og find vokalen på bogstav 3: ḍammah.",
+          "Sørg for, at det ikke er en af de fem undtagelser.",
+          "Rund læberne, og begynd med en hamzah og en kort **ḍammah**."
+        ],
+        "check": "Læberne er runde fra første lyd, og u er kort.",
+        "practice": [
+          "أُعْ, أُتْ: kort og rund.",
+          "Start på ٱعْبُدُوا۟ (2:21).",
+          "Start på ٱتْلُ (29:45).",
+          "Sig starten på ٱدْعُ, ٱمْشُوا۟ og ٱنظُرْ, og forklar, hvorfor én af dem skiller sig ud."
+        ],
+        "mistakes": [
+          {
+            "wrong": "U strækkes til uu.",
+            "fix": "Kun ét slag."
+          },
+          {
+            "wrong": "Kasrah siges af vane.",
+            "fix": "Se på bogstav 3 først."
+          }
+        ],
+        "differs": "Nogle lærere tilføjer: starter du på ٱؤْتُمِنَ (2:283), siges hamzah med sukuun som en lang uu: ʔuutumina."
+      }
+    },
+    {
+      "id": "lam-qamariyyah",
+      "family": "lam-sakinah",
+      "chapter": 7,
+      "name": "Måne-laam (laam qamariyyah)",
+      "ar": "اللَّامُ الْقَمَرِيَّةُ",
+      "translit": "al-laam al-qamariyyah",
+      "what": "Artiklens laam **udtales tydeligt** og smelter ikke sammen med næste bogstav.",
+      "when": "Bogstavet lige efter laam er et af de 14 månebogstaver: أ ب غ ح ج ك و خ ف ع ق ي م ه (huskesætning إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ). I koranskriften har laam sukuun, og næste bogstav har ingen shaddah: ٱلْكِتَٰبُ.",
+      "sound": "Sig laam med sukuun og derefter næste bogstav: al-kitaab, al-ḥamd, al-ʔarḍ, al-qamar.",
+      "example": {
+        "item": "ch07-s001",
+        "quran": "2:2",
+        "ar": "ذَٰلِكَ ٱلْكِتَٰبُ",
+        "word": "ٱلْكِتَٰبُ",
+        "translit": "dhaalika-l-kitaabu",
+        "note": "Laam med sukuun før ك, et månebogstav: laam høres."
+      },
+      "mistake": "Læser du videre, falder ٱ stadig væk, men laam bliver: ʔaʿṭaynaaka-l-kawthar. Et بِ eller وَ foran ændrer ikke reglen; se kun på bogstavet efter laam.",
+      "source": "lesson:ch07/maanelaam",
+      "deep": {
+        "steps": [
+          "Find ٱلْ, og se på bogstavet efter laam. Sukuun på laam og ingen shaddah efter betyder, at laam siges.",
+          "Sæt tungespidsen og forkanten af tungen mod gummen bag de øverste fortænder.",
+          "Sig et let laam, som i \"lille\", uden vokal efter.",
+          "Gå direkte til næste bogstav, og giv det sin normale, enkelte længde."
+        ],
+        "check": "Optag **al-qamar**. Du skal høre ét klart l og så q. Lyder q dobbelt, eller hører du \"a-qamar\", gik laam tabt.",
+        "practice": [
+          "Lyd: al, al, al. Tungen når gummen, og stemmen er let.",
+          "Ord: ٱلْفَجْرِ (al-fajr).",
+          "Udtryk: وَٱلْعَصْرِ (wa-l-ʿaṣr).",
+          "Vers: ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At behandle den som en sol-laam og fordoble næste bogstav.",
+            "fix": "Se på skriften: sukuun på laam, ingen shaddah efter."
+          },
+          {
+            "wrong": "At gøre laam mørk og tung.",
+            "fix": "Hold det let. Kun laam i ٱللَّه er nogensinde tungt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "lam-shamsiyyah",
+      "family": "lam-sakinah",
+      "chapter": 7,
+      "name": "Sol-laam (laam shamsiyyah)",
+      "ar": "اللَّامُ الشَّمْسِيَّةُ",
+      "translit": "al-laam ash-shamsiyyah",
+      "what": "Artiklens laam **udtales ikke**: det smelter helt ind i bogstavet efter, som siges dobbelt.",
+      "when": "Bogstavet lige efter laam er et af de 14 solbogstaver: ط ث ص ر ت ض ذ ن د س ظ ز ش ل (alle, der ikke står i إِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ). I koranskriften har laam intet tegn, og næste bogstav har shaddah: ٱلصَّمَدُ. Det samme i ٱلَّذِى, ٱلَّتِى, ٱلَّذِينَ, ٱلَّٰٓـِٔى og det første laam i ٱللَّه, hvor artiklen ikke kan fjernes.",
+      "sound": "Spring laam over, og gå direkte til det dobbelte bogstav: aṣ-ṣalaah, ad-diin, ar-raḥiim, ash-shams.",
+      "example": {
+        "item": "ch07-s004",
+        "quran": "2:3",
+        "ar": "وَيُقِيمُونَ ٱلصَّلَوٰةَ",
+        "word": "ٱلصَّلَوٰةَ",
+        "translit": "wa yuqiimuuna-ṣ-ṣalaata",
+        "note": "Laam uden tegn før صَّ, et solbogstav med shaddah: laam er tavst."
+      },
+      "mistake": "Sig ikke laam før et bogstav med shaddah. Læser du videre, falder både ٱ og laam væk: maaliki yawmi-d-diin, wa-sh-shamsi.",
+      "source": "lesson:ch07/sollaam",
+      "deep": {
+        "steps": [
+          "Find ٱلْ med et laam uden tegn og en shaddah på næste bogstav.",
+          "Lav intet laam. Gå direkte fra vokalen før til næste bogstavs sted.",
+          "Tryk let på bogstavet, og slip det med sin vokal: ét dobbelt bogstav, ikke to anslag.",
+          "Er det dobbelte bogstav ن, så hold ghunnah i 2 slag, som ved ethvert نّ."
+        ],
+        "check": "Sig ordet langsomt. Tungen skal kun gå til det dobbelte bogstavs sted, uden et l på vejen. Med ر eller ص mærkes det tydeligt.",
+        "practice": [
+          "Lyd: ash-sha, ar-ra, ad-da.",
+          "Ord: ٱلرَّحْمَٰنُ (ar-raḥmaan).",
+          "Udtryk: وَٱلنَّاسِ (wa-n-naas), med ghunnah på نّ.",
+          "Vers: أَلْهَىٰكُمُ ٱلتَّكَاثُرُ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Et halvt laam før det dobbelte bogstav (\"al-shams\").",
+            "fix": "Sig kun den anden orddel langsomt: ash-shams. Slet intet l."
+          },
+          {
+            "wrong": "Laam udelades, men fordoblingen går også tabt (\"a-shams\").",
+            "fix": "Hold bogstavet længe nok til, at man hører det dobbelt."
+          },
+          {
+            "wrong": "At sige ٱلنَّاسِ med et hurtigt n uden ghunnah.",
+            "fix": "Solbogstavet er her نّ: giv det de fulde 2 slag."
+          }
+        ]
+      }
+    },
+    {
+      "id": "lam-allah-heavy",
+      "family": "lam-sakinah",
+      "chapter": 7,
+      "name": "Tungt laam i Allahs navn (mufakhkham)",
+      "what": "Det andet laam i ٱللَّه siges **tungt**: et mørkt, fyldigt l (**mufakhkham**, tafkhiim).",
+      "when": "Vokalen lige før laam er **fatḥah** eller **ḍammah**, eller du **begynder** din læsning ved ٱللَّه (så får hamzat al-waṣl fatḥah). Det første laam er en sol-laam og siges ikke. Alle andre laam i Koranen er lette.",
+      "sound": "Fyld munden på det dobbelte laam: khalaqa-llaahu, yuḍillu-llaahu; ved start: allaahu-ṣ-ṣamad.",
+      "example": {
+        "item": "ch07-s008",
+        "quran": "71:15",
+        "ar": "خَلَقَ ٱللَّهُ",
+        "word": "ٱللَّهُ",
+        "translit": "khalaqa-llaahu",
+        "note": "Fatḥah på ق før: tungt laam."
+      },
+      "mistake": "Afgør det ud fra vokalen før, ikke kun ud fra ordet: Allahs navn er ikke altid tungt.",
+      "source": "lesson:ch07/allahs-navn",
+      "deep": {
+        "steps": [
+          "Se på vokalen lige før ٱللَّه: fatḥah eller ḍammah (eller du begynder her) betyder tungt.",
+          "Sæt tungen til laam, og løft bagtungen op mod ganen.",
+          "Hold det dobbelte laam, så lyden fylder munden, og behold fylden gennem det lange aa.",
+          "Lad læberne være afslappede; skub dem ikke frem.",
+          "Gør kun laam tungt: et normalt let bogstav ved siden af, fx ن i إِنَّ eller det sidste هـ, forbliver let."
+        ],
+        "check": "Skift mellem **bi-llaah** og **qaala-llaah**. Det andet skal lyde fyldigere fra laam og gennem aa, mens læberne ser ens ud i et spejl.",
+        "practice": [
+          "Lyd: let la, derefter tungt lla, fem gange hver.",
+          "Sammenlign: لِلَّهِ er let; ٱللَّهُ ved start er tungt.",
+          "Udtryk: نَصْرُ ٱللَّهِ (naṣru-llaahi).",
+          "Udtryk: قَالَ ٱللَّهُ (qaala-llaahu)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At runde eller skubbe læberne frem for at gøre det tungt.",
+            "fix": "Læberne gør intet for tyngden; løft bagtungen i stedet."
+          },
+          {
+            "wrong": "At tyngden smitter af på bogstavet før eller på هـ.",
+            "fix": "Sig bogstavet før let, skift til laam, og gå tynd igen på هـ."
+          },
+          {
+            "wrong": "Et tungt laam, men et tyndt langt aa bagefter.",
+            "fix": "Hold bagtungen oppe, til aa er færdig."
+          }
+        ]
+      }
+    },
+    {
+      "id": "lam-allah-light",
+      "family": "lam-sakinah",
+      "chapter": 7,
+      "name": "Let laam i Allahs navn (muraqqaq)",
+      "what": "Det andet laam i ٱللَّه siges **let**: et tyndt l (**muraqqaq**, tarqiiq).",
+      "when": "Du læser videre, og lyden lige før laam er **kasrah** eller **tanween**: يَهْدِ ٱللَّهُ، قَوْمًا ٱللَّهُ. Ordet لِ sat foran giver også et let laam: لِّلَّهِ. Aldrig, når du begynder ved ٱللَّه.",
+      "sound": "Sig et tyndt laam: man yahdi-llaahu, bismi-llaahi, lillaahi.",
+      "example": {
+        "item": "ch07-s012",
+        "quran": "7:178",
+        "ar": "مَن يَهْدِ ٱللَّهُ",
+        "word": "ٱللَّهُ",
+        "translit": "man yahdi-llaahu",
+        "note": "Kasrah på د før: let laam."
+      },
+      "mistake": "Reglen gælder kun, når du læser videre ind i ٱللَّه. Begynder du ved ordet efter en pause, tæller kasrah eller tanween før ikke, og laam er tungt.",
+      "source": "lesson:ch07/allahs-navn",
+      "deep": {
+        "steps": [
+          "Se på lyden lige før ٱللَّه: kasrah eller tanween, og du læser videre, betyder let.",
+          "Sæt tungespidsen på gummen bag de øverste fortænder, og hold bagtungen nede.",
+          "Sig et tyndt dobbelt laam og derefter et tyndt langt aa.",
+          "Har du stoppet før Allahs navn og begynder der igen, så skift til det tunge laam."
+        ],
+        "check": "**lillaahi** skal have det samme tynde l som i \"lille\" fra start til slut. Lyder aa som i \"år\", har bagtungen løftet sig.",
+        "practice": [
+          "Lyd: li-lla, bi-lla.",
+          "Ord: لِّلَّهِ (lillaahi).",
+          "Udtryk: أَفِى ٱللَّهِ (ʔa-fii-llaahi).",
+          "Udtryk: قُلِ ٱللَّهُمَّ (quli-llaahumma)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At sige hvert Allahs navn tungt af vane.",
+            "fix": "Stop på ordet før, find dets vokal, og læs så sammen."
+          },
+          {
+            "wrong": "Et tyndt laam efterfulgt af et fyldigt, mørkt aa.",
+            "fix": "Hold bagtungen nede, til aa er færdig; aa følger laam."
+          }
+        ]
+      }
+    },
+    {
+      "id": "izhar",
+      "family": "nun-sakinah",
+      "chapter": 8,
+      "name": "Iẓhaar",
+      "ar": "إِظْهَار",
+      "translit": "iẓhaar",
+      "what": "**At gøre tydelig**: nuun saakinah eller tanween lyder som et almindeligt n i dets normale korte længde.",
+      "when": "Nuun saakinah eller tanween før et af de seks halsbogstaver ء ه ع ح غ خ, i samme ord eller det næste. Også i fire ord, hvor ي eller و står efter nuun inde i ordet: صِنْوَانٌ, قِنْوَانٌ, ٱلدُّنْيَا, بُنْيَٰنٌ.",
+      "sound": "Et almindeligt n uden ghunnah, derefter næste bogstav: wa min ʔahli, muʔminun khayrun. I arabiske koranudgaver: sukuun på nuun (نْ) og tanween lige over hinanden.",
+      "example": {
+        "item": "ch08-s001",
+        "quran": "9:101",
+        "ar": "وَمِنْ أَهْلِ",
+        "word": "وَمِنْ",
+        "translit": "wa min ʔahli",
+        "note": "Nuun saakinah før أ, et halsbogstav."
+      },
+      "mistake": "Læg ikke ghunnah på, og smelt ikke nuun ind: halsbogstaverne ligger for langt fra tungespidsen. Et nuun uden tegn er aldrig iẓhaar.",
+      "source": "lesson:ch08/izhaar",
+      "deep": {
+        "steps": [
+          "Find halsbogstavet efter nuun eller tanween.",
+          "Sæt tungespidsen mod kanten bag de øverste fortænder, og sig et normalt n.",
+          "Hold lyden i næsen kort.",
+          "Gå direkte til halsbogstavet, uden mellemrum, pause eller hop."
+        ],
+        "check": "Sig \"min khayr\" med et n så kort som i det danske \"han\". Kan du tælle \"1, 2\" på n, var det for langt. Hører du en lille vokal, har n hoppet.",
+        "practice": [
+          "Lyd: an ʔa, an ha, an ʿa, an ḥa, an gha, an kha.",
+          "Ord: أَنْعَمْتَ (ʔanʿamta).",
+          "Ordpar: مِّنْ خَوْفٍۭ (min khawf).",
+          "Vers: فَصَلِّ لِرَبِّكَ وَٱنْحَرْ (wa-nḥar)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At holde lyden i næsen, især før غ og خ.",
+            "fix": "Slip tungen straks over i halsbogstavet."
+          },
+          {
+            "wrong": "At lade nuun hoppe for at gøre den tydelig (\"anaʿamta\").",
+            "fix": "Hold sukuun helt stille."
+          }
+        ]
+      }
+    },
+    {
+      "id": "idgham-ghunnah",
+      "family": "nun-sakinah",
+      "chapter": 8,
+      "name": "Idghaam med ghunnah",
+      "ar": "إِدْغَامٌ بِغُنَّةٍ",
+      "translit": "idghaam bighunnah",
+      "what": "Nuun saakinah eller tanween **smelter ind** i næste bogstav, som siges dobbelt. Kun lyden i næsen bliver, holdt som **ghunnah i 2 slag**.",
+      "when": "Nuun saakinah eller tanween sidst i et ord, før ي ن م و (huskeordet يَنْمُو) først i næste ord, mens du læser videre. Et nuun med shaddah (نّ = نْ + نَ) læses også sådan. Inde i samme ord giver ي og و efter nuun iẓhaar: de fire ord.",
+      "sound": "Udelad n, hold næste bogstav dobbelt, og lad lyden gå gennem næsen i 2 slag: may-yaʿmal, khalqin-nuʿiiduhuu, shayʔiw-wakiil.",
+      "example": {
+        "item": "ch08-s004",
+        "quran": "4:123",
+        "ar": "مَن يَعْمَلْ",
+        "word": "مَن",
+        "translit": "may yaʿmal",
+        "note": "Nuun saakinah sidst i det første ord, før ي i det næste."
+      },
+      "mistake": "Smelt kun sammen, når du binder de to ord; stopper du på det første, er der intet at smelte. Hold ikke ghunnah før ل eller ر.",
+      "source": "lesson:ch08/idghaam",
+      "deep": {
+        "steps": [
+          "Tjek, at ي ن م و begynder det næste ord, og at du ikke stopper imellem.",
+          "Udelad nuun: gå fra vokalen direkte til næste bogstavs sted (ved م lukker du læberne).",
+          "Bliv på bogstavet, og lad lyden løbe gennem næsen i 2 slag.",
+          "Gå videre til bogstavets vokal."
+        ],
+        "check": "Klem næsen sammen under den holdte lyd: den skal blive skåret af eller tydeligt ændre sig. Tungen bevæger sig kun én gang, til det andet bogstav.",
+        "practice": [
+          "Lyd: an-na, am-ma med 2 slags nynnen.",
+          "Ordpar: مِن وَاقٍ (miw-waaq).",
+          "Ordpar: خَيْرًا يَرَهُۥ (khayray-yarah).",
+          "Vers: فِى جِيدِهَا حَبْلٌ مِّن مَّسَدٍۭ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At sige et klart n og så næste bogstav (\"min waaq\").",
+            "fix": "Lad ikke tungespidsen røre for et n før و eller ي."
+          },
+          {
+            "wrong": "At skære ghunnah af.",
+            "fix": "Tæl to fingre, før du slipper."
+          },
+          {
+            "wrong": "At smelte nuun i bogstavnavnet ind i waaw, når du læser videre fra يسٓ.",
+            "fix": "I den almindelige læsning efter Ḥafṣ siges n tydeligt dér, og ligesådan i نٓ وَٱلْقَلَمِ."
+          }
+        ]
+      }
+    },
+    {
+      "id": "idgham-no-ghunnah",
+      "family": "nun-sakinah",
+      "chapter": 8,
+      "name": "Idghaam uden ghunnah",
+      "ar": "إِدْغَامٌ بِغَيْرِ غُنَّةٍ",
+      "translit": "idghaam bighayri ghunnah",
+      "what": "Nuun saakinah eller tanween **smelter helt ind** i ل eller ر, **uden** lyd i næsen.",
+      "when": "Nuun saakinah eller tanween før ل eller ر først i næste ord, mens du læser videre. Ikke hen over tegnet ۜ (مَنْ ۜ رَاقٍ).",
+      "sound": "Spring nuun over, og sig straks et dobbelt laam eller raaʔ: mir-rabbika, mil-ladunka.",
+      "example": {
+        "item": "ch08-s007",
+        "quran": "22:54",
+        "ar": "مِن رَّبِّكَ",
+        "word": "مِن",
+        "translit": "mir rabbika",
+        "note": "Nuun saakinah før ر med shaddah: smeltet sammen, ingen ghunnah."
+      },
+      "mistake": "Ingen ghunnah her: hold ikke en lyd i næsen før لّ eller رّ, som du gør før ي ن م و.",
+      "source": "lesson:ch08/idghaam",
+      "deep": {
+        "steps": [
+          "Tjek, om næste ord begynder med ل eller ر, mens du læser videre.",
+          "Fjern nuun helt: intet n og ingen nynnen.",
+          "Gå direkte til laam eller raaʔ, og læg vægt på det én gang, som et bogstav med shaddah.",
+          "Slip det straks med vokalen; stræk det ikke."
+        ],
+        "check": "Klem næsen sammen på det dobbelte bogstav: intet må ændre sig. rr i \"mir rabbika\" skal lyde som i \"ya rabbi\".",
+        "practice": [
+          "Lyd: al-la, ar-ra.",
+          "Ordpar: مِّن لَّدُنْهُ (mil ladunhu).",
+          "Ordpar: غَفُورٌ رَّحِيمٌ (ghafuurur raḥiim).",
+          "Vers: وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At nynne gennem næsen, som om bogstavet var و eller م.",
+            "fix": "Gør det dobbelte bogstav kortere, og hold luften i munden."
+          },
+          {
+            "wrong": "At sige et lille n først.",
+            "fix": "Sigt med tungen mod laam eller raaʔ fra starten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "iqlab",
+      "family": "nun-sakinah",
+      "chapter": 8,
+      "name": "Iqlaab",
+      "ar": "إِقْلَاب",
+      "translit": "iqlaab",
+      "what": "**Omdannelse**: nuun saakinah eller tanween bliver til et **meem** med ghunnah i 2 slag.",
+      "when": "Nuun saakinah eller tanween før ب, inde i et ord (ٱلْأَنۢبِيَآءَ) eller mellem to ord (مِنۢ بَعْدِ). Teksten viser en lille meem ved nuun eller under ordet ved tanween med kasrah.",
+      "sound": "Et rigtigt meem med læberne mod hinanden, uden hårdt pres, og ghunnah i 2 slag: mim-baʿdi, raʔuufum-bil-ʿibaad.",
+      "example": {
+        "item": "ch08-s009",
+        "quran": "10:3",
+        "ar": "مِنۢ بَعْدِ",
+        "word": "مِنۢ",
+        "translit": "mim baʿdi",
+        "note": "Nuun saakinah før ب, med lille meem over nuun."
+      },
+      "mistake": "Lad ikke et mellemrum mellem læberne. Forveksl ikke den lille meem med stoptegnet ۘ.",
+      "source": "lesson:ch08/iqlaab",
+      "deep": {
+        "steps": [
+          "Se ب efter nuun eller tanween.",
+          "Udelad n: tungespidsen må ikke op.",
+          "Luk læberne blidt i et meem, uden at klemme.",
+          "Nyn gennem næsen i 2 slag, mens læberne er lukkede.",
+          "Åbn læberne til et tydeligt ب."
+        ],
+        "check": "Se i et spejl: læberne er samlet fra m begynder til ب. Klem næsen under nynnen: lyden skal stoppe.",
+        "practice": [
+          "Lyd: am-ba med 2 slags nynnen.",
+          "Ord: أَنۢبِئْهُم (ʔambiʔhum).",
+          "Ordpar: سَمِيعٌۢ بَصِيرٌ (samiiʿum baṣiir).",
+          "Vers: كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At presse læberne hårdt, så lyden bliver anstrengt.",
+            "fix": "Lad læberne kun lige mødes."
+          },
+          {
+            "wrong": "At sige et n, før læberne lukker.",
+            "fix": "Skift til m med det samme."
+          },
+          {
+            "wrong": "At åbne til ب, før de 2 slag er gået.",
+            "fix": "Tæl, og slip så."
+          }
+        ],
+        "differs": "Nogle lærere lader der være et meget lille mellemrum mellem læberne. Her mødes læberne."
+      }
+    },
+    {
+      "id": "ikhfa",
+      "family": "nun-sakinah",
+      "chapter": 8,
+      "name": "Ikhfaaʔ",
+      "ar": "إِخْفَاء",
+      "translit": "ikhfaaʔ",
+      "what": "**At skjule**: nuun saakinah eller tanween udtales kun delvist. Tungespidsens n skjules, og kun **ghunnah** i 2 slag bliver.",
+      "when": "Nuun saakinah eller tanween før et af de 15 øvrige bogstaver ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك, i samme ord eller det næste.",
+      "sound": "Hold ghunnah i 2 slag, mens munden formes til næste bogstav, med et lille mellemrum mellem læberne. Sig så bogstavet for sig, uden shaddah. Før tunge bogstaver er ghunnah tung, før lette er den let.",
+      "example": {
+        "item": "ch08-s011",
+        "quran": "2:67",
+        "ar": "أَن تَذْبَحُوا۟",
+        "word": "أَن",
+        "translit": "an tadhbaḥuu",
+        "note": "Nuun saakinah før ت, et af de 15 bogstaver."
+      },
+      "mistake": "Før ك og ق er ikhfaaʔ tættere på iẓhaar: intet mellemrum mellem bagtungen og den bløde gane. Pres ikke læberne sammen, og gør ikke bogstavet dobbelt.",
+      "source": "lesson:ch08/ikhfaa",
+      "deep": {
+        "steps": [
+          "Find bogstavet efter nuun, og stil munden til det, før nynnen begynder.",
+          "Sæt ikke tungespidsen på n-stedet: hold den lige fri af ganen.",
+          "Nyn gennem næsen i 2 slag. Fyldig før ص ض ط ظ ق, tynd før de andre.",
+          "Sig så næste bogstav én gang, uden shaddah.",
+          "Gå fra vokalen direkte til nynnen, uden at strække vokalen."
+        ],
+        "check": "Under nynnen rører tungespidsen intet, og du hører intet klart n. Klem næsen: nynnen stopper. Optag kuntum: det må ikke lyde som \"kuuntum\".",
+        "practice": [
+          "Lyd: nyn med fri tunge, flyt den til ت og slip: ...ta.",
+          "Ord: كُنتُمْ (kuntum).",
+          "Let og så tung: مِن شَرِّ, derefter مِن صَلْصَٰلٍ.",
+          "Vers: وَلَآ أَنتُمْ عَٰبِدُونَ مَآ أَعْبُدُ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Tungespidsen bliver på kanten, og man får et klart n med lang nynnen.",
+            "fix": "Sænk spidsen en anelse, og hold den væk."
+          },
+          {
+            "wrong": "Vokalen før nynnen strækkes til aa, ii eller uu.",
+            "fix": "Skær vokalen kort, og begynd lyden i næsen."
+          },
+          {
+            "wrong": "At skynde sig, især når flere ikhfaaʔ kommer efter hinanden.",
+            "fix": "Tæl 2 på hver."
+          }
+        ],
+        "differs": "Nogle lærere lader tungen være tæt på næste bogstavs sted uden at røre det, også før ك og ق."
+      }
+    },
+    {
+      "id": "ghunnah-mushaddad",
+      "family": "ghunnah-shaddah",
+      "chapter": 9,
+      "name": "Ghunnah ved nuun og meem med shaddah",
+      "what": "Et **nuun eller meem med shaddah** (نّ، مّ) har altid en fuld **ghunnah i 2 slag**. Det er den tydeligste ghunnah.",
+      "when": "Ethvert نّ eller مّ: نّ = نْ + نَ og مّ = مْ + مَ. Det gælder, når du læser videre, og når du stopper på ordet.",
+      "sound": "Hold lyden i næsen i 2 slag på det dobbelte bogstav: ʔinna, ʔaamannaa, fa-thamma. Stopper du på ordet, holder du den stadig.",
+      "example": {
+        "item": "ch09-s014",
+        "quran": "55:39",
+        "ar": "إِنسٌ وَلَا جَآنٌّ",
+        "word": "جَآنٌّ",
+        "translit": "insuw wa laa jaann",
+        "note": "Du stopper på ordet: ghunnah på نّ holdes fuldt ud."
+      },
+      "mistake": "Skær ikke ghunnah af, når du stopper på et ord, der ender på نّ eller مّ.",
+      "source": "lesson:ch08/ghunnah",
+      "deep": {
+        "steps": [
+          "Se shaddah på ن eller م.",
+          "Til نّ: tungespidsen op bag fortænderne. Til مّ: luk læberne.",
+          "Bliv dér, og nyn gennem næsen i 2 slag.",
+          "Gå videre til vokalen. Stopper du, holder du hele nynnen og udelader kun vokalen."
+        ],
+        "check": "Sammenlign \"ʔinna\" med \"ʔin\": lyden i næsen er tydeligt længere i ʔinna. Klem næsen, mens du holder den: den stopper.",
+        "practice": [
+          "Lyd: ʔin-na, ʔum-ma, tæl til 2.",
+          "Ord: عَمَّ (ʿamma).",
+          "Ordpar: مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ.",
+          "Vers: عَنِ ٱلنَّبَإِ ٱلْعَظِيمِ (hold نَّ)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At trække eller vakle med nynnen langt ud over 2 slag.",
+            "fix": "Hold den jævn, og tæl to fingre."
+          },
+          {
+            "wrong": "At miste nynnen, når du stopper på ordet.",
+            "fix": "Hold først, stop bagefter."
+          }
+        ],
+        "differs": "Nogle lærere siger, at ghunnah ikke har en fast tælling, men følger læsehastigheden, og regner denne for den længste."
+      }
+    },
+    {
+      "id": "ikhfa-shafawi",
+      "family": "mim-sakinah",
+      "chapter": 9,
+      "name": "Ikhfaaʔ shafawii",
+      "ar": "إِخْفَاءٌ شَفَوِيٌّ",
+      "translit": "ikhfaaʔ shafawii",
+      "what": "**Skjul med læberne**: et meem saakinah før ب skjules ved læberne og får ghunnah i 2 slag.",
+      "when": "Meem saakinah (skrevet uden sukuun) efterfulgt af ب. Det sker kun mellem to ord, aldrig inde i ét ord, og kun når du læser videre.",
+      "sound": "Lad læberne mødes let til meem, nyn i 2 slag, og åbn så til ب: aataynaakum biquwwatin. Læberne gør det samme som ved meem i iqlaab.",
+      "example": {
+        "item": "ch09-s001",
+        "quran": "2:93",
+        "ar": "ءَاتَيْنَٰكُم بِقُوَّةٍ",
+        "word": "ءَاتَيْنَٰكُم",
+        "translit": "aataynaakum biquwwatin",
+        "note": "Meem uden tegn sidst i ordet, og ب begynder det næste."
+      },
+      "mistake": "Lav ikke mellemrum mellem læberne, og pres dem ikke hårdt. Det hedder ikke iqlaab: iqlaab hører kun til nuun saakinah og tanween.",
+      "source": "lesson:ch09/ikhfaa",
+      "deep": {
+        "steps": [
+          "Find et meem uden tegn sidst i et ord og ب først i det næste.",
+          "Luk læberne blidt til meem, uden at presse.",
+          "Bliv dér, og nyn gennem næsen i 2 slag.",
+          "Åbn læberne til ب. De lukker én gang og åbner én gang."
+        ],
+        "check": "Se i et spejl: læberne mødes én gang, blødt. Klem næsen under nynnen: lyden stopper.",
+        "practice": [
+          "Lyd: am-bi med blød nynnen i 2 slag.",
+          "Ordpar: صَاحِبُكُم بِمَجْنُونٍ (ṣaaḥibukum bi-majnuun).",
+          "Ordpar: يَعْتَصِم بِٱللَّهِ (yaʿtaṣim bi-llaah).",
+          "Vers: وَمَا صَاحِبُكُم بِمَجْنُونٍ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At klemme læberne hårdt sammen.",
+            "fix": "Lad dem bare hvile mod hinanden."
+          },
+          {
+            "wrong": "At åbne og lukke igen mellem meem og ب.",
+            "fix": "Bliv lukket under nynnen; åbn først til ب."
+          },
+          {
+            "wrong": "At sige et hurtigt, klart meem uden nynnen.",
+            "fix": "Tæl til 2 før ب."
+          }
+        ],
+        "differs": "Nogle lærere lader læberne være en anelse adskilt, og nogle få reciterer dette meem tydeligt. Her mødes læberne uden mellemrum."
+      }
+    },
+    {
+      "id": "idgham-shafawi",
+      "family": "mim-sakinah",
+      "chapter": 9,
+      "name": "Idghaam af meem saakinah",
+      "what": "Et meem saakinah **smelter sammen** med det meem, der følger: de to siges som ét dobbelt meem med **ghunnah i 2 slag**.",
+      "when": "Meem saakinah (skrevet uden tegn) før م: over to ord (لَهُم مَّشَوْا۟) eller inde i ét ord, hvor det skrives som meem med shaddah (لَمَّا). Hvert مّ er meem saakinah + meem og læses sådan.",
+      "sound": "Luk læberne én gang til et dobbelt meem, og hold lyden i næsen i 2 slag: fii quluubihim-maraḍun, ʿammaa.",
+      "example": {
+        "item": "ch09-s005",
+        "quran": "2:10",
+        "ar": "فِى قُلُوبِهِم مَّرَضٌ",
+        "word": "قُلُوبِهِم",
+        "translit": "fii quluubihim maraḍun",
+        "note": "Meem uden tegn før meem i مَّرَضٌ."
+      },
+      "mistake": "Kun م giver idghaam af meem saakinah. Før و, ي, ل eller ر siges meem tydeligt (iẓhaar), i modsætning til nuun saakinah.",
+      "source": "lesson:ch09/idghaam",
+      "deep": {
+        "steps": [
+          "Find meem saakinah før et andet meem (eller ét meem med shaddah).",
+          "Luk læberne én gang, og åbn dem ikke mellem de to meem.",
+          "Nyn gennem næsen i 2 slag.",
+          "Åbn til vokalen på det andet meem."
+        ],
+        "check": "Se på dine læber: én lukning og én åbning. Klem næsen, mens du holder lyden: den stopper.",
+        "practice": [
+          "Lyd: am-ma, tæl til 2.",
+          "Ordpar: كَم مِّن (kam min).",
+          "Ordpar: أَطْعَمَهُم مِّن (ʔaṭʿamahum min).",
+          "Vers: ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At åbne læberne mellem de to meem, så man hører to hurtige m-lyde.",
+            "fix": "Luk én gang, og hold."
+          },
+          {
+            "wrong": "At skære nynnen af for tidligt.",
+            "fix": "Tæl til 2, før du åbner."
+          }
+        ]
+      }
+    },
+    {
+      "id": "izhar-shafawi",
+      "family": "mim-sakinah",
+      "chapter": 9,
+      "name": "Iẓhaar af meem saakinah",
+      "what": "**At gøre tydelig**: meem saakinah siges klart, som et dansk m, uden forlænget ghunnah.",
+      "when": "Meem saakinah efterfulgt af et hvilket som helst bogstav undtagen ب og م. Teksten viser sukuun på meem (مْ): ٱلْحَمْدُ، كُنتُمْ صَٰدِقِينَ.",
+      "sound": "Luk læberne til et normalt m, og gå straks videre uden at forlænge: al-ḥamdu, kuntum ṣaadiqiin.",
+      "example": {
+        "item": "ch09-s007",
+        "quran": "1:2",
+        "ar": "ٱلْحَمْدُ لِلَّهِ",
+        "word": "ٱلْحَمْدُ",
+        "translit": "al-ḥamdu lillaahi",
+        "note": "Meem saakinah før د inde i ordet."
+      },
+      "mistake": "Hold ikke ghunnah, og skjul ikke meem, fordi nuun-reglerne ville gøre det: før و og ف er meem stadig tydeligt. Kun bogstavet lige efter meem tæller: i يَمْشِى بِهِۦ er det ش, altså iẓhaar.",
+      "source": "lesson:ch09/izhaar",
+      "deep": {
+        "steps": [
+          "Se bogstavet efter meem: ikke ب og ikke م.",
+          "Luk læberne helt til et normalt m.",
+          "Gå straks videre; hold ikke nynnen.",
+          "Før و eller ف: vær ekstra omhyggelig. Færdiggør det lukkede meem, og åbn så til næste bogstav."
+        ],
+        "check": "Se i et spejl: læberne lukker helt, før de runder sig til و eller rører tænderne til ف. M-lyden er ikke længere end i \"ham\".",
+        "practice": [
+          "Lyd: am-ta, am-wa, am-fa.",
+          "Ord: ٱلْحَمْدُ (al-ḥamdu).",
+          "Ordpar: أَلَمْ تَرَ (ʔalam tara).",
+          "Før و: لَكُمْ دِينُكُمْ وَلِىَ دِينِ.",
+          "Før ف: وَيَمُدُّهُمْ فِى طُغْيَٰنِهِمْ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At lade læberne stå halvt åbne før و eller ف, så meem skjules.",
+            "fix": "Lad læberne røre helt først."
+          },
+          {
+            "wrong": "At holde lyden i næsen.",
+            "fix": "Hold m kort, og gå videre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "qalqalah-major",
+      "family": "qalqalah",
+      "chapter": 10,
+      "name": "Stor qalqalah",
+      "what": "Den kraftigste grad af qalqalah: der kommer mest luft ud efter lyden. Den kommer, når du **stopper** på et ord, der ender på et qalqalah-bogstav.",
+      "when": "Et af ق ط ب ج د er ordets sidste bogstav, og du stopper der, så det har sukuun: oprindelig eller midlertidig. Med eller uden shaddah (بِٱلْحَقِّ, ٱلْوَدُودُ).",
+      "sound": "Slip den spærrede lyd på bogstavets eget sted, klart og helt, uden vokalens bevægelse med kæbe eller læber. Intet følger efter, så smældet høres helt.",
+      "example": {
+        "item": "ch10-s005",
+        "quran": "50:19",
+        "ar": "بِٱلْحَقِّ",
+        "translit": "bil-ḥaqq",
+        "note": "Qaaf med shaddah slutter ordet, og stoppet giver det sukuun."
+      },
+      "mistake": "Stor kræver et stop. Læser du videre, får et sidste bogstav med vokal slet ingen qalqalah (bil-ḥaqqi), og et sidste bogstav med skrevet sukuun får kun lille (laqad khalaqnaa).",
+      "source": "lesson:ch10/stor-og-lille",
+      "deep": {
+        "steps": [
+          "Sig ordet til og med sidste bogstav, og **stop** der: bogstavet har nu sukuun.",
+          "Luk helt på bogstavets sted: læberne ved ب, tungen ved ق ط ج د.",
+          "Har det shaddah, så bliv et øjeblik på det dobbelte bogstav.",
+          "Åbn én gang, klart. Åbn ikke kæben, og rund ikke læberne til en vokal.",
+          "Stop helt der: der kommer intet efter smældet."
+        ],
+        "check": "Du hører ét klart smæld og så stilhed. Hører du a, i eller u bagefter, har du lagt en vokal til. Optag dig selv, og lyt efter det.",
+        "practice": [
+          "Lyd: أَبْ, så أَطْ og أَدْ. De tre skal lyde tydeligt forskelligt.",
+          "Ord med stop: ٱلْفَلَقِ",
+          "Ord med shaddah og stop: وَتَبَّ",
+          "Vers: قُلْ هُوَ ٱللَّهُ أَحَدٌ og derefter ٱللَّهُ ٱلصَّمَدُ, med stop efter hvert."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At slutte på en lille vokal, så det lyder som \"wa tabbi\" eller \"wa tabba\".",
+            "fix": "Slip, og hold så munden stille. Sig det ved siden af udgaven med vokal, og hør forskellen."
+          },
+          {
+            "wrong": "At sluge bogstavet: man lukker, men åbner aldrig.",
+            "fix": "Lukningen er kun det halve. Åbn tydeligt, så lyden kommer ud."
+          },
+          {
+            "wrong": "En tynd qaaf eller ṭaaʔ, der lyder som kaaf eller taaʔ.",
+            "fix": "Hold bagtungen oppe ved ق og ط, mens du slipper."
+          }
+        ],
+        "differs": "Nogle lærere tæller en tredje og stærkeste grad, når man stopper på et qalqalah-bogstav med shaddah. Her er der to grader, og det kaldes stor qalqalah."
+      }
+    },
+    {
+      "id": "qalqalah-minor",
+      "family": "qalqalah",
+      "chapter": 10,
+      "name": "Lille qalqalah",
+      "what": "Den lette grad af qalqalah: smældet høres svagere, fordi du allerede går videre til den næste lyd.",
+      "when": "Et af ق ط ب ج د har skrevet (oprindelig) sukuun **inde i** et ord (عَبْدِهِۦ, تَقْوِيمٍ) eller **sidst** i et ord, som du binder til det næste (لَقَدْ خَلَقْنَا).",
+      "sound": "Slip lyden på bogstavets sted uden vokalens bevægelse med kæbe eller læber. Hold bogstavet uden vokal, og gå straks videre til næste bogstav.",
+      "example": {
+        "item": "ch10-s008",
+        "quran": "53:10",
+        "ar": "عَبْدِهِۦ",
+        "translit": "ʿabdihii",
+        "note": "Baaʔ har oprindelig sukuun midt i ordet."
+      },
+      "mistake": "Lad ikke bogstavet før eller efter farve det til en vokal: khalaqnaa, ikke khalaqanaa; ʿabdihii, ikke ʿabidihii. Skrevet sukuun får altid qalqalah, ved stop og når du læser videre.",
+      "source": "lesson:ch10/stor-og-lille",
+      "deep": {
+        "steps": [
+          "Tjek, at der står sukuun, eller at bogstavet slutter et ord, du læser videre fra.",
+          "Luk helt på bogstavets sted.",
+          "Slip hurtigt og let, med rolig mund: ingen kæbeåbning og ingen rundede læber.",
+          "Gå straks videre til næste bogstav. Ingen pause."
+        ],
+        "check": "Smældet er kort, og der kommer ingen ekstra stavelse: i khalaqnaa er der to stavelser efter kha (laq og naa), ikke tre.",
+        "practice": [
+          "Lyd: أَقْ, أَجْ, أَدْ.",
+          "Ord: خَلَقْنَا",
+          "Ord: يَدْخُلُونَ",
+          "Læst videre: لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At smældet bliver til en vokal (khalaqanaa, ʿabidihii).",
+            "fix": "Gør slippet kortere, og skift ikke mundstilling for det."
+          },
+          {
+            "wrong": "At munden bliver i formen fra vokalen før bogstavet.",
+            "fix": "Lad munden gå i ro på sukuun. Se efter i et spejl."
+          },
+          {
+            "wrong": "At give lige så kraftigt et smæld som ved stop.",
+            "fix": "Midt i læsningen skal den være let. Gå videre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "qalqalah-none",
+      "family": "qalqalah",
+      "chapter": 10,
+      "name": "Ingen qalqalah",
+      "what": "Ingen qalqalah: bogstavet udtales almindeligt, uden smæld.",
+      "when": "Bogstavet er ikke et af ق ط ب ج د (fx ع ك ت med sukuun: نَعْبُدُ, وَٱسْتَكْبَرَ, ٱلْأَتْقَى), eller et qalqalah-bogstav har en vokal, og du stopper ikke på det (لَخَٰطِـِٔينَ, أَبُوهُمْ, et sidste bogstav, når du læser videre). Stop på det dobbelte a-tegn giver aa, så bogstavet beholder sin fatḥah: حِسَابًا har ingen.",
+      "sound": "Et bogstav med vokal læses med sin vokal. Et bogstav med sukuun, som ikke er et af ق ط ب ج د, læses uden smæld.",
+      "example": {
+        "item": "ch10-s014",
+        "quran": "2:34",
+        "ar": "وَٱسْتَكْبَرَ",
+        "translit": "wastakbara",
+        "note": "Kaaf har sukuun, men er ikke et qalqalah-bogstav."
+      },
+      "mistake": "Et smæld på ع, ك eller ت (naʿbudu, wastakbara, al-ʔatqaa) er en almindelig fejl: ordet betyder det samme, men bogstavet får en egenskab, det ikke har.",
+      "source": "lesson:ch10/ingen-qalqalah",
+      "deep": {
+        "steps": [
+          "Spørg først: er bogstavet et af ق ط ب ج د?",
+          "Spørg så: har det sukuun her (skrevet, eller fordi du stopper)?",
+          "Er svaret nej til et af dem, så giv intet smæld.",
+          "Et bogstav med sukuun som ع ك ت siges én gang, og så går du blødt videre."
+        ],
+        "check": "Sig ordet langsomt. Der må ikke komme et ekstra ekko efter ع, ك eller ت, og intet smæld på ب eller ط med vokal.",
+        "practice": [
+          "Ord: نَعْبُدُ (bogstavet ع flyder, uden smæld).",
+          "Ord: وَٱسْتَكْبَرَ (hverken س eller ك smælder).",
+          "Læst videre: لَآ أَعْبُدُ (ع har sukuun, ب og د har vokal)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At give ethvert bogstav med sukuun et smæld.",
+            "fix": "Husk de fem i قُطْبُ جَدٍّ; alle andre er rolige."
+          },
+          {
+            "wrong": "At give ق ط ب ج د et smæld, når de har vokal.",
+            "fix": "En vokal åbner allerede bogstavet. Sig bare vokalen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "assimilation-identical",
+      "family": "assimilation",
+      "chapter": 11,
+      "name": "Idghaam af ens bogstaver",
+      "what": "To ens bogstaver mødes, og det første er saakin: det smelter **helt** ind i det andet, så du hører ét bogstav med shaddah.",
+      "when": "Samme bogstav to gange, mellem to ord eller inde i ét ord: det første har intet tegn, det andet har shaddah (يُسْرِف فِّى, وَقَد دَّخَلُوا۟, يُكْرِههُّنَّ, يُدْرِككُّمُ).",
+      "sound": "Sig ikke det første bogstav for sig. Sig det andet én gang, dobbelt (yusrif fii, qad dakhaluu, yudrikkumu).",
+      "example": {
+        "item": "ch11-s003",
+        "quran": "17:33",
+        "ar": "يُسْرِف فِّى",
+        "translit": "yusrif fii",
+        "note": "ف uden tegn, så فِّ med shaddah"
+      },
+      "mistake": "Ingen idghaam, når det første bogstav har vokal (بِبَعْضٍ), når det første er en lang vokal و eller ى (فِى يُوسُفَ, ءَامَنُوا۟ وَعَمِلُوا۟), eller når du stopper på det første af to ord.",
+      "source": "lesson:ch11/ens-bogstaver",
+      "deep": {
+        "steps": [
+          "Find parret: samme bogstav, det første uden tegn.",
+          "Slip slet ikke det første bogstav.",
+          "Gå til bogstavets sted **én gang**, og bliv et øjeblik for shaddahen.",
+          "Slip med det andet bogstavs vokal.",
+          "Er parret مّ eller نّ, så læg ghunnah på i to slag."
+        ],
+        "check": "Du hører ét langt, dobbelt bogstav uden ophold, smæld eller lille vokal i midten.",
+        "practice": [
+          "Lyd: أَدَّ , أَبَّ.",
+          "To ord: وَقَد دَّخَلُوا۟",
+          "To ord: ٱضْرِب بِّعَصَاكَ",
+          "Ét ord: يُدْرِككُّمُ ٱلْمَوْتُ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At sige bogstavet to gange med et lille ophold eller hop.",
+            "fix": "Luk én gang, og åbn én gang."
+          },
+          {
+            "wrong": "At lade en lang vokal و eller ى smelte ind i næste و eller ى.",
+            "fix": "Hold den lange vokal færdig, og begynd så på medlyden: فِى يُوسُفَ."
+          },
+          {
+            "wrong": "At smelte sammen, selv om det første bogstav har vokal.",
+            "fix": "Kun et saakin bogstav kan smelte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "assimilation-similar-full",
+      "family": "assimilation",
+      "chapter": 11,
+      "name": "Fuld idghaam af beslægtede bogstaver",
+      "what": "To beslægtede bogstaver (samme makhraj eller en fælles egenskab) mødes, og det første er saakin: det smelter helt ind i det andet, som får shaddah.",
+      "when": "Otte par, hvor det første har intet tegn og det andet shaddah: ت før ط (وَقَالَت طَّآئِفَةٌ), ذ før ظ (إِذ ظَّلَمْتُمْ), ب før م (ٱرْكَب مَّعَنَا), ق før ك (نَخْلُقكُّم), د før ت (قَد تَّبَيَّنَ, عَبَدتُّمْ), ت før د (أَثْقَلَت دَّعَوَا), ل før ر (بَل رَّفَعَهُ), ث før ذ (يَلْهَث ۚ ذَّٰلِكَ). ذ før ظ og ت før د findes to steder i Koranen; ب før م, ق før ك og ث før ذ kun ét sted.",
+      "sound": "Udelad det første bogstav, og sig det andet med shaddah: qat tabayyana, ʔiẓ ẓalamtum, irkam maʿanaa, nakhlukkum, bar rafaʿahu.",
+      "example": {
+        "item": "ch11-s010",
+        "quran": "2:256",
+        "ar": "قَد تَّبَيَّنَ",
+        "translit": "qat tabayyana",
+        "note": "د uden tegn før تَّ: د smelter ind i ت"
+      },
+      "mistake": "Forveksl ikke med ens bogstaver (i إِذ ذَّهَبَ står ذ to gange), og kald ikke ل før ر for sol-laam: بَل og قُل er ikke artiklen. Må du stoppe på det første ord (ٱرْكَب), siger du dets sidste bogstav helt ud.",
+      "source": "lesson:ch11/beslaegtede-bogstaver",
+      "deep": {
+        "steps": [
+          "Find parret: det første uden tegn, det næste med shaddah.",
+          "Spring det første helt over: tunge eller læber går direkte til det **andet** bogstavs sted.",
+          "Hold det andet et øjeblik for shaddahen, og giv det så dets vokal.",
+          "Ved ٱرْكَب مَّعَنَا er det andet bogstav meem: læberne lukket, ghunnah i to slag."
+        ],
+        "check": "Du hører kun det andet bogstav, dobbelt. Kan man høre spor af det første, så begynd igen, langsommere.",
+        "practice": [
+          "قَد تَّبَيَّنَ",
+          "هَمَّت طَّآئِفَتَانِ",
+          "بَل رَّفَعَهُ",
+          "ٱرْكَب مَّعَنَا og أَلَمْ نَخْلُقكُّم"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At sige det første bogstav og derefter det andet.",
+            "fix": "Sigt efter det andet bogstavs sted fra starten."
+          },
+          {
+            "wrong": "At give د eller ب et smæld, før det smelter.",
+            "fix": "Et bogstav, der smelter, slippes ikke, så det har ingen qalqalah."
+          },
+          {
+            "wrong": "At smelte sammen, selv om du stopper på det første ord.",
+            "fix": "Stopper du: sig det første helt ud. Læser du videre: smelt."
+          }
+        ],
+        "differs": "Nogle lærere kalder ل før ر og ق før ك for idghaam af nærliggende bogstaver og ikke af beslægtede; lyden er den samme. Ved نَخْلُقكُّم lader nogle lidt af ق's tyngde blive tilbage. Her i kurset smelter det helt sammen."
+      }
+    },
+    {
+      "id": "assimilation-similar-partial",
+      "family": "assimilation",
+      "chapter": 11,
+      "name": "Delvis idghaam (ط før ت)",
+      "what": "Det ene tilfælde af delvis idghaam: ط er for stærkt til at forsvinde ind i ت, så begge høres, men hver kun delvist.",
+      "when": "Et saakin ط uden tegn foran ت inde i et ord: بَسَطتَ, فَرَّطتُمْ, أَحَطتُ. ت har ingen shaddah.",
+      "sound": "Begynd på ط uden qalqalah, og slip lyden, som du ville slippe et ت.",
+      "example": {
+        "item": "ch11-s012",
+        "quran": "12:80",
+        "ar": "مَا فَرَّطتُمْ",
+        "word": "فَرَّطتُمْ",
+        "translit": "maa farraṭtum",
+        "note": "ط uden tegn før ت inde i ordet"
+      },
+      "mistake": "Tab ikke ط helt som ved fuld idghaam, og giv ikke ط et smæld før ت.",
+      "source": "lesson:ch11/delvis-idghaam",
+      "deep": {
+        "steps": [
+          "Stil tungen til ط: spidsen ved roden af de øverste fortænder, bagtungen løftet.",
+          "**Slip ikke**, og lav intet smæld.",
+          "Behold den tunge klang i starten, og slip så tungen som et let ت.",
+          "Giv ت dets egen vokal. Det har ingen shaddah."
+        ],
+        "check": "Du hører en tung begyndelse og en let slutning. To tydelige smæld betyder, at ط fik qalqalah; et almindeligt tynt تّ betyder, at ط forsvandt.",
+        "practice": [
+          "Sammenlign: أَتْ (let), så أَطْ (tungt, med smæld).",
+          "أَحَطتُ",
+          "لَئِنۢ بَسَطتَ",
+          "مَا فَرَّطتُ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At udelade ط, så det lyder \"basatta\" med tynd lyd.",
+            "fix": "Løft bagtungen, før tungespidsen rører tænderne."
+          },
+          {
+            "wrong": "At give ط et smæld: \"basaṭ-ta\".",
+            "fix": "Åbn tungen kun én gang, på ت."
+          }
+        ]
+      }
+    },
+    {
+      "id": "assimilation-none",
+      "family": "assimilation",
+      "chapter": 11,
+      "name": "Ingen idghaam (iẓhaar)",
+      "what": "Det normale: et saakin bogstav siges helt og tydeligt (iẓhaar) og smelter ikke ind i det næste.",
+      "when": "Bogstavet har sukuun-tegnet ْ; eller det er en lang vokal (naturlig madd); eller det første af to ens bogstaver har vokal (بِبَعْضٍ); eller du stopper på det første af to ord (ٱرْكَب, يَلْهَث).",
+      "sound": "Sig det første bogstav helt med dets egen lyd og derefter det næste.",
+      "example": {
+        "item": "ch11-s014",
+        "quran": "4:150",
+        "ar": "نُؤْمِنُ بِبَعْضٍ",
+        "word": "بِبَعْضٍ",
+        "translit": "nuʔminu bibaʿḍin",
+        "note": "det første ب har kasrah, ikke sukuun"
+      },
+      "mistake": "Smelt ikke bogstaver sammen, bare fordi de ser ens ud: den lange vokal ى i فِى dannes et andet sted end medlyden يُ. Idghaam mellem to ord sker kun, når du læser videre.",
+      "source": "lesson:ch11/ingen-idghaam",
+      "deep": {
+        "steps": [
+          "Se efter en grund til **ikke** at smelte: sukuun-tegn, vokal på det første, eller en lang vokal.",
+          "Tjek også, om du stopper på det første ord.",
+          "Sig det første bogstav helt på dets eget sted.",
+          "Sig så det næste. Ingen shaddah, og intet sluges."
+        ],
+        "check": "Begge bogstaver kan høres, hvert én gang.",
+        "practice": [
+          "نُؤْمِنُ بِبَعْضٍ",
+          "فِى يُوسُفَ",
+          "قَالُوا۟ وَهُمْ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At lade et langt uu løbe ind i det følgende و.",
+            "fix": "Gør den lange vokal færdig, og rund læberne igen til wa."
+          },
+          {
+            "wrong": "At smelte sammen ved et stop.",
+            "fix": "Stopper du på det første ord, siges dets sidste bogstav helt ud."
+          }
+        ]
+      }
+    },
+    {
+      "id": "heavy-letters",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Tunge bogstaver (tafkhiim)",
+      "ar": "تَفْخِيم",
+      "translit": "tafkhiim",
+      "what": "Syv bogstaver er **altid tunge** (\"fyldig mund\"): خ ص ض غ ط ق ظ, husket som خُصَّ ضَغْطٍ قِظْ.",
+      "when": "Hvert خ ص ض غ ط ق ظ, med enhver vokal, sukuun eller shaddah. To vigtige grader: **mindst tungt** med kasrah (صِرَٰطَ, طِينًا), **tungest** foran alif (ٱلْقَارِعَةُ, ٱلطَّآمَّةُ).",
+      "sound": "Gør munden hul: løft bagtungen, så lyden fylder munden. Læberne rundes ikke. Med kasrah er det stadig tungt, men tæt på et let bogstav.",
+      "mistake": "At runde læberne er den mest almindelige begynderfejl (fx i خَيْرٌ): tyngden kommer fra tungen. Lad ikke et tungt bogstav farve de lette ved siden af.",
+      "source": "lesson:ch12/de-syv-tunge",
+      "example": {
+        "item": "ch12-s001",
+        "quran": "1:7",
+        "ar": "صِرَٰطَ",
+        "translit": "ṣiraaṭa",
+        "note": "ص med kasrah: tungt, på laveste grad"
+      },
+      "deep": {
+        "steps": [
+          "Løft bagtungen, før bogstavet begynder.",
+          "Hold rummet i munden stort, så lyden fylder det.",
+          "Hold læberne afslappede; rund dem ikke.",
+          "Hold tungen oppe gennem vokalen. Den er fyldigst foran alif og mindst med kasrah."
+        ],
+        "check": "Sig سَ og så صَ, og كَ og så قَ, foran et spejl. Læberne ser ens ud; kun indeni ændrer noget sig, og den anden lyd er fyldigere.",
+        "practice": [
+          "Par: سَ / صَ , تَ / طَ , ذَ / ظَ.",
+          "خَلَقَ",
+          "طَغَىٰ",
+          "صِرَٰطَ (ص med kasrah, derefter tungt ط)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At runde læberne for at lyde dybere.",
+            "fix": "Hold læberne stille, og flyt kun bagtungen."
+          },
+          {
+            "wrong": "At miste tyngden med kasrah og sige et helt let bogstav.",
+            "fix": "Behold et lille løft bagtil: mindre tungt, ikke let."
+          },
+          {
+            "wrong": "At sige ق som ك.",
+            "fix": "Hold bagtungen højt og langt tilbage til ق."
+          }
+        ]
+      }
+    },
+    {
+      "id": "alif-heavy",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Tung alif",
+      "what": "Alif har ingen vægt selv: den **følger bogstavet før**. Efter et tungt bogstav er den tung, a som i \"far\".",
+      "when": "Bogstavet lige før alif er tungt: et af خ ص ض غ ط ق ظ (يُخَٰدِعُونَ, قَالَ) eller et tungt raaʔ (ٱلْأَبْرَارَ). Madd på alif eller shaddah på bogstavet før ændrer intet (ٱلضَّآلِّينَ).",
+      "sound": "Hold bagtungen løftet gennem alif: et fyldigt, dybt aa, uden runde læber.",
+      "mistake": "Reglen gælder kun alif, aldrig hamzah: hamzah er altid let. Se kun på bogstavet lige før, ikke på tunge bogstaver andre steder i ordet.",
+      "source": "lesson:ch12/alif-og-laam",
+      "example": {
+        "item": "ch12-s002",
+        "quran": "2:9",
+        "ar": "يُخَٰدِعُونَ",
+        "translit": "yukhaadiʿuuna",
+        "note": "lille alif over det tunge خ"
+      },
+      "deep": {
+        "steps": [
+          "Se på bogstavet lige før alif.",
+          "Er det tungt (et af de 7 eller et tungt raaʔ), så løft bagtungen.",
+          "Hold tungen oppe gennem hele alif.",
+          "Hold den i dens længde, med samme lyd fra start til slut."
+        ],
+        "check": "Den lange vokal lyder som a i \"far\" hele vejen, med urundede læber.",
+        "practice": [
+          "قَالَ",
+          "ضَآلًّا",
+          "ٱلصَّآخَّةُ",
+          "ٱلضَّآلِّينَ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At begynde tungt og glide over i et tyndt a.",
+            "fix": "Frys tungen, til alif er færdig."
+          },
+          {
+            "wrong": "At runde læberne, så det lyder som \"o\".",
+            "fix": "Åbn munden, skub ikke læberne frem."
+          }
+        ]
+      }
+    },
+    {
+      "id": "alif-light",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Let alif",
+      "what": "Efter et let bogstav er alif let, a som i \"mad\".",
+      "when": "Bogstavet lige før alif er let (نَادَىٰ, إِيَّاكَ), også hamzah (ٱلْقُرْءَانُ) og halsbogstaverne ح ع ه (ٱلْعَٰلَمِينَ).",
+      "sound": "Hold tungen lavt og flad: et lyst a.",
+      "mistake": "Gør ikke alif mørk, fordi den har madd, fordi et tungt bogstav kommer senere i ordet (حَٰفِظُونَ), eller fordi bogstavet før har shaddah (إِيَّاكَ).",
+      "source": "lesson:ch12/alif-og-laam",
+      "example": {
+        "item": "ch12-s003",
+        "quran": "19:3",
+        "ar": "نَادَىٰ",
+        "translit": "naadaa",
+        "note": "alif efter det lette ن"
+      },
+      "deep": {
+        "steps": [
+          "Se på bogstavet lige før alif.",
+          "Er det let, så hold bagtungen lavt.",
+          "Åbn munden, og sig et lyst a.",
+          "Hold det lyst, også hvis et tungt bogstav kommer bagefter."
+        ],
+        "check": "Det lyder som a i \"mad\" og ændrer sig ikke, når du holder det længe.",
+        "practice": [
+          "كَانَ",
+          "ٱلنَّاسِ",
+          "مَٰلِكِ",
+          "حَٰفِظُونَ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At sige alle lange alif dybt.",
+            "fix": "Tjek bogstavet før; hold tungen flad efter et let."
+          },
+          {
+            "wrong": "At gøre alif mørk, fordi et tungt bogstav følger.",
+            "fix": "Løft først tungen, når du når det tunge bogstav."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ra-heavy",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Tungt raaʔ",
+      "what": "Raaʔ er tungt som udgangspunkt: det er tungt, når ingen af de fire lette tilfælde passer.",
+      "when": "(1) Raaʔ har fatḥah eller ḍammah (تَرَكَ); (2) raaʔ uden vokal efter fatḥah eller ḍammah (مَرْيَمَ, ٱلْقُرْبَىٰ); (3) raaʔ uden vokal fulgt af et tungt bogstav i samme ord (مِرْصَادًا); (4) raaʔ uden vokal efter hamzat al-waṣl (ٱرْجِعُوٓا۟); (5) ved stop: sukuun før raaʔ og fatḥah eller ḍammah før det (وَٱلْفَجْرِ).",
+      "sound": "Løft bagtungen som ved de tunge bogstaver; a efter et tungt raaʔ er fyldigt, som i \"far\". Læberne rundes ikke.",
+      "mistake": "Kasrah på hamzat al-waṣl er ikke oprindelig, så ٱرْجِعُوٓا۟ har tungt raaʔ. Læser du videre, beholder خَبِيرٌ sin ḍammah: let tilfælde 4 kræver et stop.",
+      "source": "lesson:ch12/raa",
+      "example": {
+        "item": "ch12-s008",
+        "quran": "2:180",
+        "ar": "تَرَكَ",
+        "translit": "taraka",
+        "note": "raaʔ med fatḥah"
+      },
+      "deep": {
+        "steps": [
+          "Tjek de lette tilfælde først; passer ingen, er raaʔ tungt.",
+          "Løft bagtungen.",
+          "Rør let gummen bag de øverste fortænder med spidsen.",
+          "Lad den slå **én gang**; rul ikke.",
+          "Hold en fatḥah efter fyldig, som a i \"far\"."
+        ],
+        "check": "Du hører ét raaʔ, ikke \"r-r-r\", og vokalen omkring er fyldig.",
+        "practice": [
+          "تَرَكَ",
+          "لَبِٱلْمِرْصَادِ",
+          "فِرْقَةٍ",
+          "وَٱلْفَجْرِ (stop på ordet)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At rulle raaʔ, mest med shaddah.",
+            "fix": "Skjul gentagelsen: én berøring, holdt for shaddah."
+          },
+          {
+            "wrong": "At lave det som et engelsk r uden berøring.",
+            "fix": "Lad spidsen møde gummen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ra-light",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Let raaʔ",
+      "what": "Raaʔ bliver kun let i fire tilfælde; ellers er det tungt.",
+      "when": "(1) Raaʔ har kasrah (رِجَالٌ, رِزْقًا); (2) raaʔ uden vokal, oprindelig kasrah på bogstavet før i samme ord og intet tungt bogstav efter (فِرْعَوْنَ, شِرْعَةً); (3) stop på et raaʔ sidst i ordet med sukuun-bogstav før og kasrah før det (حِجْرٍ, ٱلسِّحْرَ); (4) stop på et raaʔ sidst i ordet efter yaaʔ uden vokal (خَبِيرٌ, بِخَيْرٍ).",
+      "sound": "Hold bagtungen nede: et tyndt, let r.",
+      "mistake": "Tilfælde 3 og 4 gælder kun ved stop: læser du videre, er raaʔ tungt i ٱلسِّحْرَ og خَبِيرٌ. Et tungt bogstav efter raaʔ uden vokal ophæver tilfælde 2 (مِرْصَادًا). I فِرْقٍ regnes begge udtaler for rigtige.",
+      "source": "lesson:ch12/raa",
+      "example": {
+        "item": "ch12-s004",
+        "quran": "7:46",
+        "ar": "رِجَالٌ",
+        "translit": "rijaalun",
+        "note": "raaʔ med kasrah"
+      },
+      "deep": {
+        "steps": [
+          "Find grunden: kasrah på det, kasrah før et raaʔ uden vokal, eller stop efter kasrah eller yaaʔ.",
+          "Hold bagtungen nede.",
+          "Slå spidsen én gang let mod gummen bag de øverste fortænder.",
+          "Hold vokalen omkring tynd og lys."
+        ],
+        "check": "Sammenlign رَ og رِ: raaʔ i رِ er tyndt, med lav bagtunge. Dit lette raaʔ skal føles sådan.",
+        "practice": [
+          "Par: رَ / رِ.",
+          "مِرْيَةٍ",
+          "فِرْعَوْنَ",
+          "حِجْرٍ (stop på ordet)."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At gøre raaʔ tungt af vane i ord som فِرْعَوْنَ.",
+            "fix": "Bliv tynd fra kasrah og ind i raaʔ."
+          },
+          {
+            "wrong": "At læse et stop-tilfælde let, mens du læser videre.",
+            "fix": "Læser du videre, så se på raaʔs egen vokal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "lam-light",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Let laam",
+      "what": "Laam er et let bogstav i hele Koranen, som l i \"lille\".",
+      "when": "Alle laam, med enhver vokal, sukuun eller shaddah, undtagen laam i Allahs navn ٱللَّه, som er tungt efter fatḥah eller ḍammah, eller når du begynder ved ordet (kapitel 7).",
+      "sound": "Et tyndt, klart l med bagtungen nede, også mellem tunge bogstaver.",
+      "mistake": "Lad ikke tunge naboer gøre laam tungt: خَلَقَ er tungt kha, let la, tungt qa. Kun i Allahs navn kan laam være tungt.",
+      "source": "lesson:ch12/alif-og-laam",
+      "example": {
+        "item": "ch12-s012",
+        "quran": "20:111",
+        "ar": "لِلْحَىِّ",
+        "translit": "lil-ḥayyi",
+        "note": "begge laam er lette"
+      },
+      "deep": {
+        "steps": [
+          "Sæt forkanten af tungen mod gummen bag de øverste fortænder.",
+          "Hold bagtungen nede.",
+          "Lad forkanterne røre med, ikke kun den yderste spids.",
+          "Bliv tynd, også når bogstavet før eller efter er tungt; løft kun til det bogstav."
+        ],
+        "check": "Sig لَ og så طَ. Kun ved ط skal du mærke bagtungen løfte sig.",
+        "practice": [
+          "Lyd: لَ لِ لُ.",
+          "خَلَقَ",
+          "وَلْيَتَلَطَّفْ",
+          "وَلَا ٱلضَّآلِّينَ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At få tyngde fra et tungt bogstav ved siden af.",
+            "fix": "Gå langsomt: sig laam alene, og sæt så sammen."
+          },
+          {
+            "wrong": "At gøre alle laam lige så tunge som i Allahs navn.",
+            "fix": "Kun det navn kan have et tungt laam."
+          }
+        ]
+      }
+    },
+    {
+      "id": "light-letters",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Lette bogstaver (tarqiiq)",
+      "ar": "تَرْقِيق",
+      "translit": "tarqiiq",
+      "what": "Nitten bogstaver er **altid lette** (\"tom mund\"): alle uden for de 7 tunge og de 3 skiftende ا ل ر. Lær de 10, så er alle andre lette.",
+      "when": "Ethvert bogstav, der ikke er خ ص ض غ ط ق ظ og ikke ا ل ر, også hamzah ء og halsbogstaverne ح ع ه.",
+      "sound": "Hold bagtungen lavt: en tynd, lys lyd; en fatḥah på det lyder som a i \"mad\".",
+      "mistake": "Gør ikke et let bogstav mørkt, fordi et tungt står ved siden af (نَصِيرٍ: lette ن og ي omkring tungt ص). Hamzah kan aldrig være tungt.",
+      "source": "lesson:ch12/lette-bogstaver",
+      "example": {
+        "item": "ch12-c047",
+        "quran": "2:107",
+        "ar": "نَصِيرٍ",
+        "translit": "naṣiirin",
+        "note": "ن og ي er lette omkring det tunge ص"
+      },
+      "deep": {
+        "steps": [
+          "Hold bagtungen lavt og i ro.",
+          "Lav bogstavet præcis på dets eget sted.",
+          "Åbn til en fatḥah med et lyst a.",
+          "Ved siden af et tungt bogstav: skift rent, tungen ned til det lette og op til det tunge."
+        ],
+        "check": "Sig bogstavet alene og så inde i ordet. Det skal lyde ens begge gange.",
+        "practice": [
+          "Par: تَ / طَ , دَ / ضَ , سَ / صَ.",
+          "نَصِيرٍ",
+          "مَخْمَصَةٍ",
+          "وَلْيَتَلَطَّفْ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At kopiere nabobogstavets vægt.",
+            "fix": "Brug trinene: bogstavet alene, så par, så ordet."
+          },
+          {
+            "wrong": "At gøre hamzah dyb, fordi den kommer fra halsen.",
+            "fix": "Hamzah er altid let."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dad",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Ḍaad fra siden af tungen",
+      "translit": "ḍaad",
+      "what": "ض laves med den ene side (kant) af tungen mod de øverste kindtænder og gummen ved dem. Det er tungt og stemt.",
+      "when": "Hvert ض (فَقَدْ ضَلَّ, ٱلضَّآلِّينَ, قَضَىٰٓ).",
+      "sound": "Pres venstre side, højre side eller begge sider af tungen mod de øverste kindtænder (venstre er lettest); løft bagtungen for tyngde, og lad stemmen lyde igennem.",
+      "mistake": "Tungespidsen gør ض til د; spidsen på fortænderne giver ظ eller et summende z. At bytte ض og ظ kan ændre betydningen.",
+      "source": "lesson:ch12/daad",
+      "example": {
+        "item": "ch12-q055",
+        "quran": "4:116",
+        "ar": "فَقَدْ ضَلَّ",
+        "word": "ضَلَّ",
+        "translit": "faqad ḍalla",
+        "note": "ض fra siden af tungen: ikke dalla, ikke ẓalla"
+      },
+      "deep": {
+        "steps": [
+          "Hold tungespidsen ude af det.",
+          "Pres tungens sidekant mod de øverste kindtænder. Begynd med venstre side.",
+          "Løft bagtungen for tyngde.",
+          "Brug stemmen, og lad lyden strække sig dér et øjeblik.",
+          "Hold berøringen i siden, uden at slippe over i et skarpt \"d\"."
+        ],
+        "check": "Du skal mærke tryk på kindtænderne, ikke på eller bag fortænderne. Sig دَ og så ضَ: stedet skal tydeligt skifte.",
+        "practice": [
+          "Lyd: أَضْ (hold den, og mærk siden).",
+          "Par: دَ / ضَ , derefter ظَ / ضَ.",
+          "فَقَدْ ضَلَّ",
+          "ٱلضَّآلِّينَ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At bruge tungespidsen bag tænderne, så det lyder som د.",
+            "fix": "Flyt arbejdet til siden af tungen."
+          },
+          {
+            "wrong": "At sætte spidsen på fortænderne, så det lyder som ظ.",
+            "fix": "Hold spidsen væk fra tænderne: det er stedet for ظ."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dad-zha",
+      "family": "heavy-light",
+      "chapter": 12,
+      "name": "Ḍaad ved siden af ẓaaʔ: hold begge klare",
+      "what": "Når ض møder ظ, siges begge tydeligt, hver fra sit eget makhraj; de smeltes aldrig sammen.",
+      "when": "ض lige efterfulgt af ظ: أَنقَضَ ظَهْرَكَ (94:3), يَعَضُّ ٱلظَّالِمُ (25:27).",
+      "sound": "Gør ض færdig fra siden af tungen ved kindtænderne (hold den ved shaddah), og før så tungespidsen frem til kanten af de øverste fortænder til ظ.",
+      "mistake": "At smelte ض ind i ظ eller udelade den.",
+      "source": "lesson:ch12/daad",
+      "example": {
+        "item": "ch12-q066",
+        "quran": "94:3",
+        "ar": "أَنقَضَ ظَهْرَكَ",
+        "translit": "ʔanqaḍa ẓahraka",
+        "note": "ض, derefter ظ: begge klare"
+      },
+      "deep": {
+        "steps": [
+          "Sig ض helt fra siden af tungen ved kindtænderne.",
+          "Har den shaddah, så hold den.",
+          "Før så tungespidsen til kanten af de øverste fortænder.",
+          "Sig ظ. Smelt ikke de to sammen."
+        ],
+        "check": "Du mærker to bevægelser: først siden af tungen, så spidsen ved tænderne.",
+        "practice": [
+          "Lyde: أَضْ , derefter أَظْ.",
+          "أَنقَضَ ظَهْرَكَ",
+          "يَعَضُّ ٱلظَّالِمُ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At gøre ض til ظ, så man hører ét langt ظّ.",
+            "fix": "Hold en lille pause, mens du øver, og luk så hullet."
+          },
+          {
+            "wrong": "At sige ض begge gange.",
+            "fix": "Sørg for, at spidsen når tænderne til ظ."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sakinain-same-word",
+      "family": "two-sakins",
+      "chapter": 13,
+      "name": "To stille bogstaver i samme ord",
+      "what": "Når to stille bogstaver mødes **inde i ét ord**, ændres der intet: ordet læses, som det står.",
+      "when": "To tilfælde: en midlertidig sukuun efter en fast, når du stopper (وَٱلْعَصْرِ, قُرَيْشٍ, نَسْتَعِينُ), og et madd-bogstav før shaddah (ٱلضَّآلِّينَ, جَآنٌّ, madd laazim fra kapitel 5). Selv tre i træk (ٱلْجَآنَّ ved stop) læses, som de står.",
+      "sound": "Udtal ordet som normalt; et madd-bogstav før shaddah beholder sine 6 slag.",
+      "mistake": "Læg ingen vokal ind, og lad intet bogstav falde væk inde i et ord: kapitlets ændringer gælder kun mellem to ord.",
+      "example": {
+        "item": "ch13-s001",
+        "quran": "103:1",
+        "ar": "وَٱلْعَصْرِ",
+        "translit": "wal-ʿaṣr",
+        "note": "Stop: ṣaad (fast sukuun) og raaʔ (midlertidig sukuun), læst som de står."
+      },
+      "source": "lesson:ch13/i-samme-ord",
+      "deep": {
+        "steps": [
+          "Se, at begge stille bogstaver står inde i **ét ord**.",
+          "Tilføj intet, og fjern intet.",
+          "Madd-bogstav før shaddah: hold den lange vokal i 6 slag, og sig så det dobbelte bogstav.",
+          "Ved stop: sig de to sidste bogstaver efter hinanden uden vokal imellem."
+        ],
+        "check": "Der kommer ingen ny a-, i- eller u-lyd mellem de to bogstaver.",
+        "practice": [
+          "وَٱلْعَصْرِ (stop)",
+          "ٱلْقَدْرِ (stop)",
+          "دَآبَّةٍ",
+          "ٱلضَّآلِّينَ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At smutte en vokal ind mellem de to sidste bogstaver ved stop (al-qadir).",
+            "fix": "Luk det første, og gå direkte til det andet."
+          },
+          {
+            "wrong": "At gøre madd kort før en shaddah.",
+            "fix": "Tæl til 6, før du lukker om det dobbelte bogstav."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sakinain-prevented",
+      "family": "two-sakins",
+      "chapter": 13,
+      "name": "Allerede løst i teksten",
+      "what": "De fleste møder mellem to stille bogstaver over to ord er **løst på forhånd**: det sidste bogstav i det første ord har en vokal, der er trykt.",
+      "when": "Det næste ord begynder med hamzat al-waṣl, og det første ords sidste bogstav har allerede en vokal: مَّنِ ٱهْتَدَىٰ, لَكُمُ ٱلْيَوْمَ, أَمِ ٱرْتَابُوٓا۟; også يَٰصَٰحِبَىِ ٱلسِّجْنِ.",
+      "sound": "Læs, præcis som det står: manih-tadaa, lakumul-yawma, amir-taabuu.",
+      "mistake": "Der skal hverken lægges noget til eller trækkes fra. Forveksl ikke en trykt kasrah på nuun med tanween, hvor du selv skal sige kasrah.",
+      "example": {
+        "item": "ch13-s005",
+        "quran": "17:15",
+        "ar": "مَّنِ ٱهْتَدَىٰ",
+        "translit": "manih-tadaa",
+        "note": "Kasrah står allerede på nuun."
+      },
+      "source": "lesson:ch13/allerede-loest",
+      "deep": {
+        "steps": [
+          "Se, at det næste ord begynder med ٱ.",
+          "Se på det sidste bogstav i det første ord: står der en vokal?",
+          "Hvis ja, så sig vokalen, og gå direkte til bogstavet efter ٱ.",
+          "Sig ikke hamzah."
+        ],
+        "check": "Du siger kun det, der står, uden ekstra n og uden hamzah i midten.",
+        "practice": [
+          "قُلِ ٱدْعُوا۟",
+          "لَكُمُ ٱلْيَوْمَ",
+          "مَّنِ ٱهْتَدَىٰ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At sige hamzah i det andet ord, mens man binder sammen.",
+            "fix": "Gå fra den trykte vokal direkte til det næste stille bogstav."
+          },
+          {
+            "wrong": "At lægge en ekstra vokal eller et n til.",
+            "fix": "Den trykte vokal er nok."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sakinain-tanwin-kasrah",
+      "family": "two-sakins",
+      "chapter": 13,
+      "name": "Tanween før hamzat al-waṣl",
+      "what": "Tanween rummer et stille nuun. Før hamzat al-waṣl møder det et stille bogstav, så du **giver n en kasrah**.",
+      "when": "Et ord slutter på tanween (ـٌ ـٍ ـً), det næste begynder med hamzat al-waṣl ٱ, og du læser videre: نُوحٌ ٱبْنَهُۥ, يَوْمَئِذٍ ٱلْحَقُّ, قَوْمًا ۙ ٱللَّهُ. Teksten har intet tegn for det.",
+      "sound": "Sig tanweens n med kasrah, og bind det til det stille bogstav efter den udeladte hamzah: nuuḥunib-nahuu, qawmanil-laahu.",
+      "mistake": "Alle tanween (ḍammah, fatḥah og kasrah) får kasrah. Lad ikke tanween falde væk, som var den et madd-bogstav, og sig ikke hamzah. Stopper du på det første ord, mødes intet.",
+      "example": {
+        "item": "ch13-s008",
+        "quran": "11:42",
+        "ar": "نُوحٌ ٱبْنَهُۥ",
+        "translit": "nuuḥunib-nahuu",
+        "note": "Tanween med ḍammah før ٱ: n med kasrah."
+      },
+      "source": "lesson:ch13/tanween-og-kasrah",
+      "deep": {
+        "steps": [
+          "Find tanween sidst i et ord og ٱ først i det næste.",
+          "Sig det første ord med dets egen vokal: u, a eller i.",
+          "Læg \"ni\" til: n fra tanween med en kort kasrah.",
+          "Gå direkte til bogstavet efter ٱ. Ingen hamzah og ingen pause."
+        ],
+        "check": "Du kan høre \"u-ni\", \"a-ni\" eller \"i-ni\", og de to ord løber i ét.",
+        "practice": [
+          "Sig først hver del for sig, og bind så sammen: أَحَدٌ + ٱللَّهُ (på tværs af de to vers).",
+          "نُوحٌ ٱبْنَهُۥ",
+          "مَثَلًا ٱلْقَوْمُ",
+          "خَيْرًا ٱلْوَصِيَّةُ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At lade n falde væk: \"mathalal-qawmu\".",
+            "fix": "Behold n, og giv det kasrah."
+          },
+          {
+            "wrong": "At sige n med tanweens egen vokal: \"nuuḥunu\".",
+            "fix": "Den tilføjede vokal er altid kasrah."
+          },
+          {
+            "wrong": "At holde pause og sige hamzah.",
+            "fix": "Binder du sammen, er hamzah væk."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sakinain-drop-madd",
+      "family": "two-sakins",
+      "chapter": 13,
+      "name": "Madd-bogstav før hamzat al-waṣl",
+      "what": "Et ord, der slutter på et madd-bogstav, møder det stille bogstav efter hamzat al-waṣl. **Madd-bogstavet falder helt væk.**",
+      "when": "Det første ord slutter på ا, و eller ى uden vokal (madd-bogstaver er altid stille), det næste begynder med hamzat al-waṣl ٱ, og du læser videre: وَقَالَا ٱلْحَمْدُ, ذُو ٱلْفَضْلِ, يَفْتَرِى ٱلْكَذِبَ, وَلَا ٱلضَّآلِّينَ.",
+      "sound": "Ingen madd sidst i det første ord: gå fra dets sidste vokal direkte til det stille bogstav: wa qaalal-ḥamdu, dhul-faḍli, yaftaril-kadhiba.",
+      "mistake": "Kun når du binder ordene sammen: stopper du på وَقَالَا, er alif der igen med naturlig madd, 2 slag. Inde i ét ord falder intet væk.",
+      "example": {
+        "item": "ch13-s013",
+        "quran": "2:105",
+        "ar": "ذُو ٱلْفَضْلِ",
+        "translit": "dhul-faḍli",
+        "note": "Det lange waaw i dhuu falder væk."
+      },
+      "source": "lesson:ch13/madd-falder-vaek",
+      "deep": {
+        "steps": [
+          "Find et madd-bogstav sidst i et ord og ٱ først i det næste.",
+          "Sig vokalen før madd-bogstavet **kort**.",
+          "Spring madd-bogstavet og hamzah over.",
+          "Gå til bogstavet efter ٱ. Stopper du i stedet, beholder du madd-bogstavet i 2 slag."
+        ],
+        "check": "Klap takten: den sidste stavelse i det første ord får ét slag, ikke to.",
+        "practice": [
+          "ذُو ٱلْفَضْلِ",
+          "ذَاقَا ٱلشَّجَرَةَ",
+          "قَالُوا۟ ٱلْـَٰٔنَ",
+          "وَقَالَا ٱلْحَمْدُ"
+        ],
+        "mistakes": [
+          {
+            "wrong": "At holde den lange vokal, mens man binder sammen: \"dhuu l-faḍli\".",
+            "fix": "Gør vokalen kort: dhul-faḍli."
+          },
+          {
+            "wrong": "At lade madd-bogstavet falde væk, selv om man stopper.",
+            "fix": "Ved stop kommer den lange vokal igen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "disjointed-two",
+      "family": "disjointed-letters",
+      "chapter": 14,
+      "name": "Adskilte bogstaver med naturlig madd (ḥayyun ṭahura)",
+      "ar": "حَيٌّ طَهُرَ",
+      "translit": "ḥayyun ṭahura",
+      "what": "Fem adskilte bogstaver siges som korte navne, der ender på en lang vokal, og får **naturlig madd**.",
+      "when": "Bogstaverne i حَيٌّ طَهُرَ: ح ى ط ه ر, sagt ḥaa, yaa, ṭaa, haa, raa (i حمٓ، يسٓ، الٓر). De har intet madd-tegn.",
+      "sound": "Stræk det lange aa i **2 slag**. Sig det uden hamzah til sidst.",
+      "mistake": "Sig dem ikke som i alfabetet med hamzah til sidst (ḥaaʔ, yaaʔ, ṭaaʔ, haaʔ, raaʔ), og giv dem ikke de 6 slag, som bogstaverne med madd-tegn får.",
+      "example": {
+        "item": "ch14-s001",
+        "quran": "41:1",
+        "ar": "حمٓ",
+        "translit": "ḥaa miim",
+        "note": "ḥaa: 2 slag (miim får 6)"
+      },
+      "source": "lesson:ch14/to-slag",
+      "deep": {
+        "steps": [
+          "Find navnet: ḥaa, yaa, ṭaa, haa eller raa.",
+          "Begynd med konsonanten på dens eget sted.",
+          "Stræk aa i 2 slag.",
+          "Slut blødt, uden hamzah, og gå videre til næste navn."
+        ],
+        "check": "Bank to gange for hvert af navnene; halsen må ikke smække i til sidst.",
+        "practice": [
+          "Sig ṭaa, haa for طه.",
+          "Sig ḥaa alene, og så hele حمٓ.",
+          "Sig الٓر med 2 slag på raa."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At sige ḥaaʔ eller yaaʔ med hamzah til sidst.",
+            "fix": "Sig det korte navn: ḥaa, yaa."
+          },
+          {
+            "wrong": "At strække det lige så længe som naboen.",
+            "fix": "Tæl 2 for denne gruppe og 6 for den anden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "disjointed-six",
+      "family": "disjointed-letters",
+      "chapter": 14,
+      "name": "Adskilte bogstaver med madd laazim (naqaṣa ʿasalukum)",
+      "ar": "نَقَصَ عَسَلُكُمْ",
+      "translit": "naqaṣa ʿasalukum",
+      "what": "Otte adskilte bogstaver har navne med en lang lyd fulgt af en sukuun og får **madd laazim**.",
+      "when": "Bogstaverne i نَقَصَ عَسَلُكُمْ: ن ق ص ع س ل ك م, sagt nuun, qaaf, ṣaad, ʿayn, siin, laam, kaaf, miim. De har madd-tegnet ـٓ.",
+      "sound": "Stræk i **6 slag**, hvad enten du stopper eller læser videre: sukuun er oprindelig. ʿAyn lærer du også med 6, selv om nogle tillader 2 eller 4.",
+      "mistake": "Én undtagelse, når du binder sammen: meem i الٓمٓ først i Aal ʿImraan får fatḥah før Allah og kun 2 slag. Kort ikke de andre af, når du læser videre.",
+      "example": {
+        "item": "ch14-s005",
+        "quran": "10:1",
+        "ar": "الٓر",
+        "translit": "alif laam raa",
+        "note": "laam: 6 slag (alif ingen madd, raa 2)"
+      },
+      "source": "lesson:ch14/seks-slag",
+      "deep": {
+        "steps": [
+          "Sig hele bogstavnavnet, fx laam eller miim.",
+          "Hold den lange lyd i 6 slag.",
+          "Luk først derefter på navnets sidste bogstav.",
+          "Brug reglerne, hvor et navn møder det næste."
+        ],
+        "check": "Tæl på fingrene: den sjette finger kommer lige før, du hører det lukkende bogstav.",
+        "practice": [
+          "Sig قٓ (qaaf), tungt.",
+          "Sig يسٓ: yaa 2, siin 6.",
+          "Sig الٓمٓ: alif, laam 6, miim 6.",
+          "Sig كٓهيعٓصٓ langsomt, og tæl hvert navn."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At korte madden af, når navnene bindes sammen.",
+            "fix": "Hold alle 6 slag, før du smelter sammen eller går videre."
+          },
+          {
+            "wrong": "At give ḥaa, yaa, ṭaa, haa eller raa 6 slag.",
+            "fix": "De får 2."
+          }
+        ],
+        "differs": "Nogle lærere tillader 4 slag på ʿayn ud over 6, og nogle foretrækker 4."
+      }
+    },
+    {
+      "id": "disjointed-alif",
+      "family": "disjointed-letters",
+      "chapter": 14,
+      "name": "Alif: ingen madd",
+      "ar": "أَلِفْ",
+      "translit": "alif",
+      "what": "Alif som adskilt bogstav siges \"alif\" **helt uden madd**.",
+      "when": "Alif står kun først i en række (الٓمٓ، الٓر، الٓمٓر), aldrig i midten eller til sidst. Navnet أ ل ف har intet madd-bogstav.",
+      "sound": "Sig \"alif\" uden at strække, og gå videre til næste bogstavnavn.",
+      "mistake": "Stræk det ikke som laam og miim efter det. Navnet begynder med hamzah, fordi intet ord kan begynde med alif.",
+      "example": {
+        "item": "ch14-s007",
+        "quran": "2:1",
+        "ar": "الٓمٓ",
+        "translit": "alif laammiim",
+        "note": "alif: ingen madd; laam og miim 6 slag hver"
+      },
+      "source": "lesson:ch14/alif",
+      "deep": {
+        "steps": [
+          "Begynd med en klar hamzah og fatḥah.",
+          "Gå straks til laam med kasrah.",
+          "Luk på f: underlæben mod de øverste tænder.",
+          "Gå direkte til næste navn, uden at strække."
+        ],
+        "check": "Alif må ikke tage længere tid end et almindeligt kort ord i to dele.",
+        "practice": [
+          "Sig alif alene.",
+          "Sig الٓمٓ, og mærk, hvor kort alif er ved siden af laam og miim.",
+          "Sig الٓر: 0, 6, 2."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At sige et langt aa i alif.",
+            "fix": "Sig navnet: alif."
+          }
+        ]
+      }
+    },
+    {
+      "id": "disjointed-alimran-mim",
+      "family": "disjointed-letters",
+      "chapter": 14,
+      "name": "Alif Laam Miim bundet til Allah (Aal ʿImraan)",
+      "what": "Binder du الٓمٓ først i Aal ʿImraan til næste vers, møder det stille meem det stille laam i Allah (to stille bogstaver). Så mister meem sin sukuun og får fatḥah.",
+      "when": "Kun når du binder begyndelsen af Aal ʿImraan (3:1) til ٱللَّهُ (3:2) uden at stoppe.",
+      "sound": "Meem får **fatḥah** og kun **2 slag** (naturlig madd): alif laammiimallaah.",
+      "mistake": "Hold ikke 6 slag på dette miim, når du binder sammen. Versets slutning er det tryggeste sted at stoppe; så beholder miim sine 6 slag.",
+      "example": {
+        "item": "ch14-s019",
+        "quran": "3:1",
+        "ar": "الٓمٓ",
+        "translit": "alif laammiimallaah",
+        "note": "bundet til Allah: meem får fatḥah, 2 slag"
+      },
+      "source": "lesson:ch14/naar-du-laeser-videre",
+      "deep": {
+        "steps": [
+          "Vælg: stoppe efter bogstaverne eller binde til næste vers.",
+          "Stopper du: giv miim alle 6 slag.",
+          "Binder du: luk meem med en fatḥah i stedet for sukuun.",
+          "Spring hamzah'en i Allah over, og gå direkte ind i laam.",
+          "Sådan som du lærer det her, får det miim 2 slag."
+        ],
+        "check": "Bundet sammen hører du alif laammiimallaah uden ophold og uden en ny hamzah.",
+        "practice": [
+          "Læs الٓمٓ, og stop, med 6 slag på miim.",
+          "Læs الٓمٓ og så ٱللَّهُ bundet sammen, med 2 slag.",
+          "Læs videre bundet til slutningen af vers 2."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At holde sukuun på meem og hoppe ind i Allah.",
+            "fix": "Giv meem en fatḥah, når du binder sammen."
+          },
+          {
+            "wrong": "At læse 2 slag, selv om du stoppede.",
+            "fix": "Ved stop er der 6."
+          }
+        ],
+        "differs": "Nogle lærere tillader også 6 slag på det sammenbundne miim, og flere foretrækker det."
+      }
+    },
+    {
+      "id": "disjointed-nun-waw",
+      "family": "disjointed-letters",
+      "chapter": 14,
+      "name": "Nuun i Yaa Siin og Nuun før waaw",
+      "what": "يسٓ og نٓ ender på nuun saakinah. Binder du dem til næste ord, der begynder med و, siger du almindeligvis et klart n.",
+      "when": "Når du binder يسٓ وَٱلْقُرْءَانِ (36:1-2) eller نٓ ۚ وَٱلْقَلَمِ (68:1) sammen.",
+      "sound": "**Iẓhaar**: sig n helt (yaa siin wal-qurʔaan). Det er den almindelige læsning efter Ḥafṣ. **Idghaam** ind i waaw (yaa siiw-wal-qurʔaan) hører til en anden overleveringsvej.",
+      "mistake": "Hvilken læsning der bruges, afhænger af overleveringsvejen (ṭariiq). Bland dem ikke, og følg din lærer. Stopper du efter bogstavet, er der intet at vælge.",
+      "example": {
+        "item": "ch14-s020",
+        "quran": "68:1",
+        "ar": "نٓ ۚ وَٱلْقَلَمِ",
+        "word": "نٓ",
+        "translit": "nuun wal-qalam",
+        "note": "nuun saakinah før و: iẓhaar (det almindelige) eller idghaam"
+      },
+      "source": "lesson:ch14/naar-du-laeser-videre",
+      "deep": {
+        "steps": [
+          "Sig bogstavnavnet helt ud med fuld længde.",
+          "Til den almindelige læsning: rør med tungespidsen til et klart n.",
+          "Rund så læberne til waaw i næste ord.",
+          "Ingen sammensmeltning gennem næsen og intet ekstra hold på n."
+        ],
+        "check": "Tungespidsen rører bag de øverste tænder, før læberne rundes: det er iẓhaar.",
+        "practice": [
+          "Bind يسٓ til وَٱلْقُرْءَانِ med et klart n.",
+          "Bind نٓ til ordet efter på samme måde."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At lade n flyde sammen med waaw uden at ville det.",
+            "fix": "Løft først tungen, når n er hørt."
+          },
+          {
+            "wrong": "At korte siin af for at nå hurtigt videre.",
+            "fix": "Behold 6 slag på navnet."
+          }
+        ],
+        "differs": "Nogle lærere tillader kun iẓhaar her i den almindelige læsning efter Ḥafṣ."
+      }
+    },
+    {
+      "id": "final-ha",
+      "family": "comparisons",
+      "chapter": 15,
+      "name": "Sidste haaʔ ـه: altid h",
+      "what": "En sidste ـه **uden prikker** er haaʔ: altid **h**, både når du stopper, og når du læser videre.",
+      "when": "Sidst i et ord skrevet ـه uden prikker (وَفَوَٰكِهَ og فِيهِ).",
+      "sound": "Læser du videre, beholder den sin vokal (fawaakiha mimmaa); ved stop er den h med sukuun.",
+      "mistake": "At tage den for taaʔ marbuuṭah og læse t: se efter de to prikker.",
+      "example": {
+        "item": "ch15-s002",
+        "quran": "77:42",
+        "ar": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+        "word": "وَفَوَٰكِهَ",
+        "translit": "wa fawaakiha mimmaa yashtahuun",
+        "note": "ـه uden prikker: h, her med sin fatḥah."
+      },
+      "source": "lesson:ch15/tre-slutbogstaver",
+      "deep": {
+        "steps": [
+          "Tjek, at der ikke er prikker på sidste bogstav.",
+          "Dan lyden dybest nede i halsen.",
+          "Lad luft strømme med; det er et blødt bogstav.",
+          "Læser du videre, får den sin vokal; ved stop får den sukuun."
+        ],
+        "check": "Du mærker pust på håndfladen og ingen skurren højere oppe i halsen.",
+        "practice": [
+          "Sig \"aha\" og derefter \"ih\", og mærk bunden af halsen.",
+          "Sig فِيهِ med stop: fiih.",
+          "Sig وَفَوَٰكِهَ videre og derefter med stop."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At tabe h ved stop.",
+            "fix": "Behold et lille pust, så det kan høres."
+          },
+          {
+            "wrong": "At sige den skarpere ḥ fra midten af halsen.",
+            "fix": "Slap af, og flyt lyden længere ned."
+          }
+        ]
+      }
+    },
+    {
+      "id": "final-ta",
+      "family": "comparisons",
+      "chapter": 15,
+      "name": "Åben taaʔ ت: altid t",
+      "what": "En åben ت siges **t** på alle pladser, både ved stop og videre.",
+      "when": "Enhver ت, også et ord, der skrives med ت ét sted og ellers med ة (رَحْمَتَ ٱللَّهِ, 7:56), og en taaʔ marbuuṭah, der har fået en endelse (نِعْمَتَهُۥ).",
+      "sound": "Ved stop beholder den t, kun vokalen bliver til sukuun: لَيْسَتِ bliver laysat.",
+      "mistake": "At læse h ved stop, fordi samme ord et andet sted skrives med ة: det er stavemåden foran dig, der bestemmer.",
+      "example": {
+        "item": "ch15-s005",
+        "quran": "2:113",
+        "ar": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ",
+        "word": "لَيْسَتِ",
+        "translit": "wa qaalatil-yahuudu laysati",
+        "note": "Åben ت: t, også hvis du stopper (laysat)."
+      },
+      "source": "lesson:ch15/tre-slutbogstaver",
+      "deep": {
+        "steps": [
+          "Sæt tungespidsen mod roden af de øverste fortænder.",
+          "Læser du videre: slip med bogstavets vokal.",
+          "Stopper du: slip uden vokal.",
+          "Lad et let pust følge efter, så det ikke lyder som d."
+        ],
+        "check": "Ved stop hører man et skarpt t med et lille pust og uden vokal.",
+        "practice": [
+          "Sig \"at, it, ut\".",
+          "Sig لَيْسَتِ videre og derefter med stop (laysat).",
+          "Stop på رَحْمَتِ, og behold t."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At gøre den til h ved stop.",
+            "fix": "En åben ت bliver t."
+          },
+          {
+            "wrong": "At lægge en lille vokal til bagefter.",
+            "fix": "Slip kun med pust."
+          }
+        ]
+      }
+    },
+    {
+      "id": "alif-maqsurah-dagger",
+      "family": "comparisons",
+      "chapter": 15,
+      "name": "Alif maqṣuurah med dolk-alif (ىٰ)",
+      "ar": "أَلِفٌ مَقْصُورَةٌ",
+      "translit": "alif maqṣuurah",
+      "what": "En sidste ى med en **dolk-alif** ـٰ over er alif maqṣuurah, læst som et langt **aa**, både ved stop og videre.",
+      "when": "Sidste ىٰ, fx إِلَىٰ og سُكَٰرَىٰ.",
+      "sound": "Læs aa: wadʿu ʔilaa rabbika. Det er et madd-bogstav: mindst 2 slag, længere ved sekundær madd.",
+      "mistake": "At lade den falde væk, når man læser videre, som en ى uden tegn: kun en ى uden tegn falder væk foran et stille bogstav.",
+      "example": {
+        "item": "ch15-s010",
+        "quran": "22:67",
+        "ar": "وَٱدْعُ إِلَىٰ رَبِّكَ",
+        "word": "إِلَىٰ",
+        "translit": "wadʿu ʔilaa rabbika",
+        "note": "Dolk-alif på ى: altid aa."
+      },
+      "source": "lesson:ch15/yaa-med-tegn",
+      "deep": {
+        "steps": [
+          "Se efter den lille lodrette alif og ingen prikker på den sidste ى.",
+          "Flyt ikke tungen til en y-stilling.",
+          "Åbn munden til et langt aa.",
+          "Hold 2 slag, eller længere, hvis et madd-tegn eller en hamzah kræver det."
+        ],
+        "check": "Tungen bliver nede: hører du y eller ii, har du læst stolen i stedet for alif.",
+        "practice": [
+          "Sig إِلَىٰ med stop.",
+          "Læs وَٱدْعُ إِلَىٰ رَبِّكَ videre.",
+          "Stop på فَتَرْضَىٰٓ sidst i verset."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At læse ii, fordi den ligner yaaʔ.",
+            "fix": "Dolk-alif bestemmer: aa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ya-with-haraka",
+      "family": "comparisons",
+      "chapter": 15,
+      "name": "Sidste ى med vokaltegn: en almindelig yaaʔ",
+      "what": "En sidste ى, der bærer et vokaltegn (vokal, shaddah eller tanween), er en **almindelig yaaʔ**, som altid siges.",
+      "when": "Sidste ى med en vokal, shaddah eller tanween, fx عَصَاىَ og لَقَوِىٌّ.",
+      "sound": "Sig yaaʔ, både når du stopper på ordet, og når du læser videre: qaala hiya ʿaṣaaya.",
+      "mistake": "At lade den falde væk foran et stille bogstav, som var det en ى uden tegn: ى beholder sin yaaʔ.",
+      "example": {
+        "item": "ch15-s007",
+        "quran": "20:18",
+        "ar": "قَالَ هِىَ عَصَاىَ",
+        "word": "عَصَاىَ",
+        "translit": "qaala hiya ʿaṣaaya",
+        "note": "Fatḥah på den sidste ى: en almindelig yaaʔ, der altid læses."
+      },
+      "source": "lesson:ch15/yaa-med-tegn",
+      "deep": {
+        "steps": [
+          "Se efter et tegn på den sidste ى: vokal, shaddah eller tanween.",
+          "Er der et, så løft midten af tungen til en rigtig yaaʔ.",
+          "Læser du videre: sig den med dens tegn.",
+          "Ved stop: behold yaaʔ, og brug den sædvanlige stopform."
+        ],
+        "check": "Du hører en y-lyd, ikke kun en forlænget vokal.",
+        "practice": [
+          "Sig عَصَاىَ videre.",
+          "Sig وَمَحْيَاىَ videre til næste ord.",
+          "Læs لَقَوِىٌّ عَزِيزٌ uden at tabe yaaʔ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At lade den falde væk som en ى uden tegn.",
+            "fix": "Et tegn på den betyder, at den siges."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bare-final-ya",
+      "family": "comparisons",
+      "chapter": 15,
+      "name": "Sidste ى uden tegn",
+      "what": "En sidste ى **uden tegn** over eller under: når du stopper, bestemmer vokalen før, hvordan den lyder; læser du videre ind i et stille bogstav, siges den ikke.",
+      "when": "Sidste ى helt uden tegn. Den falder væk, når det næste ord begynder med et stille bogstav, som efter hamzat al-waṣl ٱ (iltiqaaʔ as-saakinayn, kapitel 13). Før et bogstav med vokal bliver en yaaʔ efter kasrah til en lang ii (بِـَٔايَٰتِى ثَمَنًا, 2 slag).",
+      "sound": "Stop: fatḥah før giver alif maqṣuurah, aa (فَتَعَٰلَى bliver fa-taʿaalaa); kasrah før giver yaaʔ, ii (نَجْزِى bliver najzii). Videre foran et stille bogstav: den falder væk (wa tara n-naasa, yahdi l-qawma).",
+      "mistake": "At læse aa eller ii, mens man binder sammen med næste ord: وَتَرَى ٱلنَّاسَ er wa tara n-naasa.",
+      "example": {
+        "item": "ch15-s015",
+        "quran": "22:2",
+        "ar": "وَتَرَى ٱلنَّاسَ",
+        "word": "وَتَرَى",
+        "translit": "wa-tara n-naasa",
+        "note": "En ى uden tegn før det stille bogstav i ٱلنَّاسَ: falder væk, når du læser videre; aa kun ved stop."
+      },
+      "source": "lesson:ch15/yaa-uden-tegn",
+      "deep": {
+        "steps": [
+          "Tjek, at den sidste ى slet intet tegn har.",
+          "Se, hvad der kommer nu: stopper du, eller læser du ind i et stille bogstav?",
+          "Læser du ind i et stille bogstav (ofte ٱ): drop længden, og behold kun den korte vokal.",
+          "Stopper du: efter fatḥah siger du aa, efter kasrah ii, 2 slag.",
+          "Før et bogstav med vokal bliver en yaaʔ efter kasrah til en lang ii."
+        ],
+        "check": "Sig de to ord hurtigt efter hinanden: der skal være én kort vokal mellem dem.",
+        "practice": [
+          "Bind وَتَرَى ٱلنَّاسَ sammen.",
+          "Sig وَتَرَى alene med stop.",
+          "Læs يَهْدِى ٱلْقَوْمَ, og stop derefter på يَهْدِى.",
+          "Læs بِـَٔايَٰتِى ثَمَنًا med 2 slag."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At strække vokalen ind i hamzat al-waṣl.",
+            "fix": "Hold den kort, når du binder ind i et stille bogstav."
+          },
+          {
+            "wrong": "At stoppe på en kort vokal eller en bar sukuun.",
+            "fix": "Den fulde vokal på 2 slag kommer tilbage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "imalah",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Imaalah",
+      "ar": "إِمَالَة",
+      "translit": "imaalah",
+      "what": "En særlig udtale, som Ḥafṣ kun bruger i ét ord: مَجْر۪ىٰهَا (11:41). De almindelige regler giver ikke den rigtige lyd.",
+      "when": "Ordet مَجْر۪ىٰهَا i 11:41.",
+      "sound": "(1) Den første alif lyder mellem alif og yaaʔ. (2) Raaʔ er let, ikke tung, som den almindelige regel ville give. Efterlign en oplæser.",
+      "mistake": "Læser man ordet efter de almindelige regler (normal alif og tung raaʔ), bliver lyden forkert. Lyt til et forbillede.",
+      "source": "lesson:ch16/imaalah",
+      "example": {
+        "item": "ch16-s001",
+        "quran": "11:41",
+        "ar": "مَجْر۪ىٰهَا",
+        "note": "Den første alif mellem alif og yaaʔ; let raaʔ."
+      },
+      "deep": {
+        "steps": [
+          "Sig \"ma\" og så jiim normalt, med sukuun og dens lille hop.",
+          "Hold bagtungen nede til raaʔ: den er let.",
+          "Sænk kæben delvist fra a mod i, så vokalen lander mellem de to.",
+          "Hold midterlyden som en lang vokal, og gør så haaʔ og alif færdige normalt."
+        ],
+        "check": "Sammenlign tre lyde: raa, rii og din lyd. Din skal ligge mellem de to, med en tynd raaʔ.",
+        "practice": [
+          "Sig raa, rii og så lyden imellem.",
+          "Sig مَجْر۪ىٰهَا alene, langsomt.",
+          "Læs ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ efter at have lyttet til en oplæser."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At læse et helt almindeligt aa med tung raaʔ.",
+            "fix": "Lad vokalen hælde mod ii, og gør raaʔ tynd."
+          },
+          {
+            "wrong": "At gå hele vejen til ii.",
+            "fix": "Stop halvvejs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tashil",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Tas-hiil",
+      "ar": "تَسْهِيل",
+      "translit": "tas-hiil",
+      "what": "At gøre en hamzah let: den mister sit hak. Ḥafṣ gør det i ordet ءَا۬عْجَمِىٌّ (41:44).",
+      "when": "Den anden hamzah i ءَا۬عْجَمِىٌّ, markeret med en udfyldt prik over. Det gør tre lyde dybt i halsen i træk (hamzah, hamzah, ʿayn) lettere.",
+      "sound": "Sig den første hamzah og ʿayn normalt; udtal den anden hamzah mellem alif og hamzah, uden hak.",
+      "mistake": "Gør kun den anden hamzah i dette ord let. Den første er normal, og أَعْجَمِيًّا tidligere i samme vers har en almindelig hamzah.",
+      "source": "lesson:ch16/tas-hiil",
+      "example": {
+        "item": "ch16-s002",
+        "quran": "41:44",
+        "ar": "ءَا۬عْجَمِىٌّ",
+        "translit": "ʔaʔaʿjamiyyun",
+        "note": "Den anden hamzah (udfyldt prik) gøres let."
+      },
+      "deep": {
+        "steps": [
+          "Sig den første hamzah skarpt med fatḥah.",
+          "Luk ikke struben helt til den anden.",
+          "Lad den glide blødt ud, mellem hamzah og alif.",
+          "Fortsæt med ʿayn, klart fra midten af halsen."
+        ],
+        "check": "Du hører ét fast hak i starten og intet andet, men den anden lyd er heller ikke bare et langt aa.",
+        "practice": [
+          "Sig \"ʔa ʔa\" med to faste hak, og så med det andet blødt.",
+          "Sig ءَا۬عْجَمِىٌّ langsomt.",
+          "Læs ءَا۬عْجَمِىٌّ, og sammenlign med أَعْجَمِيًّا tidligere i verset."
+        ],
+        "mistakes": [
+          {
+            "wrong": "En hel, hård anden hamzah.",
+            "fix": "Gør den blødere."
+          },
+          {
+            "wrong": "At erstatte den med en lang alif.",
+            "fix": "Behold et spor af hamzah."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ishmam",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Ishmaam",
+      "ar": "إِشْمَام",
+      "translit": "ishmaam",
+      "what": "At runde læberne til et O, mens en lyd siges. På dette niveau bruges det på det dobbelte nuun i تَأْمَ۫نَّا (12:11).",
+      "when": "Ordet تَأْمَ۫نَّا i 12:11.",
+      "sound": "(1) Meem normalt, med iẓhaar. (2) Det dobbelte nuun med ghunnah i 2 slag. (3) Lige før ghunnah slutter (før alif) rundes læberne.",
+      "mistake": "Rund ikke læberne på meem eller efter alif, og læs det ikke som et almindeligt nuun med shaddah. En anden måde, ikhtilaas, hører til et højere niveau. Ishmaam skal ses såvel som høres.",
+      "source": "lesson:ch16/ishmaam",
+      "example": {
+        "item": "ch16-s003",
+        "quran": "12:11",
+        "ar": "تَأْمَ۫نَّا",
+        "translit": "taʔmannaa",
+        "note": "Læberne rundes lige før ghunnah på det dobbelte nuun slutter."
+      },
+      "deep": {
+        "steps": [
+          "Sig taaʔ og hamzah, derefter en klar meem.",
+          "Sæt tungen til nuun, og begynd ghunnah i 2 slag.",
+          "Mens lyden stadig er i næsen, runder du læberne som til ḍammah, uden nogen u-lyd.",
+          "Åbn læberne til fatḥah og alif."
+        ],
+        "check": "Brug et spejl: læberne runder sig synligt, men en, der lytter med lukkede øjne, hører kun ghunnah.",
+        "practice": [
+          "Rund læberne lydløst, mens du nynner et nuun.",
+          "Sig مَّ og så نَّا med rundingen.",
+          "Sig تَأْمَ۫نَّا, derefter hele verset 12:11."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At sige et hørbart u.",
+            "fix": "Kun læberne bevæger sig."
+          },
+          {
+            "wrong": "At runde læberne under meem.",
+            "fix": "Gør meem færdig først."
+          }
+        ],
+        "differs": "Nogle lærere begynder at runde læberne allerede, når det første nuun bliver stille, lige efter meem."
+      }
+    },
+    {
+      "id": "yastahyi",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Reglen for yastaḥyii (den anden yaaʔ)",
+      "translit": "yastaḥyii",
+      "what": "I يَسْتَحْىِۦ og de andre ord i gruppen er den lille yaaʔ efter yaaʔ et rigtigt bogstav: den siges, uanset om du stopper eller læser videre.",
+      "when": "يَسْتَحْىِۦ og alle ord af roden ح ي ي (fx فَيُحْىِۦ, يُحْىِ), plus fire ord: وَلِىِّۦ (12:101), وَلِـِّۧىَ (7:196), تَلْوُۥٓا۟ (4:135) og فَأْوُۥٓا۟ (18:16); i de to sidste er det lille bogstav en waaw.",
+      "sound": "Læser du videre: to yaaʔ, ordets yaaʔ og den lille efter den (yastaḥyii). Stopper du: stadig to yaaʔ, den anden strakt 2 slag som naturlig madd.",
+      "mistake": "Drop ikke den anden yaaʔ ved stop. Selv hvor den ikke er skrevet, fordi to stille lyde mødes (يُحْىِ ٱللَّهُ, iltiqaaʔ as-saakinayn), siger du den, når du stopper.",
+      "source": "lesson:ch16/den-lille-yaa",
+      "example": {
+        "item": "ch16-s004",
+        "quran": "28:4",
+        "ar": "وَيَسْتَحْىِۦ",
+        "translit": "wa yastaḥyii",
+        "note": "Den lille yaaʔ siges, også ved stop."
+      },
+      "deep": {
+        "steps": [
+          "Sig den skrevne yaaʔ med dens kasrah.",
+          "Sig så den lille yaaʔ som et langt ii.",
+          "Læser du videre: gå til næste ord.",
+          "Stopper du: hold det lange ii i 2 slag, og slut dér."
+        ],
+        "check": "Når du stopper, høres yii til sidst (yas-taḥ-yii), ikke et afklippet yaḥ.",
+        "practice": [
+          "Sig yii langsomt, så hurtigere.",
+          "Sig وَيَسْتَحْىِۦ med stop.",
+          "Stop på فَيُحْىِۦ, derefter på يُحْىِ før ٱللَّهُ."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At droppe den anden yaaʔ ved stop.",
+            "fix": "Denne gruppe beholder den."
+          },
+          {
+            "wrong": "At behandle den som lille yaaʔ efter haaʔ.",
+            "fix": "Den lille yaaʔ efter et afsluttende haaʔ falder væk ved stop; denne gør ikke."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ituni",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Hamzat al-waṣl før hamzat al-qaṭʿ (iituunii)",
+      "what": "ٱئْتُونِى (46:4) begynder med hamzat al-waṣl og derefter hamzat al-qaṭʿ. Du siger kun en af dem, aldrig begge.",
+      "when": "Ordet ٱئْتُونِى, når du starter på det eller binder det til ordet før.",
+      "sound": "Start: hamzat al-waṣl med kasrah, og den anden hamzah bliver til langt ii: iituunii (اِيتُونِي). Videre: hamzat al-waṣl falder væk, og hamzat al-qaṭʿ siges: fis-samaawaati ʔtuunii.",
+      "mistake": "Sig aldrig begge hamzah'er (iʔtuunii), og drop dem heller ikke begge.",
+      "source": "lesson:ch16/hamzah-foerst",
+      "example": {
+        "item": "ch16-s006",
+        "quran": "46:4",
+        "ar": "ٱئْتُونِى",
+        "translit": "iituunii",
+        "note": "Sådan læses det, når du starter på ordet."
+      },
+      "deep": {
+        "steps": [
+          "Afgør: starter jeg her, eller kommer jeg fra ordet før?",
+          "Start: sig i med kasrah, og stræk det 2 slag: ii, så tuunii.",
+          "Videre: spring den første alif helt over.",
+          "Lav hakket lige efter ordet før, så tuunii."
+        ],
+        "check": "Hver vej har kun den ene af de to: et langt ii (start) eller ét hak (videre), aldrig begge.",
+        "practice": [
+          "Sig iituunii.",
+          "Sig ...ti ʔtuunii bundet fra ٱلسَّمَٰوَٰتِ.",
+          "Læs فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى bundet sammen, og start så igen ved ٱئْتُونِى."
+        ],
+        "mistakes": [
+          {
+            "wrong": "iʔtuunii med to hamzah'er.",
+            "fix": "Gør den anden til et langt ii, når du starter."
+          },
+          {
+            "wrong": "At sige ii, når man binder sammen.",
+            "fix": "Bundet sammen siger du den stille hamzah."
+          }
+        ]
+      }
+    },
+    {
+      "id": "final-hamzah-seat",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "Hamzah på waaw eller yaaʔ til sidst (taftaʔu)",
+      "what": "Når et ord slutter på en hamzah skrevet på waaw (تَفْتَؤُا۟) eller på yaaʔ (ٱلْبَارِئُ), er waaw eller yaaʔ kun stolen og siges aldrig.",
+      "when": "Ord, der slutter på hamzah på waaw eller yaaʔ: تَفْتَؤُا۟ (12:85), يَبْدَؤُا۟, ٱلْبَارِئُ.",
+      "sound": "Videre: hamzah med sin vokal (taftaʔu, al-baariʔu). Stop: hamzah med sukuun (taftaʔ, al-baariʔ). Stolen er stum begge veje.",
+      "mistake": "Læs ikke waaw som langt uu (taftaʔuu) eller yaaʔ som langt ii, og tab ikke hamzah.",
+      "source": "lesson:ch16/hamzah-sidst",
+      "example": {
+        "item": "ch16-s007",
+        "quran": "12:85",
+        "ar": "تَفْتَؤُا۟",
+        "translit": "taftaʔ",
+        "note": "Stop: hamzah med sukuun, waaw er stum."
+      },
+      "deep": {
+        "steps": [
+          "Find hamzah på en waaw eller yaaʔ til sidst.",
+          "Lad, som om stolen ikke var der.",
+          "Læser du videre: sig hamzah med dens vokal.",
+          "Stopper du: luk struben om en stille hamzah, og slip intet efter den."
+        ],
+        "check": "Der er ingen længde efter hamzah: et kort hak slutter et ord, du stopper på.",
+        "practice": [
+          "Sig تَفْتَؤُا۟ videre og derefter med stop.",
+          "Sig ٱلْمَلَؤُا۟ på begge måder.",
+          "Læs قُلْ مَا يَعْبَؤُا۟ بِكُمْ رَبِّى, og bind hen over ordet."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At læse langt uu eller ii ud af stolen.",
+            "fix": "Stolen er stum."
+          },
+          {
+            "wrong": "At tabe hamzah ved stop.",
+            "fix": "Behold hakket."
+          }
+        ]
+      }
+    },
+    {
+      "id": "al-ism",
+      "family": "special-cases",
+      "chapter": 16,
+      "name": "To hamzat al-waṣl i ٱلِٱسْمُ",
+      "what": "ٱسْمُ begynder med hamzat al-waṣl, og \"al\" foran giver én til: ٱلِٱسْمُ (49:11). Det sker kun ét sted i Koranen.",
+      "when": "Ordet ٱلِٱسْمُ i 49:11, når du læser videre til det eller starter på det.",
+      "sound": "Videre: drop begge hamzat al-waṣl, og sig kun laam med kasrah: biʔsa lismu. Start på ordet: sig kun den første hamzat al-waṣl (den i \"al\"), og drop den anden: alismu (اَلِسْمُ).",
+      "mistake": "Sig aldrig begge hamzah'er. Start midt i et vers kun efter et nødvendigt stop (fx for vejret) eller når din lærer prøver dig; følg ellers stopreglerne i kapitel 3.",
+      "source": "lesson:ch16/hamzah-foerst",
+      "example": {
+        "item": "ch16-s009",
+        "quran": "49:11",
+        "ar": "بِئْسَ ٱلِٱسْمُ",
+        "word": "ٱلِٱسْمُ",
+        "translit": "biʔsa lismu",
+        "note": "Læser du videre, falder begge hamzat al-waṣl væk."
+      },
+      "deep": {
+        "steps": [
+          "Læs videre fra بِئْسَ: slut det med fatḥah.",
+          "Gå direkte til laam med kasrah og så den stille siin.",
+          "Sig meem med dens vokal: biʔsa lismu.",
+          "Start på ordet: sæt én hamzah med fatḥah foran: alismu."
+        ],
+        "check": "Bundet sammen er der intet hak i struben mellem sa og li.",
+        "practice": [
+          "Sig lismu.",
+          "Bind بِئْسَ ٱلِٱسْمُ sammen.",
+          "Fortsæt til ٱلْفُسُوقُ uden afbrydelse."
+        ],
+        "mistakes": [
+          {
+            "wrong": "At sige hamzah efter laam (al-ismu).",
+            "fix": "Laam får kasrah og løber videre til siin."
+          },
+          {
+            "wrong": "At stoppe på sa og så sige lismu uden hjælp.",
+            "fix": "Følg reglen for at starte, eller gå længere tilbage."
+          }
+        ],
+        "differs": "Nogle lærere tillader også at starte direkte på laam (lismu), uden hamzah."
+      }
+    }
+  ]
+}

@@ -1,0 +1,4352 @@
+{
+  "chapter": 2,
+  "title": "Tegnene i Koranen",
+  "rewritten": [
+    "ch02-c002",
+    "ch02-c003",
+    "ch02-c004",
+    "ch02-c005",
+    "ch02-c007",
+    "ch02-c012",
+    "ch02-c043",
+    "ch02-c058",
+    "ch02-c063",
+    "ch02-c079",
+    "ch02-q001",
+    "ch02-q014",
+    "ch02-q029",
+    "ch02-q038",
+    "ch02-q051",
+    "ch02-s016"
+  ],
+  "dropped": [],
+  "added": [],
+  "lesson": {
+    "intro": "I Koranen står der andet end bogstaver og vokaltegn. Nogle små tegn viser, hvor du kan stoppe. Andre viser, hvordan et bogstav siges, eller at det slet ikke siges. Her lærer du dem at kende, og til sidst finder du dem i hele vers.",
+    "sections": [
+      {
+        "id": "tre-slags-tegn",
+        "heading": "Tre slags tegn",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Koranen er delt i kapitler, som hedder **surah**, og hver surah er delt i **vers**. Den skrives i **uthmanisk stil**, en fast stavemåde. Tallene som 2:2 betyder surah 2, vers 2."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Slags",
+              "Hvor står de?",
+              "Hvad viser de?"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "stoptegn",
+                "efter et ord",
+                "om du bør stoppe eller læse videre"
+              ],
+              [
+                "udtaletegn",
+                "på eller ved et bogstav",
+                "hvordan ordet siges"
+              ],
+              [
+                "andre tegn",
+                "ved versets slutning eller mellem ord",
+                "inddeling og sajdah"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Tegnene er sat af fagfolk for at hjælpe læseren. Derfor kan to koranudgaver være forskellige: et stoptegn kan stå i den ene og mangle i den anden. Koranens ord er de samme."
+          },
+          {
+            "type": "text",
+            "text": "De små tegn er en hel gren for sig: hvor man må stoppe, og hvor man begynder igen. Det lærer du mere om i kapitel 3. Her handler det om at genkende tegnene."
+          }
+        ]
+      },
+      {
+        "id": "vers-slut",
+        "heading": "Versets slutning og tegnet laa",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Et **stop** (på arabisk **waqf**) er, at du afbryder stemmen og trækker vejret. At **slutte** er noget andet: så holder du helt op med at læse, eller du går i **rukuuʿ**, bøjningen i bønnen."
+          },
+          {
+            "type": "text",
+            "text": "Hvert vers ender med et **verstegn**, en cirkel med versets nummer: ۝١. Det er **det tryggeste sted at stoppe; man må gerne læse videre**. Det gælder også, når versene er meget korte."
+          },
+          {
+            "type": "steps",
+            "items": [
+              {
+                "title": "Gem luft",
+                "text": "Kig frem, og gem nok vejrtrækning til det sidste ord."
+              },
+              {
+                "title": "Slip vokalen",
+                "text": "På det sidste ord siger du ikke den korte slutvokal. Tanween (-an, -un, -in) siges kun, når du læser videre; ved -an siger du aa."
+              },
+              {
+                "title": "Træk vejret",
+                "text": "Stop helt, træk vejret, og begynd på næste vers."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Et lille **لا** (ـۙ) kaldes laa-tegnet og betyder: **slut ikke her**. Meningen er ikke færdig. Du må gerne holde en pause og så læse videre, men lad ikke din læsning ende på det sted."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "MIDT I VERSET",
+                "ar": "وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ ۙ لَهُم مَّغْفِرَةٌ",
+                "quran": "5:9",
+                "translit": "wa ʿamiluṣ-ṣaaliḥaati lahum maghfiratun",
+                "caption": "Løftet om tilgivelse kommer lige efter. Læs videre."
+              },
+              {
+                "title": "VED VERSETS SLUTNING",
+                "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+                "quran": "107:4",
+                "translit": "fa-waylul lil-muṣalliin",
+                "caption": "Nogle udgaver sætter لا her. Alene siger verset \"ve dem, der beder\". Næste vers viser, hvem der menes."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Står لا over et verstegn, må du gerne stoppe og trække vejret dér. Du skal bare ikke slutte din læsning, før meningen er samlet. Slutter du ved 107:4, bliver betydningen forkert."
+          }
+        ]
+      },
+      {
+        "id": "stoptegn",
+        "heading": "Fire stoptegn efter et ord",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Disse fire tegn står efter et ord, lidt over linjen. Læs dem, før du når frem til dem, så du kan planlægge din vejrtrækning."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Tegn",
+              "Navn",
+              "Det gør du"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "ـۘ",
+                "laazim",
+                "stop her: ellers ændres betydningen"
+              ],
+              [
+                "ـۗ",
+                "qila (قلى)",
+                "bedre at stoppe; du må læse videre"
+              ],
+              [
+                "ـۚ",
+                "jiim (ج)",
+                "stop eller læs videre, lige godt"
+              ],
+              [
+                "ـۖ",
+                "ṣila (صلى)",
+                "bedre at læse videre; du må stoppe"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "**Laazim** betyder her \"nødvendig\", fordi meningen ellers bliver forkert. Tegnet er en lille meem. **Qila** er kort for al-waqfu ʔawlaa, \"det er bedre at stoppe\". **Ṣila** er kort for al-waṣlu ʔawlaa, \"det er bedre at forbinde\". **Jiim** er det første bogstav i jaaʔiz, \"tilladt\"."
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "LAAZIM",
+                "ar": "يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ",
+                "quran": "6:36",
+                "translit": "yasmaʿuun, wal-mawtaa",
+                "caption": "Læser du i ét, lyder det, som om også de døde hører og svarer."
+              },
+              {
+                "title": "QILA",
+                "ar": "بِرُوحِ ٱلْقُدُسِ ۗ أَفَكُلَّمَا",
+                "quran": "2:87",
+                "translit": "biruuḥil-qudus, ʔafakullamaa",
+                "caption": "Gør sætningen færdig, før den nye begynder."
+              },
+              {
+                "title": "JIIM",
+                "ar": "وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ",
+                "quran": "110:3",
+                "translit": "wa-staghfirhu ʔinnahuu",
+                "caption": "Stop eller læs videre, som din vejrtrækning passer."
+              },
+              {
+                "title": "ṢILA",
+                "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ",
+                "quran": "104:4",
+                "translit": "kallaa, layumbadhanna",
+                "caption": "Meningen er den samme; det er bedst at læse videre."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Stopper du ved ṣila, fordi du mangler luft, så fortsæt fra ordet efter tegnet. Du behøver ikke gentage noget."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelige fejl:",
+            "text": "At tro, at jiim eller qila kræver et stop. Kun ـۘ siger \"stop her\". Forveksl den heller ikke med den lille meem ـۢ, som handler om udtalen."
+          }
+        ]
+      },
+      {
+        "id": "tre-prikker-og-saktah",
+        "heading": "Tre prikker og saktah",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Tre prikker** ـۛ kommer to gange tæt på hinanden. Tegnet hedder **al-waqf al-mutaʿaaniq**, \"det sammenflettede stop\". Stop ved **ét** af de to steder, aldrig begge. Vælg, før du når det første, og læs forbi det andet."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "TO MULIGHEDER",
+                "ar": "لَا رَيْبَ ۛ فِيهِ ۛ هُدًى",
+                "quran": "2:2",
+                "translit": "laa rayba fiihi hudaa",
+                "caption": "Stop ved det ene: \"ingen tvivl; i den er der vejledning\". Stop ved det andet: \"som der ikke er tvivl om; den er vejledning\"."
+              },
+              {
+                "title": "FYRRE ÅR",
+                "ar": "مُحَرَّمَةٌ عَلَيْهِمْ ۛ أَرْبَعِينَ سَنَةً ۛ",
+                "quran": "5:26",
+                "translit": "muḥarramatun ʿalayhim, ʔarbaʿiina sanatan",
+                "caption": "Stop før eller efter \"fyrre år\", men ikke begge steder."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "En **saktah** er en ganske kort pause **uden at trække vejret**. Tegnet er et lille siin ـۜ; du siger ikke \"siin\". Pausen holder ordene før og efter adskilt. Du må også gøre et helt stop og trække vejret."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "EFTER ʿIWAJAA",
+                "ar": "عِوَجَا ۜ",
+                "quran": "18:1",
+                "caption": "Uden pause blandes ordet med næste vers. Tanween bliver til et langt aa: ʿiwajaa."
+              },
+              {
+                "title": "MAN RAAQ",
+                "ar": "مَنْ ۜ رَاقٍ",
+                "quran": "75:27",
+                "translit": "man, raaq",
+                "caption": "Sig nuun klart, hold vejret, og sig så raaʔ."
+              },
+              {
+                "title": "BAL RAANA",
+                "ar": "بَلْ ۜ رَانَ",
+                "quran": "83:14",
+                "translit": "bal, raana",
+                "caption": "Sig laam klart, hold vejret, og sig så raaʔ."
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Koranen har fire kendte steder med saktah: 18:1, 36:52, 75:27 og 83:14."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Almindelig fejl:",
+            "text": "At trække vejret i pausen. Så er det et almindeligt stop. Læg en hånd på brystet: det må ikke hæve sig."
+          }
+        ]
+      },
+      {
+        "id": "smaa-tegn",
+        "heading": "Små tegn, der skal udtales",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Nogle lyde skrives med små tegn. De hører til ordet. Springer du dem over, mangler der en lyd, og det er en **tydelig fejl**, altså en fejl, der ændrer ordet. **Madd** betyder forlængelse, og et **slag** er cirka den tid, det tager at bøje en finger."
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Tegn",
+              "Navn og sted",
+              "Du siger"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "ـٰ",
+                "dolk-alif, en lille lodret alif over bogstavet",
+                "langt aa"
+              ],
+              [
+                "ـۥ",
+                "lille waaw efter bogstavet",
+                "langt uu"
+              ],
+              [
+                "ـۦ",
+                "lille yaaʔ efter bogstavet",
+                "langt ii"
+              ],
+              [
+                "ـۢ",
+                "lille meem ved nuun eller tanween",
+                "m i stedet for n"
+              ],
+              [
+                "ـٓ",
+                "en bølge (maddah) over bogstavet",
+                "forlæng 4 til 6 slag"
+              ]
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "DOLK-ALIF",
+                "ar": "ٱلْكِتَٰبُ",
+                "quran": "2:2",
+                "translit": "al-kitaabu",
+                "caption": "aa, som en almindelig alif"
+              },
+              {
+                "title": "LILLE WAAW",
+                "ar": "يَلْوُۥنَ",
+                "quran": "3:78",
+                "translit": "yalwuuna",
+                "caption": "to waaw-lyde: den skrevne og den lille"
+              },
+              {
+                "title": "LILLE YAAʔ",
+                "ar": "إِۦلَٰفِهِمْ",
+                "quran": "106:2",
+                "translit": "ʔiilaafihim",
+                "caption": "langt ii og derefter langt aa"
+              },
+              {
+                "title": "MADD",
+                "ar": "ٱلضَّآلِّينَ",
+                "quran": "1:7",
+                "translit": "aḍ-ḍaalliin",
+                "caption": "her 6 slag"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Efter et **haaʔ** til sidst i et ord (ـهُۥ eller ـهِۦ) siges den lille waaw eller yaaʔ kun, når du **læser videre** til næste ord. Stopper du, slutter ordet på et h. Inde i et ord siges den altid."
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "items": [
+              {
+                "title": "MELLEM TO ORD",
+                "ar": "حَوْلَهُۥ ذَهَبَ",
+                "quran": "2:17",
+                "translit": "ḥawlahuu dhahaba",
+                "caption": "læs videre: ḥawlahuu; stop: ḥawlah"
+              },
+              {
+                "title": "MELLEM TO ORD",
+                "ar": "مِّثْلِهِۦ وَٱدْعُوا۟",
+                "quran": "2:23",
+                "translit": "mithlihii wa-dʿuu",
+                "caption": "læs videre: mithlihii; stop: mithlih"
+              },
+              {
+                "title": "LILLE MEEM",
+                "ar": "ٱلْأَنۢبِيَآءَ",
+                "quran": "3:112",
+                "translit": "al-ʔambiyaaʔa",
+                "caption": "n bliver til m før b"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Den lille meem er tegnet for reglen **iqlaab** (kapitel 8). Står den ved et tanween, gælder den kun, når du læser videre: stopper du på ordet, siger du hverken tanween eller m."
+          }
+        ]
+      },
+      {
+        "id": "uden-lyd",
+        "heading": "Uden vokal og stumme bogstaver",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "**Sukuun** betyder ingen vokal: bogstavet siges, men uden a, u eller i efter. Et bogstav uden vokal kaldes **saakin**. I Koranen ligner tegnet et lille hoved af et khaaʔ: ـۡ. Et bogstav helt uden tegn kan også være saakin."
+          },
+          {
+            "type": "text",
+            "text": "Nogle bogstaver står på skrift, men siges ikke. De har et lille nul. Der er to slags:"
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Nul",
+              "Hvornår siges bogstavet?"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "det runde ـ۟",
+                "aldrig, hverken ved stop eller når du læser videre"
+              ],
+              [
+                "det ovale ـ۠",
+                "kun når du stopper på ordet"
+              ]
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "SUKUUN",
+                "ar": "تُصِبْكُمْ",
+                "quran": "3:120",
+                "translit": "tuṣibkum",
+                "caption": "b uden vokal"
+              },
+              {
+                "title": "INGEN TEGN",
+                "ar": "يُدْرِككُّمُ",
+                "quran": "4:78",
+                "translit": "yudrikkumu",
+                "caption": "det første k er uden vokal"
+              },
+              {
+                "title": "RUNDT NUL",
+                "ar": "يَفْرَحُوا۟",
+                "quran": "3:120",
+                "translit": "yafraḥuu",
+                "caption": "alifen siges aldrig"
+              },
+              {
+                "title": "OVALT NUL",
+                "ar": "أَنَا۠",
+                "quran": "38:76",
+                "translit": "ʔana / ʔanaa",
+                "caption": "videre: ʔana; stop: ʔanaa"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Det ovale nul står kun på en alif til sidst i et ord, i syv kendte tilfælde. Det hyppigste er ordet أَنَا۠ (\"jeg\"). Ét andet er det sidste ord i 33:10: ٱلظُّنُونَا۠."
+          },
+          {
+            "type": "callout",
+            "tone": "warn",
+            "title": "Bland ikke de to nuller sammen:",
+            "text": "Rundt: altid stumt. Ovalt: stumt, når du læser videre, men siges, når du stopper."
+          }
+        ]
+      },
+      {
+        "id": "andre-tegn",
+        "heading": "Kvarttegnet og sajdah",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Tegnet ۞ viser, at en ny **ḥizb-kvart** begynder. Koranen er delt i 30 **juzʔ**, hver juzʔ i to **ḥizb** og hver ḥizb i fire kvarter. Tegnet ændrer intet i din læsning."
+          },
+          {
+            "type": "text",
+            "text": "Tegnet ۩ efter et vers er **sajdah-tegnet**. En **sajdah** (også kaldet sujuud) er at lægge sig med panden mod jorden, som i bønnen. I nogle udgaver står der en streg over det ord, der handler om at kaste sig ned."
+          },
+          {
+            "type": "text",
+            "text": "Der er fire vers, hvor sajdah er pligt:"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "AS-SAJDAH",
+                "kicker": "surah 32",
+                "ar": "إِنَّمَا يُؤْمِنُ بِـَٔايَٰتِنَا ٱلَّذِينَ إِذَا ذُكِّرُوا۟ بِهَا خَرُّوا۟ سُجَّدًا وَسَبَّحُوا۟ بِحَمْدِ رَبِّهِمْ وَهُمْ لَا يَسْتَكْبِرُونَ ۩",
+                "quran": "32:15",
+                "caption": "surah 32, vers 15"
+              },
+              {
+                "title": "FUṢṢILAT",
+                "kicker": "surah 41",
+                "ar": "وَمِنْ ءَايَٰتِهِ ٱلَّيْلُ وَٱلنَّهَارُ وَٱلشَّمْسُ وَٱلْقَمَرُ ۚ لَا تَسْجُدُوا۟ لِلشَّمْسِ وَلَا لِلْقَمَرِ وَٱسْجُدُوا۟ لِلَّهِ ٱلَّذِى خَلَقَهُنَّ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ",
+                "quran": "41:37",
+                "caption": "pligten er her, ved vers 37"
+              },
+              {
+                "title": "AN-NAJM",
+                "kicker": "surah 53",
+                "ar": "فَٱسْجُدُوا۟ لِلَّهِ وَٱعْبُدُوا۟ ۩",
+                "quran": "53:62",
+                "caption": "surah 53, vers 62"
+              },
+              {
+                "title": "AL-ʿALAQ",
+                "kicker": "surah 96",
+                "ar": "كَلَّا لَا تُطِعْهُ وَٱسْجُدْ وَٱقْتَرِب ۩",
+                "quran": "96:19",
+                "caption": "surah 96, vers 19"
+              }
+            ]
+          },
+          {
+            "type": "ruling",
+            "level": "pligt",
+            "text": "Læser du, eller lytter du til, vers 32:15, 41:37, 53:62 eller 96:19, så lav sajdah straks. Glemmer du det, så gør det, når du kommer i tanke om det. Hører du verset uden at ville det, er det ikke pligt, men det er bedre at gøre det.",
+            "ref": "R7",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "1079",
+              "url": "https://www.sistani.org/english/book/48/2238/"
+            }
+          },
+          {
+            "type": "ruling",
+            "level": "regel",
+            "text": "En optagelse udløser ikke sajdah, heller ikke Lyt-knappen her. Det gør en direkte udsendelse, som du lytter til, derimod.",
+            "ref": "R8",
+            "source": {
+              "name": "Islamic Laws",
+              "no": "1082",
+              "url": "https://www.sistani.org/english/book/48/2238/"
+            }
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Tegnet ved 41:38:",
+            "text": "I vores koranstekst er sajdah-tegnet trykt efter vers 38 i Fuṣṣilat. Pligten ligger ved vers 37."
+          },
+          {
+            "type": "text",
+            "text": "De elleve andre steder med ۩ er 7:206, 13:15, 16:50, 17:109, 19:58, 22:18, 22:77, 25:60, 27:26, 38:24 og 84:21. Her er det ikke pligt. Hvordan en sajdah udføres, står i kapitel 1."
+          }
+        ]
+      },
+      {
+        "id": "laes-hele-vers",
+        "heading": "Læs hele vers",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Find tegnene i hvert vers, før du læser det højt. Læs så igen, og tryk på Lyt for at sammenligne. Facit står i tabellen."
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "VERS 1",
+                "kicker": "6:2",
+                "ar": "هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ مُّسَمًّى عِندَهُۥ ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ",
+                "quran": "6:2",
+                "caption": "Find to stoptegn og en lille waaw."
+              },
+              {
+                "title": "VERS 2",
+                "kicker": "38:76",
+                "ar": "قَالَ أَنَا۠ خَيْرٌ مِّنْهُ ۖ خَلَقْتَنِى مِن نَّارٍ وَخَلَقْتَهُۥ مِن طِينٍ",
+                "quran": "38:76",
+                "caption": "Find et ovalt nul, et stoptegn og en lille waaw."
+              },
+              {
+                "title": "VERS 3",
+                "kicker": "2:2",
+                "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
+                "quran": "2:2",
+                "caption": "Find dolk-alif og de tre prikker."
+              },
+              {
+                "title": "VERS 4",
+                "kicker": "110:3",
+                "ar": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+                "quran": "110:3",
+                "caption": "Find stoptegnet."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "columns": [
+              "Vers",
+              "Facit"
+            ],
+            "compact": true,
+            "rows": [
+              [
+                "6:2",
+                "أَجَلًا ۖ og عِندَهُۥ ۖ: ṣila, bedre at læse videre. Den lille waaw i عِندَهُۥ siges kun, når du læser videre."
+              ],
+              [
+                "38:76",
+                "أَنَا۠: ovalt nul, kort a, når du læser videre. مِّنْهُ ۖ: ṣila. وَخَلَقْتَهُۥ: lille waaw, langt uu, når du læser videre."
+              ],
+              [
+                "2:2",
+                "ٱلْكِتَٰبُ: dolk-alif, langt aa. رَيْبَ ۛ فِيهِ ۛ: stop ved ét af de to steder, ikke begge."
+              ],
+              [
+                "110:3",
+                "وَٱسْتَغْفِرْهُ ۚ: jiim, stop eller læs videre."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "recap": [
+      "Stoptegn står efter et ord. Udtaletegn står på eller ved et bogstav.",
+      "Versets slutning er det tryggeste sted at stoppe; man må gerne læse videre.",
+      "ـۙ: slut ikke din læsning her.",
+      "ـۘ: stop her. ـۗ: bedre at stoppe. ـۚ: lige godt. ـۖ: bedre at læse videre.",
+      "ـۛ to gange: stop højst ét sted. ـۜ: kort pause uden vejrtrækning.",
+      "Dolk-alif, lille waaw, lille yaaʔ og lille meem skal med i udtalen.",
+      "Rundt nul: altid stumt. Ovalt nul: siges kun, når du stopper.",
+      "Sajdah er pligt ved 32:15, 41:37, 53:62 og 96:19, når du læser eller lytter. En optagelse udløser den ikke."
+    ]
+  },
+  "sheet": {
+    "kicker": "TAJWEED / KAPITEL 2",
+    "title": "Læs også tegnene",
+    "subtitle": "Stoptegn, udtaletegn og sajdah. Fagfolk har sat tegnene for at hjælpe læseren; derfor kan udgaver være forskellige.",
+    "coreIdeaLabel": "DET VIGTIGSTE",
+    "coreIdea": "**Stoptegn** står efter et ord og viser, om du bør stoppe. **Udtaletegn** står på eller ved et bogstav og viser, hvordan ordet siges. Spring dem ikke over.",
+    "sections": [
+      {
+        "heading": "Stoptegn",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "VERSTEGN",
+                "kicker": "cirkel med nummer",
+                "ar": "۝١",
+                "caption": "det tryggeste sted at stoppe; man må gerne læse videre"
+              },
+              {
+                "title": "LAAZIM",
+                "kicker": "lille meem",
+                "ar": "يَسْمَعُونَ ۘ",
+                "quran": "6:36",
+                "caption": "**stop her:** ellers ændres betydningen"
+              },
+              {
+                "title": "QILA",
+                "kicker": "lille qila",
+                "ar": "ٱلْقُدُسِ ۗ",
+                "quran": "2:87",
+                "caption": "bedre at **stoppe**"
+              },
+              {
+                "title": "JIIM",
+                "kicker": "lille jiim",
+                "ar": "وَٱسْتَغْفِرْهُ ۚ",
+                "quran": "110:3",
+                "caption": "stop eller læs videre"
+              },
+              {
+                "title": "ṢILA",
+                "kicker": "lille ṣila                                             ",
+                "ar": "مِّنْهُ ۖ",
+                "quran": "38:76",
+                "caption": "bedre at **læse videre**"
+              },
+              {
+                "title": "MUTAʿAANIQ",
+                "kicker": "to gange tre prikker                                             ",
+                "ar": "رَيْبَ ۛ فِيهِ ۛ",
+                "quran": "2:2",
+                "caption": "stop ved ét, ikke begge"
+              },
+              {
+                "title": "LAA",
+                "kicker": "lille laa                                             ",
+                "ar": "ٱلصَّٰلِحَٰتِ ۙ",
+                "quran": "5:9",
+                "caption": "**slut ikke** din læsning her"
+              },
+              {
+                "title": "SAKTAH",
+                "kicker": "lille siin                                             ",
+                "ar": "مَنْ ۜ رَاقٍ",
+                "quran": "75:27",
+                "caption": "kort pause uden vejrtrækning"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tegn på bogstaverne",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 4,
+            "items": [
+              {
+                "title": "DOLK-ALIF",
+                "ar": "ٱلْكِتَٰبُ",
+                "quran": "2:2",
+                "caption": "langt aa"
+              },
+              {
+                "title": "LILLE WAAW",
+                "ar": "يَلْوُۥنَ",
+                "quran": "3:78",
+                "caption": "langt uu; efter haaʔ kun videre"
+              },
+              {
+                "title": "LILLE YAAʔ",
+                "ar": "إِۦلَٰفِهِمْ",
+                "quran": "106:2",
+                "caption": "langt ii; efter haaʔ kun videre"
+              },
+              {
+                "title": "LILLE MEEM",
+                "ar": "ٱلْأَنۢبِيَآءَ",
+                "quran": "3:112",
+                "caption": "m i stedet for n"
+              },
+              {
+                "title": "MADDAH",
+                "ar": "ٱلضَّآلِّينَ",
+                "quran": "1:7",
+                "caption": "forlæng 4 til 6 slag"
+              },
+              {
+                "title": "SUKUUN",
+                "ar": "تُصِبْكُمْ",
+                "quran": "3:120",
+                "caption": "ingen vokal"
+              },
+              {
+                "title": "RUNDT NUL",
+                "ar": "يَفْرَحُوا۟",
+                "quran": "3:120",
+                "caption": "siges aldrig"
+              },
+              {
+                "title": "OVALT NUL",
+                "ar": "أَنَا۠",
+                "quran": "38:76",
+                "caption": "alif siges kun ved stop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Kvart og sajdah",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "items": [
+              {
+                "title": "ḤIZB-KVART",
+                "ar": "۞ أَتَأْمُرُونَ",
+                "quran": "2:44",
+                "caption": "en ny kvart begynder; læs som før"
+              },
+              {
+                "title": "SAJDAH",
+                "ar": "وَٱعْبُدُوا۟ ۩",
+                "quran": "53:62",
+                "caption": "vers med sajdah"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Sajdah:",
+            "text": "Pligt straks, når du har læst eller lyttet til 32:15, 41:37, 53:62 eller 96:19 (glemt: når du husker det; hørt ufrivilligt: ikke pligt, men bedre). En optagelse udløser den ikke; en direkte udsendelse gør. De andre steder: ikke pligt."
+          }
+        ]
+      }
+    ]
+  },
+  "worksheet": {
+    "title": "Arbejdsark: tegnene i Koranen",
+    "instructions": "Find tegnene i hvert vers, og sæt streg under dem. Skriv på linjen, hvad de betyder. Appen viser facit for ét tegn i hvert vers.",
+    "find": [
+      {
+        "spot": "ch02-s002"
+      },
+      {
+        "spot": "ch02-s003"
+      },
+      {
+        "spot": "ch02-s005"
+      },
+      {
+        "spot": "ch02-s009"
+      },
+      {
+        "spot": "ch02-s012"
+      },
+      {
+        "spot": "ch02-s020"
+      },
+      {
+        "spot": "ch02-s015"
+      }
+    ],
+    "read": [
+      {
+        "quran": "6:2",
+        "ar": "هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ مُّسَمًّى عِندَهُۥ ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ",
+        "look": "To ṣila-tegn og en lille waaw."
+      },
+      {
+        "quran": "2:43",
+        "ar": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱرْكَعُوا۟ مَعَ ٱلرَّٰكِعِينَ",
+        "look": "Runde nuller: alifen siges ikke. Dolk-alif: langt aa."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "ch02-c001",
+      "front": {
+        "ar": "",
+        "en": "Hvorfor skal du lære tegnene i Koranen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Tegnene viser, **hvor du kan holde pause**, og hvordan bestemte bogstaver skal lyde. Uden dem må du gætte."
+      },
+      "tags": [
+        "orientation"
+      ],
+      "step": 1,
+      "source": "lesson:tre-slags-tegn"
+    },
+    {
+      "id": "ch02-c002",
+      "front": {
+        "ar": "",
+        "en": "Hvem har sat tegnene, og hvorfor er udgaver forskellige?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Tegnene er sat af **fagfolk for at hjælpe læseren**. Derfor kan to udgaver sætte dem forskelligt."
+      },
+      "tags": [
+        "orientation"
+      ],
+      "step": 1,
+      "source": "lesson:tre-slags-tegn"
+    },
+    {
+      "id": "ch02-c004",
+      "rules": [
+        "ayah-end-stop"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Cirklen ved versets slutning: hvad gør du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det er **det tryggeste sted at stoppe**; man må gerne læse videre. Det gælder også korte vers."
+      },
+      "tags": [
+        "stopping",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:vers-slut"
+    },
+    {
+      "id": "ch02-c005",
+      "rules": [
+        "waqf-lazim"
+      ],
+      "front": {
+        "ar": "ـۘ",
+        "en": "Hvad hedder dette tegn, og hvad betyder det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Al-waqf al-laazim**: **stop her**, ellers ændres betydningen."
+      },
+      "tags": [
+        "stopping",
+        "lazim",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-c008",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "front": {
+        "ar": "ـۛ ـۛ",
+        "en": "Hvad hedder dette par tegn, og hvad er reglen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Al-waqf al-mutaʿaaniq** (det sammenflettede stop): stop ved **ét** af de to, **ikke begge**. Stopper du ved det ene, læser du forbi det andet."
+      },
+      "tags": [
+        "stopping",
+        "muanaqah",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:tre-prikker-og-saktah"
+    },
+    {
+      "id": "ch02-c010",
+      "rules": [
+        "la-no-end"
+      ],
+      "front": {
+        "ar": "ـۙ",
+        "en": "Hvad betyder dette tegn?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Slut ikke** din læsning her (og gå ikke i rukuuʿ i bønnen). En pause for vejret og så videre er i orden."
+      },
+      "tags": [
+        "stopping",
+        "la",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:vers-slut"
+    },
+    {
+      "id": "ch02-c013",
+      "rules": [
+        "sila"
+      ],
+      "front": {
+        "ar": "ـۖ",
+        "en": "Hvad hedder dette tegn, og hvad betyder det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ṣila** (af al-waṣlu ʔawlaa, \"det er bedre at forbinde\"): bedre at **læse videre**. Stopper du, skal du ikke gentage noget."
+      },
+      "tags": [
+        "stopping",
+        "sila",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-c015",
+      "rules": [
+        "qila"
+      ],
+      "front": {
+        "ar": "ـۗ",
+        "en": "Hvad hedder dette tegn, og hvad betyder det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Qila** (af al-waqfu ʔawlaa, \"det er bedre at stoppe\"): bedre at **stoppe** og så læse videre. Som et punktum."
+      },
+      "tags": [
+        "stopping",
+        "qila",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-c017",
+      "rules": [
+        "waqf-jaiz"
+      ],
+      "front": {
+        "ar": "ـۚ",
+        "en": "Hvad hedder dette tegn, og hvad betyder det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Jiim** (waqf jaaʔiz, tilladt stop): at stoppe og at læse videre er **lige godt**. Et godt sted at trække vejret."
+      },
+      "tags": [
+        "stopping",
+        "jaiz",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-c019",
+      "rules": [
+        "saktah"
+      ],
+      "front": {
+        "ar": "ـۜ",
+        "en": "Hvad hedder dette tegn, og hvad betyder det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Saktah** (kort pause): læser du videre, så stands ganske kort **uden at trække vejret**, så ordene ikke glider sammen. Et helt stop med vejrtrækning er også muligt."
+      },
+      "tags": [
+        "stopping",
+        "saktah",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:tre-prikker-og-saktah"
+    },
+    {
+      "id": "ch02-c023",
+      "rules": [
+        "dagger-alif"
+      ],
+      "front": {
+        "ar": "ٱلْكِتَٰبُ",
+        "en": "Hvad fortæller den lille lodrette alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Dolk-alif**: udtal en hel alif, som en almindelig. Springer du den over, bliver det en tydelig fejl."
+      },
+      "quran": "2:2",
+      "translit": "al-kitaabu",
+      "tags": [
+        "uthmani",
+        "dagger-alif",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c055",
+      "rules": [
+        "small-waw"
+      ],
+      "front": {
+        "ar": "ـۥ",
+        "en": "En lille waaw, inde i et ord eller mellem to ord. Hvad betyder den?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Udtal waaw** som et langt uu, ligesom bogstavet و. Mellem to ord kun, når du læser videre."
+      },
+      "tags": [
+        "symbol",
+        "uthmani",
+        "small-waw"
+      ],
+      "step": 1,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c056",
+      "rules": [
+        "small-ya"
+      ],
+      "front": {
+        "ar": "ـۦ",
+        "en": "En lille yaaʔ. Hvad betyder den?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Udtal yaaʔ** som et langt ii. Mellem to ord kun, når du læser videre."
+      },
+      "tags": [
+        "symbol",
+        "uthmani",
+        "small-ya"
+      ],
+      "step": 1,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c028",
+      "rules": [
+        "madd-lazim"
+      ],
+      "front": {
+        "ar": "ٱلضَّآلِّينَ",
+        "en": "Hvad betyder bølgen over alif, og hvor lang er den her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Madd**: forlæng lyden 4 til 6 slag. Her **6 slag**, den længste forlængelse i Koranen (mere i kapitel 5)."
+      },
+      "quran": "1:7",
+      "translit": "aḍ-ḍaalliin",
+      "tags": [
+        "uthmani",
+        "madd",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c029",
+      "front": {
+        "ar": "ـۡ",
+        "en": "Hvad betyder dette tegn (hoved af khaaʔ) i Koranen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sukuun**: bogstavet har ingen kort vokal. I almindelig arabisk er sukuun en lille cirkel, men i Koranen betyder det runde nul noget andet (stumt)."
+      },
+      "tags": [
+        "uthmani",
+        "sukun",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c030",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "front": {
+        "ar": "يُدْرِككُّمُ",
+        "en": "Det første kaaf har slet intet tegn. Hvad fortæller det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Et bogstav **helt uden tegn** er saakin (uden vokal)."
+      },
+      "quran": "4:78",
+      "translit": "yudrikkumu",
+      "tags": [
+        "uthmani",
+        "sukun",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c031",
+      "rules": [
+        "silent-letter"
+      ],
+      "front": {
+        "ar": "يَفْرَحُوا۟",
+        "en": "Hvad betyder det lille runde nul på den sidste alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Stumt bogstav**: det siges aldrig, hverken når du stopper eller læser videre."
+      },
+      "quran": "3:120",
+      "translit": "yafraḥuu",
+      "tags": [
+        "uthmani",
+        "silent",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c036",
+      "rules": [
+        "oval-zero"
+      ],
+      "front": {
+        "ar": "أَنَا۠",
+        "en": "Hvad betyder det lille ovale nul på alif?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Betinget stum alif**: den udelades, når du læser videre (ʔana khayrun), og siges, når du stopper (ʔanaa). Alle أَنَا i Koranen har det."
+      },
+      "quran": "38:76",
+      "translit": "ʔana khayrun",
+      "tags": [
+        "uthmani",
+        "oval-zero",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c057",
+      "rules": [
+        "iqlab"
+      ],
+      "front": {
+        "ar": "ـۢ",
+        "en": "En lille meem over et nuun eller ved et tanween. Hvad betyder den?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Udtal meem**: det er tegnet for **iqlaab**. Nuun (eller tanween) før baaʔ læses som meem."
+      },
+      "tags": [
+        "symbol",
+        "uthmani",
+        "small-mim"
+      ],
+      "step": 1,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c043",
+      "rules": [
+        "sajdah"
+      ],
+      "front": {
+        "ar": "يَسْجُدُونَ ۩",
+        "en": "Hvad betyder tegnet efter verset?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Det er **sajdah-tegnet**: verset har en sajdah. Ved dette vers (7:206) er sajdah **ikke pligt**."
+      },
+      "quran": "7:206",
+      "tags": [
+        "other",
+        "sajdah",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:andre-tegn"
+    },
+    {
+      "id": "ch02-c044",
+      "rules": [
+        "sajdah"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Nogle udgaver har en streg over et ord i et vers med sajdah-tegn. Hvad viser den?"
+      },
+      "back": {
+        "ar": "يَسْجُدُونَ",
+        "en": "Den viser **det ord, der handler om at kaste sig ned** (i 7:206, vist her)."
+      },
+      "tags": [
+        "other",
+        "sajdah",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:andre-tegn",
+      "quran": "7:206"
+    },
+    {
+      "id": "ch02-c045",
+      "front": {
+        "ar": "۞ أَتَأْمُرُونَ",
+        "en": "Hvad gør du ved dette tegn?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ingenting.** Det viser, at en ny kvart af en ḥizb begynder; det ændrer intet i læsningen. Kvarten kaldes efter de første ord."
+      },
+      "quran": "2:44",
+      "tags": [
+        "other",
+        "hizb",
+        "symbol"
+      ],
+      "step": 1,
+      "source": "lesson:andre-tegn"
+    },
+    {
+      "id": "ch02-c046",
+      "front": {
+        "ar": "",
+        "en": "Hvordan er Koranen delt (juzʔ, ḥizb, kvart)?"
+      },
+      "back": {
+        "ar": "",
+        "en": "30 juzʔ; hver juzʔ = 2 ḥizb; hver ḥizb = 4 kvarter. En kvart er altså **1/8 juzʔ**."
+      },
+      "tags": [
+        "other",
+        "hizb"
+      ],
+      "step": 1,
+      "source": "lesson:andre-tegn"
+    },
+    {
+      "id": "ch02-c058",
+      "rules": [
+        "ayah-end-stop"
+      ],
+      "front": {
+        "ar": "۝١",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Verstegn**: det tryggeste sted at stoppe; man må gerne læse videre."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "stop"
+      ],
+      "source": "lesson:vers-slut"
+    },
+    {
+      "id": "ch02-c059",
+      "rules": [
+        "dagger-alif"
+      ],
+      "front": {
+        "ar": "ـٰ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Dolk-alif**: læs en hel alif, langt aa. Spring den aldrig over."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani"
+      ],
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c060",
+      "rules": [
+        "silent-letter"
+      ],
+      "front": {
+        "ar": "ـ۟",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Rundt nul**: bogstavet er **altid stumt**, både ved stop og når du læser videre."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "zero"
+      ],
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c061",
+      "rules": [
+        "oval-zero"
+      ],
+      "front": {
+        "ar": "ـ۠",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ovalt nul**: stumt, når du **læser videre**, og siges, når du **stopper** (fx ʔana / ʔanaa)."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "zero"
+      ],
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c062",
+      "rules": [
+        "iqlab"
+      ],
+      "front": {
+        "ar": "بٌۢ",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Lille meem ved tanween**: iqlaab. Læser du videre, så læs tanween som **meem**."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "uthmani",
+        "iqlab"
+      ],
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c063",
+      "rules": [
+        "sajdah"
+      ],
+      "front": {
+        "ar": "۩",
+        "en": "Det buede tegn ved versets slutning"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Sajdah-tegnet**. Sajdah er pligt straks, når du læser eller lytter til 32:15, 41:37, 53:62 eller 96:19. Ved de andre steder med tegnet er det ikke pligt."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "other"
+      ],
+      "source": "lesson:andre-tegn"
+    },
+    {
+      "id": "ch02-c064",
+      "front": {
+        "ar": "۞",
+        "en": ""
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ḥizb-kvart**: **gør intet**. Tegnet viser kun, at en ny kvart af en ḥizb begynder (1/8 juzʔ)."
+      },
+      "step": 1,
+      "tags": [
+        "symbol",
+        "other"
+      ],
+      "source": "lesson:andre-tegn"
+    },
+    {
+      "id": "ch02-c022",
+      "front": {
+        "ar": "",
+        "en": "Må man springe de små udtaletegn i uthmanisk stil over?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** De hører til ordet. Springer du et over, mangler der en lyd, og det er en **tydelig fejl**."
+      },
+      "tags": [
+        "uthmani",
+        "caution"
+      ],
+      "step": 2,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c038",
+      "rules": [
+        "oval-zero"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvor står det ovale nul? (de syv alif-er)"
+      },
+      "back": {
+        "ar": "ٱلظُّنُونَا۠",
+        "en": "Kun på en **alif til sidst**, i syv tilfælde: ʔanaa (hver gang), laakinnaa (18:38), aẓ-ẓunuunaa (33:10, vist), ar-rasuulaa (33:66), as-sabiilaa (33:67), salaasilaa (76:4; i vores tekst med rundt nul) og qawaariiraa (76:15)."
+      },
+      "tags": [
+        "uthmani",
+        "oval-zero"
+      ],
+      "step": 2,
+      "source": "lesson:uden-lyd",
+      "quran": "33:10"
+    },
+    {
+      "id": "ch02-c042",
+      "rules": [
+        "stop-sukun"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvornår siges tanween?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Kun når du læser videre.** Stopper du på ordet, siges tanween ikke (ved -an siger du et langt aa)."
+      },
+      "tags": [
+        "uthmani",
+        "caution"
+      ],
+      "step": 2,
+      "source": "lesson:vers-slut"
+    },
+    {
+      "id": "ch02-c065",
+      "rules": [
+        "waqf-lazim"
+      ],
+      "front": {
+        "ar": "",
+        "en": "**Stop her**, ellers ændres betydningen. Hvilket tegn?"
+      },
+      "back": {
+        "ar": "ـۘ",
+        "en": "Laazim"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-c066",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Stop ved **ét af to** steder, aldrig begge. Hvilket tegn?"
+      },
+      "back": {
+        "ar": "ـۛ ـۛ",
+        "en": "Mutaʿaaniq: stop ved ét, ikke begge"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "lesson:tre-prikker-og-saktah"
+    },
+    {
+      "id": "ch02-c067",
+      "rules": [
+        "sila"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Bedre at **læse videre**. Hvilket tegn?"
+      },
+      "back": {
+        "ar": "ـۖ",
+        "en": "Ṣila (al-waṣlu ʔawlaa)"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-c068",
+      "rules": [
+        "la-no-end"
+      ],
+      "front": {
+        "ar": "",
+        "en": "**Slut ikke** din læsning her. Hvilket tegn?"
+      },
+      "back": {
+        "ar": "ـۙ",
+        "en": "Laa"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "lesson:vers-slut"
+    },
+    {
+      "id": "ch02-c069",
+      "rules": [
+        "qila"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Bedre at **stoppe** og så læse videre. Hvilket tegn?"
+      },
+      "back": {
+        "ar": "ـۗ",
+        "en": "Qila (al-waqfu ʔawlaa)"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-c070",
+      "rules": [
+        "saktah"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Pause **uden at trække vejret**. Hvilket tegn?"
+      },
+      "back": {
+        "ar": "ـۜ",
+        "en": "Saktah"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "stop"
+      ],
+      "source": "lesson:tre-prikker-og-saktah"
+    },
+    {
+      "id": "ch02-c071",
+      "rules": [
+        "silent-letter"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Bogstavet er **altid stumt**. Hvilket tegn?"
+      },
+      "back": {
+        "ar": "ـ۟",
+        "en": "Det runde nul"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "zero"
+      ],
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c072",
+      "rules": [
+        "oval-zero"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Stumt, når du læser videre, men siges ved stop. Hvilket tegn?"
+      },
+      "back": {
+        "ar": "ـ۠",
+        "en": "Det ovale nul"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "zero"
+      ],
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c073",
+      "rules": [
+        "iqlab"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Læs nuun eller tanween som **meem**. Hvilket tegn?"
+      },
+      "back": {
+        "ar": "نۢ",
+        "en": "Den lille meem (iqlaab)"
+      },
+      "step": 2,
+      "tags": [
+        "symbol",
+        "reverse",
+        "iqlab"
+      ],
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c006",
+      "rules": [
+        "waqf-lazim"
+      ],
+      "front": {
+        "ar": "يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ",
+        "en": "Hvorfor skal du stoppe ved tegnet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Læst i ét siger det, at de, der lytter, **og de døde** vil svare. Med stop svarer kun de, der lytter; de døde vil Allah oprejse."
+      },
+      "quran": "6:36",
+      "tags": [
+        "stopping",
+        "lazim"
+      ],
+      "step": 3,
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-c009",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "front": {
+        "ar": "لَا رَيْبَ ۛ فِيهِ ۛ هُدًى",
+        "en": "Hvad betyder de to mulige stop?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Stop ved رَيْبَ: \"ingen tvivl; **i den** er der vejledning\". Stop ved فِيهِ: \"som der ikke er tvivl om; den er vejledning\". Begge er rigtige, og hver giver sin mening."
+      },
+      "quran": "2:2",
+      "tags": [
+        "stopping",
+        "muanaqah"
+      ],
+      "step": 3,
+      "source": "lesson:tre-prikker-og-saktah"
+    },
+    {
+      "id": "ch02-c012",
+      "rules": [
+        "la-no-end"
+      ],
+      "front": {
+        "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+        "en": "Nogle udgaver sætter لا ved dette vers. Hvad sker der, hvis du SLUTTER din læsning her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Verset siger alene \"ve dem, der beder\". Betydningen bliver forkert. Læs videre til vers 5: \"...som er ligeglade med deres bøn\"."
+      },
+      "quran": "107:4",
+      "tags": [
+        "stopping",
+        "la"
+      ],
+      "step": 3,
+      "source": "lesson:vers-slut"
+    },
+    {
+      "id": "ch02-c014",
+      "rules": [
+        "sila"
+      ],
+      "front": {
+        "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ",
+        "en": "Hvad beder tegnet efter كَلَّا dig om?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Ṣila**: meningen er den samme, men det er bedre at læse videre."
+      },
+      "quran": "104:4",
+      "tags": [
+        "stopping",
+        "sila"
+      ],
+      "step": 3,
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-c016",
+      "rules": [
+        "qila"
+      ],
+      "front": {
+        "ar": "بِرُوحِ ٱلْقُدُسِ ۗ أَفَكُلَّمَا",
+        "en": "Stop eller videre ved tegnet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Bedre at **stoppe** (qila): gør den første sætning færdig, før den nye begynder med أَفَكُلَّمَا."
+      },
+      "quran": "2:87",
+      "tags": [
+        "stopping",
+        "qila"
+      ],
+      "step": 3,
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-c018",
+      "rules": [
+        "waqf-jaiz"
+      ],
+      "front": {
+        "ar": "وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ",
+        "en": "Stop eller videre ved tegnet?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Begge dele: **jiim**, lige godt. Meningen bliver hverken klarere eller mere uklar."
+      },
+      "quran": "110:3",
+      "tags": [
+        "stopping",
+        "jaiz"
+      ],
+      "step": 3,
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-c020",
+      "rules": [
+        "saktah"
+      ],
+      "front": {
+        "ar": "عِوَجَا ۜ",
+        "en": "Al-Kahf 1-2: hvorfor er der en saktah her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Binder du عِوَجَا sammen med قَيِّمًا, kan det lyde, som om قَيِّمًا beskriver skævheden. Stop eller hold pause, så det er klart, at قَيِّمًا handler om Koranen: den er lige og rigtig."
+      },
+      "quran": "18:1",
+      "tags": [
+        "stopping",
+        "saktah",
+        "caution"
+      ],
+      "step": 3,
+      "source": "lesson:tre-prikker-og-saktah"
+    },
+    {
+      "id": "ch02-c024",
+      "rules": [
+        "small-waw"
+      ],
+      "front": {
+        "ar": "يَلْوُۥنَ",
+        "en": "Hvor mange waaw siger du?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**To** i træk: den skrevne waaw og den lille waaw (langt uu)."
+      },
+      "quran": "3:78",
+      "translit": "yalwuuna",
+      "tags": [
+        "uthmani",
+        "small-waw"
+      ],
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c025",
+      "rules": [
+        "small-waw"
+      ],
+      "front": {
+        "ar": "حَوْلَهُۥ ذَهَبَ",
+        "en": "Hvornår siges den lille waaw her?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Kun når du **læser videre** fra det ene ord til det andet (ḥawlahuu dhahaba). Stopper du på حَوْلَهُۥ, er der ingen waaw."
+      },
+      "quran": "2:17",
+      "translit": "ḥawlahuu dhahaba",
+      "tags": [
+        "uthmani",
+        "small-waw"
+      ],
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c026",
+      "rules": [
+        "small-ya",
+        "dagger-alif"
+      ],
+      "front": {
+        "ar": "إِۦلَٰفِهِمْ",
+        "en": "Hvordan læses det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Lille yaaʔ = langt ii; dolk-alif = langt aa."
+      },
+      "quran": "106:2",
+      "translit": "ʔiilaafihim",
+      "tags": [
+        "uthmani",
+        "small-ya"
+      ],
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c027",
+      "rules": [
+        "small-ya"
+      ],
+      "front": {
+        "ar": "مِّثْلِهِۦ وَٱدْعُوا۟",
+        "en": "Stop på مِّثْلِهِۦ eller videre: hvad ændrer sig?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: udtal **yaaʔ** (mithlihii wa-dʿuu). Ved stop siges den lille yaaʔ ikke."
+      },
+      "quran": "2:23",
+      "translit": "mithlihii wadʿuu",
+      "tags": [
+        "uthmani",
+        "small-ya"
+      ],
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c032",
+      "rules": [
+        "silent-letter"
+      ],
+      "front": {
+        "ar": "لِشَا۟ىْءٍ",
+        "en": "Hvordan udtales det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Alifen med det runde nul er stum, så ordet lyder som لِشَيْءٍ."
+      },
+      "quran": "18:23",
+      "translit": "lishayʔin",
+      "tags": [
+        "uthmani",
+        "silent"
+      ],
+      "step": 3,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c033",
+      "rules": [
+        "silent-letter"
+      ],
+      "front": {
+        "ar": "مِا۟ئَةَ",
+        "en": "Hvordan udtales det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Alifen er stum, så ordet lyder som مِئَةَ."
+      },
+      "quran": "2:259",
+      "translit": "miʔata",
+      "tags": [
+        "uthmani",
+        "silent"
+      ],
+      "step": 3,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c034",
+      "rules": [
+        "silent-letter"
+      ],
+      "front": {
+        "ar": "أُو۟لُوا۟",
+        "en": "Hvilke bogstaver er stumme?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Waaw efter hamzah og den sidste alif (begge har det runde nul), så ordet lyder som أُلُو."
+      },
+      "quran": "27:33",
+      "translit": "ʔuluu",
+      "tags": [
+        "uthmani",
+        "silent"
+      ],
+      "step": 3,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c035",
+      "rules": [
+        "silent-letter"
+      ],
+      "front": {
+        "ar": "تَا۟يْـَٔسُوا۟",
+        "en": "Hvordan udtales det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Begge alif-er med rundt nul er stumme."
+      },
+      "quran": "12:87",
+      "translit": "tayʔasuu",
+      "tags": [
+        "uthmani",
+        "silent"
+      ],
+      "step": 3,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c039",
+      "rules": [
+        "oval-zero"
+      ],
+      "front": {
+        "ar": "لَّٰكِنَّا۠",
+        "en": "Du stopper på dette ord. Hvordan læses det?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Med alifen: laakinnaa. Læser du videre, udelades alifen (laakinna)."
+      },
+      "quran": "18:38",
+      "translit": "laakinnaa",
+      "tags": [
+        "uthmani",
+        "oval-zero"
+      ],
+      "step": 3,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c040",
+      "rules": [
+        "iqlab"
+      ],
+      "front": {
+        "ar": "ٱلْأَنۢبِيَآءَ",
+        "en": "Hvordan udtales nuun?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Som **meem**: den lille meem er tegnet for iqlaab (nuun før baaʔ), altså al-ʔambiyaaʔa, ikke al-ʔanbiyaaʔa. Mere i kapitel 8."
+      },
+      "quran": "3:112",
+      "translit": "al-ʔambiyaaʔa",
+      "tags": [
+        "uthmani",
+        "small-mim"
+      ],
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c041",
+      "rules": [
+        "iqlab",
+        "stop-sukun"
+      ],
+      "front": {
+        "ar": "بِعَذَابٍۭ بَـِٔيسٍۭ",
+        "en": "Lille meem ved tanween: hvordan læser du videre, og hvad sker ved stop på بَـِٔيسٍۭ?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Videre: tanween læses som meem (biʿadhaabim). Stop på بَـِٔيسٍۭ: hverken tanween eller meem siges."
+      },
+      "quran": "7:165",
+      "translit": "biʿadhaabim",
+      "tags": [
+        "uthmani",
+        "small-mim"
+      ],
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-c077",
+      "rules": [
+        "saktah"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Hvad gør dine lunger mellem de to ord?",
+        "ar": "مَنْ ۜ رَاقٍ"
+      },
+      "back": {
+        "en": "**Ingenting**: hold vejret i den korte pause, og læs så videre. Nuun forbliver klar og smelter ikke ind i raaʔ.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:tre-prikker-og-saktah",
+      "quran": "75:27"
+    },
+    {
+      "id": "ch02-c078",
+      "rules": [
+        "oval-zero"
+      ],
+      "step": 3,
+      "front": {
+        "en": "Sig det videre og med stop. Hvad ændrer sig til sidst?",
+        "ar": "أَنَا۠"
+      },
+      "back": {
+        "en": "Videre: kort **a**. Stop: langt **aa**.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:uden-lyd",
+      "quran": "38:76"
+    },
+    {
+      "id": "ch02-c003",
+      "front": {
+        "ar": "",
+        "en": "Din koranudgave sætter tegnene anderledes end en anden. Er det et problem?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Nej. Tegnene er sat af fagfolk for at hjælpe læseren, derfor er udgaver forskellige. Koranens ord er de samme."
+      },
+      "tags": [
+        "orientation",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:tre-slags-tegn"
+    },
+    {
+      "id": "ch02-c007",
+      "rules": [
+        "waqf-lazim"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Hvad sker der, hvis du læser hen over tegnet for laazim?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Betydningen bliver forkert. Derfor **stopper du** ved tegnet."
+      },
+      "tags": [
+        "stopping",
+        "lazim",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-c011",
+      "rules": [
+        "la-no-end"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Pause eller slutte: hvad er forskellen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Pause** = et kort stop for at trække vejret, og så læser du videre. **At slutte** = at holde op med at læse, eller gå i rukuuʿ, det sted."
+      },
+      "tags": [
+        "stopping",
+        "la",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:vers-slut"
+    },
+    {
+      "id": "ch02-c021",
+      "rules": [
+        "saktah"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Saktah står tre andre steder end i surah Al-Kahf. Hvor?"
+      },
+      "back": {
+        "ar": "بَلْ ۜ رَانَ",
+        "en": "Yaa Siin 52 (efter مَّرْقَدِنَا), Al-Qiyaamah 27 (efter مَنْ) og Al-Muṭaffifiin 14 (efter بَلْ, vist her)."
+      },
+      "quran": "83:14",
+      "tags": [
+        "stopping",
+        "saktah"
+      ],
+      "step": 4,
+      "source": "lesson:tre-prikker-og-saktah"
+    },
+    {
+      "id": "ch02-c037",
+      "rules": [
+        "silent-letter",
+        "oval-zero"
+      ],
+      "front": {
+        "ar": "",
+        "en": "Rundt nul ـ۟ og ovalt nul ـ۠: hvad er forskellen?"
+      },
+      "back": {
+        "ar": "",
+        "en": "Rundt = **altid stumt**. Ovalt = stumt kun, når du **læser videre**; det siges ved stop. Bland dem ikke sammen."
+      },
+      "tags": [
+        "uthmani",
+        "silent",
+        "oval-zero",
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-c054",
+      "front": {
+        "ar": "",
+        "en": "Eksemplerne viser stop ved bestemte ord. Må du stoppe ved et hvilket som helst ord?"
+      },
+      "back": {
+        "ar": "",
+        "en": "**Nej.** At stoppe og begynde er sin egen gren (næste kapitel). Følger du tegnene, undgår du fejl ved stop og start."
+      },
+      "tags": [
+        "caution"
+      ],
+      "step": 4,
+      "source": "lesson:tre-slags-tegn"
+    },
+    {
+      "id": "ch02-c079",
+      "rules": [
+        "sajdah"
+      ],
+      "step": 4,
+      "front": {
+        "en": "Ved hvilke fire vers er sajdah pligt, når du læser eller lytter til dem?",
+        "ar": ""
+      },
+      "back": {
+        "en": "**32:15, 41:37, 53:62 og 96:19.** I vores koranstekst står sajdah-tegnet for 41:37 ved vers 38.",
+        "ar": ""
+      },
+      "translit": "",
+      "tags": [
+        "how-to"
+      ],
+      "source": "lesson:andre-tegn"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch02-q001",
+      "rules": [
+        "waqf-lazim"
+      ],
+      "prompt": {
+        "en": "Hvad betyder dette tegn?",
+        "ar": "ـۘ"
+      },
+      "options": [
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        },
+        {
+          "en": "Bedre at stoppe og så læse videre"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt"
+        },
+        {
+          "en": "Slut ikke din læsning her"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den lille meem er al-waqf al-laazim: stop her, ellers ændres betydningen.",
+      "step": 1,
+      "source": "lesson:stoptegn",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch02-q006",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "prompt": {
+        "en": "Hvad betyder disse to tegn sammen?",
+        "ar": "ـۛ ـۛ"
+      },
+      "options": [
+        {
+          "en": "Stop ved begge"
+        },
+        {
+          "en": "Stop ved ét af de to, ikke begge"
+        },
+        {
+          "en": "Gør ingenting"
+        },
+        {
+          "en": "Stop ved ingen af dem"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Al-waqf al-mutaʿaaniq: de to stop udelukker hinanden.",
+      "step": 1,
+      "source": "lesson:tre-prikker-og-saktah",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch02-q007",
+      "rules": [
+        "la-no-end"
+      ],
+      "prompt": {
+        "en": "Hvad betyder dette tegn?",
+        "ar": "ـۙ"
+      },
+      "options": [
+        {
+          "en": "Sig laam"
+        },
+        {
+          "en": "Du må hverken stoppe eller trække vejret her"
+        },
+        {
+          "en": "Slut ikke din læsning her"
+        },
+        {
+          "en": "Surahen slutter"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Laa-tegnet (لا): slut ikke her. En pause for vejret og så videre er i orden.",
+      "step": 1,
+      "source": "lesson:vers-slut",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch02-q003",
+      "rules": [
+        "sila"
+      ],
+      "prompt": {
+        "en": "Hvad betyder dette tegn?",
+        "ar": "ـۖ"
+      },
+      "options": [
+        {
+          "en": "Bedre at stoppe"
+        },
+        {
+          "en": "Stop ved ét af to, ikke begge"
+        },
+        {
+          "en": "Bedre at læse videre"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Ṣila (al-waṣlu ʔawlaa): det er bedre at læse videre.",
+      "step": 1,
+      "source": "lesson:stoptegn",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch02-q002",
+      "rules": [
+        "qila"
+      ],
+      "prompt": {
+        "en": "Hvad betyder dette tegn?",
+        "ar": "ـۗ"
+      },
+      "options": [
+        {
+          "en": "Bedre at læse videre"
+        },
+        {
+          "en": "Bedre at stoppe og så læse videre"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        },
+        {
+          "en": "En kort pause"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Qila (al-waqfu ʔawlaa): det er bedre at stoppe, som ved et punktum.",
+      "step": 1,
+      "source": "lesson:stoptegn",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch02-q004",
+      "rules": [
+        "waqf-jaiz"
+      ],
+      "prompt": {
+        "en": "Hvad betyder dette tegn?",
+        "ar": "ـۚ"
+      },
+      "options": [
+        {
+          "en": "Udtal jiim"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt"
+        },
+        {
+          "en": "Bedre at stoppe"
+        },
+        {
+          "en": "Kort pause uden at trække vejret"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Jiim = waqf jaaʔiz, et tilladt stop: begge dele er lige godt.",
+      "step": 1,
+      "source": "lesson:stoptegn",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch02-q005",
+      "rules": [
+        "saktah"
+      ],
+      "prompt": {
+        "en": "Hvad betyder dette tegn?",
+        "ar": "ـۜ"
+      },
+      "options": [
+        {
+          "en": "Udtal siin"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        },
+        {
+          "en": "Kort pause uden at trække vejret"
+        },
+        {
+          "en": "Bedre at læse videre"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Saktah: en kort pause uden vejrtrækning, så ordene før og efter holdes adskilt.",
+      "step": 1,
+      "source": "lesson:tre-prikker-og-saktah",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch02-q022",
+      "rules": [
+        "assimilation-identical"
+      ],
+      "prompt": {
+        "en": "Det første kaaf har slet intet tegn. Det er:",
+        "ar": "يُدْرِككُّمُ"
+      },
+      "quran": "4:78",
+      "options": [
+        {
+          "en": "Saakin (har sukuun)"
+        },
+        {
+          "en": "Læst med fatḥah"
+        },
+        {
+          "en": "Stumt, siges ikke"
+        },
+        {
+          "en": "En trykfejl"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Et bogstav helt uden tegn er saakin.",
+      "step": 1,
+      "source": "lesson:uden-lyd",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch02-q023",
+      "rules": [
+        "silent-letter"
+      ],
+      "prompt": {
+        "en": "Den sidste alif i يَفْرَحُوا۟:",
+        "ar": "يَفْرَحُوا۟ بِهَا"
+      },
+      "quran": "3:120",
+      "options": [
+        {
+          "en": "Siges aldrig"
+        },
+        {
+          "en": "Siges kun ved stop"
+        },
+        {
+          "en": "Siges kun, når man læser videre"
+        },
+        {
+          "en": "Siges altid"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Rundt nul = stumt bogstav, både ved stop og når du læser videre.",
+      "step": 1,
+      "source": "lesson:uden-lyd",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch02-q029",
+      "rules": [
+        "sajdah"
+      ],
+      "prompt": {
+        "en": "Hvad betyder tegnet efter dette vers?",
+        "ar": "يَسْجُدُونَ ۩"
+      },
+      "quran": "7:206",
+      "options": [
+        {
+          "en": "Verset har et sajdah-tegn; her er det ikke pligt"
+        },
+        {
+          "en": "Her går man i rukuuʿ"
+        },
+        {
+          "en": "En ny ḥizb-kvart begynder"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sajdah-tegnet. Ved 7:206 er sajdah ikke pligt.",
+      "step": 1,
+      "source": "lesson:andre-tegn",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch02-q030",
+      "prompt": {
+        "en": "Hvad kræver tegnet før أَتَأْمُرُونَ?",
+        "ar": "۞ أَتَأْمُرُونَ"
+      },
+      "quran": "2:44",
+      "options": [
+        {
+          "en": "Intet: en ny ḥizb-kvart begynder"
+        },
+        {
+          "en": "Sajdah"
+        },
+        {
+          "en": "At du slutter din læsning"
+        },
+        {
+          "en": "En kort pause"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kvarttegnet deler kun Koranen i dele; det ændrer intet i læsningen.",
+      "step": 1,
+      "source": "lesson:andre-tegn",
+      "tags": [
+        "symbol"
+      ]
+    },
+    {
+      "id": "ch02-q031",
+      "prompt": {
+        "en": "Hvor mange ḥizb-kvarter er der i én juzʔ?"
+      },
+      "options": [
+        {
+          "en": "4"
+        },
+        {
+          "en": "8"
+        },
+        {
+          "en": "2"
+        },
+        {
+          "en": "16"
+        }
+      ],
+      "correct": 1,
+      "explanation": "1 juzʔ = 2 ḥizb, og 1 ḥizb = 4 kvarter, altså 8 kvarter.",
+      "step": 1,
+      "source": "lesson:andre-tegn"
+    },
+    {
+      "id": "ch02-q038",
+      "rules": [
+        "ayah-end-stop"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "۝١"
+      },
+      "options": [
+        {
+          "en": "Det er det tryggeste sted at stoppe; du må gerne læse videre"
+        },
+        {
+          "en": "Du må aldrig læse videre her"
+        },
+        {
+          "en": "Du må aldrig stoppe her"
+        },
+        {
+          "en": "Du må ikke slutte din læsning her"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Verstegnet: det tryggeste sted at stoppe; man må gerne læse videre.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:vers-slut"
+    },
+    {
+      "id": "ch02-q039",
+      "rules": [
+        "waqf-lazim"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـۘ"
+      },
+      "options": [
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        },
+        {
+          "en": "Bedre at stoppe, men læs gerne videre"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt"
+        },
+        {
+          "en": "Slut ikke din læsning her"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Laazim: læst i ét ville betydningen ændres.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-q040",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـۛ ـۛ"
+      },
+      "options": [
+        {
+          "en": "Stop ved ét af de to, ikke begge"
+        },
+        {
+          "en": "Stop ved begge"
+        },
+        {
+          "en": "Du skal stoppe ved det første"
+        },
+        {
+          "en": "Lav en pause uden vejrtrækning ved hvert"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Al-waqf al-mutaʿaaniq: stop ved ét, og læs forbi det andet.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:tre-prikker-og-saktah"
+    },
+    {
+      "id": "ch02-q041",
+      "rules": [
+        "la-no-end"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـۙ"
+      },
+      "options": [
+        {
+          "en": "Slut ikke her; en pause er i orden"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        },
+        {
+          "en": "Bedre at stoppe"
+        },
+        {
+          "en": "Stop ved ét af to steder"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Laa: slut ikke din læsning (og gå ikke i rukuuʿ) her.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:vers-slut"
+    },
+    {
+      "id": "ch02-q042",
+      "rules": [
+        "sila"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـۖ"
+      },
+      "options": [
+        {
+          "en": "Bedre at læse videre"
+        },
+        {
+          "en": "Bedre at stoppe og så læse videre"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ṣila: det er bedre at læse videre. Qila er det modsatte.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-q043",
+      "rules": [
+        "qila"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـۗ"
+      },
+      "options": [
+        {
+          "en": "Bedre at læse videre"
+        },
+        {
+          "en": "Bedre at stoppe og så læse videre"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        },
+        {
+          "en": "Pause uden vejrtrækning"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Qila: det er bedre at stoppe. Ṣila er det modsatte.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-q044",
+      "rules": [
+        "waqf-jaiz"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـۚ"
+      },
+      "options": [
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        },
+        {
+          "en": "Bedre at læse videre"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt"
+        },
+        {
+          "en": "Pause uden vejrtrækning"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Jiim = waqf jaaʔiz: begge dele er lige godt.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-q045",
+      "rules": [
+        "saktah"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـۜ"
+      },
+      "options": [
+        {
+          "en": "Kort pause uden at trække vejret"
+        },
+        {
+          "en": "Stop, og træk vejret"
+        },
+        {
+          "en": "Slut ikke din læsning her"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Saktah: en kort pause uden vejrtrækning.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:tre-prikker-og-saktah"
+    },
+    {
+      "id": "ch02-q046",
+      "rules": [
+        "dagger-alif"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـٰ"
+      },
+      "options": [
+        {
+          "en": "Læs et langt aa"
+        },
+        {
+          "en": "Bogstavet er stumt"
+        },
+        {
+          "en": "Læs en hamzah"
+        },
+        {
+          "en": "Forlæng 6 slag"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Dolk-alif er en hel alif.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q047",
+      "rules": [
+        "small-waw"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـۥ"
+      },
+      "options": [
+        {
+          "en": "Læs langt uu (sidst i et ord kun, når du læser videre)"
+        },
+        {
+          "en": "Altid stumt"
+        },
+        {
+          "en": "Læs langt uu, også når du stopper sidst i ordet"
+        },
+        {
+          "en": "Læs en hamzah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sidst i et ord læses den lille waaw kun, når du læser videre.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q048",
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـۡ"
+      },
+      "options": [
+        {
+          "en": "Ingen vokal: udtal bogstavet fuldt ud"
+        },
+        {
+          "en": "Bogstavet er stumt"
+        },
+        {
+          "en": "Iqlaab"
+        },
+        {
+          "en": "Stumt kun, når du læser videre"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hovedet af khaaʔ er sukuun: ingen vokal. Det runde nul betyder stumt.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-q049",
+      "rules": [
+        "silent-letter"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـ۟"
+      },
+      "options": [
+        {
+          "en": "Altid stumt"
+        },
+        {
+          "en": "Stumt kun, når du læser videre"
+        },
+        {
+          "en": "Ingen vokal: udtal bogstavet"
+        },
+        {
+          "en": "Læs et langt aa"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Rundt nul = altid stumt. Det ovale nul er kun stumt, når man læser videre.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-q050",
+      "rules": [
+        "oval-zero"
+      ],
+      "prompt": {
+        "en": "Hvad gør du ved dette tegn?",
+        "ar": "ـ۠"
+      },
+      "options": [
+        {
+          "en": "Stumt, når du læser videre; siges ved stop"
+        },
+        {
+          "en": "Altid stumt"
+        },
+        {
+          "en": "Siges altid"
+        },
+        {
+          "en": "Siges, når du læser videre; stumt ved stop"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ovalt nul: betinget stum alif (fx ʔana / ʔanaa).",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-q051",
+      "rules": [
+        "sajdah"
+      ],
+      "prompt": {
+        "en": "Hvad betyder dette tegn?",
+        "ar": "۩"
+      },
+      "options": [
+        {
+          "en": "Et vers med sajdah-tegn"
+        },
+        {
+          "en": "En ny ḥizb-kvart"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        },
+        {
+          "en": "En kort pause uden vejrtrækning"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Sajdah-tegnet. Sajdah er pligt kun ved 32:15, 41:37, 53:62 og 96:19, når du læser eller lytter.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:andre-tegn"
+    },
+    {
+      "id": "ch02-q052",
+      "prompt": {
+        "en": "Hvad betyder dette tegn?",
+        "ar": "۞"
+      },
+      "options": [
+        {
+          "en": "Intet ændres: en ny ḥizb-kvart"
+        },
+        {
+          "en": "Sajdah"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        },
+        {
+          "en": "Bedre at stoppe"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Kvarttegnet ændrer intet i læsningen.",
+      "step": 1,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:andre-tegn"
+    },
+    {
+      "id": "ch02-q014",
+      "rules": [
+        "ayah-end-stop"
+      ],
+      "prompt": {
+        "en": "Hvad gælder, hvis du læser videre forbi et verstegn?"
+      },
+      "options": [
+        {
+          "en": "Det må man aldrig"
+        },
+        {
+          "en": "Det må man gerne; verstegnet er bare det tryggeste sted at stoppe"
+        },
+        {
+          "en": "Det skal man, når versene er korte"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Verstegnet er det tryggeste sted at stoppe; man må gerne læse videre.",
+      "step": 2,
+      "source": "lesson:vers-slut"
+    },
+    {
+      "id": "ch02-q015",
+      "prompt": {
+        "en": "De små udtaletegn (dolk-alif, lille waaw, lille yaaʔ) er:"
+      },
+      "options": [
+        {
+          "en": "En del af ordet: springer du dem over, er det en tydelig fejl"
+        },
+        {
+          "en": "Frivillige hjælpetegn"
+        },
+        {
+          "en": "Kun til læsere, der ikke kan arabisk"
+        },
+        {
+          "en": "Kun vigtige, når man stopper"
+        }
+      ],
+      "correct": 0,
+      "explanation": "De viser lyde, der hører til ordet.",
+      "step": 2,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q021",
+      "prompt": {
+        "en": "Hvilket tegn står for sukuun i Koranen?"
+      },
+      "options": [
+        {
+          "ar": "ـۡ"
+        },
+        {
+          "ar": "ـ۟"
+        },
+        {
+          "ar": "ـ۠"
+        },
+        {
+          "ar": "ـٓ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Hovedet af khaaʔ er sukuun; det runde nul betyder et stumt bogstav, det ovale nul en betinget stum alif, bølgen madd.",
+      "step": 2,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-q053",
+      "rules": [
+        "small-ya"
+      ],
+      "prompt": {
+        "en": "Hvilket tegn betyder \"læs et langt ii\"?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "ar": "ـۦ"
+        },
+        {
+          "ar": "ـۥ"
+        },
+        {
+          "ar": "ـٰ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lille yaaʔ = langt ii; lille waaw = langt uu; dolk-alif = langt aa. Sidst i et ord læses den lille yaaʔ kun, når du læser videre.",
+      "step": 2,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q054",
+      "rules": [
+        "iqlab"
+      ],
+      "prompt": {
+        "en": "Hvilket tegn viser, at et tanween læses som meem, når du læser videre (iqlaab)?",
+        "ar": ""
+      },
+      "options": [
+        {
+          "ar": "بٌۢ"
+        },
+        {
+          "ar": "بٌ"
+        },
+        {
+          "ar": "ـۘ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den lille meem ved tanween. Almindeligt tanween har ingen meem; det meem-formede stoptegn er laazim.",
+      "step": 2,
+      "tags": [
+        "symbol"
+      ],
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q009",
+      "rules": [
+        "waqf-lazim"
+      ],
+      "prompt": {
+        "en": "Hvad sker der, hvis du læser hen over tegnet?",
+        "ar": "يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ"
+      },
+      "quran": "6:36",
+      "options": [
+        {
+          "en": "Intet; det er et lige godt stop"
+        },
+        {
+          "en": "De døde bliver til \"dem, der svarer\": en ændret betydning"
+        },
+        {
+          "en": "Sætningen bliver kun en smule svagere"
+        },
+        {
+          "en": "Verset bliver klarere"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Laazim: læst i ét siger det, at de, der lytter, og de døde vil svare, og det er ikke meningen.",
+      "step": 3,
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-q008",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "prompt": {
+        "en": "Du stoppede ved رَيْبَ. Hvad så nu?",
+        "ar": "لَا رَيْبَ ۛ فِيهِ ۛ هُدًى"
+      },
+      "quran": "2:2",
+      "options": [
+        {
+          "en": "Læs forbi فِيهِ uden at stoppe"
+        },
+        {
+          "en": "Stop igen ved فِيهِ"
+        },
+        {
+          "en": "Stop ved فِيهِ kun, hvis du mangler luft"
+        },
+        {
+          "en": "Vælg frit; tegnene er lige godt"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Mutaʿaaniq: stopper du ved det ene tegn, kan du ikke stoppe ved det andet.",
+      "step": 3,
+      "source": "lesson:tre-prikker-og-saktah"
+    },
+    {
+      "id": "ch02-q013",
+      "rules": [
+        "la-no-end"
+      ],
+      "prompt": {
+        "en": "Hvorfor er det forkert at SLUTTE din læsning efter dette vers?",
+        "ar": "فَوَيْلٌ لِّلْمُصَلِّينَ"
+      },
+      "quran": "107:4",
+      "options": [
+        {
+          "en": "Der står \"ve dem, der beder\": forkert betydning"
+        },
+        {
+          "en": "Det er en ḥizb-kvart"
+        },
+        {
+          "en": "Der er et laazim-tegn"
+        },
+        {
+          "en": "Det er ikke forkert"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Nogle udgaver sætter لا her: verset har brug for vers 5 (\"som er ligeglade med deres bøn\") for at give sin fulde mening.",
+      "step": 3,
+      "source": "lesson:vers-slut"
+    },
+    {
+      "id": "ch02-q011",
+      "rules": [
+        "qila"
+      ],
+      "prompt": {
+        "en": "Hvad er bedst ved dette tegn?",
+        "ar": "بِرُوحِ ٱلْقُدُسِ ۗ أَفَكُلَّمَا"
+      },
+      "quran": "2:87",
+      "options": [
+        {
+          "en": "Stop og læs så videre"
+        },
+        {
+          "en": "Læs videre"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        },
+        {
+          "en": "Pause uden vejrtrækning"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Qila: bedre at stoppe og gøre den første sætning færdig.",
+      "step": 3,
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-q012",
+      "rules": [
+        "sila"
+      ],
+      "prompt": {
+        "en": "Hvad er bedst ved tegnet efter كَلَّا?",
+        "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ"
+      },
+      "quran": "104:4",
+      "options": [
+        {
+          "en": "Bedre at stoppe"
+        },
+        {
+          "en": "Bedre at læse videre"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen"
+        },
+        {
+          "en": "Stop ved dette eller det næste tegn"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ṣila: meningen er den samme, men det er bedre at læse videre.",
+      "step": 3,
+      "source": "lesson:stoptegn"
+    },
+    {
+      "id": "ch02-q010",
+      "rules": [
+        "saktah"
+      ],
+      "prompt": {
+        "en": "Du vil holde en saktah før vers 2. Hvad gør du ved tegnet?",
+        "ar": "عِوَجَا ۜ"
+      },
+      "quran": "18:1",
+      "options": [
+        {
+          "en": "Kort pause uden vejrtrækning, derefter قَيِّمًا"
+        },
+        {
+          "en": "Bind direkte sammen med قَيِّمًا"
+        },
+        {
+          "en": "Træk en hel vejrtrækning som del af pausen"
+        },
+        {
+          "en": "Udtal et siin"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Saktah: en kort pause uden vejrtrækning, så عِوَجَا holdes adskilt fra قَيِّمًا. (Et helt stop med vejrtrækning er også tilladt, men det er et stop, ikke en saktah.)",
+      "step": 3,
+      "source": "lesson:tre-prikker-og-saktah"
+    },
+    {
+      "id": "ch02-q016",
+      "rules": [
+        "small-waw"
+      ],
+      "prompt": {
+        "en": "Hvordan læses det?",
+        "ar": "يَلْوُۥنَ"
+      },
+      "quran": "3:78",
+      "options": [
+        {
+          "en": "yalwuuna"
+        },
+        {
+          "en": "yalwuna"
+        },
+        {
+          "en": "yaluuna"
+        },
+        {
+          "en": "yalawna"
+        }
+      ],
+      "correct": 0,
+      "explanation": "To waaw: den skrevne (med ḍammah) og den lille waaw, der giver langt uu.",
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q017",
+      "rules": [
+        "small-waw"
+      ],
+      "prompt": {
+        "en": "Du STOPPER på حَوْلَهُۥ. Hvad med den lille waaw?",
+        "ar": "حَوْلَهُۥ ذَهَبَ"
+      },
+      "quran": "2:17",
+      "options": [
+        {
+          "en": "Den siges ikke"
+        },
+        {
+          "en": "Den siges som langt uu"
+        },
+        {
+          "en": "Den siges som et kort u"
+        },
+        {
+          "en": "Den siges som yaaʔ"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En lille waaw mellem to ord siges kun, når du binder ordene sammen.",
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q018",
+      "rules": [
+        "small-ya"
+      ],
+      "prompt": {
+        "en": "Du læser videre uden stop. Hvad lægger du til sidst i مِّثْلِهِۦ?",
+        "ar": "مِّثْلِهِۦ وَٱدْعُوا۟"
+      },
+      "quran": "2:23",
+      "options": [
+        {
+          "en": "Et langt ii (yaaʔ)"
+        },
+        {
+          "en": "Ingenting"
+        },
+        {
+          "en": "Et langt uu (waaw)"
+        },
+        {
+          "en": "Et langt aa (alif)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lille yaaʔ mellem to ord: udtales, når du læser videre, og udelades ved stop.",
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q019",
+      "rules": [
+        "small-ya",
+        "dagger-alif"
+      ],
+      "prompt": {
+        "en": "Hvordan læses det?",
+        "ar": "إِۦلَٰفِهِمْ"
+      },
+      "quran": "106:2",
+      "options": [
+        {
+          "en": "ʔiilaafihim"
+        },
+        {
+          "en": "ʔilaafihim"
+        },
+        {
+          "en": "ʔiilafihim"
+        },
+        {
+          "en": "ʔilafihim"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lille yaaʔ = langt ii, dolk-alif = langt aa; begge skal med.",
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q020",
+      "rules": [
+        "madd-lazim"
+      ],
+      "prompt": {
+        "en": "Hvor mange slag har alifen her?",
+        "ar": "ٱلضَّآلِّينَ"
+      },
+      "quran": "1:7",
+      "options": [
+        {
+          "en": "2"
+        },
+        {
+          "en": "4"
+        },
+        {
+          "en": "6"
+        },
+        {
+          "en": "Ingen forlængelse"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Maddah betyder 4 til 6 slag; i ٱلضَّآلِّينَ er det 6, den længste i Koranen.",
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q024",
+      "rules": [
+        "oval-zero"
+      ],
+      "prompt": {
+        "en": "Læser du videre uden stop, hvordan siges أَنَا۠?",
+        "ar": "قَالَ أَنَا۠ خَيْرٌ"
+      },
+      "quran": "38:76",
+      "options": [
+        {
+          "en": "ʔana (alif udelades)"
+        },
+        {
+          "en": "ʔanaa (2 slag)"
+        },
+        {
+          "en": "ʔanaa (4-6 slag)"
+        },
+        {
+          "en": "ʔan"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ovalt nul = betinget stum alif: stum, når du læser videre; siges (ʔanaa) kun ved stop.",
+      "step": 3,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-q025",
+      "rules": [
+        "oval-zero"
+      ],
+      "prompt": {
+        "en": "Du stopper på dette ord. Hvordan læses det?",
+        "ar": "لَّٰكِنَّا۠"
+      },
+      "quran": "18:38",
+      "options": [
+        {
+          "en": "laakinnaa"
+        },
+        {
+          "en": "laakinna"
+        },
+        {
+          "en": "lakinnaa"
+        },
+        {
+          "en": "laakin"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En af de syv alif-er: den siges ved stop; dolk-alif på laam læses altid.",
+      "step": 3,
+      "source": "lesson:uden-lyd"
+    },
+    {
+      "id": "ch02-q026",
+      "rules": [
+        "iqlab"
+      ],
+      "prompt": {
+        "en": "Hvordan udtales nuun?",
+        "ar": "ٱلْأَنۢبِيَآءَ"
+      },
+      "quran": "3:112",
+      "options": [
+        {
+          "en": "Som meem"
+        },
+        {
+          "en": "Som et klart nuun"
+        },
+        {
+          "en": "Smeltet ind i baaʔ"
+        },
+        {
+          "en": "Stumt"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lille meem over nuun = iqlaab: al-ʔambiyaaʔa.",
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q027",
+      "rules": [
+        "iqlab"
+      ],
+      "prompt": {
+        "en": "Du læser de to ord sammen. Hvordan læses tanween?",
+        "ar": "رَءُوفٌۢ بِٱلْعِبَادِ"
+      },
+      "quran": "2:207",
+      "options": [
+        {
+          "en": "Som meem: raʔuufum"
+        },
+        {
+          "en": "Som nuun: raʔuufun"
+        },
+        {
+          "en": "Udelades: raʔuufu"
+        },
+        {
+          "en": "Man skal stoppe her"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lille meem ved tanween: tanween udtales som meem.",
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q028",
+      "rules": [
+        "stop-sukun",
+        "iqlab"
+      ],
+      "prompt": {
+        "en": "Du stopper på بَـِٔيسٍۭ. Hvad sker der med tanween og den lille meem?",
+        "ar": "بِعَذَابٍۭ بَـِٔيسٍۭ"
+      },
+      "quran": "7:165",
+      "options": [
+        {
+          "en": "Ingen af dem siges"
+        },
+        {
+          "en": "Tanween læses som meem"
+        },
+        {
+          "en": "Tanween læses som nuun"
+        },
+        {
+          "en": "Kun meem siges"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Tanween siges kun, når du læser videre; ved stop forsvinder den, og iqlaab-tegnet med den.",
+      "step": 3,
+      "source": "lesson:smaa-tegn"
+    },
+    {
+      "id": "ch02-q061",
+      "rules": [
+        "small-waw"
+      ],
+      "step": 3,
+      "prompt": {
+        "en": "Du læser videre fra حَوْلَهُۥ til næste ord. Hvad gør dine læber efter haaʔ?",
+        "ar": "حَوْلَهُۥ ذَهَبَ"
+      },
+      "options": [
+        {
+          "en": "Runder sig og holder et langt uu"
+        },
+        {
+          "en": "Lukker sig til et meem"
+        },
+        {
+          "en": "Forbliver brede til et langt ii"
+        },
+        {
+          "en": "Ingenting: haaʔ får sukuun"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Den lille waaw læses, når du læser videre. Sukuun på haaʔ kommer kun, hvis du stopper.",
+      "source": "lesson:smaa-tegn",
+      "quran": "2:17"
+    },
+    {
+      "id": "ch02-q062",
+      "rules": [
+        "saktah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "Du vil holde en saktah her. Hvad gør den til et almindeligt stop?",
+        "ar": "مَنْ ۜ رَاقٍ"
+      },
+      "options": [
+        {
+          "en": "At trække vejret"
+        },
+        {
+          "en": "At afbryde lyden kort"
+        },
+        {
+          "en": "At holde nuun klar fra raaʔ"
+        },
+        {
+          "en": "At læse videre uden gentagelse"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En saktah er en kort pause, hvor du holder vejret. De tre andre hører til en rigtig saktah.",
+      "source": "lesson:tre-prikker-og-saktah",
+      "quran": "75:27"
+    },
+    {
+      "id": "ch02-q063",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "step": 4,
+      "prompt": {
+        "en": "En læser stoppede ved både det første og det andet tre-prik-tegn. Hvordan rettes det?",
+        "ar": "لَا رَيْبَ ۛ فِيهِ ۛ"
+      },
+      "options": [
+        {
+          "en": "Hold ét stop, og læs forbi det andet tegn"
+        },
+        {
+          "en": "Læs forbi begge tegn, fordi stop er forbudt ved hvert"
+        },
+        {
+          "en": "Behold begge stop, men træk kortere vejret"
+        },
+        {
+          "en": "Byt det andet stop ud med en saktah"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Du må stoppe ved ét af dem, ikke begge. Intet af tegnene forbyder i sig selv et stop.",
+      "source": "lesson:tre-prikker-og-saktah",
+      "quran": "2:2"
+    }
+  ],
+  "spot": [
+    {
+      "id": "ch02-s001",
+      "rules": [
+        "waqf-lazim"
+      ],
+      "quran": "6:36",
+      "ar": "۞ إِنَّمَا يَسْتَجِيبُ ٱلَّذِينَ يَسْمَعُونَ ۘ وَٱلْمَوْتَىٰ يَبْعَثُهُمُ ٱللَّهُ ثُمَّ إِلَيْهِ يُرْجَعُونَ",
+      "word": "يَسْمَعُونَ ۘ",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Bedre at stoppe og så læse videre (qila)"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt (jiim)"
+        },
+        {
+          "en": "Bedre at læse videre (ṣila)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Meem-tegnet (al-waqf al-laazim): stop her; læst i ét ville også de døde \"svare\".",
+      "source": "lesson:stoptegn",
+      "step": 3
+    },
+    {
+      "id": "ch02-s002",
+      "rules": [
+        "waqf-lazim"
+      ],
+      "quran": "10:65",
+      "ar": "وَلَا يَحْزُنكَ قَوْلُهُمْ ۘ إِنَّ ٱلْعِزَّةَ لِلَّهِ جَمِيعًا ۚ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+      "word": "قَوْلُهُمْ ۘ",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        },
+        {
+          "en": "Bedre at læse videre (ṣila)"
+        },
+        {
+          "en": "Slut ikke din læsning her (laa)"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt (jiim)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Meem-tegnet (laazim) efter قَوْلُهُمْ: stop her, så \"al ære tilhører Allah\" ikke læses som det, de siger.",
+      "source": "lesson:stoptegn",
+      "step": 3
+    },
+    {
+      "id": "ch02-s003",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "quran": "2:2",
+      "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
+      "word": "رَيْبَ ۛ",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        },
+        {
+          "en": "Gør ingenting (ny ḥizb-kvart)"
+        },
+        {
+          "en": "Stop ved ét af de to tegn, ikke begge (mutaʿaaniq)"
+        },
+        {
+          "en": "Bedre at stoppe og så læse videre (qila)"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Tre prikker på رَيْبَ og فِيهِ: stop ved ét af dem, ikke begge.",
+      "source": "lesson:tre-prikker-og-saktah",
+      "step": 3
+    },
+    {
+      "id": "ch02-s004",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "quran": "5:26",
+      "ar": "قَالَ فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ ۛ أَرْبَعِينَ سَنَةً ۛ يَتِيهُونَ فِى ٱلْأَرْضِ ۚ فَلَا تَأْسَ عَلَى ٱلْقَوْمِ ٱلْفَٰسِقِينَ",
+      "word": "عَلَيْهِمْ ۛ",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Stop eller læs videre, lige godt (jiim)"
+        },
+        {
+          "en": "Stop ved ét af de to tegn, ikke begge (mutaʿaaniq)"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        },
+        {
+          "en": "Bedre at læse videre (ṣila)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Tre prikker på عَلَيْهِمْ og سَنَةً: stop kun ved ét af dem.",
+      "source": "lesson:tre-prikker-og-saktah",
+      "step": 3
+    },
+    {
+      "id": "ch02-s005",
+      "rules": [
+        "la-no-end"
+      ],
+      "quran": "5:9",
+      "ar": "وَعَدَ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ ۙ لَهُم مَّغْفِرَةٌ وَأَجْرٌ عَظِيمٌ",
+      "word": "ٱلصَّٰلِحَٰتِ ۙ",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        },
+        {
+          "en": "Bedre at stoppe og så læse videre (qila)"
+        },
+        {
+          "en": "Stop ved ét af de to tegn, ikke begge (mutaʿaaniq)"
+        },
+        {
+          "en": "Slut ikke din læsning her (laa)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Laa-tegnet (لا): slut ikke din læsning her; løftet (لَهُم مَّغْفِرَةٌ) følger.",
+      "source": "lesson:vers-slut",
+      "step": 3
+    },
+    {
+      "id": "ch02-s006",
+      "rules": [
+        "sila"
+      ],
+      "quran": "104:4",
+      "ar": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ",
+      "word": "كَلَّا ۖ",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Bedre at læse videre (ṣila)"
+        },
+        {
+          "en": "Bedre at stoppe og så læse videre (qila)"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt (jiim)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ṣila: bedre at læse videre; meningen er den samme.",
+      "source": "lesson:stoptegn",
+      "step": 3
+    },
+    {
+      "id": "ch02-s007",
+      "rules": [
+        "sila"
+      ],
+      "quran": "6:2",
+      "ar": "هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ مُّسَمًّى عِندَهُۥ ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ",
+      "word": "أَجَلًا ۖ",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Bedre at stoppe og så læse videre (qila)"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt (jiim)"
+        },
+        {
+          "en": "Bedre at læse videre (ṣila)"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Ṣila på أَجَلًا: bedre at læse videre; stopper du her, gentager du ikke noget.",
+      "source": "lesson:stoptegn",
+      "step": 3
+    },
+    {
+      "id": "ch02-s008",
+      "rules": [
+        "qila"
+      ],
+      "quran": "2:87",
+      "ar": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَٰبَ وَقَفَّيْنَا مِنۢ بَعْدِهِۦ بِٱلرُّسُلِ ۖ وَءَاتَيْنَا عِيسَى ٱبْنَ مَرْيَمَ ٱلْبَيِّنَٰتِ وَأَيَّدْنَٰهُ بِرُوحِ ٱلْقُدُسِ ۗ أَفَكُلَّمَا جَآءَكُمْ رَسُولٌۢ بِمَا لَا تَهْوَىٰٓ أَنفُسُكُمُ ٱسْتَكْبَرْتُمْ فَفَرِيقًا كَذَّبْتُمْ وَفَرِيقًا تَقْتُلُونَ",
+      "word": "ٱلْقُدُسِ ۗ",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Bedre at læse videre (ṣila)"
+        },
+        {
+          "en": "Bedre at stoppe og så læse videre (qila)"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt (jiim)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Qila: bedre at stoppe og gøre sætningen færdig før أَفَكُلَّمَا.",
+      "source": "lesson:stoptegn",
+      "step": 3
+    },
+    {
+      "id": "ch02-s009",
+      "rules": [
+        "waqf-jaiz"
+      ],
+      "quran": "110:3",
+      "ar": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+      "word": "وَٱسْتَغْفِرْهُ ۚ",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Bedre at stoppe og så læse videre (qila)"
+        },
+        {
+          "en": "Bedre at læse videre (ṣila)"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt (jiim)"
+        }
+      ],
+      "correct": 3,
+      "explanation": "Jiim (waqf jaaʔiz): stop eller læs videre, lige godt.",
+      "source": "lesson:stoptegn",
+      "step": 3
+    },
+    {
+      "id": "ch02-s010",
+      "rules": [
+        "waqf-jaiz"
+      ],
+      "quran": "6:70",
+      "ar": "وَذَرِ ٱلَّذِينَ ٱتَّخَذُوا۟ دِينَهُمْ لَعِبًا وَلَهْوًا وَغَرَّتْهُمُ ٱلْحَيَوٰةُ ٱلدُّنْيَا ۚ وَذَكِّرْ بِهِۦٓ أَن تُبْسَلَ نَفْسٌۢ بِمَا",
+      "word": "ٱلدُّنْيَا ۚ",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Stop eller læs videre, lige godt (jiim)"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        },
+        {
+          "en": "Bedre at stoppe og så læse videre (qila)"
+        },
+        {
+          "en": "Stop ved ét af de to tegn, ikke begge (mutaʿaaniq)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Jiim på ٱلدُّنْيَا: tilladt stop, lige godt.",
+      "source": "lesson:stoptegn",
+      "step": 3
+    },
+    {
+      "id": "ch02-s011",
+      "rules": [
+        "saktah"
+      ],
+      "quran": "18:1",
+      "ar": "ٱلْحَمْدُ لِلَّهِ ٱلَّذِىٓ أَنزَلَ عَلَىٰ عَبْدِهِ ٱلْكِتَٰبَ وَلَمْ يَجْعَل لَّهُۥ عِوَجَا ۜ",
+      "word": "عِوَجَا ۜ",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        },
+        {
+          "en": "Kort pause uden vejrtrækning (saktah)"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt (jiim)"
+        },
+        {
+          "en": "Udtal siin"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Lille siin = saktah: læser du videre, så stands kort uden vejrtrækning, så عِوَجَا ikke bindes til قَيِّمًا.",
+      "source": "lesson:tre-prikker-og-saktah",
+      "step": 3
+    },
+    {
+      "id": "ch02-s012",
+      "rules": [
+        "saktah"
+      ],
+      "quran": "83:14",
+      "ar": "كَلَّا ۖ بَلْ ۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ",
+      "word": "بَلْ ۜ",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Bedre at stoppe og så læse videre (qila)"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        },
+        {
+          "en": "Kort pause uden vejrtrækning (saktah)"
+        },
+        {
+          "en": "Gør ingenting (ny ḥizb-kvart)"
+        }
+      ],
+      "correct": 2,
+      "explanation": "Lille siin på بَلْ = saktah: kort pause uden vejrtrækning før رَانَ.",
+      "source": "lesson:tre-prikker-og-saktah",
+      "step": 3
+    },
+    {
+      "id": "ch02-s013",
+      "rules": [
+        "small-waw"
+      ],
+      "quran": "3:78",
+      "ar": "وَإِنَّ مِنْهُمْ لَفَرِيقًا يَلْوُۥنَ أَلْسِنَتَهُم بِٱلْكِتَٰبِ لِتَحْسَبُوهُ مِنَ ٱلْكِتَٰبِ وَمَا هُوَ مِنَ ٱلْكِتَٰبِ وَيَقُولُونَ هُوَ مِنْ عِندِ ٱللَّهِ وَمَا هُوَ مِنْ عِندِ ٱللَّهِ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ",
+      "word": "يَلْوُۥنَ",
+      "prompt": "Hvad fortæller den lille waaw i det markerede ord?",
+      "options": [
+        {
+          "en": "Udtal waaw: et langt uu (yalwuuna)"
+        },
+        {
+          "en": "Den udtales ikke (stumt bogstav)"
+        },
+        {
+          "en": "Den udtales kun, når du stopper på ordet"
+        },
+        {
+          "en": "Udtal yaaʔ: et langt ii"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lille waaw inde i et ord: udtales som langt uu, så man hører to waaw.",
+      "source": "lesson:smaa-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch02-s014",
+      "rules": [
+        "silent-letter"
+      ],
+      "quran": "3:120",
+      "ar": "إِن تَمْسَسْكُمْ حَسَنَةٌ تَسُؤْهُمْ وَإِن تُصِبْكُمْ سَيِّئَةٌ يَفْرَحُوا۟ بِهَا ۖ وَإِن تَصْبِرُوا۟ وَتَتَّقُوا۟ لَا يَضُرُّكُمْ كَيْدُهُمْ شَيْـًٔا ۗ إِنَّ ٱللَّهَ بِمَا يَعْمَلُونَ مُحِيطٌ",
+      "word": "يَفْرَحُوا۟",
+      "prompt": "Hvad fortæller det lille runde nul på den sidste alif i det markerede ord?",
+      "options": [
+        {
+          "en": "Alifen udtales ikke, hverken ved stop eller videre"
+        },
+        {
+          "en": "Alifen udtales kun, når du stopper"
+        },
+        {
+          "en": "Alifen udtales som et langt aa"
+        },
+        {
+          "en": "Sukuun: alifen har ingen vokal, men læses"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Rundt nul = stumt bogstav: læs يَفْرَحُو.",
+      "source": "lesson:uden-lyd",
+      "step": 3
+    },
+    {
+      "id": "ch02-s015",
+      "rules": [
+        "iqlab"
+      ],
+      "quran": "2:207",
+      "ar": "وَمِنَ ٱلنَّاسِ مَن يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ ۗ وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ",
+      "word": "رَءُوفٌۢ",
+      "prompt": "Du læser videre uden stop. Hvad siger den lille meem ved tanween i det markerede ord?",
+      "options": [
+        {
+          "en": "Læs tanween som meem (raʔuufum)"
+        },
+        {
+          "en": "Læs tanween som et klart nuun (raʔuufun)"
+        },
+        {
+          "en": "Udtal ikke tanween (raʔuufu)"
+        },
+        {
+          "en": "Du skal stoppe på dette ord"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Lille meem ved tanween før بِ: udtal meem (iqlaab), raʔuufum bil-ʿibaad.",
+      "source": "lesson:smaa-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch02-s016",
+      "rules": [
+        "sajdah"
+      ],
+      "quran": "7:206",
+      "ar": "إِنَّ ٱلَّذِينَ عِندَ رَبِّكَ لَا يَسْتَكْبِرُونَ عَنْ عِبَادَتِهِۦ وَيُسَبِّحُونَهُۥ وَلَهُۥ يَسْجُدُونَ ۩",
+      "word": "يَسْجُدُونَ ۩",
+      "prompt": "Hvad siger tegnet ved slutningen af det markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Gør ingenting (ny ḥizb-kvart)"
+        },
+        {
+          "en": "Verset har et sajdah-tegn; her er sajdah ikke pligt"
+        },
+        {
+          "en": "Gå i rukuuʿ"
+        },
+        {
+          "en": "Kort pause uden vejrtrækning (saktah)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Sajdah-tegnet ved verset i 7:206. Sajdah er ikke pligt her.",
+      "source": "lesson:andre-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch02-s017",
+      "quran": "2:44",
+      "ar": "۞ أَتَأْمُرُونَ ٱلنَّاسَ بِٱلْبِرِّ وَتَنسَوْنَ أَنفُسَكُمْ وَأَنتُمْ تَتْلُونَ ٱلْكِتَٰبَ ۚ أَفَلَا تَعْقِلُونَ",
+      "word": "۞ أَتَأْمُرُونَ",
+      "prompt": "Hvad siger tegnet i starten af de markerede ord, at du skal gøre?",
+      "options": [
+        {
+          "en": "Lav sajdah"
+        },
+        {
+          "en": "Gør ingenting (ny ḥizb-kvart)"
+        },
+        {
+          "en": "Stop her: ellers ændres betydningen (laazim)"
+        },
+        {
+          "en": "Kort pause uden vejrtrækning (saktah)"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Kvarttegnet viser, at en ny ḥizb-kvart begynder; du gør intet særligt.",
+      "source": "lesson:andre-tegn",
+      "step": 3
+    },
+    {
+      "id": "ch02-s018",
+      "rules": [
+        "waqf-muanaqah"
+      ],
+      "quran": "2:2",
+      "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
+      "word": "فِيهِ ۛ",
+      "prompt": "Du er allerede stoppet ved رَيْبَ ۛ. Hvad gør du ved tegnet efter det markerede ord?",
+      "options": [
+        {
+          "en": "Læs videre uden at stoppe"
+        },
+        {
+          "en": "Stop også her"
+        },
+        {
+          "en": "Stop eller læs videre, lige godt (jiim)"
+        },
+        {
+          "en": "Kort pause uden vejrtrækning (saktah)"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Mutaʿaaniq: har du stoppet ved det ene, læser du forbi det andet.",
+      "source": "lesson:tre-prikker-og-saktah",
+      "step": 4
+    },
+    {
+      "id": "ch02-s019",
+      "rules": [
+        "small-waw"
+      ],
+      "quran": "2:17",
+      "ar": "مَثَلُهُمْ كَمَثَلِ ٱلَّذِى ٱسْتَوْقَدَ نَارًا فَلَمَّآ أَضَآءَتْ مَا حَوْلَهُۥ ذَهَبَ ٱللَّهُ بِنُورِهِمْ وَتَرَكَهُمْ فِى ظُلُمَٰتٍ لَّا يُبْصِرُونَ",
+      "word": "حَوْلَهُۥ",
+      "prompt": "Stopper du på det markerede ord, hvad sker der så med dets lille waaw?",
+      "options": [
+        {
+          "en": "Den udtales ikke"
+        },
+        {
+          "en": "Den udtales som langt uu"
+        },
+        {
+          "en": "Den udtales som langt ii (yaaʔ)"
+        },
+        {
+          "en": "Kun ḍammah beholdes: ḥawlahu"
+        }
+      ],
+      "correct": 0,
+      "explanation": "En lille waaw mellem to ord udtales kun, når du læser videre; ved stop på حَوْلَهُۥ udelades den.",
+      "source": "lesson:smaa-tegn",
+      "step": 4
+    },
+    {
+      "id": "ch02-s020",
+      "rules": [
+        "oval-zero"
+      ],
+      "quran": "38:76",
+      "ar": "قَالَ أَنَا۠ خَيْرٌ مِّنْهُ ۖ خَلَقْتَنِى مِن نَّارٍ وَخَلَقْتَهُۥ مِن طِينٍ",
+      "word": "أَنَا۠",
+      "prompt": "Du læser videre uden stop. Hvad sker der med den sidste alif (ovalt nul) i det markerede ord?",
+      "options": [
+        {
+          "en": "Den udelades: ʔana khayrun"
+        },
+        {
+          "en": "Den udtales: ʔanaa khayrun"
+        },
+        {
+          "en": "Den forlænges 4 til 6 slag"
+        },
+        {
+          "en": "Den følges af en kort pause"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ovalt nul: alifen udelades, når du læser videre (ʔana), og siges kun ved stop (ʔanaa).",
+      "source": "lesson:uden-lyd",
+      "step": 4
+    }
+  ]
+}
