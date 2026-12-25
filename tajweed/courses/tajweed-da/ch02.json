@@ -78,7 +78,7 @@
           },
           {
             "type": "text",
-            "text": "Hvert vers ender med et **verstegn**, en cirkel med versets nummer: ۝١. Det er **det tryggeste sted at stoppe; man må gerne læse videre**. Det gælder også, når versene er meget korte."
+            "text": "Hvert vers ender med et **verstegn**, en cirkel med versets nummer: ۝١. Det er **anbefalet at stoppe her**, og det er det tryggeste sted; **man må gerne læse videre**. Det gælder også, når versene er meget korte."
           },
           {
             "type": "steps",
@@ -634,7 +634,7 @@
     ],
     "recap": [
       "Stoptegn står efter et ord. Udtaletegn står på eller ved et bogstav.",
-      "Versets slutning er det tryggeste sted at stoppe; man må gerne læse videre.",
+      "Det er anbefalet at stoppe ved versets slutning, det tryggeste sted; man må gerne læse videre.",
       "ـۙ: slut ikke din læsning her.",
       "ـۘ: stop her. ـۗ: bedre at stoppe. ـۚ: lige godt. ـۖ: bedre at læse videre.",
       "ـۛ to gange: stop højst ét sted. ـۜ: kort pause uden vejrtrækning.",
@@ -661,7 +661,7 @@
                 "title": "VERSTEGN",
                 "kicker": "cirkel med nummer",
                 "ar": "۝١",
-                "caption": "det tryggeste sted at stoppe; man må gerne læse videre"
+                "caption": "anbefalet at stoppe her; man må gerne læse videre"
               },
               {
                 "title": "LAAZIM",
@@ -889,7 +889,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Det er **det tryggeste sted at stoppe**; man må gerne læse videre. Det gælder også korte vers."
+        "en": "Det er **anbefalet at stoppe** her, det tryggeste sted; man må gerne læse videre. Det gælder også korte vers."
       },
       "tags": [
         "stopping",
@@ -1332,7 +1332,7 @@
       },
       "back": {
         "ar": "",
-        "en": "**Verstegn**: det tryggeste sted at stoppe; man må gerne læse videre."
+        "en": "**Verstegn**: anbefalet at stoppe her; man må gerne læse videre."
       },
       "step": 1,
       "tags": [
@@ -2673,7 +2673,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Verstegnet: det tryggeste sted at stoppe; man må gerne læse videre.",
+      "explanation": "Verstegnet: anbefalet at stoppe her; man må gerne læse videre.",
       "step": 1,
       "tags": [
         "symbol"
@@ -3121,14 +3121,14 @@
           "en": "Det må man aldrig"
         },
         {
-          "en": "Det må man gerne; verstegnet er bare det tryggeste sted at stoppe"
+          "en": "Det må man gerne; at stoppe dér er anbefalet, ikke pligt"
         },
         {
           "en": "Det skal man, når versene er korte"
         }
       ],
       "correct": 1,
-      "explanation": "Verstegnet er det tryggeste sted at stoppe; man må gerne læse videre.",
+      "explanation": "Det er anbefalet at stoppe ved verstegnet, men man må gerne læse videre.",
       "step": 2,
       "source": "lesson:vers-slut"
     },

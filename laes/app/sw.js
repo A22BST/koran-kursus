@@ -1,4 +1,4 @@
-const CACHE = 'kka-v1-20261224-5';
+const CACHE = 'kka-v1-20261224-5-4aa43112';
 const SHELL = ['./','index.html','style.css','js/app.js','js/logic.js','js/audio.js','js/i18n.js','manifest.webmanifest','fonts/NotoNaskhArabic.ttf','fonts/OFL.txt','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 // Recorded letter clips (js/audio.js lists the same files).
 const clip = (i,v) => `audio/letters/${String(i+1).padStart(2,'0')}-${v}.mp3`;

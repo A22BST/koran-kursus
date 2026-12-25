@@ -205,7 +205,7 @@
         "blocks": [
           {
             "type": "text",
-            "text": "**Versets slutning** er det tryggeste sted at stoppe. Du må gerne læse videre, når meningen fortsætter. Er verset for langt til ét åndedrag, så stop ved et **stoptegn**. Dem kender du fra kapitel 2. Procenterne er kun en huskeregel for, hvor stærkt tegnet beder dig stoppe:"
+            "text": "Det er anbefalet at stoppe ved **versets slutning**, og det er det tryggeste sted. Du må gerne læse videre, når meningen fortsætter. Er verset for langt til ét åndedrag, så stop ved et **stoptegn**. Dem kender du fra kapitel 2. Procenterne er kun en huskeregel for, hvor stærkt tegnet beder dig stoppe:"
           },
           {
             "type": "table",
@@ -279,13 +279,16 @@
           {
             "type": "ruling",
             "level": "anbefalet",
-            "text": "I bønnen anbefales det at læse tydeligt, stoppe ved slutningen af hvert vers og tænke over betydningen.",
+            "text": "Det er anbefalet at stoppe ved slutningen af hvert vers, når man læser koranen, både i og uden for bønnen. Profeten (s) holdt pause vers for vers. Man må gerne læse videre.",
             "ref": "R17",
             "source": {
-              "name": "Islamic Laws",
-              "no": "1003",
-              "url": "https://www.sistani.org/english/book/48/2233/"
+              "name": "Ṭabaaṭabaaʔii, Sunan an-Nabi, kap. 20 nr. 2",
+              "url": "https://al-islam.org/sunan-nabi-sayyid-muhammad-husayn-tabatabai/chapter-20-adab-recitation-glorious-quran"
             }
+          },
+          {
+            "type": "text",
+            "text": "Læs også tydeligt i bønnen, og tænk over betydningen."
           }
         ]
       },
@@ -565,7 +568,7 @@
     "recap": [
       "Begynd med aʿuudhu billaah og basmalah. Surah 9 har ingen basmalah.",
       "Forstår du ikke arabisk: begynd ved et vers, ikke efter لا og ikke på kasrah.",
-      "Versets slutning er det tryggeste sted at stoppe; ellers et stoptegn.",
+      "Stop helst ved versets slutning (anbefalet), ellers ved et stoptegn.",
       "Efter et stop: næste vers, efter et tegn, eller gentag 2-3 ord.",
       "Ved stop: vokal og tanween ḍammah eller kasrah bliver til sukuun.",
       "Tanween fatḥah bliver til aa, og ة bliver til h.",
@@ -1100,7 +1103,7 @@
       },
       "back": {
         "ar": "",
-        "en": "1. Ved **slutningen af hvert vers** (det tryggeste). 2. Ved et af de andre **stoptegn**."
+        "en": "1. Ved **slutningen af hvert vers** (anbefalet og tryggest). 2. Ved et af de andre **stoptegn**."
       },
       "tags": [
         "stop"
@@ -1119,7 +1122,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Det er **det tryggeste sted** at stoppe. Man må gerne læse videre, hvis meningen fortsætter."
+        "en": "Det er **anbefalet** at stoppe her, og det er det tryggeste sted. Man må gerne læse videre, hvis meningen fortsætter."
       },
       "tags": [
         "stop"
@@ -2175,7 +2178,7 @@
         }
       ],
       "correct": 0,
-      "explanation": "Versets slutning er det tryggeste sted. Du må gerne læse videre.",
+      "explanation": "Det er anbefalet at stoppe ved versets slutning, det tryggeste sted. Du må gerne læse videre.",
       "step": 2,
       "source": "lesson:hvor-du-stopper"
     },

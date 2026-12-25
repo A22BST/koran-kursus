@@ -135,7 +135,7 @@
       "family": "stop-signs",
       "chapter": 2,
       "name": "Stop ved versets slutning",
-      "what": "Cirklen med et nummer viser **versets slutning**. Det er det tryggeste sted at stoppe; man må gerne læse videre.",
+      "what": "Cirklen med et nummer viser **versets slutning**. Det er anbefalet at stoppe her, og det er det tryggeste sted; man må gerne læse videre.",
       "when": "Ved hvert verstegn ۝١, også når versene er meget korte, og hvilket andet tegn der end står der. Et stoptegn inde i et langt vers er det næstbedste sted.",
       "sound": "Stop ved versets slutning, træk vejret, og begynd på næste vers. Det sidste ord siges, som man siger et ord, man stopper på.",
       "mistake": "At tro, at man altid skal stoppe her, eller at tro, at pause og slutning er det samme. Har verstegnet et lille لا, må du holde pause, men ikke slutte din læsning.",
@@ -164,7 +164,7 @@
         "mistakes": [
           {
             "wrong": "At løbe videre til næste vers for at spare tid.",
-            "fix": "Stands ved cirklen, når du har brug for det; det er det tryggeste sted."
+            "fix": "Stands gerne ved hver cirkel; det er anbefalet og det tryggeste."
           },
           {
             "wrong": "At stoppe, men beholde den sidste vokal.",

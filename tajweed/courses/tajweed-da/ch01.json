@@ -515,7 +515,7 @@
             "type": "callout",
             "tone": "info",
             "title": "Efter al-Faatiḥah:",
-            "text": "I bønnen siger man ikke \"aamiin\" efter al-Faatiḥah. Beder du ikke bag en imam, er det pligtmæssig forsigtighed at lade være. Det anbefales at sige \"al-ḥamdu lillaahi rabbi l-ʿaalamiin\" (al lovprisning tilhører Allah, verdenernes Herre)."
+            "text": "I bønnen siger man ikke \"aamiin\" efter al-Faatiḥah. Det er anbefalet at sige \"al-ḥamdu lillaahi rabbi l-ʿaalamiin\" (al lovprisning tilhører Allah, verdenernes Herre)."
           }
         ]
       },
@@ -660,7 +660,7 @@
               ],
               [
                 "Godt i bønnen",
-                "**Anbefalet:** \"aʿuudhu billaahi mina sh-shayṭaani r-rajiim\" før al-Faatiḥah i første rakʿah; læs tydeligt, stop ved slutningen af hvert vers og tænk på betydningen. Sig ikke \"aamiin\" efter al-Faatiḥah (uden imam: pligtmæssig forsigtighed); \"al-ḥamdu lillaahi rabbi l-ʿaalamiin\" anbefales."
+                "**Anbefalet:** \"aʿuudhu billaahi mina sh-shayṭaani r-rajiim\" før al-Faatiḥah i første rakʿah; læs tydeligt, og tænk på betydningen. Stop ved slutningen af hvert vers, som i al læsning. Sig ikke \"aamiin\" efter al-Faatiḥah; \"al-ḥamdu lillaahi rabbi l-ʿaalamiin\" anbefales."
               ]
             ]
           },
@@ -1176,7 +1176,7 @@
       },
       "back": {
         "ar": "",
-        "en": "Det anbefales at sige **al-ḥamdu lillaahi rabbi l-ʿaalamiin**. Man siger **ikke aamiin** (for den, der ikke beder bag en imam: pligtmæssig forsigtighed)."
+        "en": "Det anbefales at sige **al-ḥamdu lillaahi rabbi l-ʿaalamiin**. Man siger **ikke aamiin**."
       },
       "tags": [
         "prayer"

@@ -1,4 +1,4 @@
-const CACHE = 'kkt-v26-20261224-1';
+const CACHE = 'kkt-v28-20261225-1-16c94509';
 // Recitation lives in 'kkt-audio-*' caches written by the page (js/audio.js). Never delete those here,
 // and never touch caches without our 'kkt-' prefix: the Arabic kit shares this origin with 'ask-' caches.
 const KEEP = k => k.startsWith('kkt-audio-');
